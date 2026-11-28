@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23T18:22:29Z",
+  "updated": "2026-11-28T16:35:32Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -418,205 +418,207 @@
       "type": "design",
       "colour": "#f5c542",
       "playlist": "",
-      "date": "2026-11-21",
+      "date": "2026-11-28",
       "items": [
         {
-          "title": "Visual Culture of Northeast Brazil (Cordel Edition)",
-          "kind": "book",
-          "tags": [
-            "vernacular",
-            "brazil",
-            "woodcut",
-            "print"
-          ],
-          "note": "A 700-page study of cordel, the cheap pamphlet poetry of Brazil's Northeast with its woodcut covers. Victor Yves treats it as a communication system rather than folklore, with essays, close visual analysis, interviews and an anthology of more than 500 illustrations. It grew out of his CASCA Archive of Northeast Brazilian design, and comes as a small, thick, thread-sewn hardcover. Draw Down has it in stock too.",
-          "link": "https://shop.casca-archive.org",
-          "art": "https://m.itsnicethat.com/original_images/9_-_Dila__Cordel_Copyright__Dila_1979.jpg?class=w1080",
-          "by": "Victor Yves",
-          "instagram": [
-            "@victoryves"
-          ],
-          "shop": "CASCA Archive",
-          "price": "$129",
-          "pictures_from": [
-            "https://www.itsnicethat.com/articles/victor-yves-casca-archive-brazil-graphic-design-151025",
-            "https://casca-archive.org/"
-          ],
-          "art_checked": true
-        },
-        {
-          "title": "The Century of the Poster: Slovenian Poster Design in the 20th Century",
-          "kind": "book",
-          "tags": [
-            "posters",
-            "design history",
-            "slovenia"
-          ],
-          "note": "More than 300 Slovenian posters, drawn from the visual communications collection at the Museum of Architecture and Design in Ljubljana and from libraries, archives and private holdings. It runs from early 20th century lithographs through modernism to post-socialist work, and reads the poster as a tool that shaped public space and political debate. 390 pages, paperback, in English. This week's poster book.",
-          "link": "https://www.ideabooks.nl/9789617247039-the-century-of-the-poster-slovenian-poster-design-in-the-20th-century",
-          "art": "https://www.ideabooks.nl/media/75/df/c2/1770686032/251026.century.9789617247039.jpg.jpg?ts=1777298946",
-          "by": "Cvetka Požar (ed.), MAO",
-          "instagram": [
-            "@mao_slovenia"
-          ],
-          "shop": "Idea Books",
-          "price": "$64",
-          "art_checked": true
-        },
-        {
-          "title": "MXTP Vol. 2 (Music Typefaces)",
-          "kind": "book",
-          "tags": [
-            "type specimen",
-            "music",
-            "fonts"
-          ],
-          "note": "The second font mixtape from Maxitype, the independent Swiss foundry and publisher. The typefaces came out of a summer type residency, and all of them are made for or inspired by music, from grunge and jungle to classical and Goa trance. 176 pages, hardcover, with a download code for 46 typefaces, so it is half specimen and half font library.",
-          "link": "https://www.ideabooks.nl/9782940874002-mxtp-vol-2-music-fonts",
-          "art": "https://www.ideabooks.nl/media/50/c7/a8/1792456028/260724.9782940874002.mxtp.jpg.jpg?ts=1792456028",
-          "by": "Maxitype",
-          "instagram": [
-            "@maxitype_com"
-          ],
-          "shop": "Idea Books",
-          "price": "$55",
-          "art_checked": true
-        },
-        {
-          "title": "Bilingual Typography: A Guide to Categorisation and Design Principles",
+          "title": "Super-Veloz: Joan Trochut's Modular Modernism and the Dream of Typographic Abundance in Spain, 1930 to 1955",
           "kind": "book",
           "tags": [
             "typography",
-            "multilingual",
-            "pre-order"
+            "letterpress",
+            "type history"
           ],
-          "note": "A small guide to setting two languages in one layout, built on Khajeh's doctoral research into Arabic and Latin typography and her own bilingual design work. It defines key terms, proposes new categories for bilingual layouts and sets out principles for balancing them. 144 pages, hardcover with a round spine, spot colours on uncoated paper. Ships in January 2027.",
-          "link": "https://www.slanted.de/product/bilingual-typography/",
-          "by": "Sahar Khajeh",
+          "note": "The story of SuperTipo Veloz, a modular letterpress system Joan Trochut built in late-1930s Barcelona out of small pieces that combine into letters, pictures and ornaments. It has more than 150 reproductions from the NOVADAM albums, plus sketches, foundry ephemera and translated type manifestos. It comes out on 8 December.",
+          "link": "https://letterformarchive.org/shop/super-veloz/",
+          "art": "https://letterformarchive.org/wp-content/uploads/2026/09/9798991621274_cover__66829.1792620810.1280.1280.jpg",
+          "by": "Alex Trochut and Andreu Balius",
           "instagram": [
-            "@slanted_publishers"
+            "@letterformarchive"
           ],
-          "shop": "Slanted",
-          "price": "€26 (pre-order)",
-          "pictures_from": [
-            "https://downloads.slanted.de/Slanted_Publishers/Slanted-Publishers-Catalog_26-2_Fall.pdf",
-            "https://uhra.herts.ac.uk/id/eprint/25991/"
-          ],
-          "art_checked": true,
-          "art": "https://www.slanted.de/wp-content/uploads/2026/07/Slanted-Bilingual-Typography-Sahar-Khajeh-Cover_2560px-scaled.jpg"
+          "shop": "Letterform Archive",
+          "price": "$60",
+          "art_checked": true
         },
         {
-          "title": "Design Subject to Change: Human Agency in the Digital Interface",
+          "title": "Tadanori Yokoo",
           "kind": "book",
           "tags": [
-            "interface design",
-            "essays",
-            "pre-order"
+            "posters",
+            "japan",
+            "monograph"
           ],
-          "note": "Part manifesto and part confession from an interface designer who has spent a decade building software at scale. Spradlin asks why so many digital products now work against the people using them, drawing on design history, social theory and philosophy, and argues that the future of the interface is still open. Edited by Jarrett Fuller, with a foreword by Silvio Lorusso and a cover by Oliver Munday. 280 pages, expected mid to late January 2027.",
-          "link": "https://www.setmargins.press/books/design-subject-to-change/",
-          "by": "Liam Spradlin",
+          "note": "This is our poster pick, a 528-page English-language retrospective of Yokoo with 600 colour illustrations. It sets his posters and graphics next to his paintings and places the work in postwar Japan. It also includes a translation of Yukio Mishima's essay \"Popcorn Minimalism\".",
+          "link": "https://www.thamesandhudsonusa.com/books/tadanori-yokoo-hardcover-1",
+          "art": "https://cdn2.wwnorton.com/wwnproducts/T&H/9/8/9780500029589/9780500029589_300.jpg",
+          "by": "Mark Holborn",
+          "instagram": [
+            "@thamesandhudson"
+          ],
+          "shop": "Thames & Hudson",
+          "price": "$125",
+          "art_checked": true
+        },
+        {
+          "title": "Doing design with kids",
+          "kind": "book",
+          "tags": [
+            "education",
+            "play",
+            "exercises"
+          ],
+          "note": "Graphic exercises that designers do with their own children, like cutting shapes, changing scale and repeating a gesture until it works. Contributors include Ellen Lupton, Marion Deuchars, Radim Peško and Ken Kirton of Hato. The first print is limited, and a second print ships around mid-December.",
+          "link": "https://www.setmargins.press/books/doing-design-with-kids/",
+          "art": "https://www.ideabooks.nl/media/cd/ef/cd/1792455720/260748.doing.9789083682044.jpg.jpg?ts=1792455720",
+          "by": "Loredana Bontempi (ed.)",
           "instagram": [
             "@setmargins"
           ],
           "shop": "Set Margins'",
-          "price": "€27 (pre-order)",
-          "pictures_from": [
-            "https://www.setmargins.press/books/design-subject-to-change/"
-          ],
-          "art_checked": true,
-          "art": "https://www.setmargins.press/wp-content/uploads/2026/07/Cover-Source3.png"
+          "price": "€29",
+          "art_checked": true
         },
         {
-          "title": "The World's Best Typography: Typography 47",
+          "title": "Finding an Identity for Calder Gardens",
+          "kind": "book",
+          "tags": [
+            "identity",
+            "process",
+            "branding"
+          ],
+          "note": "The New York studio shows how it made the identity for Calder Gardens in Philadelphia, step by step. You get keynotes, references, sketches, drafts and its own looking-back notes, plus an interview with Calder Foundation president Alexander S.C. Rower. The subtitle sums up the mood: going from nothing to something.",
+          "link": "https://www.lars-mueller-publishers.com/finding-identity-calder-gardens",
+          "art": "https://www.lars-mueller-publishers.com/sites/default/files/styles/large_uncropped/public/2026-07/CalderGardens_INHALT_300dpi-2.jpg?itok=1rp_CByG",
+          "by": "Karlssonwilker",
+          "instagram": [
+            "@larsmullerpublishers"
+          ],
+          "shop": "Lars Müller Publishers",
+          "price": "CHF 35",
+          "pictures_from": [
+            "https://www.eyemagazine.com/blog/post/books-received-65"
+          ],
+          "art_checked": true
+        },
+        {
+          "title": "New New Typography: Adventures in Transborder Typography",
           "kind": "book",
           "tags": [
             "typography",
-            "lettering",
-            "annual"
+            "theory",
+            "history"
           ],
-          "note": "The latest Type Directors Club winners in communication design, lettering and typeface design, now published by Slanted. This edition is smaller and cheaper than before, with a Judges' Choices section where jurors explain their picks and an index of typefaces and designers. 384 pages, edited by Griffin McCabe and Joe Newton, art directed by Lars Harmsen and Marian Misiak.",
-          "link": "https://www.slanted.de/product/the-worlds-best-typography-typography-47/",
-          "art": "https://www.ideabooks.nl/media/c8/5b/47/1792714125/260765.world.9783692020136.jpg.jpg?ts=1792714125",
-          "by": "Type Directors Club",
+          "note": "A hundred years after the New Typography, this book asks which of those rules still hold. It puts forward six loose frameworks and looks for neglected and excluded typographic practices. It calls itself \"an overview of the impossibility of an overview\", which is fair warning and also part of the fun.",
+          "link": "https://www.sorry-press.com/new-new-typography",
+          "by": "Matter Of (eds.)",
           "instagram": [
-            "@typedirectors",
-            "@slanted_publishers"
+            "@sorry_press"
+          ],
+          "shop": "Sorry Press",
+          "price": "€25",
+          "pictures_from": [
+            "https://www.slanted.de/product/new-new-typography/",
+            "https://www.eyemagazine.com/blog/post/books-received-65"
+          ],
+          "art": "https://www.sorry-press.com/uploads/reports/og/MATTEROF_Cover_Mockup_01_FINAL_01@3x.jpg",
+          "art_checked": true
+        },
+        {
+          "title": "Lettres Décoratives: A Century of French Sign Painters' Alphabets",
+          "kind": "book",
+          "tags": [
+            "lettering",
+            "sign painting",
+            "alphabets"
+          ],
+          "note": "More than 150 plates from the big lithographic albums French sign painters once used to pick styles for shop fronts. Morgane Côme, who paints signs herself, writes the introduction on the craft and its albums. It works as a history book and as a sourcebook to keep open on the desk.",
+          "link": "https://letterformarchive.org/shop/lettres-decoratives/",
+          "art": "https://letterformarchive.org/wp-content/uploads/2025/08/Lettres_cover__76142.1762818291.1280.1280.jpg",
+          "by": "Morgane Côme (introduction)",
+          "instagram": [
+            "@letterformarchive"
+          ],
+          "shop": "Letterform Archive",
+          "price": "$65",
+          "art_checked": true
+        },
+        {
+          "title": "Forward Magazine #7: Turn Ideas into Action",
+          "kind": "magazine",
+          "tags": [
+            "magazine",
+            "interviews",
+            "process"
+          ],
+          "note": "The issue follows an idea from first spark to finished work, in three chapters. Each chapter has its own paper and typeface. Interviews include Studio Feixen, Porto Rocha, Bráulio Amado, Mirko Borsche and ABC Dinamo.",
+          "link": "https://www.slanted.de/product/forward-magazine-7-turn-ideas-into-action/",
+          "by": "Forward Creatives, designed by Zwupp",
+          "instagram": [
+            "@forwardfestivals"
           ],
           "shop": "Slanted",
-          "price": "€45",
+          "price": "€25",
+          "pictures_from": [
+            "https://www.forward-festival.com/article/forward-magazine-7"
+          ],
+          "art": "https://www.slanted.de/wp-content/uploads/2026/10/FM_7_MockUp_834cb971-a9f4-4602-afb0-f5603f9326a1-1.jpg",
           "art_checked": true
         },
         {
-          "title": "The Best Dutch Book Designs 2025",
-          "kind": "book",
+          "title": "The Serving Library Annual (Digital Vaccine)",
+          "kind": "magazine",
           "tags": [
-            "book design",
-            "editorial design",
-            "netherlands"
+            "journal",
+            "design writing",
+            "technology"
           ],
-          "note": "The yearly round-up of the best designed Dutch books, presented by the Stedelijk Museum Amsterdam. Two juries pick the books, one of design, publishing and production people and one of graphic design students, and they look at typography, image editing, paper, printing and binding. 332 pages, Dutch and English. A good catalogue to steal ideas from.",
-          "link": "https://www.ideabooks.nl/9789083173863-the-best-dutch-book-designs-2025-de-best-verzorgde-boeken-2025",
-          "art": "https://www.ideabooks.nl/media/6b/1c/bd/1794440131/260884.bestdutch.9789083173863.jpg.jpg?ts=1794440131",
-          "by": "De Best Verzorgde Boeken",
-          "shop": "Idea Books",
-          "price": "$48",
-          "art_checked": true
-        },
-        {
-          "title": "To Have an Idea: 50 Years of Idea Books",
-          "kind": "book",
-          "tags": [
-            "publishing",
-            "distribution",
-            "book trade"
-          ],
-          "note": "Idea Books has distributed art, architecture and design books out of Amsterdam since 1976, and this is its 50th birthday book. Current and former staff, reps, publishers and customers share stories, next to archive documents, behind-the-scenes material and favourite titles. 156 pages, designed by Dongyoung Lee with photographs by Johannes Schwartz. A look at the part of the book world readers rarely see.",
-          "link": "https://www.ideabooks.nl/9789080270084-to-have-an-idea-50-years-of-idea-books",
-          "art": "https://www.ideabooks.nl/media/1d/a8/b6/1793232860/260786.idea.9789080270084.jpg.jpg?ts=1793232860",
-          "by": "Idea Books",
-          "shop": "Idea Books",
-          "price": "$49.50",
-          "art_checked": true
-        },
-        {
-          "title": "Mikhail Lychkovskiy",
-          "kind": "designer",
-          "tags": [
-            "posters",
-            "typography",
-            "screen printing"
-          ],
-          "note": "Poster designer who builds his work on type and grids, with Müller-Brockmann, Ruder and Hofmann as touchstones and French posters as a newer interest. He mostly works in Figma but also makes posters by hand with metal and wood type, paint and brushes, a habit he picked up from Peter Bankov. This spring he had a solo show, Typoposterized, at PANDA Platforma in Berlin, with a screen printed poster that tries to fit in as many ways of handling type as possible.",
-          "link": "https://www.typographicposters.com/lychkovskiy",
-          "art": "https://peopleofprint.com/wp-content/uploads/2026/06/MikhailLychkovskiy2.png",
-          "by": "Designer, Minsk",
+          "note": "This annual is built around a long conversation between Angie Keefer and engineer Bhargav Sri Prakash about a game-like app meant to change children's health habits. It also prints the full U.S. patent for that \"digital vaccine\". It's 80 pages in a large 21 by 30 cm paperback.",
+          "link": "https://www.ideabooks.nl/9789464461169-the-serving-library-annual-2025-26",
+          "art": "https://www.ideabooks.nl/media/8e/25/99/1793234602/260792.serving.9789464461169.jpg.jpg?ts=1793234602",
+          "by": "The Serving Library, Roma Publications",
           "instagram": [
-            "@khalitzburg"
+            "@roma.publications"
           ],
-          "shop": "Typographic Posters",
+          "shop": "Idea Books",
+          "price": "$21",
+          "art_checked": true
+        },
+        {
+          "title": "Dum Dum Studio",
+          "kind": "designer",
+          "tags": [
+            "branding",
+            "identity",
+            "type"
+          ],
+          "note": "Mario Julián Gutiérrez and Sergio Martínez have run this Monterrey studio since 2015, mostly doing branding with some type and art direction. They point to Dada, Fluxus and the city's industrial history as influences. They also put out their own fonts, most recently Clarel Serif.",
+          "link": "https://dumdum.studio",
+          "art": "https://m.itsnicethat.com/original_images/Dum-Dum-Studio-graphic-design-itsnicethat-7.gif?class=w828",
+          "by": "Studio, Monterrey",
+          "instagram": [
+            "@dumdum.studio"
+          ],
           "pictures_from": [
-            "https://peopleofprint.com/illustration-2/safe-from-anything-except-typography-mikhail-lychkovskiys-typoposterized/",
-            "https://www.creativeboom.com/work/mikhail-lychkovskiy/"
+            "https://www.itsnicethat.com/articles/dum-dum-studio-graphic-design-discover-121126"
           ],
           "art_checked": true
         },
         {
-          "title": "Thiago Lacaz",
+          "title": "Yury Ostromentsky",
           "kind": "designer",
           "tags": [
-            "posters",
-            "music",
-            "book covers"
+            "type design",
+            "cyrillic",
+            "typefaces"
           ],
-          "note": "Rio designer who makes posters for Brazilian musicians, films and festivals, plus book covers. His animated poster for a micro bookstore's 11th birthday, with coloured bars that read as both book spines and a sound equalizer, was picked for the Typographic Arts 100 this year. His newest posters, for Amaro Freitas and Romulo Fróes, are on Typographic Posters, and he has won first place at the International Poster Biennial in Mexico.",
-          "link": "https://thiagolacaz.com/",
-          "art": "https://retroavangarda.com/gallery-of-friends/upload/Thiago_Lacaz/thiagolacaz08.png",
-          "by": "Designer, Rio de Janeiro",
-          "shop": "Studio site",
+          "note": "Ostromentsky co-founded CSTM Fonts and type.today with Ilya Ruderman, and he used to art direct the magazine Bolshoi Gorod. His new series Backslanted is all type that leans backwards, in sans, script and blackletter styles. He says it started as a response to the feeling of being overturned after Russia's war on Ukraine began.",
+          "link": "https://commercialtype.com/about/yury_ostromentsky",
+          "art": "https://m.itsnicethat.com/original_images/yury-ostomentsky-graphic-design-itsnicethat-14.png?class=w1080",
+          "by": "Type designer, Georgia",
+          "instagram": [
+            "@type.today"
+          ],
           "pictures_from": [
-            "https://www.typographicposters.com/thiago-lacaz",
-            "https://100.typographicarts.org/winners/2026/desculpe-a-poeira"
+            "https://www.itsnicethat.com/articles/yury-ostromentsky-backslanted-graphic-design-project-251126"
           ],
           "art_checked": true
         }
@@ -732,8 +734,8 @@
             "https://rivetandhide.com/gbp/just-in.html",
             "https://seuvas.jp/pages/concept_1"
           ],
-          "art": "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/2/0/20261030-20261030-s27_9286-2.jpg",
-          "art_checked": true
+          "art_checked": true,
+          "art": "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/2/0/20261030-20261030-s27_9286-2.jpg"
         },
         {
           "title": "Santa Cruz Black Jeans, Relaxed Tapered",
@@ -755,8 +757,8 @@
           "pictures_from": [
             "https://rivetandhide.com/gbp/just-in.html"
           ],
-          "art": "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/DSC05947__99652.jpg",
-          "art_checked": true
+          "art_checked": true,
+          "art": "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/DSC05947__99652.jpg"
         },
         {
           "title": "Double Face L/S Crewneck, Natural",
@@ -778,8 +780,8 @@
           "pictures_from": [
             "https://rivetandhide.com/gbp/just-in.html"
           ],
-          "art": "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/2/0/20261113-20261113-jdo06736.jpg",
-          "art_checked": true
+          "art_checked": true,
+          "art": "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/2/0/20261113-20261113-jdo06736.jpg"
         },
         {
           "title": "Double Face Crew Socks, Merino Wool & Organic Cotton, Charcoal",
@@ -801,8 +803,8 @@
           "pictures_from": [
             "https://rivetandhide.com/gbp/just-in.html"
           ],
-          "art": "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/j/d/jdo06204-2.jpg",
-          "art_checked": true
+          "art_checked": true,
+          "art": "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/j/d/jdo06204-2.jpg"
         },
         {
           "title": "Seuvas",
@@ -822,8 +824,8 @@
             "https://rivetandhide.com/gbp/seuvas-8oz-canvas-flap-work-shirt-kakishibu-wine",
             "https://www.blueowl.us/collections/seuvas"
           ],
-          "art": "https://seuvas.jp/cdn/shop/files/sns_1200x628_2d6b27aa-b54a-43ac-b97b-3291f694e01d.jpg?v=1606706825",
-          "art_checked": true
+          "art_checked": true,
+          "art": "https://seuvas.jp/cdn/shop/files/sns_1200x628_2d6b27aa-b54a-43ac-b97b-3291f694e01d.jpg?v=1606706825"
         },
         {
           "title": "4102 Shaggy Ombre Check Open Collar Shirt, Black",
@@ -1040,8 +1042,8 @@
           "pictures_from": [
             "https://goodhoodstore.com/collections/mens-latest"
           ],
-          "art": "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/5G_Boucle_Cardigan_-_Natural.png?v=1794504569",
           "art_checked": true,
+          "art": "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/5G_Boucle_Cardigan_-_Natural.png?v=1794504569",
           "images": [
             "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/5G_Boucle_Cardigan_-_Natural.png?v=1794504569",
             "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Beams_5G_Boucle_Cardigan_-_Natural.jpg?v=1794920675",
