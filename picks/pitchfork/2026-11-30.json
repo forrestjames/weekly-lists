@@ -1,0 +1,129 @@
+{
+  "list": "pitchfork",
+  "date": "2026-11-30",
+  "items": [
+    {
+      "artist": "Atlas Sound",
+      "title": "Thanatos",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/2RjS6PSex8ZKmCnWHr9bTh",
+      "tags": [
+        "experimental",
+        "indie",
+        "lo-fi"
+      ],
+      "note": "Bradford Cox's first Atlas Sound album in 15 years, made alone on a Tascam in his Atlanta attic and released by surprise on November 20. Pitchfork gave it 8.5 and calls it haunted and autumnal.",
+      "source": "Pitchfork",
+      "source_url": "https://pitchfork.com/reviews/albums/atlas-sound-thanatos/"
+    },
+    {
+      "artist": "Liz Harris",
+      "title": "Music for Two Films About Water",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/5Xb2nhMDtEA306yFpZ44Cj",
+      "tags": [
+        "ambient",
+        "drone",
+        "soundtrack"
+      ],
+      "note": "The Grouper singer's scores for two short films about water, built from mellotron, tape loops, Wurlitzer and field recordings. It came out on Kranky on November 27. Pitchfork gave it 7.0.",
+      "source": "Pitchfork",
+      "source_url": "https://pitchfork.com/reviews/albums/liz-harris-music-for-two-films-about-water/"
+    },
+    {
+      "artist": "D'Angelo",
+      "title": "Kamikazi",
+      "kind": "track",
+      "spotify_url": "https://open.spotify.com/track/5NsWLe50IEKoV99IShQg86",
+      "tags": [
+        "soul",
+        "r&b"
+      ],
+      "note": "The first official release since his death, a song he finished and approved in 2024. Yussef Dayes and James Gadson play drums. Pitchfork gave it a track review and hears echoes of Black Messiah.",
+      "source": "Pitchfork",
+      "source_url": "https://pitchfork.com/reviews/tracks/dangelo-kamikazi/"
+    },
+    {
+      "artist": "Lambchop",
+      "title": "Demoed EP",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/1PKiSfVvOhklJ5F4v9Vjky",
+      "tags": [
+        "indie",
+        "alt-country"
+      ],
+      "note": "Kurt Wagner gave the guitar demos for Punching the Clown to guest singers like MJ Lenderman, Circuit des Yeux, Alan Sparhawk and More Eaze. Pitchfork gave it 7.9.",
+      "source": "Pitchfork",
+      "source_url": "https://pitchfork.com/reviews/albums/lambchop-demoed-ep/"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "La Ola Nocturna: Experimental Songs & Deviant Pop From the Spanish '80s",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/4ZxtYj4l4b9Pfm4LahwCp8",
+      "tags": [
+        "post-punk",
+        "synth",
+        "experimental"
+      ],
+      "note": "Bongo Joe's third trip into the Spanish 1980s underground: 25 tracks of post-punk, new wave, darkwave and DIY electronics. Pitchfork gave it 7.8.",
+      "source": "Pitchfork",
+      "source_url": "https://pitchfork.com/reviews/albums/various-artists-la-ola-nocturna-experimental-songs-and-deviant-pop-from-the-spanish-80s/"
+    },
+    {
+      "artist": "Real Bad Man & Fly Anakin",
+      "title": "Bad Blade",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/4ryz9BHpAMGXWNU5GrPAht",
+      "tags": [
+        "hip-hop",
+        "beats"
+      ],
+      "note": "Real Bad Man's production and the Virginia rapper Fly Anakin, with guests including Boldy James, Quelle Chris and ELUCID. Pitchfork calls it lush and ambling and gave it 7.7.",
+      "source": "Pitchfork",
+      "source_url": "https://pitchfork.com/reviews/albums/real-bad-man-fly-anakin-bad-blade/"
+    },
+    {
+      "artist": "Sheherazaad",
+      "title": "Khudgarzi",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/3Loo6QTxNiGuJ3woJvsFuM",
+      "tags": [
+        "world",
+        "chamber folk",
+        "experimental"
+      ],
+      "note": "A debut on Erased Tapes, sung mostly in Urdu, about women cast out for being 'selfish'. More than thirty musicians play on it, including Sarathy Korwar and Qasim Naqvi. Pitchfork gave it 7.6.",
+      "source": "Pitchfork",
+      "source_url": "https://pitchfork.com/reviews/albums/sheherazaad-khudgarzi/"
+    },
+    {
+      "artist": "Font",
+      "title": "American Bully XL",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/4XE84ifuP0pfEVB9ZsARUX",
+      "tags": [
+        "indie rock",
+        "country",
+        "psych"
+      ],
+      "note": "The Austin band's second album mixes classic country, Houston screw and psych rock with plenty of distortion. I couldn't confirm Pitchfork's score.",
+      "source": "Pitchfork",
+      "source_url": "https://pitchfork.com/reviews/albums/font-american-bully-xl/"
+    },
+    {
+      "artist": "Weird Baile",
+      "title": "Collected Rips 2004-2024",
+      "kind": "album",
+      "link": "https://weirdbaile.bandcamp.com/album/collected-rips-2004-2024",
+      "tags": [
+        "baile funk",
+        "club",
+        "electronic"
+      ],
+      "note": "Fourteen unreleased tracks from an anonymous Brazilian funk collective, rescued from MP3 rips and voice notes and released by the Colombian label TraTraTrax. Pitchfork gave it 6.7.",
+      "source": "Pitchfork",
+      "source_url": "https://pitchfork.com/reviews/albums/weird-baile-collected-rips-2004-2024/"
+    }
+  ]
+}

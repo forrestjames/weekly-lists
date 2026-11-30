@@ -1,160 +1,157 @@
 {
-  "updated": "2026-11-28T16:35:32Z",
+  "updated": "2026-11-30T19:24:45Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
       "type": "music",
       "colour": "#ff8a3d",
       "playlist": "https://open.spotify.com/playlist/6YpWmU0EK7fFa62dpR8Ip7",
-      "date": "2026-11-23",
+      "date": "2026-11-30",
       "items": [
         {
-          "artist": "AEAEA",
-          "title": "Mist",
+          "artist": "Liz Harris",
+          "title": "Music For Two Films About Water",
           "kind": "album",
           "tags": [
-            "experimental",
             "ambient",
-            "guitar"
+            "tape loops",
+            "film score"
           ],
-          "note": "Patrick Higgins on guitar and percussion, with Nicolás Jaar processing it live, recorded over three years in Berlin and upstate New York. The review describes sparse textures and metallic percussion where melodies surface and dissolve, and Judith Hamann's cello appears on some tracks.",
-          "source": "a closer listen",
-          "source_url": "https://acloserlisten.com/2026/11/19/aeaea-mist/",
-          "spotify_url": "https://open.spotify.com/album/5OcdlvY41jsL2yRLGebiLh",
-          "art": "https://i.scdn.co/image/ab67616d0000b2730175091abab726067b9d6b7a"
+          "note": "Grouper's Liz Harris scored two short films about water, one about the dammed and polluted Rhône. It's two long untitled pieces made with mellotron, tape loops, Wurlitzer and field recordings.",
+          "source": "Resident Advisor",
+          "source_url": "https://ra.co/news/86171",
+          "spotify_url": "https://open.spotify.com/album/5Xb2nhMDtEA306yFpZ44Cj",
+          "art": "https://i.scdn.co/image/ab67616d0000b2734ca9e774a592c76e745d2cb7"
         },
         {
-          "artist": "Sylvia Meyer & Lila Tirando a Violeta",
-          "title": "Doble Ceniza",
-          "kind": "album",
-          "tags": [
-            "electronic",
-            "minimal",
-            "piano"
-          ],
-          "note": "A dreamy, mostly beatless collaboration on pop soil. Lila's Latin-tinged machine music sits against Meyer's austere piano and voice.",
-          "source": "Bandcamp Daily",
-          "source_url": "https://daily.bandcamp.com/essential-releases/essential-releases-november-20-2026",
-          "spotify_url": "https://open.spotify.com/album/6s4kQrYOAzQs2vkhf3amWd",
-          "art": "https://i.scdn.co/image/ab67616d0000b2731465d49186f1e3ad388e61d2"
-        },
-        {
-          "artist": "Lorenzo Senni",
-          "title": "All Ages",
-          "kind": "album",
-          "tags": [
-            "electronic",
-            "trance",
-            "experimental"
-          ],
-          "note": "His first album in six years, and his first for Warp. It draws on the hardcore punk shows he grew up with, and the review half-jokingly calls it his midlife crisis record.",
-          "source": "a closer listen",
-          "source_url": "https://acloserlisten.com/2026/11/19/lorenzo-senni-all-ages/",
-          "spotify_url": "https://open.spotify.com/album/3QmH0KVaIZ8uti1BSwpfQR",
-          "art": "https://i.scdn.co/image/ab67616d0000b273718a909a1449b28ae3caca56"
-        },
-        {
-          "artist": "Shuteen Erdenebaatar",
-          "title": "Bright Folk",
+          "artist": "divr",
+          "title": "Léman",
           "kind": "album",
           "tags": [
             "jazz",
-            "piano",
-            "quartet"
+            "piano trio",
+            "live"
           ],
-          "note": "Third album from the Mongolian pianist and her quartet, on Motéma. It's built around the idea of home as a feeling you carry with you, and her debut Rising Sun was a poised record that makes this worth following up.",
-          "source": "Presto Music jazz round-up",
-          "source_url": "https://www.prestomusic.com/jazz/articles/7488--new-release-roundup-new-release-round-up-20th-november-2026",
-          "spotify_url": "https://open.spotify.com/album/0VeBMVUjKqswB59pKhswxt",
-          "art": "https://i.scdn.co/image/ab67616d0000b2734a1a5376255c34fd18fdb012"
+          "note": "Swiss piano trio on We Jazz with two long live pieces, about half an hour each. One was recorded fully acoustic at Cully Jazz in 2023 and the other during a residency in Vevey in 2025, with electronics and effects in the mix.",
+          "source": "WFMU",
+          "source_url": "http://blogfiles.wfmu.org/BT/Airplay_Lists/2026/2026-11-19.html",
+          "spotify_url": "https://open.spotify.com/album/2v5G8k1SuOGmEk7rOGZ7jP",
+          "art": "https://i.scdn.co/image/ab67616d0000b273c9443052a50a1f46c8f9fc29"
         },
         {
-          "artist": "Erika de Casier",
-          "title": "Whispers",
+          "artist": "Electric Weasel Ensemble",
+          "title": "Electric Weasel Ensemble",
+          "kind": "album",
+          "tags": [
+            "electronic",
+            "archival",
+            "improv"
+          ],
+          "note": "The first official release from the group Allen Strange and Don Buchla started in 1974. These are unreleased live tapes of directed improvisations on Buchla gear, played from Strange's graphic scores and transferred from member Stephen Ruppenthal's original reels.",
+          "source": "Boomkat",
+          "source_url": "https://boomkat.com/artists/electric-weasel-ensemble/releases/ypown8ts/electric-weasel-ensemble",
+          "spotify_url": "https://open.spotify.com/album/4RBk4s8yMPzkJJ7hZx0ezO",
+          "art": "https://i.scdn.co/image/ab67616d0000b2734391e4bbc8e6ecb8f3579ca6"
+        },
+        {
+          "artist": "Valentina Magaletti",
+          "title": "RESPIRIA!",
           "kind": "track",
           "tags": [
-            "r&b",
-            "electronic"
+            "experimental",
+            "percussion"
           ],
-          "note": "Her first release since the surprise album Lifetime, co-produced with Eurohead. It's a standalone single for now.",
+          "note": "A ten-minute piece for breath, percussion and contrabass flute, commissioned for the opening of Kanal-Centre Pompidou in Brussels. It reworks the Belgian national anthem through a queer lens.",
           "source": "Resident Advisor",
-          "source_url": "https://ra.co/news/86416",
-          "spotify_url": "https://open.spotify.com/track/4JQbBJYPjnQjqmTeuNb4VK",
-          "art": "https://i.scdn.co/image/ab67616d0000b2732a1e4cc6621a9b1a11e6310d"
+          "source_url": "https://ra.co/news/86493",
+          "spotify_url": "https://open.spotify.com/track/3KVfODcVfFMUSI0qZnaY0R",
+          "art": "https://i.scdn.co/image/ab67616d0000b2739ad1e51478aebc573f1f7919"
         },
         {
-          "artist": "St. Panther",
-          "title": "East Side Love Story",
+          "artist": "La Tène",
+          "title": "Melnetta / Tardive",
           "kind": "album",
           "tags": [
-            "soul",
-            "r&b",
-            "funk"
+            "experimental",
+            "drone",
+            "folk"
           ],
-          "note": "A debut of intimate love songs, with rich vocals and production that sounds true to an older era. Bandcamp Daily called it a standout.",
-          "source": "Bandcamp Daily",
-          "source_url": "https://daily.bandcamp.com/essential-releases/essential-releases-november-20-2026",
-          "spotify_url": "https://open.spotify.com/album/3f0hiMpMMUhGgko24BUlqn",
-          "art": "https://i.scdn.co/image/ab67616d0000b273d47d415ff1969fb770835e0b"
+          "note": "Sixth album from the Franco-Swiss loop-music group, on Bongo Joe. It's two side-long pieces of nearly 20 minutes each, with the band now grown to six players.",
+          "source": "WFMU",
+          "source_url": "http://blogfiles.wfmu.org/BT/Airplay_Lists/2026/2026-11-19.html",
+          "spotify_url": "https://open.spotify.com/album/0Y36St8QrcPRslrSuZlWam",
+          "art": "https://i.scdn.co/image/ab67616d0000b273432621b87e2ab2baf399f10f"
         },
         {
-          "artist": "xicada",
-          "title": "Interastral Communications",
-          "kind": "album",
-          "tags": [
-            "electronic",
-            "idm",
-            "breakbeat"
-          ],
-          "note": "A debut that imagines The Orb's space ambient pushed decades forward, through breakbeat and IDM. Looped flute, choral voices and fast drums, and it ends in a whisper.",
-          "source": "a closer listen",
-          "source_url": "https://acloserlisten.com/2026/11/17/xicada-interastral-communications/",
-          "spotify_url": "https://open.spotify.com/album/1sitGM2HAJ8cWVMNgFnADY",
-          "art": "https://i.scdn.co/image/ab67616d0000b273f0f583a8348254b446c43833"
-        },
-        {
-          "artist": "CYCLO BONETTE",
-          "title": "Mesopotamian #1",
-          "kind": "album",
-          "tags": [
-            "electronic",
-            "club",
-            "world"
-          ],
-          "note": "Self-released debut EP from a Lebanese artist based in Brooklyn, written as a tribute to her homeland. Small and easy to miss, which is why it's here.",
-          "source": "Resident Advisor",
-          "source_url": "https://ra.co/news/86394",
-          "spotify_url": "https://open.spotify.com/album/1Zlwa3G7jELnrnjyD9oRot",
-          "art": "https://i.scdn.co/image/ab67616d0000b273dd59b41e322e13d1179a8cde"
-        },
-        {
-          "artist": "Sheherazaad",
-          "title": "Khudgarzi",
+          "artist": "DjNiraha",
+          "title": "Lálį Kártec Pęrréc",
           "kind": "album",
           "tags": [
             "world",
-            "electronic",
-            "south asian"
+            "roma",
+            "electronic"
           ],
-          "note": "The singer sets Indian musical traditions against atmospheric electronics. The songs push back against the limits put on women.",
-          "source": "Bandcamp Daily",
-          "source_url": "https://daily.bandcamp.com/essential-releases/essential-releases-november-20-2026",
-          "spotify_url": "https://open.spotify.com/album/3Loo6QTxNiGuJ3woJvsFuM",
-          "art": "https://i.scdn.co/image/ab67616d0000b2738d832d65d9477e2536bb4a0f"
+          "note": "Kavala keyboardist DjNiraha follows his Roma wedding-music debut on Heat Crimes with a darker record built on funeral laments. The microtonal keyboard runs are still there, but the label says they sound ghostly this time.",
+          "source": "Resident Advisor",
+          "source_url": "https://ra.co/news/86493",
+          "link": "https://heatcrimes.bandcamp.com/album/la-li-ka-rtec-pe-rre-c"
         },
         {
-          "artist": "Lucy Claire",
-          "title": "With Child, Without",
+          "artist": "Rempis/Abrams/Ra + Baker",
+          "title": "The Walls of the Temple Are Made of Sound",
           "kind": "album",
           "tags": [
-            "ambient",
-            "modern classical"
+            "free jazz",
+            "improv",
+            "electronics"
           ],
-          "note": "A sorrowful album about pregnancy loss, infertility and IVF. The review says her later birth doesn't soften the grief, and that honesty is the reason to hear it.",
-          "source": "a closer listen",
-          "source_url": "https://acloserlisten.com/2026/11/16/lucy-claire-with-child-without/",
-          "spotify_url": "https://open.spotify.com/album/1OzBuB2gMrwf7v1NJQdKbv",
-          "art": "https://i.scdn.co/image/ab67616d0000b27334813665c59c3776ca2359c0"
+          "note": "Chicago quartet with Dave Rempis, Joshua Abrams, Avreeayl Ra and Jim Baker on piano and synth. Their fifth record is a 2-CD set of three long improvisations that get more intense as they go.",
+          "source": "bestofjazz",
+          "source_url": "https://bestofjazz.org/jazz-november-2026/",
+          "link": "https://www.aerophonicrecords.com/wallsofthetemple"
+        },
+        {
+          "artist": "Ben Chatwin",
+          "title": "SYSTEMS",
+          "kind": "album",
+          "tags": [
+            "modular",
+            "ambient",
+            "experimental"
+          ],
+          "note": "Made on a modular synth set up so sounds feed back into each other, on Chatwin's own Disinter label. It moves between restless rhythmic stretches and suspended open ones, and James Plotkin mastered it.",
+          "source": "OndaRock",
+          "source_url": "https://ondarock.com/miscellaneous/release-surfer/most-interesting-albums-out-this-week-27-11/",
+          "spotify_url": "https://open.spotify.com/album/0rL8Whg2kRaxqJDa3CK3Mg",
+          "art": "https://i.scdn.co/image/ab67616d0000b27305e401572f196f7e7d616f2a"
+        },
+        {
+          "artist": "Skee Mask",
+          "title": "Peacemanagement",
+          "kind": "album",
+          "tags": [
+            "techno",
+            "dub",
+            "electronic"
+          ],
+          "note": "Three-track Ilian Tape EP, including the nearly ten-minute \"Porta Capuana\" and \"Messedub\". RA calls them ethereal cuts for early-morning dancefloors.",
+          "source": "Resident Advisor",
+          "source_url": "https://ra.co/news/86493",
+          "link": "https://iliantape.bandcamp.com/album/iss013-peacemanagement"
+        },
+        {
+          "artist": "Regent",
+          "title": "North Prism",
+          "kind": "album",
+          "tags": [
+            "techno",
+            "hypnotic"
+          ],
+          "note": "Double LP on Monnom Black with nine tracks of under six minutes each. Hard Wax sums it up as deep, sharp, hypnotic techno.",
+          "source": "Hard Wax",
+          "source_url": "https://hardwax.com/07740/regent/north-prism/",
+          "spotify_url": "https://open.spotify.com/album/3mJ7MRrIf3yRXvAMFcgL5o",
+          "art": "https://i.scdn.co/image/ab67616d0000b273bdb4cabe145714cd0f23d451"
         }
       ]
     },
@@ -163,154 +160,151 @@
       "type": "music",
       "colour": "#4fd1c5",
       "playlist": "",
-      "date": "2026-11-23",
+      "date": "2026-11-30",
       "items": [
         {
-          "artist": "Richard Skelton & Lawrence English",
-          "title": "NOON",
+          "artist": "Factory Floor",
+          "title": "One Trip",
           "kind": "album",
           "tags": [
-            "ambient",
-            "drone"
-          ],
-          "note": "The Quietus made this their album of the week. It pairs the Lancashire composer with the Room40 boss, and the review says the two find \"a still point in the midst of the storm of contemporary history\".",
-          "source": "Juno Ambient / Drone / Experimental (via The Quietus)",
-          "source_url": "https://thequietus.com/quietus-reviews/album-of-the-week/noon-richard-skelton-lawrence-english-review/",
-          "spotify_url": "https://open.spotify.com/album/2sKYcYNAP9IlVhnQrjbfHD",
-          "art": "https://i.scdn.co/image/ab67616d0000b2734b6b471f6d95bf35a1230aef"
-        },
-        {
-          "artist": "Hoavi",
-          "title": "711Falx",
-          "kind": "album",
-          "tags": [
-            "ambient",
-            "idm",
-            "electronic"
-          ],
-          "note": "A debut album and the first release on Fovea Specs. Bandcamp Daily heard dubby chord stabs and crinkly pads with a sneaky sense of motion, and the label notes nods to 2-step and footwork along the way.",
-          "source": "Juno Ambient / Drone / Experimental (via Bandcamp Daily)",
-          "source_url": "https://daily.bandcamp.com/best-ambient/the-best-ambient-music-on-bandcamp-november-2026",
-          "spotify_url": "https://open.spotify.com/album/3qAyYU9R39lsl4opCpaMXx",
-          "art": "https://i.scdn.co/image/ab67616d0000b273281f3de8557a1611fef4342b"
-        },
-        {
-          "artist": "Sylvia Meyer & Lila Tirando a Violeta",
-          "title": "Doble Ceniza",
-          "kind": "album",
-          "tags": [
-            "experimental",
             "electronic",
+            "techno",
+            "post-industrial"
+          ],
+          "note": "The trio's first album in about ten years, out on Phantasy Sound. The Quietus made it Album of the Week and says it catches the thrill and spontaneity of their live sets.",
+          "source": "Juno Techno (found via The Quietus)",
+          "source_url": "https://thequietus.com/quietus-reviews/album-of-the-week/factory-floor-one-trip-review/",
+          "spotify_url": "https://open.spotify.com/album/54HKo3xsss8eMqt4UWAZM8",
+          "art": "https://i.scdn.co/image/ab67616d0000b27396465a44ab5a0fc6e5c32a38"
+        },
+        {
+          "artist": "Skee Mask",
+          "title": "Peacemanagement",
+          "kind": "album",
+          "tags": [
+            "electronic",
+            "breakbeat",
+            "ambient"
+          ],
+          "note": "Three tracks on Ilian Tape, out 26 November. RA calls them ethereal cuts for early-morning dancefloors, and this is a separate release from his North Americans album.",
+          "source": "Juno Techno (found via Resident Advisor)",
+          "source_url": "https://ra.co/news/86493",
+          "link": "https://iliantape.bandcamp.com/album/iss013-peacemanagement"
+        },
+        {
+          "artist": "Howie Lee",
+          "title": "Sun, Dew, Gold Arise (Part 1)",
+          "kind": "album",
+          "tags": [
+            "electronic",
+            "experimental",
+            "hip-hop"
+          ],
+          "note": "The Beijing producer, on Mais Um, mixes Chinese pop, hip-hop, R&B, trance and hyperpop with ambient classical interludes. Bandcamp Daily says it's disorienting at first and rewarding once it clicks.",
+          "source": "Juno Leftfield (found via Bandcamp Daily)",
+          "source_url": "https://daily.bandcamp.com/best-electronic/the-best-electronic-music-on-bandcamp-november-2026",
+          "link": "https://howielee.bandcamp.com/album/sun-dew-gold-arise-part-1"
+        },
+        {
+          "artist": "D'Angelo",
+          "title": "Kamikazi",
+          "kind": "track",
+          "tags": [
+            "soul",
+            "r&b"
+          ],
+          "note": "A posthumous, previously unreleased song that first turned up in the GTA VI game and is now out as a single. New D'Angelo music is worth hearing whatever the context.",
+          "source": "Juno Soul / Funk (found via The Quietus)",
+          "source_url": "https://thequietus.com/news/posthumous-dangelo-song-released-on-grand-theft-auto-vi-soundtrack/",
+          "spotify_url": "https://open.spotify.com/track/5NsWLe50IEKoV99IShQg86",
+          "art": "https://i.scdn.co/image/ab67616d0000b2735c8562730dec22de98fd2478"
+        },
+        {
+          "artist": "Purple Pilgrims",
+          "title": "Given to the Night",
+          "kind": "album",
+          "tags": [
+            "dream pop",
+            "psychedelic",
             "folk"
           ],
-          "note": "A five-track EP where two Uruguayan artists from different generations meet. Sylvia Meyer's old piano and voice demos are reshaped with field recordings and fragments, and Bandcamp Daily called it a blissful, mostly beatless listen.",
-          "source": "Juno Leftfield (via Bandcamp Daily)",
-          "source_url": "https://daily.bandcamp.com/essential-releases/essential-releases-november-20-2026",
-          "spotify_url": "https://open.spotify.com/album/6s4kQrYOAzQs2vkhf3amWd",
-          "art": "https://i.scdn.co/image/ab67616d0000b2731465d49186f1e3ad388e61d2"
+          "note": "Two sisters from Christchurch, New Zealand, out on AD 93 and Flying Nun. Bandcamp Daily hears Laurel Canyon daydreams crossed with Julee Cruise, all stacked vocal harmonies, campfire guitar and vintage organ.",
+          "source": "Juno Balearic / Downtempo (found via Bandcamp Daily)",
+          "source_url": "https://daily.bandcamp.com/album-of-the-day/purple-pilgrims-given-to-the-night-review",
+          "spotify_url": "https://open.spotify.com/album/0QhK09NuNvr4rCBfXbSPBU",
+          "art": "https://i.scdn.co/image/ab67616d0000b2734f2eb70c63061fa960caf8be"
         },
         {
-          "artist": "Sheherazaad",
-          "title": "Khudgarzi",
+          "artist": "DjNiraha",
+          "title": "Lálį Kártec Pęrréc",
           "kind": "album",
           "tags": [
             "world",
-            "electronic",
+            "roma",
             "experimental"
           ],
-          "note": "Her first full album, on Erased Tapes, sung mostly in Urdu over Hindustani, Carnatic, Turkish and Arabic instruments. Bandcamp Daily says it filters traditional currents into futuristic electronic landscapes, like her mentor Arooj Aftab with a bit more bite.",
-          "source": "Juno Leftfield (via Bandcamp Daily)",
-          "source_url": "https://daily.bandcamp.com/essential-releases/essential-releases-november-20-2026",
-          "spotify_url": "https://open.spotify.com/album/3Loo6QTxNiGuJ3woJvsFuM",
-          "art": "https://i.scdn.co/image/ab67616d0000b2738d832d65d9477e2536bb4a0f"
+          "note": "A second album on the Greek label Heat Crimes, going further into northern Greece's Roma music. The label says this one is darker than the wedding-party debut, built on funeral laments and microtonal keyboards.",
+          "source": "Juno Leftfield (found via Resident Advisor)",
+          "source_url": "https://ra.co/news/86493",
+          "link": "https://heatcrimes.bandcamp.com/album/la-li-ka-rtec-pe-rre-c"
         },
         {
-          "artist": "RÓIS",
-          "title": "MO LÉAN (Expanded)",
+          "artist": "NikNak",
+          "title": "Azul",
           "kind": "album",
           "tags": [
+            "drum & bass",
             "electronic",
-            "folk",
-            "trip-hop"
+            "rave"
           ],
-          "note": "An expanded international edition, via Domino, of her 2024 album, so not strictly new, but worth it. She reworks the Irish funeral lament with electronics, and Bandcamp Daily points to the trip-hop of \"Cití\" and the ambient-to-dub drift of \"Oh Lovely Appearance of Death\".",
-          "source": "Juno Balearic / Downtempo (via Bandcamp Daily)",
-          "source_url": "https://daily.bandcamp.com/album-of-the-day/rois-mo-lean-review",
-          "spotify_url": "https://open.spotify.com/album/0SK8SU9rhhdvraQWehlWgP",
-          "art": "https://i.scdn.co/image/ab67616d0000b2738610196f3c3cb6ec6806f433"
+          "note": "The Leeds artist's first record for Lapsus. Bandcamp Daily says it keeps drum & bass and rave at the core but adds more intimacy and feeling than her last album, Ireti.",
+          "source": "Juno Leftfield (found via Bandcamp Daily)",
+          "source_url": "https://daily.bandcamp.com/best-electronic/the-best-electronic-music-on-bandcamp-november-2026",
+          "link": "https://niknakdjmusic.bandcamp.com/album/azul"
         },
         {
-          "artist": "Lorenzo Senni",
-          "title": "All Ages",
+          "artist": "Anton Anishchanka",
+          "title": "IMŠARA",
           "kind": "album",
           "tags": [
-            "electronic",
-            "trance",
-            "experimental"
+            "field recordings",
+            "ambient",
+            "folk"
           ],
-          "note": "A new album for Warp. The Quietus interviewed him about the skateboarding and hardcore scenes that shaped him as a teenager, and the rebellion against himself that went into making it.",
-          "source": "Juno Leftfield (via The Quietus)",
-          "source_url": "https://thequietus.com/interviews/inner-rebellion-lorenzo-senni-interviewed/",
-          "spotify_url": "https://open.spotify.com/album/3QmH0KVaIZ8uti1BSwpfQR",
-          "art": "https://i.scdn.co/image/ab67616d0000b273718a909a1449b28ae3caca56"
+          "note": "Nearly 90 minutes made in the Belarusian wetlands from nature sounds, improvisation, folk songs and local stories. The Quietus hears something almost like jazz in it, and Bandcamp Daily picked it too.",
+          "source": "Juno Ambient / Drone / Experimental (found via The Quietus)",
+          "source_url": "https://thequietus.com/quietus-reviews/anton-anishchanka-imsara-review/",
+          "spotify_url": "https://open.spotify.com/album/3sXyvRkyrON3827PuRu5lP",
+          "art": "https://i.scdn.co/image/ab67616d0000b273f09081051b9900262a100127"
         },
         {
-          "artist": "St. Panther",
-          "title": "East Side Love Story",
-          "kind": "album",
-          "tags": [
-            "soul",
-            "r&b",
-            "funk"
-          ],
-          "note": "A debut made over six years in East LA and co-produced with Chris McClenney, drawing on Chicano soul, Motown and G-funk. Bandcamp Daily called it one of the year's most swoon-worthy debuts.",
-          "source": "Juno Soul / Funk (via Bandcamp Daily)",
-          "source_url": "https://daily.bandcamp.com/essential-releases/essential-releases-november-20-2026",
-          "spotify_url": "https://open.spotify.com/album/3f0hiMpMMUhGgko24BUlqn",
-          "art": "https://i.scdn.co/image/ab67616d0000b273d47d415ff1969fb770835e0b"
-        },
-        {
-          "artist": "Dominic Miller",
-          "title": "Diana",
-          "kind": "album",
-          "tags": [
-            "jazz",
-            "guitar"
-          ],
-          "note": "A guitar quartet record on ECM. Jazz Views called it a marvellous set of original compositions that pull at the ears and the heart.",
-          "source": "Juno Jazz (via Jazz Views)",
-          "source_url": "https://jazzviews.net/",
-          "spotify_url": "https://open.spotify.com/album/2Hbv3WDEy7nsshBwNPVz29",
-          "art": "https://i.scdn.co/image/ab67616d0000b273a0bb623530a4b3e54ad26b7a"
-        },
-        {
-          "artist": "Wayfarer",
-          "title": "Riders of the Setting Sun",
-          "kind": "album",
-          "tags": [
-            "americana",
-            "guitar",
-            "gothic"
-          ],
-          "note": "The band leave their black metal past behind for gothic Americana built on acoustic guitar, slide and memorable melodies. David Eugene Edwards and Jay Munly guest, according to Bandcamp Daily's album of the day write-up.",
-          "source": "Juno Leftfield (via Bandcamp Daily)",
-          "source_url": "https://daily.bandcamp.com/album-of-the-day/wayfarer-riders-of-the-setting-sun-review",
-          "spotify_url": "https://open.spotify.com/album/4MNBj9upoM911S2jHtAYU6",
-          "art": "https://i.scdn.co/image/ab67616d0000b2739ba96041669e0fff3a028601"
-        },
-        {
-          "artist": "Lottie Brazier",
-          "title": "On Course But No-One There To Salute You",
-          "kind": "album",
+          "artist": "Valentina Magaletti",
+          "title": "RESPIRIA!",
+          "kind": "track",
           "tags": [
             "experimental",
-            "ambient"
+            "percussion"
           ],
-          "note": "Partly recorded at 4AD's studios. I could only read The Quietus feed summary, which calls it \"less sunburst and snowblind than wind-battered and rain-sodden\", so give it a listen before you buy.",
-          "source": "Juno Ambient / Drone / Experimental (via The Quietus)",
-          "source_url": "https://thequietus.com/quietus-reviews/lottie-brazier-on-course-but-no-one-there-to-salute-you-review/",
-          "spotify_url": "https://open.spotify.com/album/5qv5WzGR4hxMnfax4owJZN",
-          "art": "https://i.scdn.co/image/ab67616d0000b27357f90a1982240cc253f2840f"
+          "note": "A ten-minute piece for breath, percussion and contrabass flute, made for the opening of Kanal-Centre Pompidou in Brussels. RA says it reworks the Belgian national anthem through a queer lens.",
+          "source": "Juno Ambient / Drone / Experimental (found via Resident Advisor)",
+          "source_url": "https://ra.co/news/86493",
+          "spotify_url": "https://open.spotify.com/track/3KVfODcVfFMUSI0qZnaY0R",
+          "art": "https://i.scdn.co/image/ab67616d0000b2739ad1e51478aebc573f1f7919"
+        },
+        {
+          "artist": "Laura Cannell",
+          "title": "Winter Rites",
+          "kind": "album",
+          "tags": [
+            "drone",
+            "organ",
+            "experimental"
+          ],
+          "note": "Recorded at the Octagon Unitarian Chapel in Norwich to welcome in Advent. The Quietus review is about how the church organ belongs to its building, so this one rewards a quiet room.",
+          "source": "Juno Ambient / Drone / Experimental (found via The Quietus)",
+          "source_url": "https://thequietus.com/quietus-reviews/laura-cannell-winter-rites-review/",
+          "spotify_url": "https://open.spotify.com/album/31SXUWzzq4e043CoDkh0BG",
+          "art": "https://i.scdn.co/image/ab67616d0000b273d7e1fd13e0a495f622c6d554"
         }
       ]
     },
@@ -319,97 +313,138 @@
       "type": "music",
       "colour": "#ff4f70",
       "playlist": "https://open.spotify.com/playlist/3dpMdHl7DgSw0ORy7GumJo",
-      "date": "2026-11-23",
+      "date": "2026-11-30",
       "items": [
         {
-          "artist": "Radie Peat",
-          "title": "No Human Tongue Can Tell",
+          "artist": "Atlas Sound",
+          "title": "Thanatos",
           "kind": "album",
           "tags": [
-            "folk",
-            "traditional",
-            "irish"
+            "experimental",
+            "indie",
+            "lo-fi"
           ],
-          "note": "The Lankum singer's first solo album is a set of traditional folk songs, made with John Spud Murphy and partly inspired by Tubular Bells. Pitchfork gave it 8.0, and it's the best-reviewed record here. Out Nov 13 on Rough Trade.",
-          "source": "Pitchfork (via The Fork)",
-          "source_url": "https://the-fork.vercel.app/album/radie-peat-no-human-tongue-can-tell",
-          "spotify_url": "https://open.spotify.com/album/6TxgYAxC0MRdjZ2HJ4eAWH",
-          "art": "https://i.scdn.co/image/ab67616d0000b2734dc8635183ee4689d3b431d4"
+          "note": "Bradford Cox's first Atlas Sound album in 15 years, made alone on a Tascam in his Atlanta attic and released by surprise on November 20. Pitchfork gave it 8.5 and calls it haunted and autumnal.",
+          "source": "Pitchfork",
+          "source_url": "https://pitchfork.com/reviews/albums/atlas-sound-thanatos/",
+          "spotify_url": "https://open.spotify.com/album/2RjS6PSex8ZKmCnWHr9bTh",
+          "art": "https://i.scdn.co/image/ab67616d0000b27350883e12ee4cafcaa63bd2a1"
         },
         {
-          "artist": "Jura",
-          "title": "Keep Driving, Son",
+          "artist": "Liz Harris",
+          "title": "Music for Two Films About Water",
+          "kind": "album",
+          "tags": [
+            "ambient",
+            "drone",
+            "soundtrack"
+          ],
+          "note": "The Grouper singer's scores for two short films about water, built from mellotron, tape loops, Wurlitzer and field recordings. It came out on Kranky on November 27. Pitchfork gave it 7.0.",
+          "source": "Pitchfork",
+          "source_url": "https://pitchfork.com/reviews/albums/liz-harris-music-for-two-films-about-water/",
+          "spotify_url": "https://open.spotify.com/album/5Xb2nhMDtEA306yFpZ44Cj",
+          "art": "https://i.scdn.co/image/ab67616d0000b2734ca9e774a592c76e745d2cb7"
+        },
+        {
+          "artist": "D'Angelo",
+          "title": "Kamikazi",
           "kind": "track",
           "tags": [
-            "avant-pop",
-            "choral",
+            "soul",
+            "r&b"
+          ],
+          "note": "The first official release since his death, a song he finished and approved in 2024. Yussef Dayes and James Gadson play drums. Pitchfork gave it a track review and hears echoes of Black Messiah.",
+          "source": "Pitchfork",
+          "source_url": "https://pitchfork.com/reviews/tracks/dangelo-kamikazi/",
+          "spotify_url": "https://open.spotify.com/track/5NsWLe50IEKoV99IShQg86",
+          "art": "https://i.scdn.co/image/ab67616d0000b2735c8562730dec22de98fd2478"
+        },
+        {
+          "artist": "Lambchop",
+          "title": "Demoed EP",
+          "kind": "album",
+          "tags": [
+            "indie",
+            "alt-country"
+          ],
+          "note": "Kurt Wagner gave the guitar demos for Punching the Clown to guest singers like MJ Lenderman, Circuit des Yeux, Alan Sparhawk and More Eaze. Pitchfork gave it 7.9.",
+          "source": "Pitchfork",
+          "source_url": "https://pitchfork.com/reviews/albums/lambchop-demoed-ep/",
+          "spotify_url": "https://open.spotify.com/album/1PKiSfVvOhklJ5F4v9Vjky",
+          "art": "https://i.scdn.co/image/ab67616d0000b27313c87658f802a14f5de6dd4a"
+        },
+        {
+          "artist": "Various Artists",
+          "title": "La Ola Nocturna: Experimental Songs & Deviant Pop From the Spanish '80s",
+          "kind": "album",
+          "tags": [
+            "post-punk",
+            "synth",
             "experimental"
           ],
-          "note": "The Danish composer writes for five Copenhagen voices, including ML Buch and Ydegirl, telling the story of two men who knew the same woman. Picked for Pitchfork Selects on Nov 17. Out Nov 16.",
-          "source": "Pitchfork Selects (via Yahoo)",
-          "source_url": "https://www.yahoo.com/entertainment/music/new-albums/articles/matthew-dear-armand-hammer-more-205547098.html",
-          "spotify_url": "https://open.spotify.com/track/0QYnWGcqu0ZYdaMW6f16aK",
-          "art": "https://i.scdn.co/image/ab67616d0000b2731002367b9eafdcc1126030a8"
+          "note": "Bongo Joe's third trip into the Spanish 1980s underground: 25 tracks of post-punk, new wave, darkwave and DIY electronics. Pitchfork gave it 7.8.",
+          "source": "Pitchfork",
+          "source_url": "https://pitchfork.com/reviews/albums/various-artists-la-ola-nocturna-experimental-songs-and-deviant-pop-from-the-spanish-80s/",
+          "spotify_url": "https://open.spotify.com/album/4ZxtYj4l4b9Pfm4LahwCp8",
+          "art": "https://i.scdn.co/image/ab67616d0000b2736174e06efc3fbf35ea2ae809"
         },
         {
-          "artist": "Kim Deal",
-          "title": "Live at the Barbican",
+          "artist": "Real Bad Man & Fly Anakin",
+          "title": "Bad Blade",
+          "kind": "album",
+          "tags": [
+            "hip-hop",
+            "beats"
+          ],
+          "note": "Real Bad Man's production and the Virginia rapper Fly Anakin, with guests including Boldy James, Quelle Chris and ELUCID. Pitchfork calls it lush and ambling and gave it 7.7.",
+          "source": "Pitchfork",
+          "source_url": "https://pitchfork.com/reviews/albums/real-bad-man-fly-anakin-bad-blade/",
+          "spotify_url": "https://open.spotify.com/album/4ryz9BHpAMGXWNU5GrPAht",
+          "art": "https://i.scdn.co/image/ab67616d0000b27360d3fbdc0da22ff99c1ed15c"
+        },
+        {
+          "artist": "Sheherazaad",
+          "title": "Khudgarzi",
+          "kind": "album",
+          "tags": [
+            "world",
+            "chamber folk",
+            "experimental"
+          ],
+          "note": "A debut on Erased Tapes, sung mostly in Urdu, about women cast out for being 'selfish'. More than thirty musicians play on it, including Sarathy Korwar and Qasim Naqvi. Pitchfork gave it 7.6.",
+          "source": "Pitchfork",
+          "source_url": "https://pitchfork.com/reviews/albums/sheherazaad-khudgarzi/",
+          "spotify_url": "https://open.spotify.com/album/3Loo6QTxNiGuJ3woJvsFuM",
+          "art": "https://i.scdn.co/image/ab67616d0000b2738d832d65d9477e2536bb4a0f"
+        },
+        {
+          "artist": "Font",
+          "title": "American Bully XL",
           "kind": "album",
           "tags": [
             "indie rock",
-            "live",
-            "orchestral"
+            "country",
+            "psych"
           ],
-          "note": "Recorded at her sold-out Barbican show in March 2025, where she played Nobody Loves You More with a 25-piece ensemble. Pitchfork gave it 7.7. Out Nov 13 on 4AD.",
-          "source": "Pitchfork (via Metacritic)",
-          "source_url": "https://www.metacritic.com/publication/pitchfork/",
-          "spotify_url": "https://open.spotify.com/album/5Nr6C3df2eVTJBxFshXacp",
-          "art": "https://i.scdn.co/image/ab67616d0000b27335af18a544951ecb18256205"
+          "note": "The Austin band's second album mixes classic country, Houston screw and psych rock with plenty of distortion. I couldn't confirm Pitchfork's score.",
+          "source": "Pitchfork",
+          "source_url": "https://pitchfork.com/reviews/albums/font-american-bully-xl/",
+          "spotify_url": "https://open.spotify.com/album/4XE84ifuP0pfEVB9ZsARUX",
+          "art": "https://i.scdn.co/image/ab67616d0000b2735b00c0a69f8a4ef4c3b7e75e"
         },
         {
-          "artist": "Matthew Dear",
-          "title": "Dizzy",
-          "kind": "track",
-          "tags": [
-            "electronic",
-            "electroclash",
-            "synth"
-          ],
-          "note": "His official comeback single goes back to the darker sound of Black City, with snaking riffs, thumping kicks and his low baritone. A Pitchfork Selects pick from Nov 17. Out Nov 11.",
-          "source": "Pitchfork Selects (via Yahoo)",
-          "source_url": "https://www.yahoo.com/entertainment/music/new-albums/articles/matthew-dear-armand-hammer-more-205547098.html",
-          "spotify_url": "https://open.spotify.com/track/4mYcrBVBKX6xmWOLDlFOnJ",
-          "art": "https://i.scdn.co/image/ab67616d0000b2737932355b91f22a80ece8d54b"
-        },
-        {
-          "artist": "Astrønne",
-          "title": "123",
+          "artist": "Weird Baile",
+          "title": "Collected Rips 2004-2024",
           "kind": "album",
           "tags": [
-            "experimental r&b",
-            "folk",
-            "glitch"
+            "baile funk",
+            "club",
+            "electronic"
           ],
-          "note": "A new EP from the Cameroonian singer-songwriter, who works across experimental R&B, folk and glitch. Pitchfork put a song from it on Selects this week. There's no Pitchfork review or score yet. Out Nov 19.",
-          "source": "Pitchfork Selects (via Yahoo)",
-          "source_url": "https://www.yahoo.com/entertainment/music/new-albums/articles/matthew-dear-armand-hammer-more-205547098.html",
-          "spotify_url": "https://open.spotify.com/album/5vkFs4mdRiivSdC2MLXdw0",
-          "art": "https://i.scdn.co/image/ab67616d0000b273395234a4bf7cfe3d28ecc98d"
-        },
-        {
-          "artist": "Racing Mount Pleasant",
-          "title": "Great Destroyer",
-          "kind": "track",
-          "tags": [
-            "post-rock",
-            "indie rock",
-            "orchestral"
-          ],
-          "note": "Their first new song since last year's debut album. It starts with soft guitar and builds into a big orchestral post-rock swell. A Pitchfork Selects pick from Nov 17. Out Nov 11.",
-          "source": "Pitchfork Selects (via Yahoo)",
-          "source_url": "https://www.yahoo.com/entertainment/music/new-albums/articles/matthew-dear-armand-hammer-more-205547098.html",
-          "spotify_url": "https://open.spotify.com/track/37VSm7OkJYKnGszEqUQm6d",
-          "art": "https://i.scdn.co/image/ab67616d0000b273339ee5f0d4b2b86c8eb6606d"
+          "note": "Fourteen unreleased tracks from an anonymous Brazilian funk collective, rescued from MP3 rips and voice notes and released by the Colombian label TraTraTrax. Pitchfork gave it 6.7.",
+          "source": "Pitchfork",
+          "source_url": "https://pitchfork.com/reviews/albums/weird-baile-collected-rips-2004-2024/",
+          "link": "https://weirdbaile.bandcamp.com/album/collected-rips-2004-2024"
         }
       ]
     },
@@ -629,427 +664,515 @@
       "type": "design",
       "colour": "#8b7cf6",
       "playlist": "",
-      "date": "2026-11-23",
+      "date": "2026-11-30",
       "items": [
         {
-          "title": "Damage Waffle Crew LS, D.Brown",
+          "title": "Cotton Fleece Hoodie, Black",
           "kind": "piece",
           "tags": [
-            "knitwear",
-            "waffle",
-            "made in japan"
+            "hoodie",
+            "fleece",
+            "japanese"
           ],
-          "note": "A cotton waffle crew with distressing built in, so it already looks worn. Relaxed cut with dropped shoulders and a slightly longer body for layering. Made in Japan.",
-          "link": "https://havenshop.com/products/ancellm-damage-waffle-crew-ls-d-brown-fw26",
-          "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/ANCELLM-Damage-Waffle-Crew-Ls-D.Brown-1.jpg?v=1795044932",
-          "by": "ANCELLM",
+          "note": "A plain black cotton fleece hoodie from Comoli, in Neighbour's new additions. It sits next to Comoli's corduroy and black denim pieces this season, and it's one of the few items in that drop still under £300.",
+          "link": "https://www.shopneighbour.com/collections/new-arrivals-mens/products/comoli-mens-cotton-fleece-hoodie-black-26",
+          "art": "https://www.shopneighbour.com/cdn/shop/files/nbrmenoct272026saschaecomm-391.jpg?v=1793859195",
+          "by": "Comoli",
           "instagram": [
-            "@ancellm_official",
-            "@havenshop"
+            "@comoli.official"
           ],
-          "shop": "Haven",
-          "price": "$220.00",
-          "art_checked": true
-        },
-        {
-          "title": "Chambray Baggy Chino Pants, Beige",
-          "kind": "piece",
-          "tags": [
-            "trousers",
-            "baggy",
-            "pleats"
-          ],
-          "note": "Wide, relaxed chinos with double front pleats that round out through the hip and thigh. The fabric is a dense cotton and poly chambray with a slight sheen. The waist and hem both adjust.",
-          "link": "https://havenshop.com/products/beams-chambray-baggy-chino-pants-beige-fw26",
-          "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/BEAMS-Chambray-Baggy-Chino-Pants-Beige-1.jpg?v=1795105825",
-          "by": "Beams",
-          "instagram": [
-            "@beams_official",
-            "@havenshop"
-          ],
-          "shop": "Haven",
-          "price": "$219.00",
-          "art_checked": true
-        },
-        {
-          "title": "Dou Trousers, Cotton Denim Sashiko, Black",
-          "kind": "piece",
-          "tags": [
-            "trousers",
-            "sashiko",
-            "made in japan"
-          ],
-          "note": "Heavy cotton sashiko denim with a stone bio finish to soften it up. Relaxed fit, zip front, an inside drawstring and reinforced double knees. Made in Japan, and no big logos.",
-          "link": "https://havenshop.com/products/wtaps-dou-trousers-cotton-denim-sashiko-black-fw26",
-          "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/WTAPS-Dou---Trousers---Cotton.-Denim.-Sashiko-Black-1.jpg?v=1795107700",
-          "by": "WTAPS",
-          "instagram": [
-            "@wtaps_tokyo",
-            "@havenshop"
-          ],
-          "shop": "Haven",
-          "price": "$288.00",
-          "art_checked": true
-        },
-        {
-          "title": "ANCELLM",
-          "kind": "brand",
-          "tags": [
-            "japanese label",
-            "aged finishes",
-            "natural materials"
-          ],
-          "note": "A Japanese label started in 2021 by Kazuya Yamachika. Haven says the clothes use natural materials, layered dyeing and hand finishing, and are meant to change as you wear them. Most pieces cost more than £300, but the waffle crews come in well under.",
-          "link": "https://havenshop.com/collections/ancellm",
-          "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/ANCELLM-Aging-Bomber-Jacket-Khaki-1.jpg?v=1795044903",
-          "by": "ANCELLM",
-          "instagram": [
-            "@ancellm_official"
-          ],
-          "shop": "Haven",
+          "shop": "Neighbour",
+          "price": "CA$485",
           "pictures_from": [
-            "https://havenshop.com/collections/ancellm",
-            "https://hbx.com/th/men/brands/ancellm"
+            "https://www.shopneighbour.com/collections/comoli-mens"
           ],
           "art_checked": true
         },
         {
-          "title": "10oz Canvas Coverall, Kakishibu Wine",
-          "kind": "piece",
-          "tags": [
-            "chore coat",
-            "natural dye",
-            "canvas"
-          ],
-          "note": "A chore coat in 10oz Kurashiki canvas, dyed with persimmon tannin to a wine colour that darkens in the sun. It comes pre-washed and has a hand-painted Amakusa pottery stone button. Made in Japan.",
-          "link": "https://rivetandhide.com/gbp/seuvas-10oz-canvas-coverall-kakishibu-wine",
-          "by": "Seuvas",
-          "instagram": [
-            "@seuvas",
-            "@rivetandhide"
-          ],
-          "shop": "Rivet & Hide",
-          "price": "£295.00",
-          "pictures_from": [
-            "https://rivetandhide.com/gbp/just-in.html",
-            "https://seuvas.jp/pages/concept_1"
-          ],
-          "art_checked": true,
-          "art": "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/2/0/20261030-20261030-s27_9286-2.jpg"
-        },
-        {
-          "title": "Santa Cruz Black Jeans, Relaxed Tapered",
-          "kind": "piece",
-          "tags": [
-            "denim",
-            "selvedge",
-            "made in japan"
-          ],
-          "note": "Black on black 12oz selvedge, woven on shuttle looms at Nihon Menpu. Relaxed through the top with a gentle taper below the knee. Made in Japan, with hand-felled belt loops and single needle stitching.",
-          "link": "https://rivetandhide.com/gbp/stevenson-overall-santa-cruz-black-jeans-relaxed-tapered",
-          "by": "Stevenson Overall Co.",
-          "instagram": [
-            "@stevensonoveralls",
-            "@rivetandhide"
-          ],
-          "shop": "Rivet & Hide",
-          "price": "£265.00",
-          "pictures_from": [
-            "https://rivetandhide.com/gbp/just-in.html"
-          ],
-          "art_checked": true,
-          "art": "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/DSC05947__99652.jpg"
-        },
-        {
-          "title": "Double Face L/S Crewneck, Natural",
-          "kind": "piece",
-          "tags": [
-            "jersey",
-            "layering",
-            "made in japan"
-          ],
-          "note": "A relaxed long sleeve in double faced cotton jersey. Each side has its own texture, and the two layers hold warm air. Made in Japan.",
-          "link": "https://rivetandhide.com/gbp/stevenson-overall-double-face-l-s-crewneck-natural",
-          "by": "Stevenson Overall Co.",
-          "instagram": [
-            "@stevensonoveralls",
-            "@rivetandhide"
-          ],
-          "shop": "Rivet & Hide",
-          "price": "£145.00",
-          "pictures_from": [
-            "https://rivetandhide.com/gbp/just-in.html"
-          ],
-          "art_checked": true,
-          "art": "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/2/0/20261113-20261113-jdo06736.jpg"
-        },
-        {
-          "title": "Double Face Crew Socks, Merino Wool & Organic Cotton, Charcoal",
-          "kind": "piece",
-          "tags": [
-            "socks",
-            "merino",
-            "made in japan"
-          ],
-          "note": "Merino on the outside and organic cotton next to the skin, in a chunky low gauge knit. Rototo knits them in Koryo, Nara, on a mix of old and new machines. An easy small treat.",
-          "link": "https://rivetandhide.com/gbp/rototo-double-face-crew-socks-merino-wool-organic-cotton",
-          "by": "Rototo",
-          "instagram": [
-            "@rototo_store",
-            "@rivetandhide"
-          ],
-          "shop": "Rivet & Hide",
-          "price": "£30.00",
-          "pictures_from": [
-            "https://rivetandhide.com/gbp/just-in.html"
-          ],
-          "art_checked": true,
-          "art": "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/j/d/jdo06204-2.jpg"
-        },
-        {
-          "title": "Seuvas",
-          "kind": "brand",
-          "tags": [
-            "canvas",
-            "natural dye",
-            "okayama"
-          ],
-          "note": "A canvas clothing label that sews in Kurashiki, Okayama, using canvas from the nearby Takeyari mill, founded in 1888. They work with natural dyers and recycled cotton and wool, and use porcelain buttons made from Amakusa pottery stone. Rivet & Hide has new kakishibu dyed pieces in now.",
-          "link": "https://seuvas.jp/pages/concept_1",
-          "by": "Seuvas",
-          "instagram": [
-            "@seuvas"
-          ],
-          "pictures_from": [
-            "https://rivetandhide.com/gbp/seuvas-8oz-canvas-flap-work-shirt-kakishibu-wine",
-            "https://www.blueowl.us/collections/seuvas"
-          ],
-          "art_checked": true,
-          "art": "https://seuvas.jp/cdn/shop/files/sns_1200x628_2d6b27aa-b54a-43ac-b97b-3291f694e01d.jpg?v=1606706825"
-        },
-        {
-          "title": "4102 Shaggy Ombre Check Open Collar Shirt, Black",
-          "kind": "piece",
-          "tags": [
-            "shirt",
-            "check",
-            "open collar"
-          ],
-          "note": "An open collar shirt in a shaggy ombre check from the Osaka denim maker. It's one of a batch of new Fullcount pieces at Son of a Stag this week.",
-          "link": "https://sonofastag.com/products/fullcount-4102-shaggy-ombre-check-open-collar-shirt-black",
-          "art": "https://sonofastag.com/cdn/shop/files/FULLCOUNT_4102SHAGGYOMBRECHECKOPENCOLLARSHIRT_BLACK1.jpg?v=1795104776&width=1400",
-          "by": "Fullcount",
-          "instagram": [
-            "@fullcount_official",
-            "@sonofastag"
-          ],
-          "shop": "Son of a Stag",
-          "price": "£279",
-          "art_checked": true
-        },
-        {
-          "title": "3771 Fading Series Sweatshirt, Black",
-          "kind": "piece",
-          "tags": [
-            "sweatshirt",
-            "fading",
-            "basics"
-          ],
-          "note": "Part of Fullcount's Fading series, in plain black with no graphics. Fullcount has been making denim in Osaka since the early nineties, and its sweats are now arriving at Son of a Stag.",
-          "link": "https://sonofastag.com/products/fullcount-3771-fading-sweatshirt-black",
-          "art": "https://sonofastag.com/cdn/shop/files/FULLCOUNT_3771FADINGSWEATSHIRT_BLACK1.jpg?v=1795105854&width=1400",
-          "by": "Fullcount",
-          "instagram": [
-            "@fullcount_official",
-            "@sonofastag"
-          ],
-          "shop": "Son of a Stag",
-          "price": "£259",
-          "art_checked": true
-        },
-        {
-          "title": "5222LB Brushed Rib Flat Seam Longsleeve T Shirt, Ecru",
-          "kind": "piece",
-          "tags": [
-            "long sleeve",
-            "rib",
-            "basics"
-          ],
-          "note": "A brushed rib long sleeve with flat seams, in ecru. A good under layer for the colder weeks, and the most affordable of the new Fullcount pieces.",
-          "link": "https://sonofastag.com/products/fullcount-5222lb-brushed-rib-flat-seam-longsleeve-t-shirt-ecru",
-          "art": "https://sonofastag.com/cdn/shop/files/FULLCOUNT_5222BRUSHEDRIBFLATSEAMLONGSLEEVET_ECRU1.jpg?v=1795104997&width=1400",
-          "by": "Fullcount",
-          "instagram": [
-            "@fullcount_official",
-            "@sonofastag"
-          ],
-          "shop": "Son of a Stag",
-          "price": "£129",
-          "art_checked": true
-        },
-        {
-          "title": "Lot. 223 10oz Denim Painter Jeans, Raw",
-          "kind": "piece",
-          "tags": [
-            "denim",
-            "painter pants",
-            "raw"
-          ],
-          "note": "Painter jeans in raw 10oz denim. It's a loose workwear shape, and it costs less than most of the Japanese denim at Son of a Stag.",
-          "link": "https://sonofastag.com/products/denime-lot-223-10oz-painter-pants-indigo",
-          "art": "https://sonofastag.com/cdn/shop/files/DENIME_LOT22310OZDENIMPAINTERPANTS_RAW1.jpg?v=1793983938&width=1400",
-          "by": "Denime",
-          "instagram": [
-            "@sonofastag"
-          ],
-          "shop": "Son of a Stag",
-          "price": "£249",
-          "art_checked": true
-        },
-        {
-          "title": "1980s German Army Trainer, Panna Nubuck",
-          "kind": "piece",
-          "tags": [
-            "shoes",
-            "trainers",
-            "military"
-          ],
-          "note": "Reproduction of Found started in 2016 and remakes military shoes, going by its own profile. This is their version of the 1980s German army trainer, in panna nubuck.",
-          "link": "https://sonofastag.com/products/reproduction-of-found-1980s-german-military-trainer-panna-nubuck",
-          "art": "https://sonofastag.com/cdn/shop/files/REPRODUCTION_1980SGAT_12.jpg?v=1744900083&width=1400",
-          "by": "Reproduction of Found",
-          "instagram": [
-            "@reproduction.of.found_shoes",
-            "@sonofastag"
-          ],
-          "shop": "Son of a Stag",
-          "price": "£199",
-          "art_checked": true
-        },
-        {
-          "title": "Work 5 Pocket Easy Pants, Olive",
-          "kind": "piece",
-          "tags": [
-            "trousers",
-            "easy pants",
-            "workwear"
-          ],
-          "note": "Yoko Sakamoto has new stock at both Peggs & Son and Neighbour this season. Most of the range costs well over £300, but these olive easy pants come in just under.",
-          "link": "https://www.peggsandson.com/products/products-work-5-pocket-easy-pants-olive-25869",
-          "art": "https://www.peggsandson.com/cdn/shop/files/9B9A0146_8d18fbca-73fa-4630-9f86-78b15cb2dabd.jpg?v=1794391147&width=1024",
-          "by": "Yoko Sakamoto",
-          "instagram": [
-            "@peggsandson"
-          ],
-          "shop": "Peggs & Son",
-          "price": "£295.00",
-          "art_checked": true
-        },
-        {
-          "title": "Stand Collar Jacket, Heather Beige",
-          "kind": "piece",
-          "tags": [
-            "jacket",
-            "outerwear",
-            "neutral"
-          ],
-          "note": "A plain stand collar jacket in heather beige from Danton. Peggs & Son has it with Danton's new half coat, hooded jacket and gloves.",
-          "link": "https://www.peggsandson.com/products/products-stand-collar-jacket-heather-beige-25290",
-          "art": "https://www.peggsandson.com/cdn/shop/files/9B9A9817_d3bc869d-24b8-49b5-9dde-5119e4bc4942.jpg?v=1793783322&width=1024",
-          "by": "Danton",
-          "instagram": [
-            "@danton_official",
-            "@peggsandson"
-          ],
-          "shop": "Peggs & Son",
-          "price": "£289.00",
-          "art_checked": true
-        },
-        {
-          "title": "Grandpa Gloves, Mix Brown",
-          "kind": "piece",
-          "tags": [
-            "gloves",
-            "accessories",
-            "winter"
-          ],
-          "note": "Gloves in a mixed brown from Ends and Means, new in at Peggs & Son. A small, cheap way to add something warm for winter.",
-          "link": "https://www.peggsandson.com/products/products-grandpa-gloves-mix-brown-25328",
-          "art": "https://www.peggsandson.com/cdn/shop/files/9B9A9857_a8f0884d-608e-4a84-bc2b-5a4ed60213c7.jpg?v=1793783764&width=1024",
-          "by": "Ends and Means",
-          "instagram": [
-            "@peggsandson"
-          ],
-          "shop": "Peggs & Son",
-          "price": "£49.00",
-          "art_checked": true
-        },
-        {
-          "title": "Baggy Straight Pants, Dark Navy",
-          "kind": "piece",
-          "tags": [
-            "trousers",
-            "baggy",
-            "outdoor"
-          ],
-          "note": "Goldwin is a Japanese brand with its roots in skiing. These are a roomy straight leg in dark navy, new in at Oi Polloi.",
-          "link": "https://oipolloi.com/products/goldwin-baggy-straight-pants-dark-navy",
-          "art": "https://oipolloi.com/cdn/shop/files/STKGL76177-DN_01.webp?v=1795097803&width=2800",
-          "by": "Goldwin",
-          "instagram": [
-            "@goldwin_global"
-          ],
-          "shop": "Oi Polloi",
-          "price": "£235.00",
-          "art_checked": true
-        },
-        {
-          "title": "Everyday Use Sacoche, Dark Brown",
-          "kind": "piece",
-          "tags": [
-            "bag",
-            "sacoche",
-            "accessories"
-          ],
-          "note": "A small everyday shoulder bag in dark brown from Snow Peak, the outdoor company from Niigata. It's useful, low key, and £50.",
-          "link": "https://oipolloi.com/products/snow-peak-everyday-use-sacoche-dark-brown",
-          "art": "https://oipolloi.com/cdn/shop/files/STKAC-25SU405-033_01.webp?v=1795097773&width=1320",
-          "by": "Snow Peak",
-          "instagram": [
-            "@snowpeak_apparel"
-          ],
-          "shop": "Oi Polloi",
-          "price": "£50.00",
-          "art_checked": true
-        },
-        {
-          "title": "5G Boucle Cardigan, Natural",
+          "title": "Snap Cardigan, Cotton Washi Fade Black",
           "kind": "piece",
           "tags": [
             "cardigan",
-            "boucle",
-            "oversized"
+            "washi",
+            "japanese"
           ],
-          "note": "A chunky looped boucle cardigan in a melange yarn with faint tonal stripes. It's wide and boxy with a shorter body, and Goodhood says it runs large. It's mostly synthetic with a little wool.",
-          "link": "https://goodhoodstore.com/products/beams-5g-boucle-cardigan-natural",
-          "by": "Beams",
+          "note": "A snap-front cardigan in a cotton and washi blend, washed down to a faded black. Maatee & Sons is a small Japanese label, and Neighbour carries a good run of it this season.",
+          "link": "https://www.shopneighbour.com/collections/new-arrivals-mens/products/maatee-and-sons-mens-snap-cardigan-cotton-washi-fade-black",
+          "art": "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-1.jpg?v=1795266325",
+          "by": "Maatee & Sons",
           "instagram": [
-            "@beams_official",
-            "@goodhood"
+            "@maatee_and_sons"
+          ],
+          "shop": "Neighbour",
+          "price": "CA$515",
+          "pictures_from": [
+            "https://www.shopneighbour.com/collections/maatee-sons-mens"
+          ],
+          "art_checked": true
+        },
+        {
+          "title": "Brushed Linen Wool Collar Wide Shirt, Off White",
+          "kind": "piece",
+          "tags": [
+            "shirt",
+            "linen",
+            "wool"
+          ],
+          "note": "A wide-cut shirt in brushed linen and wool, in off white. Linen and wool together makes it a shirt for colder months, not just summer.",
+          "link": "https://www.shopneighbour.com/collections/new-arrivals-mens/products/gorsch-mens-brushed-linen-wool-collar-wide-shirt-off-white",
+          "art": "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-204.jpg?v=1795358806",
+          "by": "Gorsch",
+          "shop": "Neighbour",
+          "price": "CA$505",
+          "pictures_from": [
+            "https://www.shopneighbour.com/collections/gorsch-mens"
+          ],
+          "art_checked": true
+        },
+        {
+          "title": "Merino Wool Pullover Long Sleeve, Beige",
+          "kind": "piece",
+          "tags": [
+            "knitwear",
+            "merino",
+            "layering"
+          ],
+          "note": "A simple long-sleeve merino pullover in beige. It's one of the cheaper Gorsch pieces in Neighbour's new drop, which also has kakishibu denim and herringbone work jackets.",
+          "link": "https://www.shopneighbour.com/collections/new-arrivals-mens/products/gorsch-mens-merino-wool-pullover-long-sleeve-beige",
+          "art": "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-197.jpg?v=1795358736",
+          "by": "Gorsch",
+          "shop": "Neighbour",
+          "price": "CA$335",
+          "pictures_from": [
+            "https://www.shopneighbour.com/collections/gorsch-mens"
+          ],
+          "art_checked": true
+        },
+        {
+          "title": "Wool Long Scarf, Beige",
+          "kind": "piece",
+          "tags": [
+            "scarf",
+            "wool",
+            "accessories"
+          ],
+          "note": "A long wool scarf in beige from Yoko Sakamoto. Most of the new Yoko Sakamoto at Neighbour is well over budget, so this is the easy way into the label.",
+          "link": "https://www.shopneighbour.com/collections/new-arrivals-mens/products/yoko-sakamoto-mens-wool-long-scarf-beige",
+          "art": "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-264.jpg?v=1795359894",
+          "by": "Yoko Sakamoto",
+          "instagram": [
+            "@yokosakamoto_official"
+          ],
+          "shop": "Neighbour",
+          "price": "CA$295",
+          "pictures_from": [
+            "https://www.shopneighbour.com/collections/yoko-sakamoto-mens"
+          ],
+          "art_checked": true
+        },
+        {
+          "title": "Flannel Shirt -> 7 Cuts Wide Shirt / Over Dye, Dark Green",
+          "kind": "piece",
+          "tags": [
+            "shirt",
+            "flannel",
+            "rebuild"
+          ],
+          "note": "Needles' 7 Cuts wide shirt, made from flannel shirts and then over-dyed dark green. It's one of the few Needles pieces in Haven's new drop that comes in well under budget.",
+          "link": "https://shop.havenshop.com/collections/new-arrivals/products/needles-flannel-shirt-7-cuts-wide-shirt-over-dye-dark-green-fw26",
+          "by": "Needles",
+          "instagram": [
+            "@needles_tokyo_official"
+          ],
+          "shop": "Haven",
+          "price": "CA$320",
+          "pictures_from": [
+            "https://shop.havenshop.com/collections/new-arrivals"
+          ],
+          "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/Needles-Flannel-Shirt--_-7-Cuts-Wide-Shirt---Over-Dye-Dark-Green-1.jpg?v=1795554287",
+          "art_checked": true,
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Needles-Flannel-Shirt--_-7-Cuts-Wide-Shirt---Over-Dye-Dark-Green-1.jpg?v=1795554287",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Needles-Flannel-Shirt--_-7-Cuts-Wide-Shirt---Over-Dye-Dark-Green-2_e460d00a-5e95-4155-a942-1e872902bd36.jpg?v=1795648327",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Needles-Flannel-Shirt--_-7-Cuts-Wide-Shirt---Over-Dye-Dark-Green-3.jpg?v=1795554287",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Needles-Flannel-Shirt--_-7-Cuts-Wide-Shirt---Over-Dye-Dark-Green-4.jpg?v=1795554287",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Needles-Flannel-Shirt--_-7-Cuts-Wide-Shirt---Over-Dye-Dark-Green-5-_A.jpg?v=1795554287"
+          ]
+        },
+        {
+          "title": "Painter Pant, Heavy Twill Black",
+          "kind": "piece",
+          "tags": [
+            "trousers",
+            "workwear",
+            "twill"
+          ],
+          "note": "Needles' painter pant in a heavy black twill. It's a simple work cut, and the black makes it easy to wear with the rest of this list.",
+          "link": "https://shop.havenshop.com/collections/new-arrivals/products/needles-painter-pant-heavy-twill-black-fw26",
+          "by": "Needles",
+          "instagram": [
+            "@needles_tokyo_official"
+          ],
+          "shop": "Haven",
+          "price": "CA$460",
+          "pictures_from": [
+            "https://shop.havenshop.com/collections/new-arrivals"
+          ],
+          "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/Needles-Painter-Pant-Heavy-Twill-Black-1.jpg?v=1795554576",
+          "art_checked": true,
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Needles-Painter-Pant-Heavy-Twill-Black-1.jpg?v=1795554576",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Needles-Painter-Pant-Heavy-Twill-Black-2.jpg?v=1795554576",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Needles-Painter-Pant-Heavy-Twill-Black-3.jpg?v=1795554576",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Needles-Painter-Pant-Heavy-Twill-Black-4.jpg?v=1795554576",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Needles-Painter-Pant-Heavy-Twill-Black-5.jpg?v=1795554576"
+          ]
+        },
+        {
+          "title": "L/S Mock Neck Tee, Wool Jersey Black",
+          "kind": "piece",
+          "tags": [
+            "base layer",
+            "wool",
+            "jersey"
+          ],
+          "note": "A long-sleeve mock neck in black wool jersey. It's a plain layer for under shirts and cardigans, and one of the cheapest things in Haven's Needles drop.",
+          "link": "https://shop.havenshop.com/collections/new-arrivals/products/needles-l-s-mock-neck-tee-wool-jersey-black-fw26",
+          "by": "Needles",
+          "instagram": [
+            "@needles_tokyo_official"
+          ],
+          "shop": "Haven",
+          "price": "CA$255",
+          "pictures_from": [
+            "https://shop.havenshop.com/collections/new-arrivals"
+          ],
+          "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/Needles-L-S-Mock-Neck-Tee-Wool-Jersey-Black-1.jpg?v=1795554527",
+          "art_checked": true,
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Needles-L-S-Mock-Neck-Tee-Wool-Jersey-Black-1.jpg?v=1795554527",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Needles-L-S-Mock-Neck-Tee-Wool-Jersey-Black-2.jpg?v=1795554527",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Needles-L-S-Mock-Neck-Tee-Wool-Jersey-Black-3.jpg?v=1795554527",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Needles-L-S-Mock-Neck-Tee-Wool-Jersey-Black-4.jpg?v=1795554527"
+          ]
+        },
+        {
+          "title": "Wide Tapered 5 Pocket Pants, Dark Navy",
+          "kind": "piece",
+          "tags": [
+            "trousers",
+            "wide",
+            "japanese"
+          ],
+          "note": "A wide tapered five-pocket from CIOTA, in dark navy. CIOTA is run by a fabric maker and garment factory in Okayama that weaves its own cloth, and this is the lowest price CIOTA trouser in Haven's new arrivals.",
+          "link": "https://shop.havenshop.com/collections/new-arrivals/products/ciota-wide-tapered-5-pocket-pants-dark-navy-fw26",
+          "by": "CIOTA",
+          "instagram": [
+            "@ciota_jp"
+          ],
+          "shop": "Haven",
+          "price": "CA$395",
+          "pictures_from": [
+            "https://www.ciota.jp/about/"
+          ],
+          "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/CIOTA-Wide-Tapered-5-Pocket-Pants-Dark-Navy-1.jpg?v=1795541462",
+          "art_checked": true,
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/CIOTA-Wide-Tapered-5-Pocket-Pants-Dark-Navy-1.jpg?v=1795541462",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/CIOTA-Wide-Tapered-5-Pocket-Pants-Dark-Navy-2.jpg?v=1795541462",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/CIOTA-Wide-Tapered-5-Pocket-Pants-Dark-Navy-3.jpg?v=1795541462",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/CIOTA-Wide-Tapered-5-Pocket-Pants-Dark-Navy-4.jpg?v=1795541462",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/CIOTA-Wide-Tapered-5-Pocket-Pants-Dark-Navy-5.jpg?v=1795541462"
+          ]
+        },
+        {
+          "title": "0107BIG KIBATA Wide Straight (Blue in Green Exclusive Fit), Indigo",
+          "kind": "piece",
+          "tags": [
+            "denim",
+            "wide",
+            "selvedge"
+          ],
+          "note": "A wide straight jean made by Fullcount in a fit only Blue in Green sells. Fullcount has been making Japanese selvedge denim since 1993.",
+          "link": "https://www.blueingreensoho.com/collections/new-arrivals-1/products/0107big-kibata-wide-straight-blue-in-green-exclusive-fit-indigo",
+          "by": "Fullcount",
+          "instagram": [
+            "@fullcount_official"
+          ],
+          "shop": "Blue in Green",
+          "price": "US$360",
+          "pictures_from": [
+            "https://www.blueingreensoho.com/collections/new-arrivals-1"
+          ],
+          "art": "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_4682-Edit_ee5d2f71-e9e2-413b-ae30-13b5c8a88378.jpg?v=1795135505",
+          "art_checked": true,
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_4682-Edit_ee5d2f71-e9e2-413b-ae30-13b5c8a88378.jpg?v=1795135505",
+            "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_4685-Edit_bd68cc98-3c7f-429f-b984-36f491a99b14.jpg?v=1795135505",
+            "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_4683_89f9541c-a604-494f-b9c8-710ddf5055e6.jpg?v=1795135505",
+            "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_4684_d179da96-14cc-498f-8d59-0b209265c662.jpg?v=1795135505",
+            "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_4686_cc557ce6-0704-4e02-a055-47e3b008554f.jpg?v=1795135505"
+          ]
+        },
+        {
+          "title": "Heavyweight Waffle L/S T-Shirt, Coyote Brown",
+          "kind": "piece",
+          "tags": [
+            "waffle",
+            "base layer",
+            "japanese"
+          ],
+          "note": "Fullcount's heavyweight waffle long sleeve, in a coyote brown that only Blue in Green has. It's a good winter layer under a chore coat or cardigan.",
+          "link": "https://www.blueingreensoho.com/collections/new-arrivals-1/products/heavyweight-waffle-l-s-t-shirt-coyote-brown-big-exclusive-color",
+          "by": "Fullcount",
+          "instagram": [
+            "@fullcount_official"
+          ],
+          "shop": "Blue in Green",
+          "price": "US$245",
+          "pictures_from": [
+            "https://www.blueingreensoho.com/collections/new-arrivals-1"
+          ],
+          "art": "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_4719-Edit_facbbfdf-4314-40f7-a1a6-2bd96f40bbc9.jpg?v=1795135765",
+          "art_checked": true,
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_4719-Edit_facbbfdf-4314-40f7-a1a6-2bd96f40bbc9.jpg?v=1795135765",
+            "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_4721_ba441910-93fc-4216-b289-2c2a94be4fde.jpg?v=1795135766",
+            "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_4722_38b7cc25-c197-4483-a7e8-3a21e0e9b34c.jpg?v=1795135765",
+            "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_4723_a6ab4a9a-841f-4144-9557-1c6e0ab05894.jpg?v=1795135765",
+            "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_4724_93a37a98-f122-4532-83c7-5abd54ae9cbe.jpg?v=1795135765"
+          ]
+        },
+        {
+          "title": "Sil Daypack, Yellow Green",
+          "kind": "piece",
+          "tags": [
+            "bag",
+            "outdoor",
+            "accessories"
+          ],
+          "note": "A daypack from and wander, the Japanese label built around mountain outdoor gear. Blue in Green has it among its new releases, in a yellow green.",
+          "link": "https://www.blueingreensoho.com/products/sil-daypack-yellow-green",
+          "by": "and wander",
+          "instagram": [
+            "@andwander_official"
+          ],
+          "shop": "Blue in Green",
+          "price": "US$185",
+          "pictures_from": [
+            "https://www.blueingreensoho.com/"
+          ],
+          "art": "https://cdn.shopify.com/s/files/1/0789/4323/files/and-wander-4_bce1622c-e0e5-4b63-8380-cf9e3dce1535.jpg?v=1774569685",
+          "art_checked": true,
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0789/4323/files/and-wander-4_bce1622c-e0e5-4b63-8380-cf9e3dce1535.jpg?v=1774569685",
+            "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_2537.jpg?v=1774569685",
+            "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_2538.jpg?v=1774569685",
+            "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_2540.jpg?v=1774569685",
+            "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_2539.jpg?v=1774569685"
+          ]
+        },
+        {
+          "title": "Tech Light Easy Trousers, Black",
+          "kind": "piece",
+          "tags": [
+            "trousers",
+            "wide",
+            "technical"
+          ],
+          "note": "Wide-leg, relaxed trousers with an elasticated waist, from the Japanese label DAIWA PIER39. Proper baggy, and easy to wear every day.",
+          "link": "https://goodhoodstore.com/products/daiwa-pier39-tech-light-easy-trousers-black",
+          "by": "DAIWA PIER39",
+          "instagram": [
+            "@daiwapier39_official"
           ],
           "shop": "Goodhood",
-          "price": "£135.00",
+          "price": "£230",
           "pictures_from": [
-            "https://goodhoodstore.com/collections/mens-latest"
+            "https://goodhoodstore.com/collections/mens-latest?page=2"
           ],
+          "art": "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/DAIWA_PIER39_Tech_Light_Easy_Trousers_-_Black.jpg?v=1794997456",
           "art_checked": true,
-          "art": "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/5G_Boucle_Cardigan_-_Natural.png?v=1794504569",
           "images": [
-            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/5G_Boucle_Cardigan_-_Natural.png?v=1794504569",
-            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Beams_5G_Boucle_Cardigan_-_Natural.jpg?v=1794920675",
-            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Beams_5G_Boucle_Cardigan_-_Natural_1.jpg?v=1794920676",
-            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Beams_5G_Boucle_Cardigan_-_Natural_2.jpg?v=1794920675",
-            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/5G_Boucle_Cardigan_-_Natural2.png?v=1794504570"
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/DAIWA_PIER39_Tech_Light_Easy_Trousers_-_Black.jpg?v=1794997456",
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/DAIWAPIER39TechLightEasyTrousers-Black.jpg?v=1795105399",
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/DAIWAPIER39TechLightEasyTrousers-Black1.jpg?v=1795105399",
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/DAIWAPIER39TechLightEasyTrousers-Black2.jpg?v=1795105399",
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/DAIWA_PIER39_Tech_Light_Easy_Trousers_-_Black_1.jpg?v=1794997456"
+          ]
+        },
+        {
+          "title": "New Wide Chino Pants, Charcoal",
+          "kind": "piece",
+          "tags": [
+            "chinos",
+            "wide",
+            "japanese"
+          ],
+          "note": "A wide chino from Beams in charcoal, which you see less often than beige. It's a fair price for a wide Japanese trouser.",
+          "link": "https://goodhoodstore.com/products/beams-new-wide-chino-pants-charcoal",
+          "by": "Beams",
+          "instagram": [
+            "@beams_official"
+          ],
+          "shop": "Goodhood",
+          "price": "£145",
+          "pictures_from": [
+            "https://goodhoodstore.com/collections/mens-latest?page=3"
+          ],
+          "art": "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/New_Wide_Chino_Pants_-_Charcoal.png?v=1794504565",
+          "art_checked": true,
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/New_Wide_Chino_Pants_-_Charcoal.png?v=1794504565",
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Beams_New_Wide_Chino_Pants_-_Charcoal.jpg?v=1794920672",
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Beams_New_Wide_Chino_Pants_-_Charcoal_1.jpg?v=1794920671",
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Beams_New_Wide_Chino_Pants_-_Charcoal_2.jpg?v=1794920671",
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/New_Wide_Chino_Pants_-_Charcoal2.png?v=1794504564"
+          ]
+        },
+        {
+          "title": "Fade Coach Jacket, Sage",
+          "kind": "piece",
+          "tags": [
+            "jacket",
+            "coach jacket",
+            "washed"
+          ],
+          "note": "A snap-front coach jacket in sage with a subtle faded wash. A soft colour for a plain, everyday jacket.",
+          "link": "https://goodhoodstore.com/products/beams-fade-coach-jacket-sage",
+          "by": "Beams",
+          "instagram": [
+            "@beams_official"
+          ],
+          "shop": "Goodhood",
+          "price": "£250",
+          "pictures_from": [
+            "https://goodhoodstore.com/collections/mens-latest?page=2"
+          ],
+          "art": "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Beams_Fade_Coach_Jacket_-_Sage.png?v=1794504566",
+          "art_checked": true,
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Beams_Fade_Coach_Jacket_-_Sage.png?v=1794504566",
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Beams_Fade_Coach_Jacket_-_Sage.jpg?v=1794920673",
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Beams_Fade_Coach_Jacket_-_Sage_1.jpg?v=1794920676",
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Beams_Fade_Coach_Jacket_-_Sage_2.jpg?v=1794920675",
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Beams_Fade_Coach_Jacket_-_Sage_3.jpg?v=1794920675"
+          ]
+        },
+        {
+          "title": "16G Wool Half-Zip Sweater, Charcoal",
+          "kind": "piece",
+          "tags": [
+            "knitwear",
+            "wool",
+            "half-zip"
+          ],
+          "note": "A fine 16-gauge wool half-zip from Beams, in charcoal. A simple knit that goes with the wide chinos above.",
+          "link": "https://goodhoodstore.com/products/beams-16g-wool-half-zip-sweater-charcoal",
+          "by": "Beams",
+          "instagram": [
+            "@beams_official"
+          ],
+          "shop": "Goodhood",
+          "price": "£175",
+          "pictures_from": [
+            "https://goodhoodstore.com/collections/mens-latest?page=3"
+          ],
+          "art": "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/16G_Wool_Half-Zip_Sweater.png?v=1794504569",
+          "art_checked": true,
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/16G_Wool_Half-Zip_Sweater.png?v=1794504569",
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Beams_16G_Wool_Half-Zip_Sweater_-_Charcoal.jpg?v=1794920675",
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Beams_16G_Wool_Half-Zip_Sweater_-_Charcoal_1.jpg?v=1794920676",
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Beams_16G_Wool_Half-Zip_Sweater_-_Charcoal_2.jpg?v=1794920676",
+            "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/16G_Wool_Half-Zip_Sweater2.png?v=1794504569"
+          ]
+        },
+        {
+          "title": "Super Wide Cinch 713, Grey Fog",
+          "kind": "piece",
+          "tags": [
+            "trousers",
+            "wide",
+            "copenhagen"
+          ],
+          "note": "A super wide trouser in a soft grey from the Copenhagen label Sunflower. It isn't Japanese, but the shape fits the baggy look well.",
+          "link": "https://kyoto.dk/en/collections/nyheder-maend/products/sunflower-super-wide-cinch-713-grey-fog",
+          "art": "https://kyoto.dk/cdn/shop/files/sunflower-super-wide-cinch-713-grey-fog-kyotosunflower-7142125.jpg?v=1786581612",
+          "by": "Sunflower",
+          "shop": "Kyoto",
+          "price": "DKK 1,280",
+          "pictures_from": [
+            "https://kyoto.dk/en/collections/nyheder-maend"
+          ],
+          "art_checked": true
+        },
+        {
+          "title": "Rib Zip Sweat 999, Black",
+          "kind": "piece",
+          "tags": [
+            "sweatshirt",
+            "zip",
+            "copenhagen"
+          ],
+          "note": "A plain black zip sweat in a ribbed fabric from Sunflower. Kyoto has it in its newest men's stock, and it's a simple layer with no logo.",
+          "link": "https://kyoto.dk/en/collections/nyheder-maend/products/sunflower-rib-zip-sweat-999-black",
+          "art": "https://kyoto.dk/cdn/shop/files/sunflower-rib-zip-sweat-999-black-kyotosunflower-9526115.webp?v=1787612962",
+          "by": "Sunflower",
+          "shop": "Kyoto",
+          "price": "DKK 1,299",
+          "pictures_from": [
+            "https://kyoto.dk/en/collections/nyheder-maend"
+          ],
+          "art_checked": true
+        },
+        {
+          "title": "CIOTA",
+          "kind": "brand",
+          "tags": [
+            "brand to follow",
+            "fabric",
+            "okayama"
+          ],
+          "note": "CIOTA started in 2019, run by a garment factory and fabric maker in Okayama that does almost everything in house, from weaving to sewing. They say they design from the fabric rather than from trends, and their signature cloth is Suvin cotton. Haven has a big CIOTA drop right now, from waffle tees to baggy cords.",
+          "link": "https://www.ciota.jp/about/",
+          "by": "CIOTA",
+          "instagram": [
+            "@ciota_jp"
+          ],
+          "pictures_from": [
+            "https://www.ciota.jp/collection/2026aw/",
+            "https://shop.havenshop.com/collections/new-arrivals"
+          ],
+          "art": "https://www.ciota.jp/cms/wp-content/themes/ciota/assets/images/ogp.png",
+          "art_checked": true
+        },
+        {
+          "title": "Taiga Takahashi (T.T)",
+          "kind": "brand",
+          "tags": [
+            "brand to follow",
+            "kyoto",
+            "archive"
+          ],
+          "note": "T.T is the label of Taiga Takahashi, a designer and contemporary artist with a shop in Kyoto's Gion. The brand's idea is that the future lies in the past, and it builds pieces as if digging up old relics. Most of it costs more than £300, but the AW26 men's collection is worth looking through.",
+          "link": "https://taigatakahashi.com/",
+          "by": "Taiga Takahashi",
+          "instagram": [
+            "@taigatakahashi"
+          ],
+          "pictures_from": [
+            "https://taigatakahashi.com/pages/collection/collection-079gbg9x",
+            "https://taigatakahashi.com/collections/men-new"
+          ],
+          "art": "https://taigatakahashi.com/cdn/shop/files/26AW_Men_Fix.jpg?v=1781247418&width=3000",
+          "art_checked": true,
+          "images": [
+            "https://taigatakahashi.com/cdn/shop/files/26AW_Men_Fix.jpg?v=1781247418&width=3000",
+            "https://taigatakahashi.com/cdn/shop/files/26AW-Men-SP-Fix.jpg?v=1781247441&width=3000",
+            "https://taigatakahashi.com/cdn/shop/files/26AW_Women_e72030e3-6a82-4663-9878-f7aa8b5a70f4.jpg?v=1781247502&width=3000",
+            "https://taigatakahashi.com/cdn/shop/files/26AW-Women-SP-Fix.jpg?v=1781247520&width=3000",
+            "https://taigatakahashi.com/cdn/shop/files/Top-Slide.jpg?v=1776231918&width=3000"
           ]
         }
       ]
