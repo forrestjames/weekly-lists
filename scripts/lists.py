@@ -54,7 +54,7 @@ def get(lid):
 
 def folder(item):
     """Where a list's weekly files live, relative to the repo root."""
-    return Path("picks") / item["id"] if item["type"] == "music" else Path(item["id"])
+    return Path("picks") / item["id"] if item["type"] in ("music", "dig") else Path(item["id"])
 
 
 def london_today():
@@ -105,6 +105,34 @@ def recent_picks(item, weeks=8, day=None):
     return out
 
 
+def volume(item, day):
+    """The Weekly Dig's issue number: one more than the issues before this date."""
+    earlier = [f for f in (ROOT / folder(item)).glob("*.json") if f.stem < day]
+    return len(earlier) + 1
+
+
+def dig_history(item, day):
+    """Everything the Dig has featured so far, so it never repeats a track
+    and knows which artists and labels it has already covered."""
+    tracks, artists, labels = [], {}, {}
+    for f in sorted((ROOT / folder(item)).glob("*.json")):
+        if f.stem >= day:
+            continue
+        try:
+            data = json.loads(f.read_text())
+        except Exception:
+            continue
+        for it in data.get("items", []):
+            tracks.append(f"- {it.get('artist', '')} — {it.get('title', '')}")
+            a, l = it.get("artist"), it.get("label")
+            if a:
+                artists[a] = artists.get(a, 0) + 1
+            if l:
+                labels[l] = labels.get(l, 0) + 1
+    fmt = lambda d: ", ".join(f"{k} ({v})" for k, v in sorted(d.items(), key=lambda kv: -kv[1])) or "(none yet)"
+    return "\n".join(tracks) or "- (nothing yet, this is the first edition)", fmt(artists), fmt(labels)
+
+
 VOICE = ("Plain and warm, short sentences, no em dashes, no corporate framing. "
          "Honest: only describe what you actually read in a source. "
          "Don't use copywriter words like \"lands\".")
@@ -141,6 +169,8 @@ DESIGN_SHAPE = """{
 
 def prompt(lid, day):
     item = get(lid)
+    if item["type"] == "dig":
+        return dig_prompt(item, day)
     out_path = f"out/{lid}.json"
     sources = "\n".join(f"- {s}" for s in item["sources"]) or "- Use your judgement."
     already = "\n".join(recent_picks(item, day=day)) or "- (nothing yet)"
@@ -214,6 +244,124 @@ If the check complains, fix the file and check again.
     print(dest.relative_to(ROOT))
 
 
+DIG_SHAPE = """{
+  "list": "dig",
+  "date": "%(date)s",
+  "volume": %(vol)d,
+  "email_intro": "Two or three plain lines introducing this week's edition.",
+  "sources_checked": [
+    {"name": "Sounds of the Universe", "ok": true, "note": "new arrivals page"},
+    {"name": "Yo-Yo Records", "ok": false, "note": "website has no listings; Instagram can't be read"}
+  ],
+  "items": [
+    {"section": "Fresh Finds", "artist": "...", "title": "track title", "kind": "track",
+     "album": "album or EP", "label": "...", "country": "country or scene",
+     "year": "original release year", "reissue": "reissue date or empty",
+     "genre": "...", "bpm": "number, or unknown", "energy": 3,
+     "note": "Why it was selected, one to three sentences.",
+     "based_on": "sources",
+     "listen_for": "Producer's Ear only: what to listen for and how to use the idea in Ableton.",
+     "sample_note": "Producer's Ear only, where relevant: possible sampling material (clearance may be needed).",
+     "source": "where you found it", "source_url": "https://...",
+     "link": "https://the record or release page",
+     "spotify_url": "https://open.spotify.com/track/...",
+     "bandcamp_url": "https://...", "youtube_url": "https://..."}
+  ],
+  "features": {
+    "record_of_week": {"artist": "...", "title": "album, EP or compilation", "label": "...", "year": "...",
+                       "why": "A short paragraph.", "link": "https://...", "spotify_url": "https://..."},
+    "artist_of_week": {"name": "...", "background": "A short paragraph on their musical background.",
+                       "tracks": [{"title": "...", "link": "https://..."}, {"title": "..."}, {"title": "..."}]},
+    "label_spotlight": {"name": "...", "about": "A short paragraph.", "link": "https://...",
+                        "releases": [{"artist": "...", "title": "...", "year": "...", "link": "https://..."}]},
+    "producers_notebook": [{"idea": "...", "from": "artist and track it comes from", "try": "How to try it in Ableton."}],
+    "vinyl_wishlist": [{"artist": "...", "title": "...", "label": "...", "price": "£24.99", "shop": "...", "link": "https://..."}]
+  }
+}"""
+
+
+def dig_prompt(item, day):
+    vol = volume(item, day)
+    sources = "\n".join(f"- {s}" for s in item["sources"])
+    sections = "\n".join(f"{n}. {sec['name']}: {sec['count']} tracks. {' '.join(str(sec.get('about', '')).split())}"
+                         for n, sec in enumerate(item.get("sections", []), 1))
+    names = ", ".join(f'"{sec["name"]}"' for sec in item.get("sections", []))
+    total = sum(int(sec.get("count", 0)) for sec in item.get("sections", [])) or item["count"]
+    tracks, artists, labels = dig_history(item, day)
+    feedback = (item.get("feedback") or "").strip()
+    notes = " ".join(str(item.get("notes") or "").split())
+    fb_block = f"\n## My feedback and favourites\n\n{feedback}\n" if feedback else ""
+    text = f"""# {item['name']}, Vol. {vol:03d}
+
+Today is {day}. You are running unattended in a scheduled job, so don't ask questions. Make sensible choices and get it done.
+
+## Who you are for me
+
+{item.get('brief', '').strip()}
+
+## My musical interests
+
+{' '.join(str(item.get('taste', '')).split())}
+
+## Sources
+
+{sources}
+
+{notes}
+
+## This week: about {total} tracks in these sections
+
+{sections}
+
+Put all the tracks in one list, "items", in the running order of the whole show (warm and soulful first, building to the dancefloor, ending somewhere unexpected). Give each track its "section", one of {names}. "kind" is always "track".
+
+For each track fill in: artist, title, album or EP, label, country or scene, original release year, reissue date where relevant, genre, BPM if reliably available, energy from 1 to 5, why it was selected, discovery source, a direct link to the record or release, and Spotify, Bandcamp and YouTube links where available.
+- Do not invent tracks, release dates, BPMs or links. Write "unknown" when something can't be verified.
+- You can't listen to the music. Set "based_on" to "sources" when the description comes from what a shop, label or reviewer wrote, or "metadata" when it's your own read from the genre, label and context.
+- Find each track on Spotify with the helper: python3 scripts/spotify_lookup.py "ARTIST" "TITLE" track. Use the URL it prints. If it prints NOT FOUND, try once more with a different spelling, then leave spotify_url out. Never guess a Spotify link. Tracks that aren't on Spotify are still worth including; they're kept on the site.
+- Notes are one to three sentences, plain and specific.
+
+## Editorial features (in "features")
+
+- Record of the Week: one exceptional album, EP or compilation that deserves a deeper listen.
+- Artist of the Week: an artist I may not know, their musical background and three essential tracks.
+- Label Spotlight: one independent record label and three releases from its catalogue.
+- The Producer's Notebook: three interesting musical ideas from this week's selections that I could experiment with in Ableton.
+- The Vinyl Wishlist: three to five records worth buying physically, with prices and purchase links when available.
+
+## Sources report
+
+List every source you tried in "sources_checked", with "ok" true or false and a short note. Never silently skip a source.
+
+## Never repeat a track from earlier editions
+
+{tracks}
+
+Artists featured so far (count): {artists}
+Labels featured so far (count): {labels}
+Different tracks by the same artist are fine where justified.
+{fb_block}
+Voice: {VOICE}
+
+## Output
+
+Write exactly one file, `out/dig.json`, as valid JSON in this shape:
+
+```json
+{DIG_SHAPE % {"date": day, "vol": vol}}
+```
+
+Read web pages with WebFetch (it can read Bandcamp and Shopify pages). You can't run curl or other shell commands, so don't try. If a site says "too many requests", try once more after a minute, then move on.
+Don't edit or commit any other file; the next step does that.
+When the file is written, check it with: python3 scripts/lists.py check dig out/dig.json
+If the check complains, fix the file and check again.
+"""
+    dest = ROOT / ".weekly" / f"prompt-{item['id']}.md"
+    dest.parent.mkdir(exist_ok=True)
+    dest.write_text(text)
+    print(dest.relative_to(ROOT))
+
+
 def check(lid, path):
     item = get(lid)
     problems = []
@@ -233,7 +381,32 @@ def check(lid, path):
     if not isinstance(items, list) or not items:
         problems.append('"items" should be a non-empty list')
         items = []
+    if item["type"] == "dig":
+        sections = [sec["name"] for sec in item.get("sections", [])]
+        feats = data.get("features") or {}
+        for key in ("record_of_week", "artist_of_week", "label_spotlight", "producers_notebook", "vinyl_wishlist"):
+            if not feats.get(key):
+                problems.append(f'features is missing "{key}"')
+        if not data.get("sources_checked"):
+            problems.append('"sources_checked" should list every source you tried')
+        for n, it in enumerate(items, 1):
+            if it.get("section") not in sections:
+                problems.append(f"item {n}: section should be one of {', '.join(sections)}")
+            if not it.get("artist"):
+                problems.append(f"item {n} has no artist")
+            e = it.get("energy")
+            if e not in (None, "", "unknown") and not (isinstance(e, int) and 1 <= e <= 5):
+                problems.append(f"item {n}: energy should be a whole number from 1 to 5")
+            url = it.get("spotify_url", "")
+            if url and not url.startswith("https://open.spotify.com/"):
+                problems.append(f"item {n}: spotify_url should be an open.spotify.com link")
     for n, it in enumerate(items, 1):
+        if item["type"] == "dig":
+            if not it.get("title"):
+                problems.append(f"item {n} has no title")
+            if "—" in (it.get("note") or ""):
+                problems.append(f"item {n}: note has an em dash")
+            continue
         if not it.get("title"):
             problems.append(f"item {n} has no title")
         if item["type"] == "music":
@@ -268,6 +441,12 @@ def main(argv):
         print(json.dumps(due(ids, day=day or None, skip_recent=skip)))
     elif cmd == "prompt":
         prompt(rest[0], rest[1] if len(rest) > 1 else london_today().isoformat())
+    elif cmd == "timeouts":
+        # {id: minutes} for the workflow; most lists get an hour
+        print(json.dumps({l["id"]: int(l.get("timeout_minutes", 60)) for l in all_lists()}))
+    elif cmd == "setting":
+        # setting ID KEY DEFAULT: one value from a list's block, for the workflow
+        print(get(rest[0]).get(rest[1], rest[2] if len(rest) > 2 else ""))
     elif cmd == "check":
         check(rest[0], rest[1])
     else:

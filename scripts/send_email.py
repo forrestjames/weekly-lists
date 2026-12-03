@@ -60,7 +60,9 @@ def playlist_line(entry, conf, spotify):
     """One plain line on whether the playlist update worked."""
     res = next((r for r in spotify if r.get("file") == entry.get("file")), None)
     url = conf.get("playlist_url", "")
-    if res and res.get("playlist_id") and not url:
+    if res and res.get("weekly_playlist_id"):
+        url = f"https://open.spotify.com/playlist/{res['weekly_playlist_id']}"
+    elif res and res.get("playlist_id") and not url:
         url = f"https://open.spotify.com/playlist/{res['playlist_id']}"
     if not res:
         return "The playlist wasn't updated this week. The run log has the details.", url
@@ -89,7 +91,7 @@ def build(status, spotify, archive):
             body.append(f"<p>{html.escape(msg)}</p>")
             continue
 
-        if conf["type"] == "music":
+        if conf["type"] in ("music", "dig"):
             line, url = playlist_line(entry, conf, spotify)
             if url:
                 text.append(f"Playlist: {url}")
@@ -102,6 +104,12 @@ def build(status, spotify, archive):
         text.append("")
 
         items = week_items(archive, entry["id"], day) or picks_from_file(entry.get("file"))
+        if conf["type"] == "dig":
+            week = load(ROOT / entry["file"], {}) if entry.get("file") else {}
+            t, h = dig_parts(week, items)
+            text += t
+            body.append(h)
+            continue
         for n, it in enumerate(items, 1):
             if conf["type"] == "design":
                 text += design_text(n, it)
@@ -118,6 +126,59 @@ def build(status, spotify, archive):
     page = ('<div style="font-family:Georgia,serif;font-size:16px;line-height:1.5;color:#1b1b1f;max-width:640px">'
             + "\n".join(body) + "</div>")
     return "\n".join(text), page
+
+
+def dig_parts(week, items):
+    """The Weekly Dig in the email: running order, then the features."""
+    e = html.escape
+    f = week.get("features") or {}
+    text, parts = [], []
+    section = None
+    for n, it in enumerate(items, 1):
+        if it.get("section") != section:
+            section = it.get("section")
+            text += ["", f"-- {section} --"]
+            parts.append(f"<h3 style='font-family:Georgia,serif;margin:24px 0 4px;color:#b07d1e'>{e(section or '')}</h3>")
+        facts = " · ".join(str(x) for x in [it.get("label"), it.get("country"), it.get("year"), it.get("genre"),
+                                             it.get("bpm") and str(it["bpm"]).lower() != "unknown" and f"{it['bpm']} BPM",
+                                             it.get("energy") and f"energy {it['energy']}/5"] if x)
+        text.append(f"{n}. {it.get('title', '')}, by {it.get('artist', '')}")
+        if facts:
+            text.append(facts)
+        if it.get("note"):
+            text.append(it["note"])
+        if it.get("listen_for"):
+            text.append("Listen for: " + it["listen_for"])
+        if listen_link(it) or it.get("bandcamp_url"):
+            text.append("Listen: " + (listen_link(it) or it.get("bandcamp_url")))
+        text.append("")
+        lf = f"<p style='margin:6px 0;padding:8px 12px;background:#f6efe1;border-left:3px solid #e8b04a'><b>Listen for:</b> {e(it['listen_for'])}</p>" if it.get("listen_for") else ""
+        links = " · ".join(f"<a href='{e(u)}'>{k}</a>" for k, u in [("Spotify", it.get("spotify_url")), ("Bandcamp", it.get("bandcamp_url")), ("YouTube", it.get("youtube_url"))] if u)
+        parts.append(f"<p style='margin:14px 0 2px'><b>{n}. {e(it.get('title', ''))}</b>, {e(it.get('artist', ''))}<br>"
+                     f"<span style='color:#777;font-size:14px'>{e(facts)}</span></p>"
+                     + (f"<p style='margin:4px 0'>{e(it['note'])}</p>" if it.get("note") else "") + lf
+                     + (f"<p style='margin:4px 0;font-size:14px'>{links}</p>" if links else ""))
+
+    def feature(title, lines):
+        lines = [x for x in lines if x]
+        if not lines:
+            return
+        text.extend(["", title.upper(), *lines])
+        parts.append(f"<h3 style='font-family:Georgia,serif;margin:28px 0 6px'>{e(title)}</h3>" + "".join(f"<p style='margin:4px 0'>{e(x)}</p>" for x in lines))
+
+    r, a, l = f.get("record_of_week") or {}, f.get("artist_of_week") or {}, f.get("label_spotlight") or {}
+    feature("Record of the Week", r and [", ".join(x for x in [r.get("title"), r.get("artist"), r.get("label")] if x), r.get("why"), r.get("link") or r.get("spotify_url")])
+    feature("Artist of the Week", a and [a.get("name"), a.get("background"), *[f"- {t.get('title')}" for t in a.get("tracks", [])]])
+    feature("Label Spotlight", l and [l.get("name"), l.get("about"), *[f"- {x.get('artist', '')}, {x.get('title', '')}" for x in l.get("releases", [])]])
+    feature("The Producer's Notebook", [f"{x.get('idea')}: {x.get('try')}" for x in f.get("producers_notebook", [])])
+    feature("The Vinyl Wishlist", [", ".join(str(v) for v in [x.get("title"), x.get("artist"), x.get("shop"), x.get("price"), x.get("link")] if v) for x in f.get("vinyl_wishlist", [])])
+    srcs = week.get("sources_checked") or []
+    if srcs:
+        ok = [s["name"] for s in srcs if s.get("ok")]
+        bad = [f"{s['name']} ({s.get('note', '')})".replace(" ()", "") for s in srcs if not s.get("ok")]
+        feature("Sources checked", [ok and "Checked: " + ", ".join(ok), bad and "Couldn't check: " + ", ".join(bad)])
+    text.append("")
+    return text, "\n".join(parts)
 
 
 def listen_link(it):

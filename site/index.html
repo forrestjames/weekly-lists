@@ -131,6 +131,68 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
 .links a.alt{background:var(--panel2);color:var(--text);border:1px solid var(--line);font-weight:500}
 .close{position:absolute;top:18px;right:20px;background:var(--panel2);border:1px solid var(--line);width:44px;height:44px;border-radius:50%;cursor:pointer;font-size:18px;z-index:3}
 @media (max-width:860px){.detail{grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:34px;padding:56px 36px 40px}}
+/* The Weekly Dig: each issue reads like a record shop's weekly newsletter.
+   A serif masthead, three feature cards, the running order as a numbered
+   tracklist, then the notebook, wishlist and sources. */
+.digmode #view,.digmode #sort,.digmode .size,.digmode #q,.digmode #chips{display:none}
+.dig{max-width:1080px;margin:0 auto}
+.dig-head{padding:10px 0 30px;border-bottom:1px solid var(--line);margin-bottom:34px}
+.dig-head h2{margin:12px 0 0;font:700 clamp(40px,6vw,76px)/1 var(--serif);letter-spacing:-.03em}
+.dig-head h2 span{color:var(--dig)}
+.dig-intro{font:400 clamp(19px,2vw,23px)/1.55 var(--serif);max-width:38em;margin:18px 0 22px;text-wrap:pretty}
+.dig-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.dig-bar select{padding:12px 14px;border-radius:999px}
+.dig h3{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin:0 0 16px}
+.dig-features{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-bottom:44px}
+.feat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 22px 20px;border-top:3px solid var(--dig)}
+.feat .kicker{color:var(--dig)}
+.feat h4{margin:10px 0 4px;font:700 26px/1.12 var(--serif);letter-spacing:-.015em}
+.feat .sub2{color:var(--dim);font:italic 17px/1.35 var(--serif);margin-bottom:12px}
+.feat p{margin:0 0 12px;font:400 17px/1.55 var(--serif)}
+.feat ol{margin:0;padding-left:20px;font-size:14px;line-height:1.6}
+.feat a{color:inherit}
+.dig-filter{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.trk{display:grid;grid-template-columns:34px 64px minmax(0,1fr) 74px;gap:16px;padding:18px 0;border-top:1px solid var(--line);align-items:start}
+.trk .num{font:700 22px/1 var(--serif);color:var(--dim);padding-top:4px;text-align:right}
+.trk .cover{width:64px;aspect-ratio:1;border-radius:4px;overflow:hidden;background:var(--panel2);position:relative}
+.trk .cover img{width:100%;height:100%;object-fit:cover;display:block}
+.trk .sec-tag{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--dig)}
+.trk .tt{font:700 21px/1.2 var(--serif);margin:3px 0 2px}
+.trk .tt span{font-weight:400;color:var(--dim)}
+.trk .fl{color:var(--dim);font-size:13px}
+.trk .why{margin:8px 0 0;font:400 17px/1.55 var(--serif);max-width:44em}
+.trk .basis{font:600 10px/1 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:3px 7px;margin-left:6px;vertical-align:2px;white-space:nowrap}
+.trk .lf{margin:10px 0 0;padding:12px 14px;background:var(--panel);border-left:3px solid var(--dig);border-radius:0 8px 8px 0;font-size:14.5px;line-height:1.55;max-width:44em}
+.trk .lf b{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dig);margin-bottom:4px}
+.trk .lf .smp{margin-top:6px;color:var(--dim)}
+.trk .lnk{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.trk .lnk a{font-size:13px;color:var(--text);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:var(--panel)}
+.trk .lnk a:hover{border-color:var(--dim)}
+.energy{display:flex;gap:3px;padding-top:8px;justify-content:flex-end}
+.energy i{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.energy i.on{background:var(--dig)}
+.energy-k{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);text-align:right;margin-top:5px}
+.dig-block{margin:46px 0 0}
+.note-ideas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.idea{border-left:3px solid var(--dig);padding:2px 0 2px 16px}
+.idea h4{margin:0 0 4px;font:700 20px/1.25 var(--serif)}
+.idea .from{color:var(--dim);font-size:13px;margin-bottom:8px}
+.idea p{margin:0;font:400 16px/1.55 var(--serif)}
+.wish{width:100%;border-collapse:collapse}
+.wish td{padding:12px 10px 12px 0;border-top:1px solid var(--line);vertical-align:top}
+.wish td.pr{white-space:nowrap;font-weight:600;text-align:right}
+.wish a{color:inherit}
+.srcs{display:flex;flex-wrap:wrap;gap:6px}
+.srcs span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;background:var(--panel)}
+.srcs span.no{color:var(--dim);border-style:dashed}
+@media (max-width:620px){
+  .trk{grid-template-columns:26px 52px minmax(0,1fr);gap:12px}
+  .trk .cover{width:52px}
+  .trk .num{font-size:17px}
+  .energy-wrap{grid-column:3}
+  .energy{justify-content:flex-start;padding-top:0}
+  .energy-k{text-align:left}
+}
 .by-m{display:none}
 @media (max-width:620px){
   /* header: stack the subtitle under the title */
@@ -275,11 +337,83 @@ const SRC = { design:{name:"Design Shelf"} };
 const MUSIC = [];
 const isMusicList = v => MUSIC.includes(v);
 const isDesign = () => (SRC[state.source] || {}).type === "design";   // Design Shelf and other shop lists
+const isDig = () => (SRC[state.source] || {}).type === "dig";         // The Weekly Dig: its own issue page
+const DIG = {};                                                        // dig id -> its weeks (issues), newest first
 
 const state = { source:"all", view:"grid", q:"", sort:"date", genre:"" , albums:[], meta:{} };
 try { Object.assign(state, JSON.parse(localStorage.getItem("wl-state")||"{}"), {albums:[],meta:{}}); } catch {}
 const save = () => { try { localStorage.setItem("wl-state", JSON.stringify({source:state.source,view:state.view,sort:state.sort,size:$("#size").value,theme:document.documentElement.dataset.theme||""})); } catch {} };
 
+/* ---------- The Weekly Dig ---------- */
+const dig = { issue: "", section: "" };
+const slugify = s => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+const linkOrText = (text, url) => safeUrl(url) ? `<a href="${esc(safeUrl(url))}" target="_blank" rel="noopener">${esc(text)}</a>` : esc(text);
+const known = v => v && !/^unknown$/i.test(String(v)) ? v : "";
+function renderDig() {
+  const issues = DIG[state.source] || [], main = $("#main");
+  if (!issues.length) { $("#stats").innerHTML = ""; main.innerHTML = `<div class="empty">The first edition arrives on Friday.</div>`; return; }
+  const w = issues.find(i => i.date === dig.issue) || issues[0];
+  const vol = w.volume || issues.length - issues.indexOf(w);
+  const f = w.features || {}, items = w.items || [];
+  const sections = [...new Set(items.map(i => i.section).filter(Boolean))];
+  if (dig.section && !sections.includes(dig.section)) dig.section = "";
+  $("#stats").innerHTML = `<b>Vol. ${vol}</b> · ${items.length} tracks · ${issues.length} ${issues.length === 1 ? "edition" : "editions"}`;
+  const vols = issues.map((i, n) => `<option value="${esc(i.date)}"${i === w ? " selected" : ""}>Vol. ${String(i.volume || issues.length - n).padStart(3, "0")} · ${fmtDate(i.date)}</option>`).join("");
+  const pl = [safeUrl(w.weekly_playlist_url) && `<a href="${esc(w.weekly_playlist_url)}" target="_blank" rel="noopener">Play Vol. ${String(vol).padStart(3, "0")} on Spotify</a>`,
+              safeUrl(w.playlist_url || SRC[state.source].playlist) && `<a class="alt" href="${esc(w.playlist_url || SRC[state.source].playlist)}" target="_blank" rel="noopener">The Archive</a>`].filter(Boolean).join("");
+
+  const r = f.record_of_week, ar = f.artist_of_week, lb = f.label_spotlight;
+  const feats = [
+    r && `<div class="feat"><div class="kicker">Record of the Week</div><h4>${linkOrText(r.title, r.link || r.spotify_url)}</h4>
+      <div class="sub2">${esc([r.artist, r.label, known(r.year)].filter(Boolean).join(" · "))}</div><p>${esc(r.why)}</p>
+      ${safeUrl(r.spotify_url) ? `<ol style="list-style:none;padding:0"><li>${linkOrText("Listen on Spotify", r.spotify_url)}</li></ol>` : ""}</div>`,
+    ar && `<div class="feat"><div class="kicker">Artist of the Week</div><h4>${esc(ar.name)}</h4><p>${esc(ar.background)}</p>
+      ${(ar.tracks || []).length ? `<ol>${ar.tracks.map(t => `<li>${linkOrText(t.title, t.link)}</li>`).join("")}</ol>` : ""}</div>`,
+    lb && `<div class="feat"><div class="kicker">Label Spotlight</div><h4>${linkOrText(lb.name, lb.link)}</h4><p>${esc(lb.about)}</p>
+      ${(lb.releases || []).length ? `<ol>${lb.releases.map(x => `<li>${linkOrText([x.artist, x.title].filter(Boolean).join(", "), x.link)}${known(x.year) ? ` <span class="dim">(${esc(x.year)})</span>` : ""}</li>`).join("")}</ol>` : ""}</div>`
+  ].filter(Boolean).join("");
+
+  const shown = items.map((t, n) => ({t, n})).filter(({t}) => !dig.section || t.section === dig.section);
+  const tracks = shown.map(({t, n}) => {
+    const year = [known(t.year), known(t.reissue) && `reissued ${t.reissue}`].filter(Boolean).join(", ");
+    const facts = [t.album && t.album !== t.title ? t.album : "", t.label, t.country, year, t.genre || (t.tags || []).join(", "), known(t.bpm) && `${t.bpm} BPM`].filter(Boolean).map(esc).join(" · ");
+    const e = Number(t.energy) || 0;
+    const links = [["Spotify", t.spotify_url], ["Bandcamp", t.bandcamp_url], ["YouTube", t.youtube_url], ["The record", t.link], [t.source ? `Found via ${t.source}` : "Source", t.source_url]]
+      .filter(([, u]) => safeUrl(u)).map(([k, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(k)}</a>`).join("");
+    const art = safeUrl(t.art) ? `<img src="${esc(t.art)}" alt="" loading="lazy">` : `<div class="ph" style="background:hsl(${hue(t.artist + t.title)} 35% 38%)"></div>`;
+    return `<div class="trk">
+      <div class="num">${String(n + 1).padStart(2, "0")}</div><div class="cover">${art}</div>
+      <div><div class="sec-tag">${esc(t.section || "")}</div>
+        <div class="tt">${esc(t.title)} <span>${esc(t.artist)}</span></div>
+        ${facts ? `<div class="fl">${facts}</div>` : ""}
+        ${t.note ? `<p class="why">${esc(t.note)}${t.based_on ? `<span class="basis" title="${t.based_on === "metadata" ? "Claude's own read from the genre, label and context" : "From what the shop, label or a reviewer wrote"}">${t.based_on === "metadata" ? "My read" : "From sources"}</span>` : ""}</p>` : ""}
+        ${t.listen_for ? `<div class="lf"><b>Listen for</b>${esc(t.listen_for)}${t.sample_note ? `<div class="smp">${esc(t.sample_note)}</div>` : ""}</div>` : ""}
+        ${links ? `<div class="lnk">${links}</div>` : ""}</div>
+      <div class="energy-wrap">${e ? `<div class="energy" aria-label="Energy ${e} of 5">${[1,2,3,4,5].map(i => `<i class="${i <= e ? "on" : ""}"></i>`).join("")}</div><div class="energy-k">Energy</div>` : ""}</div>
+    </div>`;
+  }).join("");
+
+  const nb = (f.producers_notebook || []).map(x => `<div class="idea"><h4>${esc(x.idea)}</h4>${x.from ? `<div class="from">From ${esc(x.from)}</div>` : ""}<p>${esc(x.try)}</p></div>`).join("");
+  const wl = (f.vinyl_wishlist || []).map(x => `<tr><td><b>${linkOrText(x.title, x.link)}</b><div class="dim">${esc([x.artist, x.label, x.shop].filter(Boolean).join(" · "))}</div></td><td class="pr">${esc(known(x.price))}</td></tr>`).join("");
+  const sc = (w.sources_checked || []).map(x => `<span class="${x.ok ? "" : "no"}" title="${esc(x.note || "")}">${x.ok ? "✓" : "✗"} ${esc(x.name)}</span>`).join("");
+
+  main.innerHTML = `<article class="dig">
+    <div class="dig-head">
+      <div class="kicker">Vol. ${String(vol).padStart(3, "0")} · ${fmtDate(w.date)}</div>
+      <h2>The Weekly <span>Dig</span></h2>
+      ${w.intro ? `<p class="dig-intro">${esc(w.intro)}</p>` : ""}
+      <div class="dig-bar"><div class="links">${pl}</div>${issues.length > 1 ? `<select id="digIssue" aria-label="Edition">${vols}</select>` : ""}</div>
+    </div>
+    ${feats ? `<section class="dig-features">${feats}</section>` : ""}
+    <section><h3>The running order</h3>
+      ${sections.length > 1 ? `<div class="dig-filter">${["", ...sections].map(s => `<button class="chip" data-dsec="${esc(s)}" aria-pressed="${dig.section === s}">${esc(s || "Everything")}<small>${s ? items.filter(i => i.section === s).length : items.length}</small></button>`).join("")}</div>` : ""}
+      ${tracks}</section>
+    ${nb ? `<section class="dig-block"><h3>The Producer's Notebook</h3><div class="note-ideas">${nb}</div></section>` : ""}
+    ${wl ? `<section class="dig-block"><h3>The Vinyl Wishlist</h3><table class="wish">${wl}</table></section>` : ""}
+    ${sc ? `<section class="dig-block"><h3>Sources checked this week</h3><div class="srcs">${sc}</div></section>` : ""}
+  </article>`;
+  const sel = $("#digIssue"); if (sel) sel.onchange = e => { dig.issue = e.target.value; dig.section = ""; render(); scrollTo({top: 0}); };
+}
 /* ---------- art + genre lookup (iTunes Search API, cached) ---------- */
 let cache = {};
 try { cache = JSON.parse(localStorage.getItem("wl-art3")||"{}"); } catch {}
@@ -384,6 +518,7 @@ async function load() {
     SRC[ed] = {name:e.name, playlist:e.playlist, colour:e.colour, type:e.type || (ed === "design" ? "design" : "music")};
     if (SRC[ed].type === "music" && !MUSIC.includes(ed)) MUSIC.push(ed);
     if (SRC[ed].type === "design") { loadDesign(e, map, ed); continue; }
+    if (SRC[ed].type === "dig") { DIG[ed] = e.weeks; continue; }   // shown as issues, not album cards
     for (const w of e.weeks) for (const it of w.items) {
       const key = norm(it.artist) + "|" + norm(it.title);
       let a = map.get(key);
@@ -483,6 +618,8 @@ function sourceLink(p) {
 const fmtDate = d => new Date(d+"T12:00:00").toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"});
 
 function render() {
+  document.body.classList.toggle("digmode", isDig());
+  if (isDig()) return renderDig();
   const items = filtered(), main = $("#main");
   const pool = state.albums.filter(a => !!a.design === isDesign() && (!isDesign() || a.lists.includes(state.source)));
   const nGenre = new Set(pool.map(genreOf).filter(Boolean)).size;
@@ -670,7 +807,10 @@ $("#theme").onclick = () => {
   document.documentElement.dataset.theme = cur === "dark" ? "light" : "dark"; save();
 };
 $("#chips").onclick = e => { const b = e.target.closest(".chip"); if (!b) return; state.genre = b.dataset.g; buildChips(); render(); };
-$("#main").onclick = e => { const c = e.target.closest("[data-k]"); if (c) openDetail(c.dataset.k); };
+$("#main").onclick = e => {
+  const d = e.target.closest("[data-dsec]"); if (d) { dig.section = d.dataset.dsec; return render(); }
+  const c = e.target.closest("[data-k]"); if (c) openDetail(c.dataset.k);
+};
 $("#dlgClose").onclick = () => $("#dlg").close();
 $("#dlgBody").addEventListener("click", e => {
   const t = e.target.closest(".imm-thumbs button"); if (t) return showPic(+t.dataset.i);
@@ -703,11 +843,15 @@ function buildTabs() {
   if (!st) { st = document.createElement("style"); st.id = "list-colours"; document.head.appendChild(st); }
   st.textContent = css.join("\n");
   const design = Object.keys(SRC).filter(k => SRC[k].type === "design");
+  const digs = Object.keys(SRC).filter(k => SRC[k].type === "dig");
   $("#source").innerHTML = `<button data-v="all">All music</button>` +
     MUSIC.map(id => tab(id, SRC[id].name, safe(SRC[id].colour) || `var(--${id})`)).join("") +
     (MUSIC.length > 1 ? tab("both", MUSIC.length > 2 ? "On 2+ lists" : "On both", "var(--both)") : "") +
+    digs.map(id => tab(id, SRC[id].name, safe(SRC[id].colour) || `var(--${id})`)).join("") +
     design.map(id => tab(id, SRC[id].name, safe(SRC[id].colour) || "var(--design)")).join("");
-  const names = [...MUSIC, ...design].map(id => SRC[id].name);
+  // The Dig's accent colour, used by its page
+  if (digs.length) document.documentElement.style.setProperty("--dig", safe(SRC[digs[0]].colour) || "#e8b04a");
+  const names = [...MUSIC, ...digs, ...design].map(id => SRC[id].name);
   $("#subtitle").textContent = names.length ? "/ " + names.slice(0, -1).join(", ") + (names.length > 1 ? " & " : "") + names[names.length-1] : "";
   if (!$(`#source button[data-v="${CSS.escape(state.source)}"]`)) state.source = "all";
   $("#source").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === state.source));

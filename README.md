@@ -19,6 +19,22 @@ Monday for the music lists and every Saturday for Design Shelf:
 To run it by hand: Actions > Weekly lists > Run workflow. Leave "lists" blank
 for today's lists, or name some, like `pitchfork`.
 
+## The Weekly Dig
+
+A bigger, editorial music list that runs on Fridays (`type: dig` in
+`lists.yml`). About 30 tracks in four sections, in running order like a DJ
+set, plus Record of the Week, Artist of the Week, Label Spotlight, the
+Producer's Notebook and the Vinyl Wishlist. It has its own page on the site.
+
+- Spotify: a new "The Weekly Dig — Vol. NNN" playlist each week, and every
+  track also goes into "The Weekly Dig — Archive".
+- It never repeats a track from an earlier edition, and keeps count of the
+  artists and labels it has covered.
+- Favourites and feedback: write them under `feedback:` in the Dig's block
+  in `lists.yml`, and every run takes them into account.
+- Every week's picks are kept in `picks/dig/`, including tracks that aren't
+  on Spotify.
+
 ## Adding or changing a list
 
 Everything about each list is in `lists.yml`: name, day, colour, playlist,

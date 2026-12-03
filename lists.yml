@@ -131,3 +131,99 @@ lists:
       from any one shop. If a shop says "too many requests", try it once more
       after a minute, then move on to other boutique shops. Don't keep
       waiting.
+
+  # The Weekly Dig: a bigger, editorial music list with its own page on the
+  # site. Each week gets a new "The Weekly Dig — Vol. NNN" playlist, and every
+  # track also goes into "The Weekly Dig — Archive".
+  - id: dig
+    name: The Weekly Dig
+    type: dig
+    day: friday
+    colour: "#e8b04a"
+    playlist_name: The Weekly Dig — Archive
+    weekly_playlist: "The Weekly Dig — Vol. {vol:03d}"
+    max_turns: 400
+    timeout_minutes: 120
+    sections:
+      - name: Fresh Finds
+        count: 10
+        about: Recently released, newly reissued or newly stocked music. Prioritise discoveries from the past 30 days.
+      - name: Deep Crate Digs
+        count: 8
+        about: Exceptional older recordings, forgotten artists, obscure releases and hidden gems from label archives.
+      - name: Dancefloor Weapons
+        count: 7
+        about: Tracks with exceptional grooves, dancefloor energy and potential for DJ sets.
+      - name: Producer's Ear
+        count: 5
+        about: >
+          Music with particularly interesting production characteristics:
+          drum breaks and percussion, polyrhythms and unusual swing, basslines,
+          guitar patterns, vintage synthesisers, vocal textures, unusual
+          arrangements, analogue recording techniques, interesting sonic
+          textures. Explain what I should listen for and how the musical ideas
+          might inspire my own original productions in Ableton Live. Where
+          relevant, identify potential sampling material, noting that
+          commercial use of samples may require clearance.
+    brief: >
+      Act as my personal record collector, music curator, DJ and digital crate
+      digger. I want the experience to feel like visiting an independent London
+      record shop and having an extremely knowledgeable record collector pull
+      out a selection of records specifically for me. Avoid generic
+      algorithmic recommendations. Prioritise musical quality, originality,
+      groove, cultural significance and interesting production techniques.
+
+      Be adventurous but selective. I would rather discover 30 genuinely
+      interesting tracks than receive 100 mediocre recommendations. Balance
+      familiar and unfamiliar sounds, contemporary and historical recordings,
+      organic and electronic instrumentation, and music from different African
+      countries and diasporas. Prioritise musical discovery over popularity.
+      Think like an independent record shop owner, an adventurous NTS radio
+      presenter, an experienced DJ and a curious electronic music producer.
+
+      Sequence the complete playlist like a carefully programmed radio show or
+      DJ set. Begin with warm, soulful and inviting grooves. Gradually
+      introduce more rhythmic complexity and energy, build towards
+      dancefloor-oriented music and finish with something unexpected,
+      atmospheric or memorable. The playlist should feel cohesive rather than
+      like a random collection of recommendations.
+    taste: >
+      Classic Afrobeat, contemporary Afrobeats, African funk, African disco and
+      boogie, Ghanaian highlife, Nigerian psychedelic funk, Ethiopian jazz,
+      Afro-house, amapiano, African electronic music, South African bubblegum,
+      Afro-Cuban music, Brazilian funk and disco, tropical electronic music,
+      rare grooves, broken beat, soulful house, global jazz, experimental
+      percussion, downtempo electronic music, dub and sound system culture.
+      I am both a DJ and an electronic music producer working in Ableton Live.
+      I am particularly interested in infectious rhythms, unusual percussion,
+      interesting basslines, warm analogue sounds, soulful vocals and records
+      that could inspire my own compositions.
+    sources:
+      - "London record shops: browse new arrivals, staff recommendations, genre collections, charts and second-hand listings."
+      - "Sounds of the Universe: https://soundsoftheuniverse.com/ (African funk, rare grooves, global jazz, reggae, disco, soul and international music; associated with Soul Jazz Records)"
+      - "Honest Jon's: https://honestjons.com/ (African musical heritage, highlife, jazz, reggae, traditional music and obscure international recordings)"
+      - "Eldica Records: https://hced.co.uk/tenant/eldica/ (vintage African and Caribbean records, funk, soul, breaks and rare grooves; check its social channels and online listings where available)"
+      - "Yo-Yo Records: https://www.yoyorecordslondon.com/ and https://www.instagram.com/yoyorecordslondon/ (original pressings, African music, Brazilian funk, disco, boogie and collectable rare grooves; much of its stock is on Instagram rather than its website)"
+      - "BBE Record Store: https://bbemusic.com/bbe-store (African disco, jazz, soulful house, funk and contemporary global music)"
+      - "Peckham Soul: https://peckhamsoul.com/collections/music (obscure Afrobeat, soul, contemporary jazz, Latin music, electronica and rare funk)"
+      - "Phonica Records: https://www.phonicarecords.com/ (underground dance music, Afro-house, electronic, disco edits, DJ-friendly and experimental club music)"
+      - "Kingsland Records: https://www.kingslandrecords.com/ (African music, tropical sounds, reggae, dub, Brazilian music and original pressings)"
+      - "Independent labels: monitor new releases, forthcoming releases, back catalogues, compilations and reissues."
+      - "Analog Africa: https://analogafrica.bandcamp.com/"
+      - "Soundway Records: https://soundwayrecords.com/ and https://soundwayrecords.bandcamp.com/"
+      - "Mr Bongo: https://www.mrbongo.com/collections/classic-african and https://mrbongo.bandcamp.com/"
+      - "Awesome Tapes From Africa: https://awesometapesfromafrica.bandcamp.com/"
+      - "Africa Seven: https://www.africaseven.com/"
+      - "BBE Music: https://bbemusic.bandcamp.com/"
+      - "Habibi Funk: https://habibifunkrecords.bandcamp.com/"
+      - "Nyege Nyege Tapes: https://nyegenyegetapes.bandcamp.com/"
+      - "Soul Jazz Records: https://soundsoftheuniverse.com/sjr/ and https://souljazzrecords.bandcamp.com/"
+      - "To supplement, verify releases and find playable versions: Bandcamp, Discogs, NTS Radio, Worldwide FM, Resident Advisor, Juno Records, Rush Hour, Boomkat, Bleep, African Music Archive. Look at DJ tracklists, specialist radio shows and mixes where track listings are available."
+    notes: >
+      Gradually expand the sources when you find other credible independent
+      labels or record shops that fit my taste, and name any new ones in
+      "sources_checked". Never silently skip inaccessible sources.
+    # Write your favourites and feedback here and every run takes it into
+    # account. For example: "Loved the Ethiopian jazz on Vol. 002. Less
+    # amapiano." Leave empty if nothing to say.
+    feedback: ""

@@ -70,11 +70,16 @@ for _l in list_config.all_lists():
     EDITIONS[_l["id"]] = {"name": _l["name"], "type": _l["type"], "colour": _l.get("colour", ""),
                           "playlist": _l.get("playlist_url", "")}
     FOLDERS[_l["id"]] = ROOT / list_config.folder(_l)
-    if _l["type"] == "music":
+    if _l["type"] in ("music", "dig"):   # lists whose covers come from Spotify
         MUSIC.append(_l["id"])
 
 FIELDS = ["artist", "title", "kind", "tags", "note", "source", "source_url", "spotify_url", "link", "art",
-          "by", "instagram", "shop", "price", "images", "pictures_from"]
+          "by", "instagram", "shop", "price", "images", "pictures_from",
+          # The Weekly Dig's extra details
+          "section", "album", "label", "country", "year", "reissue", "genre", "bpm", "energy",
+          "based_on", "listen_for", "sample_note", "bandcamp_url", "youtube_url"]
+# Issue-level details a list can carry (The Weekly Dig's editorial features)
+WEEK_FIELDS = ["volume", "intro", "features", "sources_checked", "weekly_playlist_url", "playlist_url"]
 MAX_IMAGES = 5
 MAX_SPOTIFY_FAILURES = 3  # give up on Spotify for this run after this many errors in a row
 
@@ -97,7 +102,9 @@ def load_weeks(edition):
         date = data.get("date") or path.stem
         items = [clean(i) for i in data.get("items", []) if i.get("artist") or i.get("title")]
         if items:
-            weeks.append({"date": date, "items": items})
+            week = {"date": date, "items": items}
+            week.update({k: data[k] for k in WEEK_FIELDS if data.get(k)})
+            weeks.append(week)
     weeks.sort(key=lambda w: w["date"], reverse=True)
     return weeks
 

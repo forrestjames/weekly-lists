@@ -42,12 +42,16 @@ def main(due_json, day):
         entry["intro"] = (data.pop("email_intro", "") or "").strip()
         data["list"] = lid
         data["date"] = data.get("date") or day
+        if item["type"] == "dig":
+            data["volume"] = list_config.volume(item, data["date"])
+            if entry["intro"]:
+                data["intro"] = entry["intro"]   # shown at the top of the issue on the site
         dest = ROOT / list_config.folder(item) / f"{data['date']}.json"
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
         rel = str(dest.relative_to(ROOT))
         entry.update(ok=True, file=rel, count=len(data.get("items", [])))
-        if item["type"] == "music":
+        if item["type"] in ("music", "dig"):
             music_files.append(rel)
         status.append(entry)
 

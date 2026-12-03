@@ -66,7 +66,7 @@ def configured_lists():
             path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "lists.yml")
             with open(path) as f:
                 for item in (yaml.safe_load(f) or {}).get("lists", []):
-                    if item.get("type", "music") == "music" and item.get("id"):
+                    if item.get("type", "music") in ("music", "dig") and item.get("id"):
                         _LISTS[str(item["id"]).lower()] = item
         except (ImportError, OSError):
             pass
@@ -237,6 +237,7 @@ def process(token, path, summary):
 
     already = existing_uris(token, playlist_id)
     to_add, lines, missing = [], [], []
+    in_order = []   # every track found, in running order, for a weekly playlist
 
     for item in picks.get("items", []):
         artist, title = item.get("artist", ""), item.get("title", "")
@@ -253,6 +254,7 @@ def process(token, path, summary):
             continue
 
         uris = album_track_uris(token, sid) if kind == "album" else [f"spotify:track:{sid}"]
+        in_order += [u for u in uris if u not in in_order]
         fresh = [u for u in uris if u not in already and u not in to_add]
         to_add += fresh
         already.update(fresh)
@@ -261,6 +263,26 @@ def process(token, path, summary):
 
     if to_add:
         add_uris(token, playlist_id, to_add)
+
+    # Lists with a "weekly_playlist" in lists.yml (The Weekly Dig) also get a
+    # new playlist each week, e.g. "The Weekly Dig — Vol. 003", in running order.
+    weekly_id = ""
+    conf = configured_lists().get(which, {})
+    if conf.get("weekly_playlist") and in_order:
+        vol = int(picks.get("volume") or 1)
+        name = conf["weekly_playlist"].format(vol=vol)
+        weekly_id = find_or_create_playlist(token, name, f"{conf.get('name', '')}, {picks.get('date', '')}")
+        have = existing_uris(token, weekly_id)
+        new = [u for u in in_order if u not in have]
+        if new:
+            add_uris(token, weekly_id, new)
+        print(f"::notice title={name}::https://open.spotify.com/playlist/{weekly_id} ({len(new)} tracks added)")
+        # Save both links in the picks file, so the site can link to them.
+        picks["weekly_playlist_url"] = f"https://open.spotify.com/playlist/{weekly_id}"
+        picks["playlist_url"] = f"https://open.spotify.com/playlist/{playlist_id}"
+        with open(path, "w") as f:
+            json.dump(picks, f, indent=2, ensure_ascii=False)
+            f.write("\n")
 
     header = f"### {which.title()} list, {picks.get('date', '')}: {len(to_add)} tracks added"
     summary.append("\n".join([header, *lines, ""]))
@@ -271,7 +293,7 @@ def process(token, path, summary):
         print("Not on Spotify:", "; ".join(missing))
         print(f"::warning title=Not on Spotify::{'; '.join(missing)}")
     return {"list": which, "date": picks.get("date", ""), "playlist_id": playlist_id,
-            "added": len(to_add), "missing": missing}
+            "weekly_playlist_id": weekly_id, "added": len(to_add), "missing": missing}
 
 
 def main(paths):
