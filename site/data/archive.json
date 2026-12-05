@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T16:26:48Z",
+  "updated": "2026-12-05T16:37:35Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -111,7 +111,8 @@
               "note": "Chicago quartet with Dave Rempis, Joshua Abrams, Avreeayl Ra and Jim Baker on piano and synth. Their fifth record is a 2-CD set of three long improvisations that get more intense as they go.",
               "source": "bestofjazz",
               "source_url": "https://bestofjazz.org/jazz-november-2026/",
-              "link": "https://www.aerophonicrecords.com/wallsofthetemple"
+              "link": "https://www.aerophonicrecords.com/wallsofthetemple",
+              "art": "https://f4.bcbits.com/img/a0459403941_16.jpg"
             },
             {
               "artist": "Ben Chatwin",
@@ -518,7 +519,8 @@
             {
               "artist": "Moonbuilding",
               "title": "Moonbuilding Autumn 2026",
-              "kind": "album"
+              "kind": "album",
+              "art": "https://f4.bcbits.com/img/a1720897986_16.jpg"
             },
             {
               "artist": "Caixa Cubo Trio",
@@ -783,7 +785,8 @@
               "title": "Landscapes",
               "kind": "album",
               "note": "Third album from this Berlin trio on Not Applicable. Bass clarinet, drums and electronics, free improv that nods to musique concrete and punk.",
-              "source": "a closer listen, Not Applicable"
+              "source": "a closer listen, Not Applicable",
+              "art": "https://f4.bcbits.com/img/a1490794301_16.jpg"
             },
             {
               "artist": "crys cole",
@@ -2004,7 +2007,8 @@
               "title": "Live at the Globe",
               "kind": "album",
               "note": "Canadian guitar legend Lorne Lofsky and Nigel Price trading lines live in the north of England, recorded last November. Conversational, unhurried guitar jazz.",
-              "source": "Juno: Jazz"
+              "source": "Juno: Jazz",
+              "art": "https://f4.bcbits.com/img/a0826246378_16.jpg"
             },
             {
               "artist": "IMOGEN & Regal86",
