@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T16:37:35Z",
+  "updated": "2026-12-05T16:49:21Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -462,271 +462,244 @@
       "type": "design",
       "colour": "#f5c542",
       "playlist": "",
-      "date": "2026-11-28",
+      "date": "2026-12-05",
       "items": [
         {
-          "title": "Super-Veloz: Joan Trochut's Modular Modernism and the Dream of Typographic Abundance in Spain, 1930 to 1955",
-          "kind": "book",
-          "tags": [
-            "typography",
-            "letterpress",
-            "type history"
-          ],
-          "note": "The story of SuperTipo Veloz, a modular letterpress system Joan Trochut built in late-1930s Barcelona out of small pieces that combine into letters, pictures and ornaments. It has more than 150 reproductions from the NOVADAM albums, plus sketches, foundry ephemera and translated type manifestos. It comes out on 8 December.",
-          "link": "https://letterformarchive.org/shop/super-veloz/",
-          "art": "https://letterformarchive.org/wp-content/uploads/2026/09/9798991621274_cover__66829.1792620810.1280.1280.jpg",
-          "by": "Alex Trochut and Andreu Balius",
-          "instagram": [
-            "@letterformarchive"
-          ],
-          "shop": "Letterform Archive",
-          "price": "$60",
-          "images_checked": true,
-          "images": [
-            "https://letterformarchive.org/wp-content/uploads/2026/09/9798991621274_cover__66829.1792620810.1280.1280.jpg",
-            "https://letterformarchive.org/wp-content/uploads/2022/05/WAD_square.jpg",
-            "https://letterformarchive.org/wp-content/uploads/2022/05/Ross-F-George-Round-Hand-Script-1536x1103.jpg",
-            "https://letterformarchive.org/wp-content/uploads/2022/05/corporate-identity-sampler.jpg",
-            "https://letterformarchive.org/wp-content/uploads/2022/05/Editorial7600-1536x1483.jpg"
-          ],
-          "art_checked": true
-        },
-        {
-          "title": "Tadanori Yokoo",
+          "title": "Seen & Unseen: Unpublished Material",
           "kind": "book",
           "tags": [
             "posters",
-            "japan",
-            "monograph"
+            "collage",
+            "fashion"
           ],
-          "note": "This is our poster pick, a 528-page English-language retrospective of Yokoo with 600 colour illustrations. It sets his posters and graphics next to his paintings and places the work in postwar Japan. It also includes a translation of Yukio Mishima's essay \"Popcorn Minimalism\".",
-          "link": "https://www.thamesandhudsonusa.com/books/tadanori-yokoo-hardcover-1",
-          "art": "https://cdn2.wwnorton.com/wwnproducts/T&H/9/8/9780500029589/9780500029589_300.jpg",
-          "by": "Mark Holborn",
-          "instagram": [
-            "@thamesandhudson"
-          ],
-          "shop": "Thames & Hudson",
-          "price": "$125",
-          "images_checked": true,
+          "note": "This is our poster pick. It's a big book, 320 pages at 30 x 41 cm, covering the Argentine designer's film posters, fashion campaigns and surreal collages from 1986 to 2023. It also has work that has never been published before.",
+          "link": "https://www.ideabooks.nl/9788412665475-juan-gatti-seen-unseen-unpublished-material",
+          "art": "https://www.ideabooks.nl/media/40/b4/22/1795737062/260952.gatti.9788412665475.jpg.jpg?ts=1795737062",
+          "by": "Juan Gatti, paripé books",
+          "shop": "Idea Books",
+          "price": "$128.50",
           "images": [
-            "https://cdn2.wwnorton.com/wwnproducts/T&H/9/8/9780500029589/9780500029589_300.jpg",
-            "https://cdn2.wwnorton.com/wwnproducts/T&H/3/0/9780500299203/9780500299203_198.jpg",
-            "https://cdn2.wwnorton.com/wwnproducts/T&H/1/8/9780500023181/9780500023181_198.jpg",
-            "https://cdn2.wwnorton.com/wwnproducts/T&H/0/4/9780500518540/9780500518540_198.jpg"
+            "https://www.ideabooks.nl/media/40/b4/22/1795737062/260952.gatti.9788412665475.jpg.jpg?ts=1795737062",
+            "https://www.ideabooks.nl/media/31/b8/95/1795737063/260952.gatti.97884126654752.jpg.jpg?ts=1795737063",
+            "https://www.ideabooks.nl/media/ae/bf/8e/1795737067/260953.9786319066562.moreno.jpg.jpg?ts=1795737067"
           ],
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "Doing design with kids",
-          "kind": "book",
-          "tags": [
-            "education",
-            "play",
-            "exercises"
-          ],
-          "note": "Graphic exercises that designers do with their own children, like cutting shapes, changing scale and repeating a gesture until it works. Contributors include Ellen Lupton, Marion Deuchars, Radim Peško and Ken Kirton of Hato. The first print is limited, and a second print ships around mid-December.",
-          "link": "https://www.setmargins.press/books/doing-design-with-kids/",
-          "art": "https://www.ideabooks.nl/media/cd/ef/cd/1792455720/260748.doing.9789083682044.jpg.jpg?ts=1792455720",
-          "by": "Loredana Bontempi (ed.)",
-          "instagram": [
-            "@setmargins"
-          ],
-          "shop": "Set Margins'",
-          "price": "€29",
-          "images_checked": true,
-          "images": [
-            "https://www.ideabooks.nl/media/cd/ef/cd/1792455720/260748.doing.9789083682044.jpg.jpg?ts=1792455720",
-            "https://www.setmargins.press/wp-content/uploads/2026/05/SetMargins_DoingDesignwithKids_001-kopie.jpeg",
-            "https://www.setmargins.press/wp-content/uploads/2026/05/Doing-Design-With-Kids-2500x0-c-default.jpg",
-            "https://www.setmargins.press/wp-content/uploads/2024/08/ABE_SetMargins_Fractures_23-kopie-1500x0-c-default.jpg"
-          ],
-          "art_checked": true
-        },
-        {
-          "title": "Finding an Identity for Calder Gardens",
-          "kind": "book",
-          "tags": [
-            "identity",
-            "process",
-            "branding"
-          ],
-          "note": "The New York studio shows how it made the identity for Calder Gardens in Philadelphia, step by step. You get keynotes, references, sketches, drafts and its own looking-back notes, plus an interview with Calder Foundation president Alexander S.C. Rower. The subtitle sums up the mood: going from nothing to something.",
-          "link": "https://www.lars-mueller-publishers.com/finding-identity-calder-gardens",
-          "art": "https://www.lars-mueller-publishers.com/sites/default/files/styles/large_uncropped/public/2026-07/CalderGardens_INHALT_300dpi-2.jpg?itok=1rp_CByG",
-          "by": "Karlssonwilker",
-          "instagram": [
-            "@larsmullerpublishers"
-          ],
-          "shop": "Lars Müller Publishers",
-          "price": "CHF 35",
-          "pictures_from": [
-            "https://www.eyemagazine.com/blog/post/books-received-65"
-          ],
-          "images_checked": true,
-          "images": [
-            "https://www.lars-mueller-publishers.com/sites/default/files/styles/large_uncropped/public/2026-07/CalderGardens_INHALT_300dpi-2.jpg?itok=1rp_CByG",
-            "https://www.lars-mueller-publishers.com/sites/default/files/styles/open_graph_image/public/2026-08/Finding%20Calder%20Garden.png?itok=a5cv0iXn",
-            "https://www.lars-mueller-publishers.com/sites/default/files/styles/small_uncropped/public/2023-01/Visual-Coexistence.png?itok=VeDaFNV_",
-            "https://www.lars-mueller-publishers.com/sites/default/files/styles/small_uncropped/public/2023-01/dynamic-identities-in-cultural-and-public-contexts.png?itok=H5la6Cx1",
-            "https://www.lars-mueller-publishers.com/sites/default/files/styles/small_uncropped/public/2026-07/SBB%20reprint_0.png?itok=TEFxoCjy"
-          ],
-          "art_checked": true
-        },
-        {
-          "title": "New New Typography: Adventures in Transborder Typography",
+          "title": "ahn.sang-soo: language.was.stars",
           "kind": "book",
           "tags": [
             "typography",
-            "theory",
-            "history"
+            "korea",
+            "hangul"
           ],
-          "note": "A hundred years after the New Typography, this book asks which of those rules still hold. It puts forward six loose frameworks and looks for neglected and excluded typographic practices. It calls itself \"an overview of the impossibility of an overview\", which is fair warning and also part of the fun.",
-          "link": "https://www.sorry-press.com/new-new-typography",
-          "by": "Matter Of (eds.)",
-          "instagram": [
-            "@sorry_press"
-          ],
-          "shop": "Sorry Press",
-          "price": "€25",
-          "pictures_from": [
-            "https://www.slanted.de/product/new-new-typography/",
-            "https://www.eyemagazine.com/blog/post/books-received-65"
+          "note": "This book follows how the Korean typographer ahn.sang-soo has used language as an art material, from his early work to now. It sets his work next to the artists who shaped him. The text is in Korean and English, and it isn't out yet.",
+          "link": "https://www.ideabooks.nl/9791168231573-ahn-sang-soo-language-was-stars",
+          "art": "https://www.ideabooks.nl/media/a5/22/4d/1793837659/9791168231573.ahn.jpg.jpg?ts=1793837659",
+          "by": "Gu Nayeon, Ahn Graphics",
+          "shop": "Idea Books",
+          "price": "$106.50",
+          "images": [
+            "https://www.ideabooks.nl/media/a5/22/4d/1793837659/9791168231573.ahn.jpg.jpg?ts=1793837659",
+            "https://www.ideabooks.nl/media/21/2d/fe/1793837660/9791168231573.ahn2.jpg.jpg?ts=1793837660",
+            "https://www.ideabooks.nl/media/b2/be/f0/1792025682/260708.seoul.9791168231443.jpg.jpg?ts=1792025682",
+            "https://www.ideabooks.nl/media/60/57/e6/1792025693/260722.9791168231252.project.jpg.jpg?ts=1792025693",
+            "https://www.ideabooks.nl/media/1f/84/f9/1791851688/260721.seoul.9791168231290.jpg.jpg?ts=1791851688"
           ],
           "art_checked": true,
-          "art": "https://www.sorry-press.com/uploads/reports/og/MATTEROF_Cover_Mockup_01_FINAL_01@3x.jpg"
+          "images_checked": true
         },
         {
-          "title": "Lettres Décoratives: A Century of French Sign Painters' Alphabets",
+          "title": "A Snake Playing A Saxophone: A Design Critique Handbook for Students, Teachers & Designers",
           "kind": "book",
           "tags": [
-            "lettering",
-            "sign painting",
-            "alphabets"
+            "critique",
+            "education",
+            "japan"
           ],
-          "note": "More than 150 plates from the big lithographic albums French sign painters once used to pick styles for shop fronts. Morgane Côme, who paints signs herself, writes the introduction on the craft and its albums. It works as a history book and as a sourcebook to keep open on the desk.",
-          "link": "https://letterformarchive.org/shop/lettres-decoratives/",
-          "art": "https://letterformarchive.org/wp-content/uploads/2025/08/Lettres_cover__76142.1762818291.1280.1280.jpg",
-          "by": "Morgane Côme (introduction)",
-          "instagram": [
-            "@letterformarchive"
-          ],
-          "shop": "Letterform Archive",
-          "price": "$65",
-          "images_checked": true,
+          "note": "A bilingual English and Japanese guide to running a critique in a design or art class. It covers design principles, critique methods and semiotics in plain, non-academic language, with contributions from Mr. Keedy, Chris Ro, Michael Worthington and others. Set Margins' lists the release date as 7 December.",
+          "link": "https://www.setmargins.press/books/a-snake-playing-a-saxophone/",
+          "art": "https://www.ideabooks.nl/media/01/e5/07/1793319754/9789083605210.snake.jpg.jpg?ts=1793319754",
+          "by": "Ian Lynam",
+          "shop": "Set Margins'",
+          "price": "€22",
           "images": [
-            "https://letterformarchive.org/wp-content/uploads/2025/08/Lettres_cover__76142.1762818291.1280.1280.jpg",
-            "https://letterformarchive.org/wp-content/uploads/2022/05/WAD_square.jpg",
-            "https://letterformarchive.org/wp-content/uploads/2022/05/Ross-F-George-Round-Hand-Script-1536x1103.jpg",
-            "https://letterformarchive.org/wp-content/uploads/2022/05/corporate-identity-sampler.jpg",
-            "https://letterformarchive.org/wp-content/uploads/2022/05/Editorial7600-1536x1483.jpg"
+            "https://www.ideabooks.nl/media/01/e5/07/1793319754/9789083605210.snake.jpg.jpg?ts=1793319754",
+            "https://www.ideabooks.nl/media/4c/76/bb/1793319755/9789083605210.snake2.jpg.jpg?ts=1793319755",
+            "https://www.setmargins.press/wp-content/uploads/2026/08/978-90-836052-1-0.jpg",
+            "https://www.setmargins.press/wp-content/uploads/2026/08/A-Snake-cover-mock-2500x0-c-default.jpg",
+            "https://www.setmargins.press/wp-content/uploads/2026/08/A-Snake-guts-mock001-2500x0-c-default.jpg"
           ],
-          "art_checked": true
-        },
-        {
-          "title": "Forward Magazine #7: Turn Ideas into Action",
-          "kind": "magazine",
-          "tags": [
-            "magazine",
-            "interviews",
-            "process"
-          ],
-          "note": "The issue follows an idea from first spark to finished work, in three chapters. Each chapter has its own paper and typeface. Interviews include Studio Feixen, Porto Rocha, Bráulio Amado, Mirko Borsche and ABC Dinamo.",
-          "link": "https://www.slanted.de/product/forward-magazine-7-turn-ideas-into-action/",
-          "by": "Forward Creatives, designed by Zwupp",
-          "instagram": [
-            "@forwardfestivals"
-          ],
-          "shop": "Slanted",
-          "price": "€25",
           "pictures_from": [
-            "https://www.forward-festival.com/article/forward-magazine-7"
+            "https://www.ideabooks.nl/9789083605210-a-snake-playing-a-saxophone-a-design-critique-handbook-for-students-teachers-designers"
           ],
           "art_checked": true,
-          "art": "https://www.slanted.de/wp-content/uploads/2026/10/FM_7_MockUp_834cb971-a9f4-4602-afb0-f5603f9326a1-1.jpg"
+          "images_checked": true
         },
         {
-          "title": "The Serving Library Annual (Digital Vaccine)",
-          "kind": "magazine",
+          "title": "Place Stamp Here",
+          "kind": "book",
           "tags": [
-            "journal",
-            "design writing",
-            "technology"
+            "ephemera",
+            "postcards",
+            "vernacular"
           ],
-          "note": "This annual is built around a long conversation between Angie Keefer and engineer Bhargav Sri Prakash about a game-like app meant to change children's health habits. It also prints the full U.S. patent for that \"digital vaccine\". It's 80 pages in a large 21 by 30 cm paperback.",
-          "link": "https://www.ideabooks.nl/9789464461169-the-serving-library-annual-2025-26",
-          "art": "https://www.ideabooks.nl/media/8e/25/99/1793234602/260792.serving.9789464461169.jpg.jpg?ts=1793234602",
-          "by": "The Serving Library, Roma Publications",
-          "instagram": [
-            "@roma.publications"
-          ],
+          "note": "A small book about the box on the back of a postcard that tells you where the stamp goes. Over the last century it has been filled with logos and little drawings, or simply left blank. Vieceli picked 160 of the best from his own collection and from others.",
+          "link": "https://www.ideabooks.nl/9783907384268-alberto-vieceli-place-stamp-here",
+          "art": "https://www.ideabooks.nl/media/ab/5f/56/1795564133/260950.place.9783907384268.jpg.jpg?ts=1795564133",
+          "by": "Alberto Vieceli, Everyedition",
           "shop": "Idea Books",
-          "price": "$21",
-          "images_checked": true,
+          "price": "$27.50",
           "images": [
-            "https://www.ideabooks.nl/media/8e/25/99/1793234602/260792.serving.9789464461169.jpg.jpg?ts=1793234602",
-            "https://www.ideabooks.nl/media/87/73/3a/1793234603/260792.serving.97894644611692.jpg.jpg?ts=1793234603",
-            "https://www.ideabooks.nl/media/a1/bf/4f/1795218578/260930.2.hinterland.9789464461183.jpg.jpg?ts=1795218578",
-            "https://www.ideabooks.nl/media/b5/ef/f0/1794010570/260869.marcopoulos.9789464461190.jpg.jpg?ts=1794010570",
-            "https://www.ideabooks.nl/media/3a/c6/7d/1793837643/260833.9789464461152.rigolini.jpg.jpg?ts=1793837643"
+            "https://www.ideabooks.nl/media/ab/5f/56/1795564133/260950.place.9783907384268.jpg.jpg?ts=1795564133",
+            "https://www.ideabooks.nl/media/7f/ea/01/1795564134/260950.place.97839073842682.jpg.jpg?ts=1795564134"
           ],
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "Dum Dum Studio",
-          "kind": "designer",
+          "title": "Hit Parade",
+          "kind": "book",
           "tags": [
-            "branding",
-            "identity",
-            "type"
+            "found type",
+            "music",
+            "photography"
           ],
-          "note": "Mario Julián Gutiérrez and Sergio Martínez have run this Monterrey studio since 2015, mostly doing branding with some type and art direction. They point to Dada, Fluxus and the city's industrial history as influences. They also put out their own fonts, most recently Clarel Serif.",
-          "link": "https://dumdum.studio",
-          "art": "https://m.itsnicethat.com/original_images/Dum-Dum-Studio-graphic-design-itsnicethat-7.gif?class=w828",
-          "by": "Studio, Monterrey",
-          "instagram": [
-            "@dumdum.studio"
-          ],
-          "pictures_from": [
-            "https://www.itsnicethat.com/articles/dum-dum-studio-graphic-design-discover-121126"
-          ],
-          "images_checked": true,
+          "note": "For decades the Paris-based photographer Justin Westover has photographed band names he spots in the street and in everyday places. This book puts 200 of them in order as a Top 200. Putting them side by side makes unexpected links across eras and genres.",
+          "link": "https://www.ideabooks.nl/9783907384244-justin-westover-hit-parade",
+          "art": "https://www.ideabooks.nl/media/f5/bd/f0/1794440204/260799.westover.9783907384244.jpg.jpg?ts=1794440204",
+          "by": "Justin Westover, Everyedition",
+          "shop": "Idea Books",
+          "price": "$51.50",
           "images": [
-            "https://m.itsnicethat.com/original_images/Dum-Dum-Studio-graphic-design-itsnicethat-7.gif?class=w828",
-            "https://m.itsnicethat.com/original_images/Dum-Dum-Studio-graphic-design-itsnicethat-18.png?class=w1440",
-            "https://m.itsnicethat.com/original_images/Dum-Dum-Studio-graphic-design-itsnicethat-11_1.gif?class=w640",
-            "https://m.itsnicethat.com/original_images/MONTECOYOTE_-_MONTERREY_MEXICO.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/Dum-Dum-Studio-graphic-design-itsnicethat-8.gif?class=w828"
+            "https://www.ideabooks.nl/media/f5/bd/f0/1794440204/260799.westover.9783907384244.jpg.jpg?ts=1794440204",
+            "https://www.ideabooks.nl/media/41/01/80/1794440205/260799.westover.97839073842442.jpg.jpg?ts=1794440205"
           ],
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "Yury Ostromentsky",
+          "title": "How We Learn. School Notebooks 1773-1990",
+          "kind": "book",
+          "tags": [
+            "design history",
+            "education",
+            "ephemera"
+          ],
+          "note": "74 school notebooks from twenty countries and three centuries. Through them the book shows how politics, teaching methods and publishing shaped what children saw on the page. It was made for the Museum of Children's Notebooks in Milan.",
+          "link": "https://www.ideabooks.nl/9788894759112-how-we-learn-how-we-learn-school-notebooks-1773-1990",
+          "art": "https://www.ideabooks.nl/media/d4/da/06/1792801617/260777.9788894759112.how.jpg.jpg?ts=1792801617",
+          "by": "J. Bradburne, T. Pololi and J. Meda, Shibboleth",
+          "shop": "Idea Books",
+          "price": "$65",
+          "images": [
+            "https://www.ideabooks.nl/media/d4/da/06/1792801617/260777.9788894759112.how.jpg.jpg?ts=1792801617",
+            "https://www.ideabooks.nl/media/54/d3/4c/1792801618/260777.9788894759112.how2.jpg.jpg?ts=1792801618",
+            "https://www.ideabooks.nl/media/8a/fe/b6/1795477607/260942.homographs.9788894759167.jpg.jpg?ts=1795477607",
+            "https://www.ideabooks.nl/media/f8/b1/f7/1795477683/260941.finch.9781527218451.jpg.jpg?ts=1795477683",
+            "https://www.ideabooks.nl/media/69/4a/d0/1794105216/9788894759105.aut.jpg.jpg?ts=1794105216"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Pixel Rugs",
+          "kind": "book",
+          "tags": [
+            "pixels",
+            "generative",
+            "printing"
+          ],
+          "note": "The first full monograph on Smalley's rugs, which he builds from thousands of coloured pixels drawing on early pixel art, glitch and woven carpets. It's printed with four fluorescent inks, so the pages react under UV light. There are essays by Casey Reas and Anika Meier, plus sketches and bits of code.",
+          "link": "https://www.slanted.de/product/pixel-rugs/",
+          "art": "https://www.slanted.de/wp-content/uploads/2026/06/pixelrugs-1.jpg",
+          "by": "Travess Smalley, Vetro Editions",
+          "shop": "Slanted",
+          "price": "€55",
+          "images": [
+            "https://www.slanted.de/wp-content/uploads/2026/06/pixelrugs-1.jpg",
+            "https://www.slanted.de/wp-content/uploads/2026/06/PXR-Pixel-Rugs04.webp",
+            "https://www.slanted.de/wp-content/uploads/2026/06/PXR-Pixel-Rugs03.webp",
+            "https://www.slanted.de/wp-content/uploads/2026/06/PXR-Pixel-Rugs05.webp"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "A Designer's Guide to Rogue Ethnography",
+          "kind": "book",
+          "tags": [
+            "research",
+            "methods",
+            "theory"
+          ],
+          "note": "Ten experimental methods for designers who want to study the world by stepping into it instead of watching from a distance. It borrows from anthropology, performance, surrealism and artistic research. Wibke Bramesfeld designed it as a slim paperback.",
+          "link": "https://www.slanted.de/product/a-designers-guide-to-rogue-ethnography/",
+          "art": "https://www.slanted.de/wp-content/uploads/2026/12/978-94-93246-65-2_A-Designers-Guide-to-Rogue-Ethnoraphy_Valiz_Cover-copy.jpg",
+          "by": "Michael Kaethler, Valiz",
+          "shop": "Slanted",
+          "price": "€24.50",
+          "images": [
+            "https://www.slanted.de/wp-content/uploads/2026/12/978-94-93246-65-2_A-Designers-Guide-to-Rogue-Ethnoraphy_Valiz_Cover-copy.jpg",
+            "https://www.slanted.de/wp-content/uploads/2026/12/978949324652_A-Designeres-Guide-to-Rogue-Ethnography_Spread1_72dpi-.jpg",
+            "https://www.slanted.de/wp-content/uploads/2026/12/978949324652_A-Designeres-Guide-to-Rogue-Ethnography_Spread3_72dpi-.jpg",
+            "https://www.slanted.de/wp-content/uploads/2026/12/978949324652_A-Designeres-Guide-to-Rogue-Ethnography_Spread5_72dpi-.jpg"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Studio Vacarme",
           "kind": "designer",
           "tags": [
-            "type design",
-            "cyrillic",
-            "typefaces"
+            "editorial",
+            "lettering",
+            "identity"
           ],
-          "note": "Ostromentsky co-founded CSTM Fonts and type.today with Ilya Ruderman, and he used to art direct the magazine Bolshoi Gorod. His new series Backslanted is all type that leans backwards, in sans, script and blackletter styles. He says it started as a response to the feeling of being overturned after Russia's war on Ukraine began.",
-          "link": "https://commercialtype.com/about/yury_ostromentsky",
-          "art": "https://m.itsnicethat.com/original_images/yury-ostomentsky-graphic-design-itsnicethat-14.png?class=w1080",
-          "by": "Type designer, Georgia",
-          "instagram": [
-            "@type.today"
+          "note": "Camille Roulant, Margaux Giron and Valentin Jabaud started the studio in 2020. They also make their own magazine, Nombril, which pairs poems and short stories with custom type and a risograph cover. Their lettering is delicate and their colours are a little odd, in a good way.",
+          "link": "https://studiovacarme.com",
+          "art": "https://m.itsnicethat.com/original_images/studio-vacarme-graphic-design-itsnicethat-1.jpg?class=w1080",
+          "by": "Studio, Paris",
+          "images": [
+            "https://m.itsnicethat.com/original_images/studio-vacarme-graphic-design-itsnicethat-1.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/studio-vacarme-graphic-design-itsnicethat-2.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/studio-vacarme-graphic-design-itsnicethat-4.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/studio-vacarme-graphic-design-itsnicethat-5.jpg?class=w1080",
+            "https://studiovacarme.com/cdn/shop/files/studiovacarme.jpg?v=1765822557"
           ],
           "pictures_from": [
-            "https://www.itsnicethat.com/articles/yury-ostromentsky-backslanted-graphic-design-project-251126"
+            "https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226",
+            "https://www.behance.net/studiovacarme"
           ],
-          "images_checked": true,
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Callum Abbott",
+          "kind": "designer",
+          "tags": [
+            "editorial",
+            "typography",
+            "magazines"
+          ],
+          "note": "An independent designer who worked in-house at Dazed, Pitchfork and Pioneer Works before going solo. He designs publications that lean on type more than pictures, like Mutt Art Review and the 2027 edition of The Other Almanac, which uses 40 typefaces, many of them free.",
+          "link": "https://callumabbott.info",
+          "art": "https://m.itsnicethat.com/original_images/Mutt-Issue5-COVER.jpg?class=w1080",
+          "by": "Designer, from Glasgow",
           "images": [
-            "https://m.itsnicethat.com/original_images/yury-ostomentsky-graphic-design-itsnicethat-14.png?class=w1080",
-            "https://m.itsnicethat.com/original_images/26_0027_WKTY_CentralAvenue_Static-15_muNABET.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/nombril_01_cover.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/15-Masani-St-Urbain-Bag-1.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/Book_IHofGD_Cover_E_FINAL.jpg?class=w1080"
+            "https://m.itsnicethat.com/original_images/Mutt-Issue5-COVER.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/Mutt-Issue5-INTERIOR_copy4.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/Mutt-Issue3-Cover.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/2000x1500px-SCANS_0019_Curves_1_copy_13.jpg?class=w1080",
+            "https://callumabbott.info/assets/images/02.jpg"
           ],
-          "art_checked": true
+          "pictures_from": [
+            "https://www.itsnicethat.com/articles/callum-abbott-other-almanac-mutt-art-review-graphic-design-publication-project-181126",
+            "https://fontsinuse.com/designers/23381/callum-abbott"
+          ],
+          "art_checked": true,
+          "images_checked": true
         }
       ]
     },
