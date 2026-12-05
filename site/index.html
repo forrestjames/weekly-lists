@@ -364,7 +364,17 @@ body.learnmode{--bg:#0d0b0a;--panel:#171412;--panel2:#211d1a;--line:#2e2925;--te
 .lp-next:hover img{transform:scale(1.04)}
 .lp-next span{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;height:100%;padding:0 clamp(18px,5vw,72px);font:600 16px/1 system-ui,sans-serif}
 .lp-next b{display:block;margin-top:14px;font:800 clamp(44px,7vw,110px)/.9 "Besley",Georgia,serif}
-@media (max-width:760px){.lp-lead,.lp-cols{grid-template-columns:1fr}.lp-gallery{grid-template-columns:1fr}.lp-hero{min-height:78vh}.stage{aspect-ratio:3/4}}
+/* light project pages (The Cuts): the site header follows */
+body.learnmode.learnlight{--bg:#e9e9e9;--panel:#f4f4f4;--panel2:#dcdcdc;--line:#cfcfcf;--text:#141414;--dim:#555}
+@media (max-width:760px){
+  .lp-lead,.lp-cols{grid-template-columns:1fr}.lp-gallery{grid-template-columns:1fr}
+  .lp-hero{min-height:76vh}
+  .lp-hero::after{background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,transparent 18%,color-mix(in srgb,var(--lbg) 70%,transparent) 42%,var(--lbg) 74%)}
+  .lp h2{font-size:clamp(46px,13vw,64px)}
+  .stage{aspect-ratio:4/5}
+  .stage .go{flex-direction:column;gap:14px;text-align:center;max-width:80%;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+  .stage .go i{width:78px;height:78px}
+}
 @media (prefers-reduced-motion:reduce){.lp-hero>img{animation:none}}
 .by-m{display:none}
 @media (max-width:620px){
@@ -527,12 +537,13 @@ const hex = c => /^#[0-9a-f]{3,8}$/i.test(c || "") ? c : "";
 const onColour = c => { const h = hex(c).slice(1); if (h.length < 6) return "#141414"; const [r, g, b] = [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16)); return (r * 299 + g * 587 + b * 114) / 1000 > 140 ? "#141414" : "#ffffff"; };
 function learnTheme(p) {
   const st = document.body.style;
-  if (!p) { ["--lbg", "--link", "--lacc", "--lonacc"].forEach(v => st.removeProperty(v)); return; }
+  if (!p) { ["--lbg", "--link", "--lacc", "--lonacc"].forEach(v => st.removeProperty(v)); document.body.classList.remove("learnlight"); return; }
   const bg = hex(p.bg) || "#0d0b0a";
   st.setProperty("--lbg", bg);
   st.setProperty("--link", hex(p.ink) || (onColour(bg) === "#141414" ? "#141414" : "#f3ead6"));
   st.setProperty("--lacc", hex(p.accent) || "#f2b100");
   st.setProperty("--lonacc", onColour(hex(p.accent) || "#f2b100"));
+  document.body.classList.toggle("learnlight", onColour(bg) === "#141414");
 }
 function renderLearning() {
   const main = $("#main"), id = learnId(), i = LEARN.findIndex(x => x.id === id), p = LEARN[i];
@@ -564,7 +575,7 @@ function renderLearning() {
     ${embed ? `<div class="lp-wrap lp-play"><h3>Play it here</h3>
       <div class="stage" id="stage">${(p.gallery?.[0]?.image || p.image) ? `<img src="${esc(p.gallery?.[0]?.image || p.image)}" alt="">` : ""}
         <button class="go" type="button" id="go"><i></i>Start ${esc(p.name)}</button></div>
-      <p class="note">Sound starts when you press play inside it. For MIDI out, use Chrome or Edge.<a href="${esc(embed)}" target="_blank" rel="noopener">Open full screen</a></p></div>` : ""}
+      <p class="note">Sound starts when you press play inside it. On a phone it opens full screen. For MIDI out, use Chrome or Edge on a computer.<a href="${esc(embed)}" target="_blank" rel="noopener">Open full screen</a></p></div>` : ""}
     <div class="lp-wrap">
       ${(p.about || []).length ? `<section class="lp-lead"><h3>What it is</h3><div>${p.about.map(x => `<p>${esc(x)}</p>`).join("")}</div></section>` : ""}
       <div class="lp-cols">
@@ -581,7 +592,7 @@ function renderLearning() {
     ${next && next !== p ? `<a class="lp-next" href="#learn/${esc(next.id)}">${next.image ? `<img src="${esc(next.image)}" alt="" loading="lazy">` : ""}<span>Next project<b>${esc(next.name)}</b></span></a>` : ""}
   </article>`;
   const go = $("#go");
-  if (go) go.onclick = () => { $("#stage").innerHTML = `<iframe src="${esc(embed)}" title="${esc(p.name)}" allow="autoplay; midi; fullscreen; clipboard-write" allowfullscreen></iframe>`; };
+  if (go) go.onclick = () => { if (matchMedia("(max-width:760px)").matches) { open(embed, "_blank", "noopener"); return; } $("#stage").innerHTML = `<iframe src="${esc(embed)}" title="${esc(p.name)}" allow="autoplay; midi; fullscreen; clipboard-write" allowfullscreen></iframe>`; };
 }
 addEventListener("hashchange", () => {
   // Back and forward between the project list and a project page
