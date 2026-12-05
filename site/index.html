@@ -516,7 +516,9 @@ function renderLearning() {
     </div></article>`;
 }
 addEventListener("hashchange", () => {
+  // Back and forward between the project list and a project page
   if (location.hash.startsWith("#learn")) { if (!isLearn()) { state.source = "learn"; buildTabs(); } render(); scrollTo({top: 0}); }
+  else if (isLearn()) { render(); scrollTo({top: 0}); }
 });
 
 /* ---------- The Weekly Dig ---------- */
@@ -1039,7 +1041,7 @@ function seg(id, key) {
   const el = $(id);
   const sync = () => el.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === state[key]));
   el.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; state[key] = b.dataset.v; sync();
-    if (key === "source" && location.hash.startsWith("#learn")) history.replaceState(null, "", location.pathname + location.search); relabel(); buildChips(); render(); save(); });
+    if (key === "source") history.replaceState(null, "", location.pathname + location.search + (b.dataset.v === "learn" ? "#learn" : "")); relabel(); buildChips(); render(); save(); });
   sync();
 }
 seg("#source","source"); seg("#view","view"); relabel();
