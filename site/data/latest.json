@@ -207,8 +207,8 @@
           "source": "Juno Leftfield (found via Bandcamp Daily)",
           "source_url": "https://daily.bandcamp.com/best-electronic/the-best-electronic-music-on-bandcamp-november-2026",
           "link": "https://howielee.bandcamp.com/album/sun-dew-gold-arise-part-1",
-          "spotify_url": "https://open.spotify.com/album/7hgrEAryzbb7BjbPkLP1wF",
-          "art": "https://i.scdn.co/image/ab67616d0000b2736fd07870f6cf714ca777a794"
+          "art": "https://i.scdn.co/image/ab67616d0000b2736fd07870f6cf714ca777a794",
+          "spotify_url": "https://open.spotify.com/album/7hgrEAryzbb7BjbPkLP1wF"
         },
         {
           "artist": "D'Angelo",
@@ -480,7 +480,6 @@
           ],
           "shop": "Letterform Archive",
           "price": "$60",
-          "art_checked": true,
           "images_checked": true,
           "images": [
             "https://letterformarchive.org/wp-content/uploads/2026/09/9798991621274_cover__66829.1792620810.1280.1280.jpg",
@@ -488,7 +487,8 @@
             "https://letterformarchive.org/wp-content/uploads/2022/05/Ross-F-George-Round-Hand-Script-1536x1103.jpg",
             "https://letterformarchive.org/wp-content/uploads/2022/05/corporate-identity-sampler.jpg",
             "https://letterformarchive.org/wp-content/uploads/2022/05/Editorial7600-1536x1483.jpg"
-          ]
+          ],
+          "art_checked": true
         },
         {
           "title": "Tadanori Yokoo",
@@ -507,14 +507,14 @@
           ],
           "shop": "Thames & Hudson",
           "price": "$125",
-          "art_checked": true,
           "images_checked": true,
           "images": [
             "https://cdn2.wwnorton.com/wwnproducts/T&H/9/8/9780500029589/9780500029589_300.jpg",
             "https://cdn2.wwnorton.com/wwnproducts/T&H/3/0/9780500299203/9780500299203_198.jpg",
             "https://cdn2.wwnorton.com/wwnproducts/T&H/1/8/9780500023181/9780500023181_198.jpg",
             "https://cdn2.wwnorton.com/wwnproducts/T&H/0/4/9780500518540/9780500518540_198.jpg"
-          ]
+          ],
+          "art_checked": true
         },
         {
           "title": "Doing design with kids",
@@ -533,14 +533,14 @@
           ],
           "shop": "Set Margins'",
           "price": "€29",
-          "art_checked": true,
           "images_checked": true,
           "images": [
             "https://www.ideabooks.nl/media/cd/ef/cd/1792455720/260748.doing.9789083682044.jpg.jpg?ts=1792455720",
             "https://www.setmargins.press/wp-content/uploads/2026/05/SetMargins_DoingDesignwithKids_001-kopie.jpeg",
             "https://www.setmargins.press/wp-content/uploads/2026/05/Doing-Design-With-Kids-2500x0-c-default.jpg",
             "https://www.setmargins.press/wp-content/uploads/2024/08/ABE_SetMargins_Fractures_23-kopie-1500x0-c-default.jpg"
-          ]
+          ],
+          "art_checked": true
         },
         {
           "title": "Finding an Identity for Calder Gardens",
@@ -562,7 +562,6 @@
           "pictures_from": [
             "https://www.eyemagazine.com/blog/post/books-received-65"
           ],
-          "art_checked": true,
           "images_checked": true,
           "images": [
             "https://www.lars-mueller-publishers.com/sites/default/files/styles/large_uncropped/public/2026-07/CalderGardens_INHALT_300dpi-2.jpg?itok=1rp_CByG",
@@ -570,7 +569,8 @@
             "https://www.lars-mueller-publishers.com/sites/default/files/styles/small_uncropped/public/2023-01/Visual-Coexistence.png?itok=VeDaFNV_",
             "https://www.lars-mueller-publishers.com/sites/default/files/styles/small_uncropped/public/2023-01/dynamic-identities-in-cultural-and-public-contexts.png?itok=H5la6Cx1",
             "https://www.lars-mueller-publishers.com/sites/default/files/styles/small_uncropped/public/2026-07/SBB%20reprint_0.png?itok=TEFxoCjy"
-          ]
+          ],
+          "art_checked": true
         },
         {
           "title": "New New Typography: Adventures in Transborder Typography",
@@ -612,7 +612,6 @@
           ],
           "shop": "Letterform Archive",
           "price": "$65",
-          "art_checked": true,
           "images_checked": true,
           "images": [
             "https://letterformarchive.org/wp-content/uploads/2025/08/Lettres_cover__76142.1762818291.1280.1280.jpg",
@@ -620,7 +619,8 @@
             "https://letterformarchive.org/wp-content/uploads/2022/05/Ross-F-George-Round-Hand-Script-1536x1103.jpg",
             "https://letterformarchive.org/wp-content/uploads/2022/05/corporate-identity-sampler.jpg",
             "https://letterformarchive.org/wp-content/uploads/2022/05/Editorial7600-1536x1483.jpg"
-          ]
+          ],
+          "art_checked": true
         },
         {
           "title": "Forward Magazine #7: Turn Ideas into Action",
@@ -661,7 +661,6 @@
           ],
           "shop": "Idea Books",
           "price": "$21",
-          "art_checked": true,
           "images_checked": true,
           "images": [
             "https://www.ideabooks.nl/media/8e/25/99/1793234602/260792.serving.9789464461169.jpg.jpg?ts=1793234602",
@@ -669,7 +668,8 @@
             "https://www.ideabooks.nl/media/a1/bf/4f/1795218578/260930.2.hinterland.9789464461183.jpg.jpg?ts=1795218578",
             "https://www.ideabooks.nl/media/b5/ef/f0/1794010570/260869.marcopoulos.9789464461190.jpg.jpg?ts=1794010570",
             "https://www.ideabooks.nl/media/3a/c6/7d/1793837643/260833.9789464461152.rigolini.jpg.jpg?ts=1793837643"
-          ]
+          ],
+          "art_checked": true
         },
         {
           "title": "Dum Dum Studio",
@@ -689,7 +689,6 @@
           "pictures_from": [
             "https://www.itsnicethat.com/articles/dum-dum-studio-graphic-design-discover-121126"
           ],
-          "art_checked": true,
           "images_checked": true,
           "images": [
             "https://m.itsnicethat.com/original_images/Dum-Dum-Studio-graphic-design-itsnicethat-7.gif?class=w828",
@@ -697,7 +696,8 @@
             "https://m.itsnicethat.com/original_images/Dum-Dum-Studio-graphic-design-itsnicethat-11_1.gif?class=w640",
             "https://m.itsnicethat.com/original_images/MONTECOYOTE_-_MONTERREY_MEXICO.jpg?class=w1080",
             "https://m.itsnicethat.com/original_images/Dum-Dum-Studio-graphic-design-itsnicethat-8.gif?class=w828"
-          ]
+          ],
+          "art_checked": true
         },
         {
           "title": "Yury Ostromentsky",
@@ -717,7 +717,6 @@
           "pictures_from": [
             "https://www.itsnicethat.com/articles/yury-ostromentsky-backslanted-graphic-design-project-251126"
           ],
-          "art_checked": true,
           "images_checked": true,
           "images": [
             "https://m.itsnicethat.com/original_images/yury-ostomentsky-graphic-design-itsnicethat-14.png?class=w1080",
@@ -725,7 +724,8 @@
             "https://m.itsnicethat.com/original_images/nombril_01_cover.jpg?class=w1080",
             "https://m.itsnicethat.com/original_images/15-Masani-St-Urbain-Bag-1.jpg?class=w1080",
             "https://m.itsnicethat.com/original_images/Book_IHofGD_Cover_E_FINAL.jpg?class=w1080"
-          ]
+          ],
+          "art_checked": true
         }
       ]
     },
@@ -756,7 +756,6 @@
           "pictures_from": [
             "https://www.shopneighbour.com/collections/comoli-mens"
           ],
-          "art_checked": true,
           "images_checked": true,
           "images": [
             "https://www.shopneighbour.com/cdn/shop/files/nbrmenoct272026saschaecomm-391.jpg?v=1793859195",
@@ -764,7 +763,8 @@
             "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmenoct272026saschaecomm-393.jpg?v=1793859194",
             "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmenoct272026saschaecomm-392.jpg?v=1793859195",
             "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmenoct272026saschaecomm-394.jpg?v=1793859195"
-          ]
+          ],
+          "art_checked": true
         },
         {
           "title": "Snap Cardigan, Cotton Washi Fade Black",
@@ -786,7 +786,6 @@
           "pictures_from": [
             "https://www.shopneighbour.com/collections/maatee-sons-mens"
           ],
-          "art_checked": true,
           "images_checked": true,
           "images": [
             "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-1.jpg?v=1795266325",
@@ -794,7 +793,8 @@
             "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-4.jpg?v=1795266324",
             "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-3.jpg?v=1795266324",
             "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-2.jpg?v=1795266325"
-          ]
+          ],
+          "art_checked": true
         },
         {
           "title": "Brushed Linen Wool Collar Wide Shirt, Off White",
@@ -813,7 +813,6 @@
           "pictures_from": [
             "https://www.shopneighbour.com/collections/gorsch-mens"
           ],
-          "art_checked": true,
           "images_checked": true,
           "images": [
             "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-204.jpg?v=1795358806",
@@ -821,7 +820,8 @@
             "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-207.jpg?v=1795358806",
             "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-206.jpg?v=1795358806",
             "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-205.jpg?v=1795358806"
-          ]
+          ],
+          "art_checked": true
         },
         {
           "title": "Merino Wool Pullover Long Sleeve, Beige",
@@ -840,7 +840,6 @@
           "pictures_from": [
             "https://www.shopneighbour.com/collections/gorsch-mens"
           ],
-          "art_checked": true,
           "images_checked": true,
           "images": [
             "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-197.jpg?v=1795358736",
@@ -848,7 +847,8 @@
             "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-199.jpg?v=1795358736",
             "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-198.jpg?v=1795358736",
             "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-197_1024x.jpg?v=1795358736"
-          ]
+          ],
+          "art_checked": true
         },
         {
           "title": "Wool Long Scarf, Beige",
@@ -870,7 +870,6 @@
           "pictures_from": [
             "https://www.shopneighbour.com/collections/yoko-sakamoto-mens"
           ],
-          "art_checked": true,
           "images_checked": true,
           "images": [
             "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-264.jpg?v=1795359894",
@@ -878,7 +877,8 @@
             "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-266.jpg?v=1795359894",
             "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-265.jpg?v=1795359894",
             "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-264_1024x.jpg?v=1795359894"
-          ]
+          ],
+          "art_checked": true
         },
         {
           "title": "Flannel Shirt -> 7 Cuts Wide Shirt / Over Dye, Dark Green",
@@ -1215,7 +1215,6 @@
           "pictures_from": [
             "https://kyoto.dk/en/collections/nyheder-maend"
           ],
-          "art_checked": true,
           "images_checked": true,
           "images": [
             "https://kyoto.dk/cdn/shop/files/sunflower-super-wide-cinch-713-grey-fog-kyotosunflower-7142125.jpg?v=1786581612",
@@ -1223,7 +1222,8 @@
             "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/sunflower-super-wide-cinch-713-grey-fog-kyotosunflower-7142125.jpg?v=1786581612",
             "https://kyoto.dk/cdn/shop/files/sunflower-super-wide-cinch-713-grey-fog-kyotosunflower-5908278.jpg?v=1786581612",
             "https://kyoto.dk/cdn/shop/files/sunflower-zip-sweat-999-washed-black-kyotosunflower-2936652.webp?v=1795267208"
-          ]
+          ],
+          "art_checked": true
         },
         {
           "title": "Rib Zip Sweat 999, Black",
@@ -1242,14 +1242,14 @@
           "pictures_from": [
             "https://kyoto.dk/en/collections/nyheder-maend"
           ],
-          "art_checked": true,
           "images_checked": true,
           "images": [
             "https://kyoto.dk/cdn/shop/files/sunflower-rib-zip-sweat-999-black-kyotosunflower-9526115.webp?v=1787612962",
             "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/sunflower-rib-zip-sweat-999-black-kyotosunflower-9526115.webp?v=1787612962",
             "https://kyoto.dk/cdn/shop/files/sunflower-zip-sweat-999-washed-black-kyotosunflower-2936652.webp?v=1795267208",
             "https://kyoto.dk/cdn/shop/files/sunflower-zip-sweat-999-washed-black-kyotosunflower-3158363.webp?v=1795267208"
-          ]
+          ],
+          "art_checked": true
         },
         {
           "title": "CIOTA",
@@ -1409,8 +1409,8 @@
           "bpm": "unknown",
           "energy": 2,
           "based_on": "sources",
-          "spotify_url": "https://open.spotify.com/track/4YbeLvK0OprMXghQUm8Z5i",
-          "art": "https://i.scdn.co/image/ab67616d0000b273641eb5b5a632966ef41945c7"
+          "art": "https://i.scdn.co/image/ab67616d0000b273641eb5b5a632966ef41945c7",
+          "spotify_url": "https://open.spotify.com/track/4YbeLvK0OprMXghQUm8Z5i"
         },
         {
           "artist": "The Circling Sun",
@@ -1495,8 +1495,8 @@
           "energy": 3,
           "based_on": "sources",
           "bandcamp_url": "https://analogafrica.bandcamp.com/album/sound-city-joburg-south-africas-township-soul-1969-1981-analog-africa-nr-47",
-          "spotify_url": "https://open.spotify.com/track/5TEotCzsXdZaHMy9iybPDx",
-          "art": "https://i.scdn.co/image/ab67616d0000b273c86e7e6168219ae2bd0d23bb"
+          "art": "https://i.scdn.co/image/ab67616d0000b273c86e7e6168219ae2bd0d23bb",
+          "spotify_url": "https://open.spotify.com/track/5TEotCzsXdZaHMy9iybPDx"
         },
         {
           "artist": "Tunji Oyelana and The Benders",
@@ -1673,8 +1673,8 @@
           "energy": 4,
           "based_on": "sources",
           "bandcamp_url": "https://analogafrica.bandcamp.com/album/sound-city-joburg-south-africas-township-soul-1969-1981-analog-africa-nr-47",
-          "spotify_url": "https://open.spotify.com/track/128gcc1AdhKBQm5tPTK1uX",
-          "art": "https://i.scdn.co/image/ab67616d0000b273c86e7e6168219ae2bd0d23bb"
+          "art": "https://i.scdn.co/image/ab67616d0000b273c86e7e6168219ae2bd0d23bb",
+          "spotify_url": "https://open.spotify.com/track/128gcc1AdhKBQm5tPTK1uX"
         },
         {
           "artist": "Prince David Bull",

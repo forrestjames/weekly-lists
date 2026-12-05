@@ -790,7 +790,8 @@
               "title": "Testing the Waters",
               "kind": "album",
               "note": "A long electroacoustic piece in five movements, first made for WDR 3 radio in Cologne in 2023. Field recordings and slow detail.",
-              "source": "a closer listen, retailer listings"
+              "source": "a closer listen, retailer listings",
+              "art": "https://coverartarchive.org/release-group/a6a698dc-30b9-4469-89e7-e542699900d8/front-500"
             },
             {
               "artist": "Emna Mâaref",
@@ -1063,8 +1064,8 @@
               "source": "Juno Leftfield (found via Bandcamp Daily)",
               "source_url": "https://daily.bandcamp.com/best-electronic/the-best-electronic-music-on-bandcamp-november-2026",
               "link": "https://howielee.bandcamp.com/album/sun-dew-gold-arise-part-1",
-              "spotify_url": "https://open.spotify.com/album/7hgrEAryzbb7BjbPkLP1wF",
-              "art": "https://i.scdn.co/image/ab67616d0000b2736fd07870f6cf714ca777a794"
+              "art": "https://i.scdn.co/image/ab67616d0000b2736fd07870f6cf714ca777a794",
+              "spotify_url": "https://open.spotify.com/album/7hgrEAryzbb7BjbPkLP1wF"
             },
             {
               "artist": "D'Angelo",
@@ -2660,7 +2661,6 @@
               ],
               "shop": "Letterform Archive",
               "price": "$60",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://letterformarchive.org/wp-content/uploads/2026/09/9798991621274_cover__66829.1792620810.1280.1280.jpg",
@@ -2668,7 +2668,8 @@
                 "https://letterformarchive.org/wp-content/uploads/2022/05/Ross-F-George-Round-Hand-Script-1536x1103.jpg",
                 "https://letterformarchive.org/wp-content/uploads/2022/05/corporate-identity-sampler.jpg",
                 "https://letterformarchive.org/wp-content/uploads/2022/05/Editorial7600-1536x1483.jpg"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Tadanori Yokoo",
@@ -2687,14 +2688,14 @@
               ],
               "shop": "Thames & Hudson",
               "price": "$125",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://cdn2.wwnorton.com/wwnproducts/T&H/9/8/9780500029589/9780500029589_300.jpg",
                 "https://cdn2.wwnorton.com/wwnproducts/T&H/3/0/9780500299203/9780500299203_198.jpg",
                 "https://cdn2.wwnorton.com/wwnproducts/T&H/1/8/9780500023181/9780500023181_198.jpg",
                 "https://cdn2.wwnorton.com/wwnproducts/T&H/0/4/9780500518540/9780500518540_198.jpg"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Doing design with kids",
@@ -2713,14 +2714,14 @@
               ],
               "shop": "Set Margins'",
               "price": "€29",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://www.ideabooks.nl/media/cd/ef/cd/1792455720/260748.doing.9789083682044.jpg.jpg?ts=1792455720",
                 "https://www.setmargins.press/wp-content/uploads/2026/05/SetMargins_DoingDesignwithKids_001-kopie.jpeg",
                 "https://www.setmargins.press/wp-content/uploads/2026/05/Doing-Design-With-Kids-2500x0-c-default.jpg",
                 "https://www.setmargins.press/wp-content/uploads/2024/08/ABE_SetMargins_Fractures_23-kopie-1500x0-c-default.jpg"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Finding an Identity for Calder Gardens",
@@ -2742,7 +2743,6 @@
               "pictures_from": [
                 "https://www.eyemagazine.com/blog/post/books-received-65"
               ],
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://www.lars-mueller-publishers.com/sites/default/files/styles/large_uncropped/public/2026-07/CalderGardens_INHALT_300dpi-2.jpg?itok=1rp_CByG",
@@ -2750,7 +2750,8 @@
                 "https://www.lars-mueller-publishers.com/sites/default/files/styles/small_uncropped/public/2023-01/Visual-Coexistence.png?itok=VeDaFNV_",
                 "https://www.lars-mueller-publishers.com/sites/default/files/styles/small_uncropped/public/2023-01/dynamic-identities-in-cultural-and-public-contexts.png?itok=H5la6Cx1",
                 "https://www.lars-mueller-publishers.com/sites/default/files/styles/small_uncropped/public/2026-07/SBB%20reprint_0.png?itok=TEFxoCjy"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "New New Typography: Adventures in Transborder Typography",
@@ -2792,7 +2793,6 @@
               ],
               "shop": "Letterform Archive",
               "price": "$65",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://letterformarchive.org/wp-content/uploads/2025/08/Lettres_cover__76142.1762818291.1280.1280.jpg",
@@ -2800,7 +2800,8 @@
                 "https://letterformarchive.org/wp-content/uploads/2022/05/Ross-F-George-Round-Hand-Script-1536x1103.jpg",
                 "https://letterformarchive.org/wp-content/uploads/2022/05/corporate-identity-sampler.jpg",
                 "https://letterformarchive.org/wp-content/uploads/2022/05/Editorial7600-1536x1483.jpg"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Forward Magazine #7: Turn Ideas into Action",
@@ -2841,7 +2842,6 @@
               ],
               "shop": "Idea Books",
               "price": "$21",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://www.ideabooks.nl/media/8e/25/99/1793234602/260792.serving.9789464461169.jpg.jpg?ts=1793234602",
@@ -2849,7 +2849,8 @@
                 "https://www.ideabooks.nl/media/a1/bf/4f/1795218578/260930.2.hinterland.9789464461183.jpg.jpg?ts=1795218578",
                 "https://www.ideabooks.nl/media/b5/ef/f0/1794010570/260869.marcopoulos.9789464461190.jpg.jpg?ts=1794010570",
                 "https://www.ideabooks.nl/media/3a/c6/7d/1793837643/260833.9789464461152.rigolini.jpg.jpg?ts=1793837643"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Dum Dum Studio",
@@ -2869,7 +2870,6 @@
               "pictures_from": [
                 "https://www.itsnicethat.com/articles/dum-dum-studio-graphic-design-discover-121126"
               ],
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://m.itsnicethat.com/original_images/Dum-Dum-Studio-graphic-design-itsnicethat-7.gif?class=w828",
@@ -2877,7 +2877,8 @@
                 "https://m.itsnicethat.com/original_images/Dum-Dum-Studio-graphic-design-itsnicethat-11_1.gif?class=w640",
                 "https://m.itsnicethat.com/original_images/MONTECOYOTE_-_MONTERREY_MEXICO.jpg?class=w1080",
                 "https://m.itsnicethat.com/original_images/Dum-Dum-Studio-graphic-design-itsnicethat-8.gif?class=w828"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Yury Ostromentsky",
@@ -2897,7 +2898,6 @@
               "pictures_from": [
                 "https://www.itsnicethat.com/articles/yury-ostromentsky-backslanted-graphic-design-project-251126"
               ],
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://m.itsnicethat.com/original_images/yury-ostomentsky-graphic-design-itsnicethat-14.png?class=w1080",
@@ -2905,7 +2905,8 @@
                 "https://m.itsnicethat.com/original_images/nombril_01_cover.jpg?class=w1080",
                 "https://m.itsnicethat.com/original_images/15-Masani-St-Urbain-Bag-1.jpg?class=w1080",
                 "https://m.itsnicethat.com/original_images/Book_IHofGD_Cover_E_FINAL.jpg?class=w1080"
-              ]
+              ],
+              "art_checked": true
             }
           ]
         },
@@ -2934,7 +2935,6 @@
                 "https://www.itsnicethat.com/articles/victor-yves-casca-archive-brazil-graphic-design-151025",
                 "https://casca-archive.org/"
               ],
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://m.itsnicethat.com/original_images/9_-_Dila__Cordel_Copyright__Dila_1979.jpg?class=w1080",
@@ -2942,7 +2942,8 @@
                 "https://m.itsnicethat.com/original_images/6_-_Victor_Yves__CASCA_Archive_Copyright__Victor_Yves_2025_2.jpg?class=w1440",
                 "https://m.itsnicethat.com/original_images/8_-_Roxinha_Lisboa__Roxinha__uma_vida_de_novela_Copyright__Roxinha_Lisboa_.jpg?class=w1080",
                 "https://m.itsnicethat.com/original_images/_Animated_Thumbnail.gif?class=w1080"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "The Century of the Poster: Slovenian Poster Design in the 20th Century",
@@ -2961,14 +2962,14 @@
               ],
               "shop": "Idea Books",
               "price": "$64",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://www.ideabooks.nl/media/75/df/c2/1770686032/251026.century.9789617247039.jpg.jpg?ts=1777298946",
                 "https://www.ideabooks.nl/media/b8/a7/62/1770686033/251026.century.97896172470392.jpg.jpg?ts=1777298935",
                 "https://www.ideabooks.nl/media/a2/40/ec/1775332524/251028.ravnikar.9789617247060.jpg.jpg?ts=1777299033",
                 "https://www.ideabooks.nl/media/60/2b/f0/1775245351/251027.9789617247022.master.jpg.jpg?ts=1777298991"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "MXTP Vol. 2 (Music Typefaces)",
@@ -2987,7 +2988,6 @@
               ],
               "shop": "Idea Books",
               "price": "$55",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://www.ideabooks.nl/media/50/c7/a8/1792456028/260724.9782940874002.mxtp.jpg.jpg?ts=1792456028",
@@ -2995,7 +2995,8 @@
                 "https://www.ideabooks.nl/media/c7/4a/33/1785802472/9782940874019.system.jpg.jpg?ts=1785802472",
                 "https://www.ideabooks.nl/media/8b/5e/73/1761875350/250906.maxitype.3.9782970173038.jpg.jpg?ts=1777298940",
                 "https://www.ideabooks.nl/media/ba/a2/3c/1761788248/250907.chandigarh.9782970173083.jpg.jpg?ts=1777298940"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Bilingual Typography: A Guide to Categorisation and Design Principles",
@@ -3060,13 +3061,13 @@
               ],
               "shop": "Slanted",
               "price": "€45",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://www.ideabooks.nl/media/c8/5b/47/1792714125/260765.world.9783692020136.jpg.jpg?ts=1792714125",
                 "https://www.slanted.de/wp-content/uploads/2026/06/Cover-Preorder_1200px.jpg",
                 "https://www.slanted.de/wp-content/uploads/2026/07/Slanted_TDC47-01-600x400.jpg"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "The Best Dutch Book Designs 2025",
@@ -3082,7 +3083,6 @@
               "by": "De Best Verzorgde Boeken",
               "shop": "Idea Books",
               "price": "$48",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://www.ideabooks.nl/media/6b/1c/bd/1794440131/260884.bestdutch.9789083173863.jpg.jpg?ts=1794440131",
@@ -3090,7 +3090,8 @@
                 "https://www.ideabooks.nl/media/a6/ba/fd/1762999363/250968.bestdutch.9789083173856.jpg.jpg?ts=1777298973",
                 "https://www.ideabooks.nl/media/a8/53/e2/1730165782/24724.best.9789083173849.jpg.jpg?ts=1777298954",
                 "https://www.ideabooks.nl/media/cd/59/52/1695775898/23617.9789083173832.best.jpg.jpg?ts=1777298948"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "To Have an Idea: 50 Years of Idea Books",
@@ -3106,12 +3107,12 @@
               "by": "Idea Books",
               "shop": "Idea Books",
               "price": "$49.50",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://www.ideabooks.nl/media/1d/a8/b6/1793232860/260786.idea.9789080270084.jpg.jpg?ts=1793232860",
                 "https://www.ideabooks.nl/media/40/de/63/1793232861/260786.idea.97890802700842.jpg.jpg?ts=1793232861"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Mikhail Lychkovskiy",
@@ -3133,7 +3134,6 @@
                 "https://peopleofprint.com/illustration-2/safe-from-anything-except-typography-mikhail-lychkovskiys-typoposterized/",
                 "https://www.creativeboom.com/work/mikhail-lychkovskiy/"
               ],
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://peopleofprint.com/wp-content/uploads/2026/06/MikhailLychkovskiy2.png",
@@ -3141,7 +3141,8 @@
                 "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/06/MikhailLychkovskiy2.png?fit=900%2C1200&quality=80&ssl=1",
                 "https://peopleofprint.com/wp-content/uploads/2026/12/7-scaled.jpg",
                 "https://peopleofprint.com/wp-content/uploads/2026/11/Hand_with_pen_poster_framed.jpg"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Thiago Lacaz",
@@ -3160,13 +3161,13 @@
                 "https://www.typographicposters.com/thiago-lacaz",
                 "https://100.typographicarts.org/winners/2026/desculpe-a-poeira"
               ],
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://retroavangarda.com/gallery-of-friends/upload/Thiago_Lacaz/thiagolacaz08.png",
                 "https://images.typographicposters.com/twitter-card-white/6a881f66864cb25c5e97bf75.jpg",
                 "https://d2q9qws4glm72v.cloudfront.net/eyJidWNrZXQiOiJzdGExMDAtd2Vic2l0ZS1hc3NldHMiLCJrZXkiOiJzdWJtaXNzaW9ucy9kZXNjdWxwZS1hLXBvZWlyYS9kZXNjdWxwZS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIwMDAsImZpdCI6ImNvdmVyIn0sIndpdGhNZXRhZGF0YSI6dHJ1ZSwidG9Gb3JtYXQiOiJ3ZWJwIiwid2VicCI6eyJxdWFsaXR5Ijo4MH19fQ=="
-              ]
+              ],
+              "art_checked": true
             }
           ]
         },
@@ -5044,7 +5045,6 @@
               "pictures_from": [
                 "https://www.shopneighbour.com/collections/comoli-mens"
               ],
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://www.shopneighbour.com/cdn/shop/files/nbrmenoct272026saschaecomm-391.jpg?v=1793859195",
@@ -5052,7 +5052,8 @@
                 "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmenoct272026saschaecomm-393.jpg?v=1793859194",
                 "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmenoct272026saschaecomm-392.jpg?v=1793859195",
                 "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmenoct272026saschaecomm-394.jpg?v=1793859195"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Snap Cardigan, Cotton Washi Fade Black",
@@ -5074,7 +5075,6 @@
               "pictures_from": [
                 "https://www.shopneighbour.com/collections/maatee-sons-mens"
               ],
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-1.jpg?v=1795266325",
@@ -5082,7 +5082,8 @@
                 "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-4.jpg?v=1795266324",
                 "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-3.jpg?v=1795266324",
                 "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-2.jpg?v=1795266325"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Brushed Linen Wool Collar Wide Shirt, Off White",
@@ -5101,7 +5102,6 @@
               "pictures_from": [
                 "https://www.shopneighbour.com/collections/gorsch-mens"
               ],
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-204.jpg?v=1795358806",
@@ -5109,7 +5109,8 @@
                 "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-207.jpg?v=1795358806",
                 "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-206.jpg?v=1795358806",
                 "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-205.jpg?v=1795358806"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Merino Wool Pullover Long Sleeve, Beige",
@@ -5128,7 +5129,6 @@
               "pictures_from": [
                 "https://www.shopneighbour.com/collections/gorsch-mens"
               ],
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-197.jpg?v=1795358736",
@@ -5136,7 +5136,8 @@
                 "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-199.jpg?v=1795358736",
                 "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-198.jpg?v=1795358736",
                 "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-197_1024x.jpg?v=1795358736"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Wool Long Scarf, Beige",
@@ -5158,7 +5159,6 @@
               "pictures_from": [
                 "https://www.shopneighbour.com/collections/yoko-sakamoto-mens"
               ],
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-264.jpg?v=1795359894",
@@ -5166,7 +5166,8 @@
                 "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-266.jpg?v=1795359894",
                 "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-265.jpg?v=1795359894",
                 "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-264_1024x.jpg?v=1795359894"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Flannel Shirt -> 7 Cuts Wide Shirt / Over Dye, Dark Green",
@@ -5503,7 +5504,6 @@
               "pictures_from": [
                 "https://kyoto.dk/en/collections/nyheder-maend"
               ],
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://kyoto.dk/cdn/shop/files/sunflower-super-wide-cinch-713-grey-fog-kyotosunflower-7142125.jpg?v=1786581612",
@@ -5511,7 +5511,8 @@
                 "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/sunflower-super-wide-cinch-713-grey-fog-kyotosunflower-7142125.jpg?v=1786581612",
                 "https://kyoto.dk/cdn/shop/files/sunflower-super-wide-cinch-713-grey-fog-kyotosunflower-5908278.jpg?v=1786581612",
                 "https://kyoto.dk/cdn/shop/files/sunflower-zip-sweat-999-washed-black-kyotosunflower-2936652.webp?v=1795267208"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Rib Zip Sweat 999, Black",
@@ -5530,14 +5531,14 @@
               "pictures_from": [
                 "https://kyoto.dk/en/collections/nyheder-maend"
               ],
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://kyoto.dk/cdn/shop/files/sunflower-rib-zip-sweat-999-black-kyotosunflower-9526115.webp?v=1787612962",
                 "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/sunflower-rib-zip-sweat-999-black-kyotosunflower-9526115.webp?v=1787612962",
                 "https://kyoto.dk/cdn/shop/files/sunflower-zip-sweat-999-washed-black-kyotosunflower-2936652.webp?v=1795267208",
                 "https://kyoto.dk/cdn/shop/files/sunflower-zip-sweat-999-washed-black-kyotosunflower-3158363.webp?v=1795267208"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "CIOTA",
@@ -5611,12 +5612,12 @@
               ],
               "shop": "Haven",
               "price": "$220.00",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://cdn.shopify.com/s/files/1/0051/7042/files/ANCELLM-Damage-Waffle-Crew-Ls-D.Brown-1.jpg?v=1795044932",
                 "https://cdn.shopify.com/s/files/1/0051/7042/files/ANCELLM-Damage-Waffle-Crew-Ls-P.Beige-1.jpg?v=1795044936&width=200"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Chambray Baggy Chino Pants, Beige",
@@ -5636,8 +5637,8 @@
               ],
               "shop": "Haven",
               "price": "$219.00",
-              "art_checked": true,
-              "images_checked": true
+              "images_checked": true,
+              "art_checked": true
             },
             {
               "title": "Dou Trousers, Cotton Denim Sashiko, Black",
@@ -5657,8 +5658,8 @@
               ],
               "shop": "Haven",
               "price": "$288.00",
-              "art_checked": true,
-              "images_checked": true
+              "images_checked": true,
+              "art_checked": true
             },
             {
               "title": "ANCELLM",
@@ -5680,12 +5681,12 @@
                 "https://havenshop.com/collections/ancellm",
                 "https://hbx.com/th/men/brands/ancellm"
               ],
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://cdn.shopify.com/s/files/1/0051/7042/files/ANCELLM-Aging-Bomber-Jacket-Khaki-1.jpg?v=1795044903",
                 "https://cdn.havenshop.com/3e6f60c1db7e9bbb55181b86be2eb136439b4d1b-1200x682.jpg"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "10oz Canvas Coverall, Kakishibu Wine",
@@ -5819,7 +5820,6 @@
               ],
               "shop": "Son of a Stag",
               "price": "£279",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://sonofastag.com/cdn/shop/files/FULLCOUNT_4102SHAGGYOMBRECHECKOPENCOLLARSHIRT_BLACK1.jpg?v=1795104776&width=1400",
@@ -5827,7 +5827,8 @@
                 "https://cdn.shopify.com/s/files/1/0298/8013/files/FULLCOUNT_4102SHAGGYOMBRECHECKOPENCOLLARSHIRT_BLACK4.jpg?v=1795104776",
                 "https://cdn.shopify.com/s/files/1/0298/8013/files/FULLCOUNT_4102SHAGGYOMBRECHECKOPENCOLLARSHIRT_BLACK2.jpg?v=1795104776",
                 "https://cdn.shopify.com/s/files/1/0298/8013/files/FULLCOUNT_4102SHAGGYOMBRECHECKOPENCOLLARSHIRT_BLACK3.jpg?v=1795104776"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "3771 Fading Series Sweatshirt, Black",
@@ -5847,7 +5848,6 @@
               ],
               "shop": "Son of a Stag",
               "price": "£259",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://sonofastag.com/cdn/shop/files/FULLCOUNT_3771FADINGSWEATSHIRT_BLACK1.jpg?v=1795105854&width=1400",
@@ -5855,7 +5855,8 @@
                 "https://cdn.shopify.com/s/files/1/0298/8013/files/FULLCOUNT_3771FADINGSWEATSHIRT_BLACK3.jpg?v=1795105854",
                 "https://cdn.shopify.com/s/files/1/0298/8013/files/FULLCOUNT_3771FADINGSWEATSHIRT_BLACK2.jpg?v=1795105854",
                 "https://sonofastag.com/cdn/shop/files/fullcount_dec_preview.png?v=1765961761&width=2100"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "5222LB Brushed Rib Flat Seam Longsleeve T Shirt, Ecru",
@@ -5875,7 +5876,6 @@
               ],
               "shop": "Son of a Stag",
               "price": "£129",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://sonofastag.com/cdn/shop/files/FULLCOUNT_5222BRUSHEDRIBFLATSEAMLONGSLEEVET_ECRU1.jpg?v=1795104997&width=1400",
@@ -5883,7 +5883,8 @@
                 "https://cdn.shopify.com/s/files/1/0298/8013/files/FULLCOUNT_5222BRUSHEDRIBFLATSEAMLONGSLEEVET_ECRU3.jpg?v=1795104998",
                 "https://cdn.shopify.com/s/files/1/0298/8013/files/FULLCOUNT_5222BRUSHEDRIBFLATSEAMLONGSLEEVET_ECRU2.jpg?v=1795104998",
                 "https://sonofastag.com/cdn/shop/files/fullcount_dec_preview.png?v=1765961761&width=2100"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Lot. 223 10oz Denim Painter Jeans, Raw",
@@ -5902,7 +5903,6 @@
               ],
               "shop": "Son of a Stag",
               "price": "£249",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://sonofastag.com/cdn/shop/files/DENIME_LOT22310OZDENIMPAINTERPANTS_RAW1.jpg?v=1793983938&width=1400",
@@ -5910,7 +5910,8 @@
                 "https://cdn.shopify.com/s/files/1/0298/8013/files/DENIME_LOT22310OZDENIMPAINTERPANTS_RAW7.jpg?v=1793983938",
                 "https://cdn.shopify.com/s/files/1/0298/8013/files/DENIME_LOT22310OZDENIMPAINTERPANTS_RAW2.jpg?v=1793983938",
                 "https://cdn.shopify.com/s/files/1/0298/8013/files/DENIME_LOT22310OZDENIMPAINTERPANTS_RAW4.jpg?v=1793983938"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "1980s German Army Trainer, Panna Nubuck",
@@ -5930,7 +5931,6 @@
               ],
               "shop": "Son of a Stag",
               "price": "£199",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://sonofastag.com/cdn/shop/files/REPRODUCTION_1980SGAT_12.jpg?v=1744900083&width=1400",
@@ -5938,7 +5938,8 @@
                 "https://cdn.shopify.com/s/files/1/0298/8013/files/REPRODUCTION_1980SGAT_15.jpg?v=1744900083",
                 "https://cdn.shopify.com/s/files/1/0298/8013/files/REPRODUCTION_1980SGAT_13.jpg?v=1744900081",
                 "https://cdn.shopify.com/s/files/1/0298/8013/files/REPRODUCTION_1980SGAT_14.jpg?v=1744900081"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Work 5 Pocket Easy Pants, Olive",
@@ -5957,7 +5958,6 @@
               ],
               "shop": "Peggs & Son",
               "price": "£295.00",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://www.peggsandson.com/cdn/shop/files/9B9A0146_8d18fbca-73fa-4630-9f86-78b15cb2dabd.jpg?v=1794391147&width=1024",
@@ -5965,7 +5965,8 @@
                 "https://cdn.shopify.com/s/files/1/0754/2292/5113/files/9B9A0146_8d18fbca-73fa-4630-9f86-78b15cb2dabd.jpg?v=1794391147",
                 "https://cdn.shopify.com/s/files/1/0754/2292/5113/files/9B9A0149_83358df9-7796-4f9c-a68b-ceac701ad4ae.jpg?v=1794391147",
                 "https://cdn.shopify.com/s/files/1/0754/2292/5113/files/9B9A0154_ef1439a6-0cc0-4b02-8694-867067dfdd2f.jpg?v=1794391147"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Stand Collar Jacket, Heather Beige",
@@ -5985,7 +5986,6 @@
               ],
               "shop": "Peggs & Son",
               "price": "£289.00",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://www.peggsandson.com/cdn/shop/files/9B9A9817_d3bc869d-24b8-49b5-9dde-5119e4bc4942.jpg?v=1793783322&width=1024",
@@ -5993,7 +5993,8 @@
                 "https://cdn.shopify.com/s/files/1/0754/2292/5113/files/9B9A9817_d3bc869d-24b8-49b5-9dde-5119e4bc4942.jpg?v=1793783322",
                 "https://cdn.shopify.com/s/files/1/0754/2292/5113/files/9B9A9818_836413e5-7b02-42cc-b22b-89b66a8b27d4.jpg?v=1793783322",
                 "https://cdn.shopify.com/s/files/1/0754/2292/5113/files/9B9A9819_9faaea51-4184-4d1a-8053-fcf4f47ea818.jpg?v=1793783322"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Grandpa Gloves, Mix Brown",
@@ -6012,7 +6013,6 @@
               ],
               "shop": "Peggs & Son",
               "price": "£49.00",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://www.peggsandson.com/cdn/shop/files/9B9A9857_a8f0884d-608e-4a84-bc2b-5a4ed60213c7.jpg?v=1793783764&width=1024",
@@ -6020,7 +6020,8 @@
                 "https://cdn.shopify.com/s/files/1/0754/2292/5113/files/9B9A9857_a8f0884d-608e-4a84-bc2b-5a4ed60213c7.jpg?v=1793783764",
                 "https://cdn.shopify.com/s/files/1/0754/2292/5113/files/9B9A9858_b9f584d0-2922-43f4-b531-096c2fd7ccd3.jpg?v=1793783764",
                 "https://cdn.shopify.com/s/files/1/0754/2292/5113/files/9B9A9923_07c95584-15f8-416b-9ab2-48d7a7cda408.jpg?v=1794564891"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Baggy Straight Pants, Dark Navy",
@@ -6039,12 +6040,12 @@
               ],
               "shop": "Oi Polloi",
               "price": "£235.00",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://oipolloi.com/cdn/shop/files/STKGL76177-DN_01.webp?v=1795097803&width=2800",
                 "https://cdn.shopify.com/s/files/1/0491/9773/files/STKGL76177-DN_01.webp?v=1795097803"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Everyday Use Sacoche, Dark Brown",
@@ -6063,12 +6064,12 @@
               ],
               "shop": "Oi Polloi",
               "price": "£50.00",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://oipolloi.com/cdn/shop/files/STKAC-25SU405-033_01.webp?v=1795097773&width=1320",
                 "https://cdn.shopify.com/s/files/1/0491/9773/files/STKAC-25SU405-033_01.webp?v=1795097773"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "5G Boucle Cardigan, Natural",
@@ -6123,8 +6124,8 @@
               ],
               "shop": "Haven",
               "price": "$311.00",
-              "art_checked": true,
-              "images_checked": true
+              "images_checked": true,
+              "art_checked": true
             },
             {
               "title": "Railroad Pant, Melange Double Cloth Brown",
@@ -6144,8 +6145,8 @@
               ],
               "shop": "Haven",
               "price": "$311.00",
-              "art_checked": true,
-              "images_checked": true
+              "images_checked": true,
+              "art_checked": true
             },
             {
               "title": "Field Jacket, Cotton Ripstop Woodland",
@@ -6165,8 +6166,8 @@
               ],
               "shop": "Haven",
               "price": "$289.00",
-              "art_checked": true,
-              "images_checked": true
+              "images_checked": true,
+              "art_checked": true
             },
             {
               "title": "Between Snap Shirt, Poly Fleece Brown",
@@ -6186,8 +6187,8 @@
               ],
               "shop": "Haven",
               "price": "$268.00",
-              "art_checked": true,
-              "images_checked": true
+              "images_checked": true,
+              "art_checked": true
             },
             {
               "title": "Watch Cap, Shetland Wool Umber",
@@ -6207,12 +6208,12 @@
               ],
               "shop": "Haven",
               "price": "$109.00",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://cdn.shopify.com/s/files/1/0051/7042/files/Needles-Watch-Cap-Shetland-Wool-Umber-1.jpg?v=1794499654",
                 "https://cdn.shopify.com/s/files/1/0051/7042/files/Needles-Watch-Cap-Shetland-Wool-Black-1.jpg?v=1794499648&width=200"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "W/N Wide Pants PT08263OS, Dark Brown",
@@ -6232,12 +6233,12 @@
               ],
               "shop": "Rendez-Vous Store",
               "price": "280,00 €",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://rendez-vous-store.com/app/uploads/2026/09/IMG_1165.webp",
                 "https://rendez-vous-store.com/app/uploads/2026/09/rdv_stillbyhand_25-scaled.webp"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Wool Mixed Deep Tuck Pants PT07263OS, Black",
@@ -6257,12 +6258,12 @@
               ],
               "shop": "Rendez-Vous Store",
               "price": "265,00 €",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://rendez-vous-store.com/app/uploads/2026/09/IMG_1037.webp",
                 "https://rendez-vous-store.com/app/uploads/2026/09/rdv_stillbyhand_33-scaled.webp"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Shoulder Stole GD04263OS, Melange Navy",
@@ -6282,12 +6283,12 @@
               ],
               "shop": "Rendez-Vous Store",
               "price": "155,00 €",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://rendez-vous-store.com/app/uploads/2026/09/IMG_1203.webp",
                 "https://rendez-vous-store.com/app/uploads/2026/09/rdv_stillbyhand_40-scaled.webp"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "101 Dad's Fit Denim Pant, Black Denim Stone",
@@ -6307,12 +6308,12 @@
               ],
               "shop": "Rendez-Vous Store",
               "price": "285,00 €",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://rendez-vous-store.com/app/uploads/2025/10/IMG_3223.webp",
                 "https://rendez-vous-store.com/app/uploads/2025/10/rdv_orslow_38-1-scaled.webp"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Wave Cotton 85-252-006, Black",
@@ -6332,12 +6333,12 @@
               ],
               "shop": "Rendez-Vous Store",
               "price": "285,00 €",
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://rendez-vous-store.com/app/uploads/2025/12/IMG_3140_11zon-scaled.webp",
                 "https://rendez-vous-store.com/app/uploads/2025/12/rdv_yonetomi_16-scaled.webp"
-              ]
+              ],
+              "art_checked": true
             },
             {
               "title": "Balloon Wide Pants, Ash Grey",
@@ -6617,13 +6618,13 @@
                 "https://rendez-vous-store.com/shop/men-selection-discover-our-selection-rendez-vous-store/trousers-shorts-rendez-vous-store/sillage-circular-pants-black-rendez-vous-store",
                 "https://blueingreensoho.com/collections/new-arrivals-1"
               ],
-              "art_checked": true,
               "images_checked": true,
               "images": [
                 "https://static.wixstatic.com/media/a1a94c_60c1e643af9d406682beeb0880c1f69d~mv2.jpg/v1/fill/w_960,h_1280,fp_0.44_0.47,q_90,enc_avif,quality_auto/a1a94c_60c1e643af9d406682beeb0880c1f69d~mv2.jpg",
                 "https://rendez-vous-store.com/app/uploads/2025/07/IMG_0728_1_11zon-scaled.webp",
                 "https://rendez-vous-store.com/app/uploads/2025/07/rdv_sillage_01-scaled.webp"
-              ]
+              ],
+              "art_checked": true
             }
           ]
         }
@@ -6738,8 +6739,8 @@
               "bpm": "unknown",
               "energy": 2,
               "based_on": "sources",
-              "spotify_url": "https://open.spotify.com/track/4YbeLvK0OprMXghQUm8Z5i",
-              "art": "https://i.scdn.co/image/ab67616d0000b273641eb5b5a632966ef41945c7"
+              "art": "https://i.scdn.co/image/ab67616d0000b273641eb5b5a632966ef41945c7",
+              "spotify_url": "https://open.spotify.com/track/4YbeLvK0OprMXghQUm8Z5i"
             },
             {
               "artist": "The Circling Sun",
@@ -6824,8 +6825,8 @@
               "energy": 3,
               "based_on": "sources",
               "bandcamp_url": "https://analogafrica.bandcamp.com/album/sound-city-joburg-south-africas-township-soul-1969-1981-analog-africa-nr-47",
-              "spotify_url": "https://open.spotify.com/track/5TEotCzsXdZaHMy9iybPDx",
-              "art": "https://i.scdn.co/image/ab67616d0000b273c86e7e6168219ae2bd0d23bb"
+              "art": "https://i.scdn.co/image/ab67616d0000b273c86e7e6168219ae2bd0d23bb",
+              "spotify_url": "https://open.spotify.com/track/5TEotCzsXdZaHMy9iybPDx"
             },
             {
               "artist": "Tunji Oyelana and The Benders",
@@ -7002,8 +7003,8 @@
               "energy": 4,
               "based_on": "sources",
               "bandcamp_url": "https://analogafrica.bandcamp.com/album/sound-city-joburg-south-africas-township-soul-1969-1981-analog-africa-nr-47",
-              "spotify_url": "https://open.spotify.com/track/128gcc1AdhKBQm5tPTK1uX",
-              "art": "https://i.scdn.co/image/ab67616d0000b273c86e7e6168219ae2bd0d23bb"
+              "art": "https://i.scdn.co/image/ab67616d0000b273c86e7e6168219ae2bd0d23bb",
+              "spotify_url": "https://open.spotify.com/track/128gcc1AdhKBQm5tPTK1uX"
             },
             {
               "artist": "Prince David Bull",
