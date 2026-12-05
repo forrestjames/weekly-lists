@@ -131,148 +131,138 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
 .links a.alt{background:var(--panel2);color:var(--text);border:1px solid var(--line);font-weight:500}
 .close{position:absolute;top:18px;right:20px;background:var(--panel2);border:1px solid var(--line);width:44px;height:44px;border-radius:50%;cursor:pointer;font-size:18px;z-index:3}
 @media (max-width:860px){.detail{grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:34px;padding:56px 36px 40px}}
-/* Alfa Slab One (SIL Open Font Licence), served from this site */
-@font-face{font-family:"Alfa Slab One";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/alfa-slab-one-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:"Alfa Slab One";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/alfa-slab-one-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-/* The Weekly Dig. Its look comes from the records it covers: 1970s West
-   African sleeves, wood-type sound system posters printed with a split
-   fountain (two inks in one roller), wax-print cloth and cassette J-cards.
-   One loud thing, the masthead; the rest is calm so the music can speak. */
+/* Fonts for The Weekly Dig, served from this site (SIL Open Font Licence):
+   Besley, a Clarendon like the lettering on a shopfront or a sound system
+   poster, and Courier Prime, for the typed stock cards in the racks. */
+@font-face{font-family:"Besley";font-weight:800;font-display:swap;src:url(fonts/besley-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF}
+@font-face{font-family:"Besley";font-weight:800;font-display:swap;src:url(fonts/besley-latin-ext-800-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Courier Prime";font-weight:400;font-display:swap;src:url(fonts/courier-prime-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Courier Prime";font-weight:700;font-display:swap;src:url(fonts/courier-prime-latin-700-normal.woff2) format("woff2")}
+
+/* The Weekly Dig: an independent London record shop. A painted shopfront
+   sign, a window display, crate dividers cut from card, typed stock cards
+   and price stickers. The sleeves bring the colour; the shop stays quiet. */
 .digmode #view,.digmode #sort,.digmode .size,.digmode #q,.digmode #chips{display:none}
-.dig{--indigo:#1b2350;--oil:#f2a900;--hib:#c8102e;--palm:#0b6e4f;--sleeve:#f6f1e4;--ink:#16161d;
-  --slab:"Alfa Slab One",Rockwell,"Roboto Slab",Georgia,serif;max-width:1180px;margin:0 auto}
+.dig{--front:#16241d;--cream:#efe6cf;--kraft:#c8a46e;--sticker:#c0392b;--ink:#141414;--card:#fbf8f1;
+  --sign:"Besley","Clarendon","Rockwell",Georgia,serif;--typed:"Courier Prime","Courier New",monospace;
+  max-width:1180px;margin:0 auto}
+:root[data-theme="dark"] .dig,.dig{--card:var(--panel)}
 .dig a{color:inherit}
 .dig .ph{position:static;inset:auto;display:block;width:100%;height:100%}
-.dig :focus-visible{outline:3px solid var(--oil);outline-offset:3px}
+.dig :focus-visible{outline:3px solid var(--kraft);outline-offset:3px}
 
-/* Masthead: a dance poster */
-.dig-mast{position:relative;background:var(--indigo);color:var(--sleeve);border-radius:6px;overflow:hidden;
-  padding:clamp(26px,5vw,60px) clamp(22px,5vw,64px) 0}
-.dig-mast h2{margin:0;font-family:var(--slab);font-weight:400;line-height:.86;letter-spacing:-.01em;
-  background:linear-gradient(180deg,var(--oil) 12%,#f26b1d 52%,var(--hib) 92%);
-  -webkit-background-clip:text;background-clip:text;color:transparent}
-.dig-mast h2 .l1{display:block;font-size:clamp(44px,8.6vw,118px)}
-.dig-mast h2 .l2{display:block;font-size:clamp(120px,24vw,330px);margin-left:-.04em}
-.dig-sticker{position:absolute;top:clamp(18px,3vw,36px);right:clamp(18px,4vw,52px);width:clamp(108px,13vw,150px);aspect-ratio:1;
-  border-radius:50%;background:var(--oil);color:var(--indigo);display:grid;place-content:center;text-align:center;
-  transform:rotate(-9deg);box-shadow:0 0 0 6px var(--indigo),0 0 0 8px var(--oil)}
-.dig-sticker b{display:block;font:400 clamp(30px,3.6vw,44px)/.95 var(--slab)}
-.dig-sticker span{display:block;font:600 12.5px/1.25 system-ui,sans-serif;margin-top:6px}
-.dig-intro{font:400 clamp(19px,2vw,24px)/1.55 var(--serif);max-width:34em;margin:clamp(18px,3vw,30px) 0 26px;text-wrap:pretty}
-.dig-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding-bottom:clamp(30px,4vw,44px)}
-.dig-actions a,.dig-actions select{font:600 15px/1 system-ui,sans-serif;padding:14px 20px;border-radius:999px;text-decoration:none;border:2px solid var(--sleeve)}
-.dig-actions a.play{background:var(--oil);border-color:var(--oil);color:var(--indigo)}
-.dig-actions a.arch{color:var(--sleeve)}
-.dig-actions select{background:transparent;color:var(--sleeve);padding-right:14px}
+/* Shopfront: cream sign-writing on a dark green fascia, with a painted frame */
+.dig-mast{background:var(--front);color:var(--cream);border-radius:4px;padding:clamp(18px,3vw,30px)}
+.dig-sign{border:2px solid var(--cream);outline:1px solid var(--cream);outline-offset:-9px;padding:clamp(22px,4vw,46px) clamp(18px,4vw,48px);text-align:center;position:relative}
+.dig-sign h2{margin:0;font:800 clamp(42px,8.4vw,112px)/.95 var(--sign);letter-spacing:.01em;color:var(--cream);text-wrap:balance}
+.dig-sign .under{margin:14px auto 0;font:400 clamp(16px,1.7vw,20px)/1.4 var(--typed);color:var(--cream);opacity:.85;max-width:34em}
+.dig-ticket{position:absolute;top:-14px;right:clamp(12px,3vw,34px);background:var(--sticker);color:#fff;font:700 15px/1.15 var(--typed);
+  padding:10px 12px;transform:rotate(4deg);box-shadow:0 2px 0 rgba(0,0,0,.25);text-align:center}
+.dig-ticket b{display:block;font:800 24px/1 var(--sign)}
+.dig-intro{font:400 clamp(19px,2vw,23px)/1.6 var(--serif);max-width:36em;margin:clamp(22px,3vw,32px) auto 24px;text-align:center;text-wrap:pretty}
+.dig-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;padding-bottom:6px}
+.dig-actions a,.dig-actions select{font:700 15px/1 var(--typed);padding:13px 18px;border-radius:2px;text-decoration:none;border:2px solid var(--cream);color:var(--cream);background:transparent}
+.dig-actions a.play{background:var(--cream);color:var(--front)}
 .dig-actions select option{color:#000}
-/* A strip of cloth along the bottom of the poster */
-.dig-cloth{height:22px;margin:0 calc(-1 * clamp(22px,5vw,64px));background:
-  repeating-linear-gradient(90deg,var(--oil) 0 46px,var(--palm) 46px 58px,var(--hib) 58px 104px,var(--indigo) 104px 112px,var(--oil) 112px 120px,#111 120px 132px)}
 
-/* The arc of the set: energy across the running order */
-.dig-arc{margin:clamp(34px,5vw,56px) 0 0;display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
-.dig-arc h3,.dig-run h3,.dig-sec h3{font:400 clamp(24px,2.6vw,32px)/1.1 var(--slab);margin:0;color:var(--text)}
-.dig-arc p{margin:0;color:var(--dim);font:400 17px/1.5 var(--serif);max-width:44em}
+/* The shape of the set */
+.dig-arc{margin:clamp(40px,6vw,64px) 0 0}
+.dig h3{font:800 clamp(26px,3vw,36px)/1.1 var(--sign);margin:0;color:var(--text)}
+.dig-arc > p,.dig-run > p,.dig-sec > p{margin:8px 0 18px;color:var(--dim);font:400 17px/1.5 var(--serif);max-width:44em}
 .arc svg{width:100%;height:auto;display:block;overflow:visible}
-.arc .route{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font:400 16px/1.4 var(--serif)}
+.arc .route{display:flex;flex-wrap:wrap;gap:6px 0;margin-top:14px;font:400 15px/1.5 var(--typed)}
 .arc .route span{white-space:nowrap}
-.arc .route span+span::before{content:"";display:inline-block;width:18px;height:2px;background:var(--dim);vertical-align:middle;margin:0 10px 0 -4px;opacity:.5}
-.arc a.pt:focus-visible circle{stroke:var(--text);stroke-width:2}
+.arc .route span+span::before{content:"→";margin:0 10px;color:var(--dim)}
 
-/* Record of the Week: a sleeve on the shop wall */
-.dig-rotw{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;
-  margin:clamp(40px,6vw,72px) 0 0;background:var(--oil);color:var(--ink);border-radius:6px;padding:clamp(22px,4vw,48px)}
-.dig-rotw .sleeve{aspect-ratio:1;border-radius:3px;overflow:hidden;box-shadow:14px 14px 0 var(--indigo);background:var(--indigo)}
+/* Record of the Week: in the shop window, with a typed card beside it */
+.dig-rotw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;margin:clamp(44px,7vw,80px) 0 0}
+.dig-rotw .sleeve{aspect-ratio:1;background:var(--front);box-shadow:0 1px 0 rgba(0,0,0,.08),0 22px 40px -18px rgba(0,0,0,.45);transform:rotate(-1.2deg)}
 .dig-rotw .sleeve img{width:100%;height:100%;object-fit:cover;display:block}
-.dig-rotw .sleeve .blank{width:100%;height:100%;display:grid;place-content:center;color:var(--oil);font:400 clamp(28px,4vw,48px)/1 var(--slab);text-align:center;padding:20px}
-.dig-rotw .what{font:600 15px/1.3 system-ui,sans-serif;margin:0 0 14px}
-.dig-rotw h4{margin:0;font:400 clamp(32px,4.4vw,58px)/1 var(--slab);text-wrap:balance}
-.dig-rotw .who{font:italic 400 clamp(19px,2vw,24px)/1.35 var(--serif);margin:12px 0 18px}
-.dig-rotw p{margin:0 0 20px;font:400 clamp(18px,1.8vw,21px)/1.6 var(--serif);max-width:32em}
-.dig-rotw .go{display:inline-block;font:600 15px/1 system-ui,sans-serif;background:var(--ink);color:var(--oil);padding:14px 20px;border-radius:999px;text-decoration:none}
+.dig-rotw .sleeve .blank{width:100%;height:100%;display:grid;place-content:center;color:var(--cream);font:800 clamp(26px,3.6vw,44px)/1.05 var(--sign);text-align:center;padding:24px}
+.dig-rotw .what{font:700 15px/1.3 var(--typed);margin:0 0 12px;color:var(--sticker)}
+.dig-rotw h4{margin:0;font:800 clamp(30px,4vw,52px)/1.02 var(--sign);text-wrap:balance}
+.dig-rotw .who{font:400 16px/1.5 var(--typed);margin:14px 0 18px;color:var(--dim)}
+.dig-rotw p{margin:0 0 22px;font:400 clamp(18px,1.8vw,21px)/1.62 var(--serif);max-width:32em}
+.dig-rotw .go{display:inline-block;font:700 15px/1 var(--typed);background:var(--text);color:var(--bg);padding:13px 18px;border-radius:2px;text-decoration:none}
 
-/* Artist of the Week and Label Spotlight: two flat-colour panels */
-.dig-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:18px}
-.panel{border-radius:6px;padding:clamp(22px,3.4vw,40px);color:var(--sleeve)}
-.panel.artist{background:var(--hib)}
-.panel.label{background:var(--palm)}
-.panel .what{font:600 15px/1.3 system-ui,sans-serif;opacity:.85;margin:0 0 10px}
-.panel h4{margin:0 0 14px;font:400 clamp(34px,4vw,54px)/1 var(--slab);text-wrap:balance}
-.panel p{margin:0 0 18px;font:400 18px/1.6 var(--serif)}
-.panel ol{margin:0;padding:0;list-style:none;counter-reset:n;border-top:1px solid rgba(255,255,255,.35)}
-.panel li{counter-increment:n;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.35);font:400 17px/1.35 var(--serif);display:flex;gap:12px}
-.panel li::before{content:counter(n);font:400 17px/1.35 var(--slab);opacity:.8;min-width:14px}
-.panel li small{opacity:.8;margin-left:auto;padding-left:10px;white-space:nowrap}
+/* Artist and label: index cards pinned up behind the counter */
+.dig-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:clamp(44px,6vw,72px)}
+.panel{background:var(--card);border:1px solid var(--line);border-top:10px solid var(--kraft);padding:clamp(22px,3vw,34px);box-shadow:0 14px 30px -22px rgba(0,0,0,.35)}
+.panel.label{border-top-color:var(--front)}
+.panel .what{font:700 15px/1.3 var(--typed);margin:0 0 10px;color:var(--dim)}
+.panel h4{margin:0 0 14px;font:800 clamp(30px,3.4vw,44px)/1.04 var(--sign);text-wrap:balance}
+.panel p{margin:0 0 18px;font:400 18px/1.62 var(--serif)}
+.panel ol{margin:0;padding:0;list-style:none;counter-reset:n}
+.panel li{counter-increment:n;padding:10px 0;border-top:1px dashed var(--line);font:400 16px/1.4 var(--typed);display:flex;gap:12px}
+.panel li::before{content:counter(n) ".";color:var(--dim);min-width:18px}
+.panel li small{color:var(--dim);margin-left:auto;padding-left:10px;white-space:nowrap;font:inherit}
 
-/* The running order: one continuous set, each track tagged with its section */
+/* The running order, with crate dividers to show one section */
 .dig-run{margin-top:clamp(56px,8vw,96px)}
-.dig-run > p{margin:6px 0 18px;color:var(--dim);font:400 16px/1.5 var(--serif)}
-.dig-filter{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:18px;border-bottom:4px solid var(--text)}
-.dig-filter button{font:600 14px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--text);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
-.dig-filter button i{width:10px;height:10px;border-radius:50%;background:var(--side)}
-.dig-filter button small{color:var(--dim);font-weight:500}
-.dig-filter button[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
-.dig-filter button[aria-pressed="true"] small{color:inherit;opacity:.7}
-.trk .sec{display:inline-block;font:600 12.5px/1 system-ui,sans-serif;color:var(--bg);background:var(--side);padding:5px 8px;border-radius:3px;margin-bottom:8px}
-.trk{display:grid;grid-template-columns:44px 104px minmax(0,1fr) auto;gap:18px;padding:22px 0 22px 0;border-bottom:1px solid var(--line);align-items:start;scroll-margin-top:90px}
-.trk .num{font:400 26px/1 var(--slab);color:var(--side);padding-top:2px;text-align:right}
-.trk .cover{position:relative;width:104px;aspect-ratio:1;border-radius:3px;overflow:hidden;background:var(--panel2)}
+.dig-filter{display:flex;flex-wrap:wrap;gap:8px 6px;align-items:flex-end;border-bottom:3px solid var(--text)}
+.dig-filter button{font:800 16px/1 var(--sign);padding:14px 16px 12px;border:0;border-radius:8px 8px 0 0;background:var(--kraft);color:var(--ink);cursor:pointer;opacity:.62;display:inline-flex;gap:8px;align-items:baseline}
+.dig-filter button i{display:none}
+.dig-filter button small{font:400 13px/1 var(--typed)}
+.dig-filter button[aria-pressed="true"]{opacity:1;padding-top:18px}
+.trk{display:grid;grid-template-columns:40px 150px minmax(0,1fr) 150px;gap:22px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start;scroll-margin-top:90px}
+.trk .num{font:800 26px/1 var(--sign);color:var(--dim);padding-top:4px;text-align:right}
+.trk .cover{position:relative;width:150px;aspect-ratio:1;background:var(--panel2);box-shadow:0 10px 22px -14px rgba(0,0,0,.5)}
 .trk .cover img{width:100%;height:100%;object-fit:cover;display:block}
-.trk .cover .ph{width:100%;height:100%}
-.trk .tt{font:700 clamp(21px,2vw,25px)/1.2 var(--serif);margin:0}
-.trk .ar{font:italic 400 19px/1.3 var(--serif);color:var(--dim);margin:2px 0 8px}
-.trk .why{margin:0;font:400 17.5px/1.6 var(--serif);max-width:40em;text-wrap:pretty}
-.trk .basis{display:inline-block;font:600 11.5px/1 system-ui,sans-serif;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:4px 8px;margin-left:8px;vertical-align:2px;white-space:nowrap}
-.trk .meta{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
-.trk .meta span{font:500 13px/1 system-ui,sans-serif;padding:6px 9px;border-radius:3px;background:var(--panel2);color:var(--text)}
-.trk .lf{margin:14px 0 0;padding:14px 16px;background:var(--indigo);color:var(--sleeve);border-radius:4px;font:400 16px/1.6 var(--serif);max-width:40em}
-.trk .lf strong{font:400 17px/1.2 var(--slab);color:var(--oil);display:block;margin-bottom:6px}
-.trk .lf .smp{margin-top:8px;opacity:.8;font-size:14.5px}
-.trk .lnk{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font:600 14px/1 system-ui,sans-serif}
-.trk .lnk a{text-decoration:none;border-bottom:2px solid var(--side);padding-bottom:3px}
-.trk .stamp{text-align:right;min-width:96px}
-.trk .stamp .c{font:600 13.5px/1.25 system-ui,sans-serif}
-.trk .stamp .y{font:400 24px/1 var(--slab);color:var(--side);margin-top:4px}
-.energy{display:flex;gap:3px;justify-content:flex-end;margin-top:10px}
-.energy i{width:7px;height:16px;border-radius:2px;background:var(--line)}
+.trk .sec{display:inline-block;font:700 13px/1 var(--typed);color:var(--side);margin-bottom:8px}
+.trk .sec::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--side);margin-right:7px;vertical-align:0}
+.trk .tt{font:800 clamp(22px,2.2vw,28px)/1.12 var(--sign);margin:0;text-wrap:balance}
+.trk .ar{font:italic 400 19px/1.35 var(--serif);color:var(--dim);margin:4px 0 10px}
+.trk .why{margin:0;font:400 17.5px/1.62 var(--serif);max-width:40em;text-wrap:pretty}
+.trk .basis{display:inline-block;font:400 12.5px/1 var(--typed);color:var(--dim);border:1px solid var(--line);padding:4px 7px;margin-left:8px;vertical-align:2px;white-space:nowrap}
+.trk .meta{margin:10px 0 0;font:400 14px/1.55 var(--typed);color:var(--dim)}
+.trk .meta span+span::before{content:" / "}
+.trk .lf{margin:14px 0 0;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--side);font:400 16px/1.6 var(--serif);max-width:40em}
+.trk .lf strong{font:700 14px/1.2 var(--typed);display:block;margin-bottom:6px}
+.trk .lf .smp{margin-top:8px;color:var(--dim);font-size:14.5px}
+.trk .lnk{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font:700 14px/1 var(--typed)}
+.trk .lnk a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px}
+/* A typed stock card: where and when it's from, and how hard it hits */
+.trk .stamp{background:var(--card);border:1px solid var(--line);padding:12px 12px 10px;font:400 14px/1.35 var(--typed);transform:rotate(1deg)}
+.trk .stamp .c{font-weight:700}
+.trk .stamp .y{font:800 26px/1 var(--sign);margin:6px 0 8px}
+.energy{display:flex;gap:3px;align-items:center}
+.energy::before{content:"Energy";font:400 12px/1 var(--typed);color:var(--dim);margin-right:6px}
+.energy i{width:8px;height:14px;background:var(--line)}
 .energy i.on{background:var(--side)}
 
-/* The Producer's Notebook: cassette J-cards */
+/* The Producer's Notebook: cards from a notebook */
 .dig-sec{margin-top:clamp(56px,8vw,96px)}
-.dig-sec > p{margin:6px 0 20px;color:var(--dim);font:400 16px/1.5 var(--serif)}
-.jcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-.jcard{background:var(--indigo);color:var(--sleeve);border-radius:4px;overflow:hidden}
-.jcard .tape{height:12px;background:repeating-linear-gradient(90deg,var(--oil) 0 30px,var(--hib) 30px 40px,var(--palm) 40px 70px,var(--sleeve) 70px 74px)}
+.jcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.jcard{background:var(--card);border:1px solid var(--line);box-shadow:0 14px 30px -22px rgba(0,0,0,.35);
+  background-image:repeating-linear-gradient(transparent 0 31px,var(--line) 31px 32px);background-position:0 54px}
+.jcard .tape{display:none}
 .jcard .in{padding:20px 22px 24px}
-.jcard h4{margin:0 0 6px;font:400 20px/1.2 var(--slab);color:var(--oil);text-wrap:balance}
-.jcard .from{font:500 13.5px/1.4 system-ui,sans-serif;opacity:.8;margin-bottom:12px}
-.jcard p{margin:0;font:400 17px/1.6 var(--serif)}
+.jcard h4{margin:0 0 6px;font:800 21px/1.2 var(--sign);text-wrap:balance}
+.jcard .from{font:400 13.5px/1.45 var(--typed);color:var(--dim);margin-bottom:12px}
+.jcard p{margin:0;font:400 17px/32px var(--serif)}
 
-/* The Vinyl Wishlist: sleeves with price stickers */
-.sleeves{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:22px}
-.sl .art{position:relative;aspect-ratio:1;border-radius:3px;background:var(--panel2);overflow:visible}
-.sl .art img{width:100%;height:100%;object-fit:cover;display:block;border-radius:3px}
-.sl .art .ph{width:100%;height:100%;border-radius:3px}
-.sl .price{position:absolute;right:-10px;top:-12px;width:76px;height:76px;padding:8px;background:var(--oil);color:var(--ink);font:400 15px/1.05 var(--slab);border-radius:50%;display:grid;place-content:center;text-align:center;transform:rotate(8deg);overflow:hidden}
-.sl h4{margin:12px 0 2px;font:700 18px/1.25 var(--serif)}
-.sl .by{color:var(--dim);font:400 15px/1.4 var(--serif)}
-.sl .shop{font:600 13.5px/1.3 system-ui,sans-serif;margin-top:6px}
+/* The Vinyl Wishlist: sleeves on the wall, with price stickers */
+.sleeves{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:26px}
+.sl .art{position:relative;aspect-ratio:1;background:var(--panel2);box-shadow:0 12px 24px -16px rgba(0,0,0,.5)}
+.sl .art img{width:100%;height:100%;object-fit:cover;display:block}
+.sl .price{position:absolute;right:-8px;top:-10px;background:var(--sticker);color:#fff;font:700 15px/1.1 var(--typed);padding:8px 9px;transform:rotate(5deg);max-width:110px;text-align:center}
+.sl h4{margin:14px 0 2px;font:800 18px/1.22 var(--sign)}
+.sl .by{color:var(--dim);font:italic 400 16px/1.4 var(--serif)}
+.sl .shop{font:400 13.5px/1.3 var(--typed);margin-top:6px}
 
-/* Crates dug: which sources worked this week */
+/* Crates dug: which sources could be read */
 .crates{display:flex;flex-wrap:wrap;gap:8px}
-.crates span{font:500 13.5px/1 system-ui,sans-serif;padding:8px 11px;border-radius:3px;background:var(--panel2)}
-.crates span.no{background:transparent;border:1px dashed var(--line);color:var(--dim);text-decoration:line-through;text-decoration-color:var(--dim)}
+.crates span{font:400 14px/1 var(--typed);padding:8px 10px;background:var(--card);border:1px solid var(--line)}
+.crates span.no{color:var(--dim);text-decoration:line-through;border-style:dashed;background:transparent}
 
-@media (max-width:720px){
+@media (max-width:760px){
   .dig-rotw{grid-template-columns:1fr}
-  .dig-rotw .sleeve{max-width:420px;box-shadow:10px 10px 0 var(--indigo)}
-  .trk{grid-template-columns:30px 72px minmax(0,1fr);gap:12px}
-  .trk .cover{width:72px}
+  .trk{grid-template-columns:28px 92px minmax(0,1fr);gap:14px}
+  .trk .cover{width:92px}
   .trk .num{font-size:20px}
-  .trk .stamp{grid-column:3;text-align:left;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+  .trk .stamp{grid-column:3;transform:none;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
   .trk .stamp .y{font-size:18px;margin:0}
-  .energy{justify-content:flex-start;margin:0}
-  .dig-sticker{position:static;margin:0 0 18px auto;transform:rotate(-6deg)}
+  .dig-ticket{position:static;display:inline-block;margin-bottom:14px}
 }
 .by-m{display:none}
 @media (max-width:620px){
@@ -428,7 +418,7 @@ const save = () => { try { localStorage.setItem("wl-state", JSON.stringify({sour
 /* ---------- The Weekly Dig ---------- */
 const dig = { issue: "", section: "" };
 const SIDES = ["A", "B", "C", "D", "E", "F"];
-const SIDE_COLOURS = ["#e09a00", "#3d5bd9", "#d7263d", "#11946a", "#9b51c9", "#c8702a"];   // palm oil, adire blue, hibiscus, palm; read on light and dark
+const SIDE_COLOURS = ["#c98a12", "#3a64c8", "#c0392b", "#16805c", "#8e4fb8", "#b8692a"];   // the colours of old record labels; read on light and dark
 const linkOrText = (text, url) => safeUrl(url) ? `<a href="${esc(safeUrl(url))}" target="_blank" rel="noopener">${esc(text)}</a>` : esc(text);
 const known = v => v && !/^unknown/i.test(String(v)) ? v : "";
 const country = c => String(c || "").replace(/\s*\(.*?\)\s*/g, "").trim();
@@ -533,11 +523,13 @@ function renderDig() {
 
   main.innerHTML = `<article class="dig">
     <div class="dig-mast">
-      <div class="dig-sticker"><b>Vol. ${vol}</b><span>${fmtDate(w.date)}</span></div>
-      <h2><span class="l1">The Weekly</span><span class="l2">Dig</span></h2>
+      <div class="dig-sign">
+        <div class="dig-ticket"><b>Vol. ${vol}</b>${fmtDate(w.date)}</div>
+        <h2>The Weekly Dig</h2>
+        <p class="under">Records from Africa and its diasporas, pulled from the racks every Friday</p>
+      </div>
       ${w.intro ? `<p class="dig-intro">${esc(w.intro)}</p>` : ""}
       ${actions ? `<div class="dig-actions">${actions}</div>` : ""}
-      <div class="dig-cloth" aria-hidden="true"></div>
     </div>
     <section class="dig-arc arc">
       <h3>The shape of the set</h3>
