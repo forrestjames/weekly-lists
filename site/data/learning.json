@@ -5,6 +5,27 @@
       "name": "Three Cities",
       "kind": "Web instrument",
       "image": "learning/three-cities.jpg",
+      "accent": "#e0915f",
+      "bg": "#2a1712",
+      "embed": "https://threecities.forrestjamesmusic.com/",
+      "gallery": [
+        {
+          "image": "learning/three-cities-1.jpg",
+          "caption": "Three places I've called home, playing in real time"
+        },
+        {
+          "image": "learning/three-cities-2.jpg",
+          "caption": "The rhythm section, built from all three cities"
+        },
+        {
+          "image": "learning/three-cities-3.jpg",
+          "caption": "At sunset each city falls quiet"
+        },
+        {
+          "image": "learning/three-cities-4.jpg",
+          "caption": "Pick any three cities on Earth"
+        }
+      ],
       "summary": "Three places I've called home, playing in real time.",
       "about": [
         "Boston, Copenhagen and London become a constantly changing composition shaped by their live weather. Temperature sets the length of each rhythm, conditions scatter notes across it, and at sunset each city falls silent.",
@@ -45,6 +66,14 @@
       "name": "Three Cities for Ableton Live",
       "kind": "Max for Live devices",
       "image": "learning/three-cities-live.jpg",
+      "accent": "#f2a93b",
+      "bg": "#1a1210",
+      "gallery": [
+        {
+          "image": "learning/three-cities-live-1.jpg",
+          "caption": "City Track in Rhythm mode"
+        }
+      ],
       "summary": "Two devices that play the live weather of three places as rhythm and melody, inside Ableton Live.",
       "about": [
         "The studio version of Three Cities. City Dashboard is where you choose the three cities. City Track plays one city on a MIDI track, so you can put each city through any instrument you like, or out to hardware.",
@@ -91,6 +120,23 @@
       "name": "Rhythm Geometry",
       "kind": "Web instrument",
       "image": "learning/rhythm-geometry.jpg",
+      "accent": "#f0a35e",
+      "bg": "#1b1320",
+      "embed": "https://threecities.forrestjamesmusic.com/rhythm-geometry/",
+      "gallery": [
+        {
+          "image": "learning/rhythm-geometry-1.jpg",
+          "caption": "The map: every dot is a city with its own rhythm"
+        },
+        {
+          "image": "learning/rhythm-geometry-2.jpg",
+          "caption": "Pad: play the rings with your hands"
+        },
+        {
+          "image": "learning/rhythm-geometry-3.jpg",
+          "caption": "Slice: eight pads, one bar, any order"
+        }
+      ],
       "summary": "A drum for every city. Tap a city on the map and its rhythm opens and plays.",
       "about": [
         "A world map of rhythms. Each city gets a ring driven by its weather, with its own genre, tempo and feel. From there you can play it, mix it, slice it and send it out over MIDI.",
@@ -144,6 +190,19 @@
       "name": "Blue Wave",
       "kind": "Web instrument",
       "image": "learning/blue-wave.jpg",
+      "accent": "#6fb7ff",
+      "bg": "#0d2347",
+      "embed": "https://threecities.forrestjamesmusic.com/blue-wave/",
+      "gallery": [
+        {
+          "image": "learning/blue-wave-1.jpg",
+          "caption": "Blue Wave"
+        },
+        {
+          "image": "learning/blue-wave-2.jpg",
+          "caption": "Blue Wave Pad"
+        }
+      ],
       "summary": "Live wave height and sea temperature for beaches around the world, played as a rhythm.",
       "about": [
         "Pick any beach or coast in the world and hear its live wave height, wave period and water temperature as a Euclidean rhythm.",
@@ -179,6 +238,15 @@
       "name": "Ledger of Homes",
       "kind": "Data instrument",
       "image": "learning/ledger-of-homes.jpg",
+      "accent": "#f6d74a",
+      "bg": "#3d3a8f",
+      "embed": "https://threecities.forrestjamesmusic.com/no-fixed-address/",
+      "gallery": [
+        {
+          "image": "learning/ledger-of-homes-1.jpg",
+          "caption": "Boston, Copenhagen and London, counted in rings"
+        }
+      ],
       "summary": "Three rings of rhythm for three cities. Every hit lets one person from the queue in.",
       "about": [
         "A piece about homelessness counts, from the No Fixed Address series. Every few hits, someone climbs into a ring. When the last one is in, it ends.",
@@ -208,6 +276,16 @@
       "name": "The Cuts",
       "kind": "Data instrument",
       "image": "learning/the-cuts.jpg",
+      "accent": "#141414",
+      "bg": "#e9e9e9",
+      "ink": "#141414",
+      "embed": "https://threecities.forrestjamesmusic.com/no-fixed-address/ledger/",
+      "gallery": [
+        {
+          "image": "learning/the-cuts-1.jpg",
+          "caption": "Chapter one: the claim, as rings"
+        }
+      ],
       "summary": "Rings of rhythm for the numbers behind the DOGE cuts and the people forced from their homes. Mute a program and see what goes quiet.",
       "about": [
         "Every ring is one program or number from the news. Every dot on it is a beat. A bigger number gets more beats.",
@@ -237,6 +315,15 @@
       "id": "african-rhythm-bible",
       "name": "African Rhythm Bible",
       "kind": "Rhythm reference",
+      "image": "learning/african-rhythm-bible.jpg",
+      "accent": "#f2b100",
+      "bg": "#1d1a3a",
+      "gallery": [
+        {
+          "image": "learning/african-rhythm-bible-1.jpg",
+          "caption": "Four timelines as box notation: one square per pulse"
+        }
+      ],
       "summary": "Rhythms from across Africa as drummer's grids you can play, with their sources, places and history.",
       "about": [
         "A reference of African rhythms laid out like a drummer's box notation, with a map, tempo, feel and the people and places they come from. Each part is labelled by how sure it is, from sourced to a producer's sketch.",
@@ -267,6 +354,15 @@
       "name": "Sound Shelf",
       "kind": "Sample browser",
       "image": "learning/sound-shelf.jpg",
+      "accent": "#ffb38a",
+      "bg": "#0f2a2a",
+      "gallery": [
+        {
+          "image": "learning/sound-shelf-1.jpg",
+          "caption": "Pick a sound, then play the keys or pads"
+        }
+      ],
+      "embed": "https://threecities.forrestjamesmusic.com/sound-shelf/",
       "summary": "Open-source instrument samples, drum machines and synths you can audition in the browser.",
       "about": [
         "Pick a sound, then play the keys or pads, or press the phrase button to hear it in context.",

@@ -280,51 +280,92 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
   .dig-sleeve{grid-template-columns:1fr}
   .dig-roundel{left:auto;right:18px;bottom:-44px;width:96px;height:96px}
 }
-/* Music Learning: the projects, instruments and devices, each with its own
-   page. Calm and practical, like a good manual: big pictures, clear steps. */
-.digmode.learnmode #view,.learnmode #view,.learnmode #sort,.learnmode .size,.learnmode #q,.learnmode #chips{display:none}
-.learn{max-width:1180px;margin:0 auto}
-.learn-head{margin:10px 0 34px;max-width:46em}
-.learn-head h2{margin:0;font:800 clamp(40px,6vw,72px)/1 var(--sign,Georgia),Georgia,serif;letter-spacing:-.01em}
-.learn-head p{margin:14px 0 0;font:400 clamp(18px,1.9vw,21px)/1.6 var(--serif);color:var(--dim)}
-.learn-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px}
-.lcard{display:block;text-decoration:none;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:transform .15s ease}
-.lcard:hover{transform:translateY(-3px)}
-.lcard:focus-visible{outline:3px solid var(--text);outline-offset:3px}
-.lcard .pic{aspect-ratio:16/10;background:var(--panel2);overflow:hidden;position:relative}
-.lcard .pic img{width:100%;height:100%;object-fit:cover;display:block}
-.lcard .pic .type{position:absolute;inset:0;display:grid;place-content:center;padding:24px;text-align:center;font:800 32px/1.05 "Besley",Georgia,serif;background:#2E3A8C;color:#F2C14E}
-.lcard .txt{padding:18px 20px 22px}
-.lcard .kind{font:600 13px/1 system-ui,sans-serif;color:var(--dim)}
-.lcard h3{margin:8px 0 6px;font:800 25px/1.15 "Besley",Georgia,serif}
-.lcard p{margin:0;font:400 16.5px/1.5 var(--serif);color:var(--dim)}
-.lp{max-width:1000px;margin:0 auto}
-.lp .back{display:inline-block;margin:0 0 22px;font:600 15px/1 system-ui,sans-serif;color:var(--text);text-decoration:none;border-bottom:2px solid var(--line);padding-bottom:4px}
-.lp-top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(22px,4vw,48px);align-items:center}
-.lp-top .pic{aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:var(--panel2);border:1px solid var(--line)}
-.lp-top .pic img{width:100%;height:100%;object-fit:cover;display:block}
-.lp-top .pic .type{height:100%;display:grid;place-content:center;padding:30px;text-align:center;font:800 40px/1.05 "Besley",Georgia,serif;background:#2E3A8C;color:#F2C14E}
-.lp .kind{font:600 14px/1 system-ui,sans-serif;color:var(--dim)}
-.lp h2{margin:10px 0 12px;font:800 clamp(36px,5vw,58px)/1.02 "Besley",Georgia,serif;text-wrap:balance}
-.lp .sum{margin:0 0 22px;font:400 clamp(19px,2vw,22px)/1.55 var(--serif)}
-.lp .btns{display:flex;flex-wrap:wrap;gap:10px}
-.lp .btn{font:600 15px/1 system-ui,sans-serif;padding:14px 18px;border-radius:8px;text-decoration:none;border:1.5px solid var(--text);color:var(--text)}
-.lp .btn.main{background:var(--text);color:var(--bg)}
-.lp-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 48px;margin-top:clamp(40px,6vw,64px)}
-.lp-body section{min-width:0}
-.lp-body section.wide{grid-column:1/-1}
-.lp-body h3{margin:0 0 12px;font:800 24px/1.2 "Besley",Georgia,serif;padding-top:16px;border-top:3px solid var(--text)}
-.lp-body p{margin:0 0 14px;font:400 18px/1.65 var(--serif);max-width:40em}
-.lp-body ul{margin:0;padding-left:20px;font:400 17px/1.6 var(--serif)}
-.lp-body ul li{margin-bottom:8px}
-.lp-body ol.steps{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:12px}
-.lp-body ol.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start;font:400 17px/1.6 var(--serif);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
-.lp-body ol.steps li::before{content:counter(s);width:32px;height:32px;border-radius:50%;background:var(--text);color:var(--bg);display:grid;place-content:center;font:700 15px/1 system-ui,sans-serif}
-.lp .needs{font:400 16px/1.5 var(--serif);background:var(--panel2);border-radius:10px;padding:14px 16px;margin:0 0 14px}
-.lp .dl{display:flex;flex-wrap:wrap;gap:10px}
-.lp .more{display:grid;gap:8px}
-.lp .more a{font:400 17px/1.4 var(--serif);color:var(--text)}
-@media (max-width:760px){.lp-top,.lp-body{grid-template-columns:1fr}}
+/* Music Learning: Jim's portfolio of instruments, devices and experiments.
+   Dark and full-bleed, like a gallery: the work is the colour. Each project
+   page takes its own colours from learning.yml (bg, accent, ink). */
+.learnmode #view,.learnmode #sort,.learnmode .size,.learnmode #q,.learnmode #chips{display:none}
+body.learnmode{--bg:#0d0b0a;--panel:#171412;--panel2:#211d1a;--line:#2e2925;--text:#f3ead6;--dim:#a79e8f;background:var(--lbg,#0d0b0a);color:var(--link,#f3ead6);transition:background .5s ease}
+.learnmode main{max-width:none;padding:0 0 0}
+.bleed{width:100%}
+.learn-head{padding:clamp(36px,6vw,90px) clamp(18px,5vw,72px) clamp(28px,4vw,56px);max-width:1500px;margin:0 auto}
+.learn-head h2{margin:0;font:800 clamp(64px,11vw,184px)/.86 "Besley",Georgia,serif;letter-spacing:-.02em;color:#f3ead6}
+.learn-head h2 span{display:block;color:#f2b100}
+.learn-head p{margin:26px 0 0;max-width:34em;font:400 clamp(18px,1.8vw,23px)/1.55 var(--serif);color:#cfc5b4}
+.mosaic{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(220px,24vw,380px);gap:6px;padding:0 6px 6px}
+.tile{position:relative;overflow:hidden;display:block;color:#fff;text-decoration:none;background:var(--tbg,#222);grid-column:span 4}
+.tile:nth-child(1){grid-column:span 8;grid-row:span 2}
+.tile:nth-child(4),.tile:nth-child(5){grid-column:span 6}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .6s ease;filter:saturate(1.05)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.78) 100%);transition:opacity .4s ease}
+.tile:hover img,.tile:focus-visible img{transform:scale(1.05)}
+.tile:focus-visible{outline:3px solid #f2b100;outline-offset:-3px}
+.tile .cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:clamp(16px,2.2vw,32px)}
+.tile .kind{font:600 13px/1 system-ui,sans-serif;letter-spacing:.02em;color:var(--tacc,#f2b100)}
+.tile h3{margin:10px 0 0;font:800 clamp(28px,3.2vw,46px)/.98 "Besley",Georgia,serif;text-wrap:balance;text-shadow:0 2px 24px rgba(0,0,0,.4)}
+.tile:nth-child(1) h3{font-size:clamp(44px,6vw,96px)}
+.tile p{margin:10px 0 0;max-width:30em;font:400 17px/1.45 var(--serif);color:#e9e2d4;max-height:0;opacity:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease}
+.tile:hover p,.tile:focus-visible p,.tile:nth-child(1) p{max-height:6em;opacity:1}
+.tile .bar{display:block;height:4px;width:44px;background:var(--tacc,#f2b100);margin-top:14px;transition:width .5s ease}
+.tile:hover .bar{width:120px}
+@media (max-width:860px){.mosaic{grid-template-columns:minmax(0,1fr);grid-auto-rows:clamp(230px,62vw,360px)}.mosaic .tile{grid-column:1/-1;grid-row:auto}.mosaic .tile h3,.mosaic .tile:nth-child(1) h3{font-size:clamp(30px,8vw,44px)}.tile p{display:none}}
+
+.lp{color:var(--link)}
+.lp a{color:inherit}
+.lp-hero{position:relative;min-height:min(86vh,860px);display:flex;align-items:flex-end;overflow:hidden;background:var(--lbg)}
+.lp-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:lpzoom 14s ease-out both}
+@keyframes lpzoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+.lp-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.4) 0%,transparent 24%,transparent 38%,var(--lbg) 96%),linear-gradient(90deg,color-mix(in srgb,var(--lbg) 80%,transparent) 0%,transparent 62%)}
+.lp-hero .in{position:relative;z-index:2;width:100%;max-width:1500px;margin:0 auto;padding:0 clamp(18px,5vw,72px) clamp(30px,5vw,64px)}
+.lp .back{position:absolute;z-index:3;top:22px;left:clamp(18px,5vw,72px);font:600 15px/1 system-ui,sans-serif;color:#fff;text-decoration:none;background:rgba(0,0,0,.45);backdrop-filter:blur(8px);padding:11px 16px;border-radius:999px}
+.lp .kind{font:600 15px/1 system-ui,sans-serif;color:var(--lacc)}
+.lp h2{margin:14px 0 16px;font:800 clamp(56px,10vw,168px)/.86 "Besley",Georgia,serif;letter-spacing:-.02em;text-wrap:balance;max-width:11em}
+.lp .sum{margin:0 0 28px;max-width:30em;font:400 clamp(20px,2.2vw,27px)/1.45 var(--serif)}
+.lp .btns{display:flex;flex-wrap:wrap;gap:12px}
+.lp .btn{font:600 16px/1 system-ui,sans-serif;padding:16px 22px;border-radius:999px;text-decoration:none;border:1.5px solid currentColor;color:inherit}
+.lp .btn.main{background:var(--lacc);border-color:var(--lacc);color:var(--lonacc,#141414)}
+.lp-wrap{max-width:1500px;margin:0 auto;padding:0 clamp(18px,5vw,72px)}
+.lp-play{margin:clamp(30px,5vw,70px) auto 0}
+.stage{position:relative;aspect-ratio:16/10;max-height:86vh;width:100%;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.stage img{width:100%;height:100%;object-fit:cover;filter:brightness(.55)}
+.stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+.stage .go{position:absolute;inset:0;margin:auto;width:fit-content;height:fit-content;display:flex;align-items:center;gap:16px;font:600 20px/1 system-ui,sans-serif;color:#fff;background:none;border:0;cursor:pointer}
+.stage .go i{width:92px;height:92px;border-radius:50%;background:var(--lacc);display:grid;place-content:center;transition:transform .25s ease}
+.stage .go i::before{content:"";border-left:26px solid var(--lonacc,#141414);border-top:16px solid transparent;border-bottom:16px solid transparent;margin-left:7px}
+.stage .go:hover i{transform:scale(1.08)}
+.stage .go:focus-visible{outline:3px solid #fff;outline-offset:8px;border-radius:999px}
+.lp-play .note{margin:14px 2px 0;font:400 15px/1.5 system-ui,sans-serif;opacity:.75}
+.lp-play .note a{margin-left:6px}
+.lp-lead{margin:clamp(50px,8vw,110px) 0 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(20px,4vw,60px)}
+.lp h3{margin:0 0 16px;font:800 clamp(26px,2.6vw,34px)/1.1 "Besley",Georgia,serif;color:var(--lacc)}
+.lp-lead p{margin:0 0 18px;font:400 clamp(20px,2vw,25px)/1.55 var(--serif)}
+.lp-cols{margin-top:clamp(40px,6vw,80px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,60px)}
+.lp ul{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.lp ul li{font:400 18px/1.55 var(--serif);padding-left:22px;position:relative}
+.lp ul li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:50%;background:var(--lacc)}
+.lp-install{margin-top:clamp(40px,6vw,80px)}
+.lp ol.steps{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.lp ol.steps li{counter-increment:s;padding:22px;border-radius:14px;background:color-mix(in srgb,var(--link) 7%,transparent);font:400 17px/1.55 var(--serif)}
+.lp ol.steps li::before{content:counter(s);display:block;font:800 46px/1 "Besley",Georgia,serif;color:var(--lacc);margin-bottom:12px}
+.lp .needs{font:400 18px/1.5 var(--serif);margin:0 0 18px;max-width:44em}
+.lp .plain{font:400 19px/1.55 var(--serif);margin:0}
+.lp .dl{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.lp-gallery{margin:clamp(50px,8vw,110px) 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:6px;padding:0 6px}
+.lp-gallery figure{margin:0;position:relative;overflow:hidden;background:#000}
+.lp-gallery figure:first-child:nth-last-child(odd),.lp-gallery figure:only-child{grid-column:1/-1}
+.lp-gallery img{width:100%;height:100%;max-height:80vh;object-fit:cover;display:block}
+.lp-gallery figcaption{position:absolute;left:0;bottom:0;padding:14px 18px;font:600 15px/1.3 system-ui,sans-serif;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.6));width:100%;box-sizing:border-box}
+.lp-more{margin-top:clamp(40px,6vw,80px)}
+.lp-more a{display:block;font:400 20px/1.4 var(--serif);padding:14px 0;border-top:1px solid color-mix(in srgb,var(--link) 22%,transparent);text-decoration:none}
+.lp-more a:hover{color:var(--lacc)}
+.lp a.lp-next{color:#fff}
+.lp-next{display:block;position:relative;margin-top:clamp(60px,9vw,130px);height:clamp(260px,40vw,520px);overflow:hidden;color:#fff;text-decoration:none}
+.lp-next img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.38) saturate(.9);transition:transform 1.2s ease}
+.lp-next::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,0,0,.65),transparent 70%)}
+.lp-next:hover img{transform:scale(1.04)}
+.lp-next span{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;height:100%;padding:0 clamp(18px,5vw,72px);font:600 16px/1 system-ui,sans-serif}
+.lp-next b{display:block;margin-top:14px;font:800 clamp(44px,7vw,110px)/.9 "Besley",Georgia,serif}
+@media (max-width:760px){.lp-lead,.lp-cols{grid-template-columns:1fr}.lp-gallery{grid-template-columns:1fr}.lp-hero{min-height:78vh}.stage{aspect-ratio:3/4}}
+@media (prefers-reduced-motion:reduce){.lp-hero>img{animation:none}}
 .by-m{display:none}
 @media (max-width:620px){
   /* header: stack the subtitle under the title */
@@ -480,40 +521,67 @@ const save = () => { try { localStorage.setItem("wl-state", JSON.stringify({sour
 
 /* ---------- Music Learning ---------- */
 const learnId = () => (location.hash.match(/^#learn\/([\w-]+)/) || [])[1] || "";
-const learnPic = p => p.image ? `<img src="${esc(p.image)}" alt="" loading="lazy">` : `<div class="type">${esc(p.name)}</div>`;
 const learnLink = (l, cls = "btn") => safeUrl(l.url) ? `<a class="${cls}${l.main ? " main" : ""}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>` : "";
+const hex = c => /^#[0-9a-f]{3,8}$/i.test(c || "") ? c : "";
+// dark or light text on a colour
+const onColour = c => { const h = hex(c).slice(1); if (h.length < 6) return "#141414"; const [r, g, b] = [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16)); return (r * 299 + g * 587 + b * 114) / 1000 > 140 ? "#141414" : "#ffffff"; };
+function learnTheme(p) {
+  const st = document.body.style;
+  if (!p) { ["--lbg", "--link", "--lacc", "--lonacc"].forEach(v => st.removeProperty(v)); return; }
+  const bg = hex(p.bg) || "#0d0b0a";
+  st.setProperty("--lbg", bg);
+  st.setProperty("--link", hex(p.ink) || (onColour(bg) === "#141414" ? "#141414" : "#f3ead6"));
+  st.setProperty("--lacc", hex(p.accent) || "#f2b100");
+  st.setProperty("--lonacc", onColour(hex(p.accent) || "#f2b100"));
+}
 function renderLearning() {
-  const main = $("#main"), id = learnId(), p = LEARN.find(x => x.id === id);
+  const main = $("#main"), id = learnId(), i = LEARN.findIndex(x => x.id === id), p = LEARN[i];
   $("#stats").innerHTML = `<b>${LEARN.length}</b> projects`;
+  learnTheme(p);
   if (!p) {
     main.innerHTML = `<div class="learn">
-      <div class="learn-head"><h2>Music Learning</h2>
-        <p>Instruments, devices and experiments to learn from and play with. Each one has a page with what it is, how it works, what it teaches, and how to install it.</p></div>
-      <div class="learn-grid">${LEARN.map(x => `<a class="lcard" href="#learn/${esc(x.id)}">
-        <div class="pic">${learnPic(x)}</div>
-        <div class="txt"><div class="kind">${esc(x.kind || "")}</div><h3>${esc(x.name)}</h3><p>${esc(x.summary || "")}</p></div></a>`).join("")}</div></div>`;
+      <div class="learn-head"><h2>Music<span>Learning</span></h2>
+        <p>Instruments, devices and experiments by Forrest James. Play them, take them apart, and use them in your own music.</p></div>
+      <div class="mosaic">${LEARN.map(x => `<a class="tile" href="#learn/${esc(x.id)}" style="--tbg:${hex(x.bg) || "#222"};--tacc:${hex(x.accent) || "#f2b100"}">
+        ${x.image ? `<img src="${esc(x.image)}" alt="" loading="lazy">` : ""}
+        <div class="cap"><div class="kind">${esc(x.kind || "")}</div><h3>${esc(x.name)}</h3><p>${esc(x.summary || "")}</p><i class="bar"></i></div></a>`).join("")}</div></div>`;
     return;
   }
-  const list = (arr, tag = "ul") => (arr || []).length ? `<${tag}${tag === "ol" ? ' class="steps"' : ""}>${arr.map(x => `<li><span>${esc(x)}</span></li>`).join("")}</${tag}>` : "";
-  const links = p.links || [], downloads = p.downloads || [];
+  const list = arr => `<ul>${arr.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
+  const links = p.links || [], downloads = p.downloads || [], install = p.install || [];
   const top = [...downloads.filter(l => l.main), ...links.filter(l => l.main)];
   const more = links.filter(l => !l.main);
+  const next = LEARN[(i + 1) % LEARN.length];
+  const embed = safeUrl(p.embed);
   main.innerHTML = `<article class="lp">
-    <a class="back" href="#learn">All projects</a>
-    <div class="lp-top">
-      <div class="pic">${learnPic(p)}</div>
-      <div><div class="kind">${esc(p.kind || "")}</div><h2>${esc(p.name)}</h2>
+    <section class="lp-hero">
+      ${p.image ? `<img src="${esc(p.image)}" alt="">` : ""}
+      <a class="back" href="#learn">All projects</a>
+      <div class="in"><div class="kind">${esc(p.kind || "")}</div><h2>${esc(p.name)}</h2>
         ${p.summary ? `<p class="sum">${esc(p.summary)}</p>` : ""}
         <div class="btns">${top.map(l => learnLink(l)).join("")}</div></div>
+    </section>
+    ${embed ? `<div class="lp-wrap lp-play"><h3>Play it here</h3>
+      <div class="stage" id="stage">${(p.gallery?.[0]?.image || p.image) ? `<img src="${esc(p.gallery?.[0]?.image || p.image)}" alt="">` : ""}
+        <button class="go" type="button" id="go"><i></i>Start ${esc(p.name)}</button></div>
+      <p class="note">Sound starts when you press play inside it. For MIDI out, use Chrome or Edge.<a href="${esc(embed)}" target="_blank" rel="noopener">Open full screen</a></p></div>` : ""}
+    <div class="lp-wrap">
+      ${(p.about || []).length ? `<section class="lp-lead"><h3>What it is</h3><div>${p.about.map(x => `<p>${esc(x)}</p>`).join("")}</div></section>` : ""}
+      <div class="lp-cols">
+        ${(p.how || []).length ? `<section><h3>How it works</h3>${list(p.how)}</section>` : ""}
+        ${(p.learn || []).length ? `<section><h3>What you'll learn</h3>${list(p.learn)}</section>` : ""}
+      </div>
+      ${install.length || p.needs ? `<section class="lp-install"><h3>${downloads.length ? "Install" : "How to use it"}</h3>
+        ${p.needs ? `<p class="needs"><b>You need:</b> ${esc(p.needs)}</p>` : ""}
+        ${install.length > 1 ? `<ol class="steps">${install.map(x => `<li>${esc(x)}</li>`).join("")}</ol>` : install.map(x => `<p class="plain">${esc(x)}</p>`).join("")}
+        ${downloads.length ? `<div class="dl">${downloads.map(l => learnLink(l)).join("")}</div>` : ""}</section>` : ""}
     </div>
-    <div class="lp-body">
-      ${(p.about || []).length ? `<section class="wide"><h3>What it is</h3>${p.about.map(x => `<p>${esc(x)}</p>`).join("")}</section>` : ""}
-      ${(p.how || []).length ? `<section><h3>How it works</h3>${list(p.how)}</section>` : ""}
-      ${(p.learn || []).length ? `<section><h3>What you'll learn</h3>${list(p.learn)}</section>` : ""}
-      ${(p.install || []).length || p.needs ? `<section class="wide"><h3>${downloads.length ? "Install" : "How to use it"}</h3>${p.needs ? `<p class="needs"><b>You need:</b> ${esc(p.needs)}</p>` : ""}${(p.install || []).length > 1 ? list(p.install, "ol") : (p.install || []).map(x => `<p>${esc(x)}</p>`).join("")}</section>` : ""}
-      ${downloads.length ? `<section><h3>Downloads</h3><div class="dl">${downloads.map(l => learnLink(l)).join("")}</div></section>` : ""}
-      ${more.length ? `<section><h3>More</h3><div class="more">${more.map(l => learnLink(l, "")).join("")}</div></section>` : ""}
-    </div></article>`;
+    ${(p.gallery || []).length ? `<div class="lp-gallery">${p.gallery.map(g => `<figure><img src="${esc(g.image)}" alt="${esc(g.caption || "")}" loading="lazy">${g.caption ? `<figcaption>${esc(g.caption)}</figcaption>` : ""}</figure>`).join("")}</div>` : ""}
+    ${more.length ? `<div class="lp-wrap lp-more"><h3>More to play</h3>${more.map(l => learnLink(l, "")).join("")}</div>` : ""}
+    ${next && next !== p ? `<a class="lp-next" href="#learn/${esc(next.id)}">${next.image ? `<img src="${esc(next.image)}" alt="" loading="lazy">` : ""}<span>Next project<b>${esc(next.name)}</b></span></a>` : ""}
+  </article>`;
+  const go = $("#go");
+  if (go) go.onclick = () => { $("#stage").innerHTML = `<iframe src="${esc(embed)}" title="${esc(p.name)}" allow="autoplay; midi; fullscreen; clipboard-write" allowfullscreen></iframe>`; };
 }
 addEventListener("hashchange", () => {
   // Back and forward between the project list and a project page
@@ -867,6 +935,7 @@ const fmtDate = d => new Date(d+"T12:00:00").toLocaleDateString(undefined,{month
 function render() {
   document.body.classList.toggle("digmode", isDig());
   document.body.classList.toggle("learnmode", isLearn());
+  if (!isLearn()) learnTheme(null);
   if (isLearn()) return renderLearning();
   if (isDig()) return renderDig();
   const items = filtered(), main = $("#main");
