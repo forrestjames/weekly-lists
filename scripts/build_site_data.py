@@ -177,6 +177,30 @@ def bandcamp_cover(artist, title):
     return ""
 
 
+def deezer_cover(artist, title, kind):
+    """Deezer's public catalogue: often has records Spotify and Apple lack."""
+    q = urllib.parse.urlencode({"q": f'artist:"{artist}" {"track" if kind == "track" else "album"}:"{title}"'})
+    data = json.loads(fetch(f"https://api.deezer.com/search/{'track' if kind == 'track' else 'album'}?{q}"))
+    for r in data.get("data", [])[:8]:
+        name = r.get("title", "")
+        who = (r.get("artist") or {}).get("name", "")
+        alb = r.get("album") or r
+        if same_title(title, name) and words(artist) & words(who):
+            return alb.get("cover_xl") or alb.get("cover_big") or ""
+    return ""
+
+
+def musicbrainz_cover(artist, title):
+    """MusicBrainz plus the Cover Art Archive: good for older and reissued records."""
+    q = urllib.parse.urlencode({"query": f'releasegroup:"{title}" AND artist:"{artist}"', "fmt": "json", "limit": 5})
+    data = json.loads(fetch(f"https://musicbrainz.org/ws/2/release-group/?{q}"))
+    for rg in data.get("release-groups", []):
+        who = " ".join(a.get("name", "") for a in rg.get("artist-credit", []) if isinstance(a, dict))
+        if same_title(title, rg.get("title", "")) and (words(artist) & words(who) or "various" in artist.lower()):
+            return f"https://coverartarchive.org/release-group/{rg['id']}/front-500"
+    return ""
+
+
 def other_cover(it):
     """A cover for a record Spotify doesn't have, or has without art."""
     pages = [u for u in (it.get("bandcamp_url"), it.get("link")) if u and "spotify.com" not in u]
@@ -188,14 +212,25 @@ def other_cover(it):
         except Exception:  # noqa: BLE001
             continue
     kind = "track" if (it.get("kind") or "").lower() == "track" else "album"
-    for fn in (lambda: itunes_cover(it.get("artist", ""), it.get("title", ""), kind),
-               lambda: bandcamp_cover(it.get("artist", ""), it.get("title", ""))):
+    artist, title = it.get("artist", ""), it.get("title", "")
+    album = it.get("album") if kind == "track" and it.get("album") else ""
+    tries = [("apple", lambda: itunes_cover(artist, title, kind)),
+             ("deezer", lambda: deezer_cover(artist, title, kind)),
+             ("bandcamp", lambda: bandcamp_cover(artist, title))]
+    if album:   # a track's album cover is just as good
+        tries += [("apple album", lambda: itunes_cover(artist, album, "album")),
+                  ("deezer album", lambda: deezer_cover(artist, album, "album"))]
+    tries.append(("musicbrainz", lambda: musicbrainz_cover(artist, album or title)))
+    why = []
+    for name, fn in tries:
         try:
             u = fn()
             if u and image_ok(u):
                 return u
-        except Exception:  # noqa: BLE001
-            continue
+            why.append(f"{name}: {'no match' if not u else 'bad image'}")
+        except Exception as e:  # noqa: BLE001
+            why.append(f"{name}: {e}")
+    print(f"  Cover search for {artist} - {title}: " + "; ".join(why), file=sys.stderr)
     return ""
 
 
