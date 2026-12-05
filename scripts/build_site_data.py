@@ -175,7 +175,10 @@ def bandcamp_api_cover(artist, title, kind):
     for r in ((data.get("auto") or {}).get("results") or [])[:10]:
         if same_title(title, r.get("name", "")) and (words(artist) & words(r.get("band_name", "")) or "various" in artist.lower()):
             img = r.get("img") or ""
-            return re.sub(r"_\d+(\.\w+)?$", "_16.jpg", img) if img else ""   # _16 is the 700px cover
+            if not img:
+                return ""
+            img = re.sub(r"/img/(\d+)_", r"/img/a\1_", img)   # album and track covers carry an "a" before the number
+            return re.sub(r"_\d+(\.\w+)?$", "_16.jpg", img)   # _16 is the 700px cover
     return ""
 
 
