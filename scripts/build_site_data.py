@@ -773,7 +773,19 @@ def add_design_art(archive, previous, key="design"):
         print(f"::warning title={EDITIONS[key]['name']} picks without a picture::" + " | ".join(missing))
 
 
+def write_learning():
+    """learning.yml (the Music Learning tab) becomes site/data/learning.json."""
+    src = ROOT / "learning.yml"
+    if not src.exists():
+        return
+    import yaml
+    data = yaml.safe_load(src.read_text()) or {}
+    write(OUT / "learning.json", {"projects": data.get("projects", [])})
+    print(f"Music Learning: {len(data.get('projects', []))} project(s).")
+
+
 def main():
+    write_learning()
     latest, archive = {}, {}
     for key, meta in EDITIONS.items():
         weeks = load_weeks(key)

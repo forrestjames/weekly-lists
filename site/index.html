@@ -151,18 +151,32 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
 .dig .ph{position:static;inset:auto;display:block;width:100%;height:100%}
 .dig :focus-visible{outline:3px solid var(--kraft);outline-offset:3px}
 
-/* Shopfront: cream sign-writing on a dark green fascia, with a painted frame */
-.dig-mast{background:var(--front);color:var(--cream);border-radius:4px;padding:clamp(18px,3vw,30px)}
-.dig-sign{border:2px solid var(--cream);outline:1px solid var(--cream);outline-offset:-9px;padding:clamp(22px,4vw,46px) clamp(18px,4vw,48px);text-align:center;position:relative}
-.dig-sign h2{margin:0;font:800 clamp(42px,8.4vw,112px)/.95 var(--sign);letter-spacing:.01em;color:var(--cream);text-wrap:balance}
-.dig-sign .under{margin:14px auto 0;font:400 clamp(16px,1.7vw,20px)/1.4 var(--typed);color:var(--cream);opacity:.85;max-width:34em}
-.dig-ticket{position:absolute;top:-14px;right:clamp(12px,3vw,34px);background:var(--sticker);color:#fff;font:700 15px/1.15 var(--typed);
-  padding:10px 12px;transform:rotate(4deg);box-shadow:0 2px 0 rgba(0,0,0,.25);text-align:center}
-.dig-ticket b{display:block;font:800 24px/1 var(--sign)}
-.dig-intro{font:400 clamp(19px,2vw,23px)/1.6 var(--serif);max-width:36em;margin:clamp(22px,3vw,32px) auto 24px;text-align:center;text-wrap:pretty}
-.dig-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;padding-bottom:6px}
-.dig-actions a,.dig-actions select{font:700 15px/1 var(--typed);padding:13px 18px;border-radius:2px;text-decoration:none;border:2px solid var(--cream);color:var(--cream);background:transparent}
-.dig-actions a.play{background:var(--cream);color:var(--front)}
+/* The masthead is a record sleeve, after the African compilations of the
+   70s and their reissues: a thick printed frame, a grid of photos in two
+   inks, a bold Clarendon title on a colour band, a catalogue number and a
+   label roundel. */
+.dig{--oil:#f2b100;--hib:#cf2e1f;--palm:#0f6b47;--ink:#141414;--paper:#f3ead6}
+.dig-sleeve{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:var(--hib);
+  border:clamp(10px,1.6vw,18px) solid var(--oil);box-shadow:0 0 0 clamp(5px,.8vw,8px) var(--hib),0 30px 50px -30px rgba(0,0,0,.6)}
+.dig-photos{display:grid;grid-template-columns:repeat(3,1fr);aspect-ratio:1;background:var(--ink)}
+.dig-photos div{position:relative;overflow:hidden;background:var(--palm)}
+.dig-photos div:nth-child(3n+2){background:var(--hib)}
+.dig-photos div:nth-child(4n+3){background:var(--oil)}
+.dig-photos img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.25);mix-blend-mode:multiply}
+.dig-face{display:flex;flex-direction:column;justify-content:space-between;padding:clamp(22px,3.4vw,44px);color:var(--paper);gap:22px}
+.dig-cat{display:flex;justify-content:space-between;gap:12px;font:700 15px/1.3 var(--typed);color:var(--oil)}
+.dig-face h2{margin:0;font:800 clamp(52px,7.4vw,108px)/.9 var(--sign);color:var(--paper);letter-spacing:-.01em}
+.dig-face h2 span{display:block;color:var(--oil)}
+.dig-face .under{margin:0 0 18px;font:400 16px/1.5 var(--typed)}
+.dig-band{display:grid;grid-template-columns:repeat(4,1fr);height:16px;margin:0 calc(-1*clamp(22px,3.4vw,44px)) calc(-1*clamp(22px,3.4vw,44px))}
+.dig-band i:nth-child(1){background:var(--oil)}.dig-band i:nth-child(2){background:var(--palm)}.dig-band i:nth-child(3){background:var(--paper)}.dig-band i:nth-child(4){background:var(--ink)}
+.dig-roundel{position:absolute;left:clamp(18px,3vw,40px);bottom:-52px;width:116px;height:116px;border-radius:50%;background:var(--oil);color:var(--ink);
+  display:grid;place-content:center;text-align:center;font:700 13px/1.25 var(--typed);box-shadow:0 0 0 6px var(--ink),0 0 0 8px var(--oil);z-index:1}
+.dig-roundel b{font:800 28px/1 var(--sign);display:block}
+.dig-intro{font:400 clamp(19px,2vw,23px)/1.6 var(--serif);max-width:36em;margin:clamp(72px,8vw,92px) 0 22px;text-wrap:pretty}
+.dig-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.dig-actions a,.dig-actions select{font:700 15px/1 var(--typed);padding:14px 18px;border-radius:2px;text-decoration:none;border:2px solid var(--text);color:var(--text);background:transparent}
+.dig-actions a.play{background:var(--hib);border-color:var(--hib);color:#fff}
 .dig-actions select option{color:#000}
 
 /* The shape of the set */
@@ -176,31 +190,32 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
 
 /* Record of the Week: in the shop window, with a typed card beside it */
 .dig-rotw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;margin:clamp(44px,7vw,80px) 0 0}
-.dig-rotw .sleeve{aspect-ratio:1;background:var(--front);box-shadow:0 1px 0 rgba(0,0,0,.08),0 22px 40px -18px rgba(0,0,0,.45);transform:rotate(-1.2deg)}
+.dig-rotw{background:var(--palm);color:var(--paper);padding:clamp(22px,4vw,52px);border-top:16px solid var(--oil)}
+.dig-rotw .sleeve{aspect-ratio:1;background:var(--ink);border:12px solid var(--paper);box-shadow:16px 16px 0 var(--ink)}
 .dig-rotw .sleeve img{width:100%;height:100%;object-fit:cover;display:block}
 .dig-rotw .sleeve .blank{width:100%;height:100%;display:grid;place-content:center;color:var(--cream);font:800 clamp(26px,3.6vw,44px)/1.05 var(--sign);text-align:center;padding:24px}
-.dig-rotw .what{font:700 15px/1.3 var(--typed);margin:0 0 12px;color:var(--sticker)}
+.dig-rotw .what{font:700 15px/1.3 var(--typed);margin:0 0 12px;color:var(--oil)}
 .dig-rotw h4{margin:0;font:800 clamp(30px,4vw,52px)/1.02 var(--sign);text-wrap:balance}
-.dig-rotw .who{font:400 16px/1.5 var(--typed);margin:14px 0 18px;color:var(--dim)}
+.dig-rotw .who{font:400 16px/1.5 var(--typed);margin:14px 0 18px;opacity:.85}
 .dig-rotw p{margin:0 0 22px;font:400 clamp(18px,1.8vw,21px)/1.62 var(--serif);max-width:32em}
-.dig-rotw .go{display:inline-block;font:700 15px/1 var(--typed);background:var(--text);color:var(--bg);padding:13px 18px;border-radius:2px;text-decoration:none}
+.dig-rotw .go{display:inline-block;font:700 15px/1 var(--typed);background:var(--oil);color:var(--ink);padding:14px 18px;border-radius:2px;text-decoration:none}
 
 /* Artist and label: index cards pinned up behind the counter */
 .dig-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:clamp(44px,6vw,72px)}
-.panel{background:var(--card);border:1px solid var(--line);border-top:10px solid var(--kraft);padding:clamp(22px,3vw,34px);box-shadow:0 14px 30px -22px rgba(0,0,0,.35)}
-.panel.label{border-top-color:var(--front)}
-.panel .what{font:700 15px/1.3 var(--typed);margin:0 0 10px;color:var(--dim)}
+.panel{background:var(--hib);color:var(--paper);padding:clamp(22px,3vw,36px);border-left:14px solid var(--oil)}
+.panel.label{background:var(--ink);border-left-color:var(--palm)}
+.panel .what{font:700 15px/1.3 var(--typed);margin:0 0 10px;color:var(--oil)}
 .panel h4{margin:0 0 14px;font:800 clamp(30px,3.4vw,44px)/1.04 var(--sign);text-wrap:balance}
 .panel p{margin:0 0 18px;font:400 18px/1.62 var(--serif)}
 .panel ol{margin:0;padding:0;list-style:none;counter-reset:n}
-.panel li{counter-increment:n;padding:10px 0;border-top:1px dashed var(--line);font:400 16px/1.4 var(--typed);display:flex;gap:12px}
-.panel li::before{content:counter(n) ".";color:var(--dim);min-width:18px}
-.panel li small{color:var(--dim);margin-left:auto;padding-left:10px;white-space:nowrap;font:inherit}
+.panel li{counter-increment:n;padding:10px 0;border-top:1px solid rgba(255,255,255,.3);font:400 16px/1.4 var(--typed);display:flex;gap:12px}
+.panel li::before{content:counter(n) ".";color:var(--oil);min-width:18px}
+.panel li small{opacity:.8;margin-left:auto;padding-left:10px;white-space:nowrap;font:inherit}
 
 /* The running order, with crate dividers to show one section */
 .dig-run{margin-top:clamp(56px,8vw,96px)}
 .dig-filter{display:flex;flex-wrap:wrap;gap:8px 6px;align-items:flex-end;border-bottom:3px solid var(--text)}
-.dig-filter button{font:800 16px/1 var(--sign);padding:14px 16px 12px;border:0;border-radius:8px 8px 0 0;background:var(--kraft);color:var(--ink);cursor:pointer;opacity:.62;display:inline-flex;gap:8px;align-items:baseline}
+.dig-filter button{font:800 16px/1 var(--sign);padding:14px 16px 12px;border:0;border-radius:8px 8px 0 0;background:var(--side,var(--ink));color:#fff;cursor:pointer;opacity:.55;display:inline-flex;gap:8px;align-items:baseline}
 .dig-filter button i{display:none}
 .dig-filter button small{font:400 13px/1 var(--typed)}
 .dig-filter button[aria-pressed="true"]{opacity:1;padding-top:18px}
@@ -262,8 +277,54 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
   .trk .num{font-size:20px}
   .trk .stamp{grid-column:3;transform:none;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
   .trk .stamp .y{font-size:18px;margin:0}
-  .dig-ticket{position:static;display:inline-block;margin-bottom:14px}
+  .dig-sleeve{grid-template-columns:1fr}
+  .dig-roundel{left:auto;right:18px;bottom:-44px;width:96px;height:96px}
 }
+/* Music Learning: the projects, instruments and devices, each with its own
+   page. Calm and practical, like a good manual: big pictures, clear steps. */
+.digmode.learnmode #view,.learnmode #view,.learnmode #sort,.learnmode .size,.learnmode #q,.learnmode #chips{display:none}
+.learn{max-width:1180px;margin:0 auto}
+.learn-head{margin:10px 0 34px;max-width:46em}
+.learn-head h2{margin:0;font:800 clamp(40px,6vw,72px)/1 var(--sign,Georgia),Georgia,serif;letter-spacing:-.01em}
+.learn-head p{margin:14px 0 0;font:400 clamp(18px,1.9vw,21px)/1.6 var(--serif);color:var(--dim)}
+.learn-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px}
+.lcard{display:block;text-decoration:none;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:transform .15s ease}
+.lcard:hover{transform:translateY(-3px)}
+.lcard:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+.lcard .pic{aspect-ratio:16/10;background:var(--panel2);overflow:hidden;position:relative}
+.lcard .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.lcard .pic .type{position:absolute;inset:0;display:grid;place-content:center;padding:24px;text-align:center;font:800 32px/1.05 "Besley",Georgia,serif;background:#2E3A8C;color:#F2C14E}
+.lcard .txt{padding:18px 20px 22px}
+.lcard .kind{font:600 13px/1 system-ui,sans-serif;color:var(--dim)}
+.lcard h3{margin:8px 0 6px;font:800 25px/1.15 "Besley",Georgia,serif}
+.lcard p{margin:0;font:400 16.5px/1.5 var(--serif);color:var(--dim)}
+.lp{max-width:1000px;margin:0 auto}
+.lp .back{display:inline-block;margin:0 0 22px;font:600 15px/1 system-ui,sans-serif;color:var(--text);text-decoration:none;border-bottom:2px solid var(--line);padding-bottom:4px}
+.lp-top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(22px,4vw,48px);align-items:center}
+.lp-top .pic{aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:var(--panel2);border:1px solid var(--line)}
+.lp-top .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.lp-top .pic .type{height:100%;display:grid;place-content:center;padding:30px;text-align:center;font:800 40px/1.05 "Besley",Georgia,serif;background:#2E3A8C;color:#F2C14E}
+.lp .kind{font:600 14px/1 system-ui,sans-serif;color:var(--dim)}
+.lp h2{margin:10px 0 12px;font:800 clamp(36px,5vw,58px)/1.02 "Besley",Georgia,serif;text-wrap:balance}
+.lp .sum{margin:0 0 22px;font:400 clamp(19px,2vw,22px)/1.55 var(--serif)}
+.lp .btns{display:flex;flex-wrap:wrap;gap:10px}
+.lp .btn{font:600 15px/1 system-ui,sans-serif;padding:14px 18px;border-radius:8px;text-decoration:none;border:1.5px solid var(--text);color:var(--text)}
+.lp .btn.main{background:var(--text);color:var(--bg)}
+.lp-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 48px;margin-top:clamp(40px,6vw,64px)}
+.lp-body section{min-width:0}
+.lp-body section.wide{grid-column:1/-1}
+.lp-body h3{margin:0 0 12px;font:800 24px/1.2 "Besley",Georgia,serif;padding-top:16px;border-top:3px solid var(--text)}
+.lp-body p{margin:0 0 14px;font:400 18px/1.65 var(--serif);max-width:40em}
+.lp-body ul{margin:0;padding-left:20px;font:400 17px/1.6 var(--serif)}
+.lp-body ul li{margin-bottom:8px}
+.lp-body ol.steps{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:12px}
+.lp-body ol.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start;font:400 17px/1.6 var(--serif);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.lp-body ol.steps li::before{content:counter(s);width:32px;height:32px;border-radius:50%;background:var(--text);color:var(--bg);display:grid;place-content:center;font:700 15px/1 system-ui,sans-serif}
+.lp .needs{font:400 16px/1.5 var(--serif);background:var(--panel2);border-radius:10px;padding:14px 16px;margin:0 0 14px}
+.lp .dl{display:flex;flex-wrap:wrap;gap:10px}
+.lp .more{display:grid;gap:8px}
+.lp .more a{font:400 17px/1.4 var(--serif);color:var(--text)}
+@media (max-width:760px){.lp-top,.lp-body{grid-template-columns:1fr}}
 .by-m{display:none}
 @media (max-width:620px){
   /* header: stack the subtitle under the title */
@@ -409,11 +470,54 @@ const MUSIC = [];
 const isMusicList = v => MUSIC.includes(v);
 const isDesign = () => (SRC[state.source] || {}).type === "design";   // Design Shelf and other shop lists
 const isDig = () => (SRC[state.source] || {}).type === "dig";         // The Weekly Dig: its own issue page
-const DIG = {};                                                        // dig id -> its weeks (issues), newest first
+const DIG = {};
+const LEARN = [];                                                      // Music Learning projects (data/learning.json)
+const isLearn = () => state.source === "learn";                                                        // dig id -> its weeks (issues), newest first
 
 const state = { source:"all", view:"grid", q:"", sort:"date", genre:"" , albums:[], meta:{} };
 try { Object.assign(state, JSON.parse(localStorage.getItem("wl-state")||"{}"), {albums:[],meta:{}}); } catch {}
 const save = () => { try { localStorage.setItem("wl-state", JSON.stringify({source:state.source,view:state.view,sort:state.sort,size:$("#size").value,theme:document.documentElement.dataset.theme||""})); } catch {} };
+
+/* ---------- Music Learning ---------- */
+const learnId = () => (location.hash.match(/^#learn\/([\w-]+)/) || [])[1] || "";
+const learnPic = p => p.image ? `<img src="${esc(p.image)}" alt="" loading="lazy">` : `<div class="type">${esc(p.name)}</div>`;
+const learnLink = (l, cls = "btn") => safeUrl(l.url) ? `<a class="${cls}${l.main ? " main" : ""}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>` : "";
+function renderLearning() {
+  const main = $("#main"), id = learnId(), p = LEARN.find(x => x.id === id);
+  $("#stats").innerHTML = `<b>${LEARN.length}</b> projects`;
+  if (!p) {
+    main.innerHTML = `<div class="learn">
+      <div class="learn-head"><h2>Music Learning</h2>
+        <p>Instruments, devices and experiments to learn from and play with. Each one has a page with what it is, how it works, what it teaches, and how to install it.</p></div>
+      <div class="learn-grid">${LEARN.map(x => `<a class="lcard" href="#learn/${esc(x.id)}">
+        <div class="pic">${learnPic(x)}</div>
+        <div class="txt"><div class="kind">${esc(x.kind || "")}</div><h3>${esc(x.name)}</h3><p>${esc(x.summary || "")}</p></div></a>`).join("")}</div></div>`;
+    return;
+  }
+  const list = (arr, tag = "ul") => (arr || []).length ? `<${tag}${tag === "ol" ? ' class="steps"' : ""}>${arr.map(x => `<li><span>${esc(x)}</span></li>`).join("")}</${tag}>` : "";
+  const links = p.links || [], downloads = p.downloads || [];
+  const top = [...downloads.filter(l => l.main), ...links.filter(l => l.main)];
+  const more = links.filter(l => !l.main);
+  main.innerHTML = `<article class="lp">
+    <a class="back" href="#learn">All projects</a>
+    <div class="lp-top">
+      <div class="pic">${learnPic(p)}</div>
+      <div><div class="kind">${esc(p.kind || "")}</div><h2>${esc(p.name)}</h2>
+        ${p.summary ? `<p class="sum">${esc(p.summary)}</p>` : ""}
+        <div class="btns">${top.map(l => learnLink(l)).join("")}</div></div>
+    </div>
+    <div class="lp-body">
+      ${(p.about || []).length ? `<section class="wide"><h3>What it is</h3>${p.about.map(x => `<p>${esc(x)}</p>`).join("")}</section>` : ""}
+      ${(p.how || []).length ? `<section><h3>How it works</h3>${list(p.how)}</section>` : ""}
+      ${(p.learn || []).length ? `<section><h3>What you'll learn</h3>${list(p.learn)}</section>` : ""}
+      ${(p.install || []).length || p.needs ? `<section class="wide"><h3>${downloads.length ? "Install" : "How to use it"}</h3>${p.needs ? `<p class="needs"><b>You need:</b> ${esc(p.needs)}</p>` : ""}${(p.install || []).length > 1 ? list(p.install, "ol") : (p.install || []).map(x => `<p>${esc(x)}</p>`).join("")}</section>` : ""}
+      ${downloads.length ? `<section><h3>Downloads</h3><div class="dl">${downloads.map(l => learnLink(l)).join("")}</div></section>` : ""}
+      ${more.length ? `<section><h3>More</h3><div class="more">${more.map(l => learnLink(l, "")).join("")}</div></section>` : ""}
+    </div></article>`;
+}
+addEventListener("hashchange", () => {
+  if (location.hash.startsWith("#learn")) { if (!isLearn()) { state.source = "learn"; buildTabs(); } render(); scrollTo({top: 0}); }
+});
 
 /* ---------- The Weekly Dig ---------- */
 const dig = { issue: "", section: "" };
@@ -469,6 +573,9 @@ function renderDig() {
     safeUrl(archive) && `<a class="arch" href="${esc(archive)}" target="_blank" rel="noopener">Every track so far</a>`,
     issues.length > 1 && `<select id="digIssue" aria-label="Choose an edition">${vols}</select>`].filter(Boolean).join("");
 
+  // Nine sleeves from this week for the cover, printed in two inks
+  const withArt = items.filter(t => safeUrl(t.art)).slice(0, 9);
+  const covers = withArt.map(t => `<div><img src="${esc(t.art)}" alt="" loading="lazy"></div>`).join("") + "<div></div>".repeat(9 - withArt.length);
   // Countries in the order the set visits them
   const route = [];
   items.forEach(t => country(t.country).split(/\s*\/\s*/).forEach(c => { if (c && route[route.length - 1] !== c && !route.includes(c)) route.push(c); }));
@@ -522,15 +629,17 @@ function renderDig() {
   const missed = (w.sources_checked || []).filter(x => !x.ok).length;
 
   main.innerHTML = `<article class="dig">
-    <div class="dig-mast">
-      <div class="dig-sign">
-        <div class="dig-ticket"><b>Vol. ${vol}</b>${fmtDate(w.date)}</div>
-        <h2>The Weekly Dig</h2>
-        <p class="under">Records from Africa and its diasporas, pulled from the racks every Friday</p>
+    <div class="dig-sleeve">
+      <div class="dig-photos" aria-hidden="true">${covers}</div>
+      <div class="dig-face">
+        <div class="dig-cat"><span>DIG ${vol}</span><span>${fmtDate(w.date)}</span></div>
+        <h2>The Weekly <span>Dig</span></h2>
+        <div><p class="under">Records from Africa and its diasporas, dug out every Friday</p><div class="dig-band"><i></i><i></i><i></i><i></i></div></div>
       </div>
-      ${w.intro ? `<p class="dig-intro">${esc(w.intro)}</p>` : ""}
-      ${actions ? `<div class="dig-actions">${actions}</div>` : ""}
+      <div class="dig-roundel"><b>${items.length}</b>tracks</div>
     </div>
+    ${w.intro ? `<p class="dig-intro">${esc(w.intro)}</p>` : ""}
+    ${actions ? `<div class="dig-actions">${actions}</div>` : ""}
     <section class="dig-arc arc">
       <h3>The shape of the set</h3>
       <p>Each dot is a track, high for dancefloor energy, low for the quiet ones. Click one to jump to it.</p>
@@ -643,6 +752,10 @@ const genreOf = a => a.design ? cap(a.tags[0]) : (a.tags && a.tags[0]) || info(a
 
 /* ---------- data ---------- */
 async function load() {
+  try {   // the Music Learning tab: optional, so the lists still load without it
+    const lr = await fetch("data/learning.json", {cache:"no-cache"});
+    if (lr.ok) LEARN.push(...((await lr.json()).projects || []));
+  } catch (e) {}
   const res = await fetch("data/archive.json", {cache:"no-cache"});
   const data = await res.json();
   const map = new Map();
@@ -751,6 +864,8 @@ const fmtDate = d => new Date(d+"T12:00:00").toLocaleDateString(undefined,{month
 
 function render() {
   document.body.classList.toggle("digmode", isDig());
+  document.body.classList.toggle("learnmode", isLearn());
+  if (isLearn()) return renderLearning();
   if (isDig()) return renderDig();
   const items = filtered(), main = $("#main");
   const pool = state.albums.filter(a => !!a.design === isDesign() && (!isDesign() || a.lists.includes(state.source)));
@@ -923,7 +1038,8 @@ function relabel() {
 function seg(id, key) {
   const el = $(id);
   const sync = () => el.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === state[key]));
-  el.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; state[key] = b.dataset.v; sync(); relabel(); buildChips(); render(); save(); });
+  el.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; state[key] = b.dataset.v; sync();
+    if (key === "source" && location.hash.startsWith("#learn")) history.replaceState(null, "", location.pathname + location.search); relabel(); buildChips(); render(); save(); });
   sync();
 }
 seg("#source","source"); seg("#view","view"); relabel();
@@ -980,6 +1096,7 @@ function buildTabs() {
     MUSIC.map(id => tab(id, SRC[id].name, safe(SRC[id].colour) || `var(--${id})`)).join("") +
     (MUSIC.length > 1 ? tab("both", MUSIC.length > 2 ? "On 2+ lists" : "On both", "var(--both)") : "") +
     digs.map(id => tab(id, SRC[id].name, safe(SRC[id].colour) || `var(--${id})`)).join("") +
+    (LEARN.length ? tab("learn", "Music Learning", "#2E3A8C") : "") +
     design.map(id => tab(id, SRC[id].name, safe(SRC[id].colour) || "var(--design)")).join("");
   // The Dig's accent colour, used by its page
   if (digs.length) document.documentElement.style.setProperty("--dig", safe(SRC[digs[0]].colour) || "#e8b04a");
@@ -990,7 +1107,7 @@ function buildTabs() {
   relabel();
 }
 
-load().then(() => { buildTabs(); buildChips(); render(); }).catch(err => {
+load().then(() => { if (location.hash.startsWith("#learn")) state.source = "learn"; buildTabs(); buildChips(); render(); }).catch(err => {
   $("#main").innerHTML = `<div class="empty">Couldn't load data/archive.json (${esc(err.message)}).<br>Serve the <code>site/</code> folder over http, e.g. <code>python3 -m http.server -d site</code>.</div>`;
 });
 </script>

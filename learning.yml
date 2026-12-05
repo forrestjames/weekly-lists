@@ -1,0 +1,190 @@
+# Music Learning
+#
+# The projects, instruments and devices on the "Music Learning" tab. Each one
+# gets a card and its own page with what it is, how it works, what it
+# teaches, how to install it and what to download.
+#
+# To add one: copy a block, give it a new id, and fill in what you have.
+# Leave out anything that doesn't apply. "image" is a file in site/learning/.
+
+projects:
+
+  - id: three-cities
+    name: Three Cities
+    kind: Web instrument
+    image: learning/three-cities.jpg
+    summary: Three places I've called home, playing in real time.
+    about:
+      - Boston, Copenhagen and London become a constantly changing composition shaped by their live weather. Temperature sets the length of each rhythm, conditions scatter notes across it, and at sunset each city falls silent.
+      - You can swap in the cities you've lived in, then share a link to your version.
+    how:
+      - "Euclidean rhythm: each city's temperature in °C sets its pattern length. Humidity, wind, cloud or rain sets how many notes are spread evenly across it."
+      - "Polymeter: each city runs its own pattern length and rate, so they drift in and out of phase."
+      - "Air pressure sets the pace: settled high pressure plays in 1/8 notes, ordinary weather in 1/16s, and low pressure before a storm in 1/32s."
+      - "Melody: all three cities share a slow chord progression, a new chord every 4 bars. Calm air takes small steps, wind makes the line leap."
+      - "Rhythm section: one drum part made from all three cities. The kick lands where two or more cities hit together."
+      - "The sun: each city's filter opens with the sun's height and fades out around sunset. Cloud cover adds reverb."
+    learn:
+      - Euclidean rhythms and how one number can make a groove
+      - Polymeter, and why patterns of different lengths drift in and out of phase
+      - Turning live data into music
+      - Sending MIDI from the browser to Ableton or hardware
+    install:
+      - Nothing to install. It plays in your browser.
+      - For MIDI out to Ableton or your hardware, use Chrome or Edge. Each city gets its own MIDI channel, and the drums are on channel 10 with General MIDI notes.
+    links:
+      - {label: Play Three Cities, url: "https://threecities.forrestjamesmusic.com/", main: true}
+      - {label: Read the manual, url: "https://threecities.forrestjamesmusic.com/manual"}
+
+  - id: three-cities-live
+    name: Three Cities for Ableton Live
+    kind: Max for Live devices
+    image: learning/three-cities-live.jpg
+    summary: Two devices that play the live weather of three places as rhythm and melody, inside Ableton Live.
+    about:
+      - The studio version of Three Cities. City Dashboard is where you choose the three cities. City Track plays one city on a MIDI track, so you can put each city through any instrument you like, or out to hardware.
+      - Turn Mode to Melody to hear the shared key and chords. The weather refreshes every 10 minutes.
+    how:
+      - "City Track: plays one city. Its temperature sets the length of a rhythm, and its weather decides which steps sound. Put one on each track."
+      - "Controls: City (1, 2 or 3), Hits from (humidity, wind, cloud or rain), Note, Density and Chance."
+      - "City Dashboard: one per set. It's where you pick the cities and see their weather."
+    learn:
+      - How a Max for Live MIDI effect sits in front of an instrument
+      - Building a generative part from three simple controls
+      - Routing one idea across several tracks and instruments
+    needs: Ableton Live 12 with Max for Live, and an internet connection. The weather comes from Open-Meteo.
+    install:
+      - "Download the zip and unzip it. Keep the folder whole, with the .js files next to the two devices. Your User Library is a good home."
+      - "Drag City Dashboard onto any track. An empty audio track or the master is fine."
+      - "Make three MIDI tracks, each with an instrument. Drag City Track onto each, before the instrument. Set City to 1, 2 and 3."
+      - "Press play. Each track plays its city's weather."
+      - "Tip: once it works, use Freeze Device in each device's Max editor. The scripts then travel inside the device and you can move it anywhere."
+    downloads:
+      - {label: "Download the devices (zip, v2.2)", url: "https://threecities.forrestjamesmusic.com/max-for-live/Three_Cities_M4L_v2_2.zip", main: true}
+      - {label: "Manual (PDF)", url: "https://threecities.forrestjamesmusic.com/max-for-live/Three%20Cities%20Manual.pdf"}
+    links:
+      - {label: Manual and quick start, url: "https://threecities.forrestjamesmusic.com/max-for-live/manual/manual.html"}
+
+  - id: rhythm-geometry
+    name: Rhythm Geometry
+    kind: Web instrument
+    image: learning/rhythm-geometry.jpg
+    summary: A drum for every city. Tap a city on the map and its rhythm opens and plays.
+    about:
+      - A world map of rhythms. Each city gets a ring driven by its weather, with its own genre, tempo and feel. From there you can play it, mix it, slice it and send it out over MIDI.
+      - It comes in several versions, each a different way into the same rings.
+    how:
+      - "Steps come from temperature, hits from the source you choose: humidity, wind, cloud or rain."
+      - "Hit modes: Euclid spreads the hits evenly. Drift, Cluster and Groove place them in other ways, so you can hear the difference."
+      - "Feel: swing, pocket, ghosts, accents, fills and drift."
+      - "Sound: synth stabs, plucks, pads, strings and choirs, plus chords, filter, reverb and delay."
+      - "MIDI out and recording to a compressed file or WAV."
+    learn:
+      - Four ways to place hits on a ring, and how each one feels
+      - Swing, ghost notes and accents as separate controls
+      - How genres differ in tempo and pocket
+    install:
+      - Nothing to install. It plays in your browser. Use Chrome or Edge for MIDI out.
+    links:
+      - {label: Open Rhythm Geometry, url: "https://threecities.forrestjamesmusic.com/rhythm-geometry/", main: true}
+      - {label: "Pad: a chaos pad for the rings", url: "https://threecities.forrestjamesmusic.com/rhythm-geometry/pad/"}
+      - {label: "Slice: cut the bar into eight and play it in any order", url: "https://threecities.forrestjamesmusic.com/rhythm-geometry/slice/"}
+      - {label: "Play: congas and bongos on weather rings, mixed like a DJ", url: "https://threecities.forrestjamesmusic.com/rhythm-geometry/play3/"}
+      - {label: Melodic version, url: "https://threecities.forrestjamesmusic.com/rhythm-geometry/melodic/"}
+      - {label: Duet version, url: "https://threecities.forrestjamesmusic.com/rhythm-geometry/duet/"}
+
+  - id: blue-wave
+    name: Blue Wave
+    kind: Web instrument
+    image: learning/blue-wave.jpg
+    summary: Live wave height and sea temperature for beaches around the world, played as a rhythm.
+    about:
+      - Pick any beach or coast in the world and hear its live wave height, wave period and water temperature as a Euclidean rhythm.
+      - It also shows surf conditions, what to wear in the water, and facts about the sea.
+    how:
+      - Bigger waves play more notes.
+      - Longer swells give more steps.
+      - Warmer water plays higher.
+      - Each ring is a beach. The light moves round it one step at a time.
+    learn:
+      - Mapping three measurements to three musical choices
+      - Hearing the difference between a short choppy sea and a long swell
+    install:
+      - Nothing to install. It plays in your browser.
+    links:
+      - {label: Play Blue Wave, url: "https://threecities.forrestjamesmusic.com/blue-wave/", main: true}
+      - {label: "Blue Wave Pad: play the waves with your hands", url: "https://threecities.forrestjamesmusic.com/rhythm-geometry/wave/"}
+
+  - id: ledger-of-homes
+    name: Ledger of Homes
+    kind: Data instrument
+    image: learning/ledger-of-homes.jpg
+    summary: Three rings of rhythm for three cities. Every hit lets one person from the queue in.
+    about:
+      - A piece about homelessness counts, from the No Fixed Address series. Every few hits, someone climbs into a ring. When the last one is in, it ends.
+      - The numbers are real counts for Boston, Copenhagen, London, Paris and New York, with their sources on the page.
+    how:
+      - Each ring is a city, with its count shown underneath as people and a share of the city's population.
+      - "Controls: Play, Wrap, Mix, MIDI and Data."
+    learn:
+      - Using rhythm to make a number felt, not just read
+      - Designing a piece with a clear end
+    install:
+      - Nothing to install. It plays in your browser.
+    links:
+      - {label: Open Ledger of Homes, url: "https://threecities.forrestjamesmusic.com/no-fixed-address/", main: true}
+
+  - id: the-cuts
+    name: The Cuts
+    kind: Data instrument
+    image: learning/the-cuts.jpg
+    summary: Rings of rhythm for the numbers behind the DOGE cuts and the people forced from their homes. Mute a program and see what goes quiet.
+    about:
+      - Every ring is one program or number from the news. Every dot on it is a beat. A bigger number gets more beats.
+      - Press Play and the rings join one at a time, or press Story to hear all four chapters in order. Tap a ring to mute it, and a fact about what goes quiet takes over the screen.
+    how:
+      - "Four chapters: the claim, the cuts, the people and the world."
+      - A big dot is a beat you can hear. A tiny dot is a beat that went quiet. A dashed ring is something shut down.
+      - "Sound: Glitch, Jungle or Break, plus stutter, grit and velocity chaos."
+    learn:
+      - Telling a story with rhythm across four chapters
+      - What muting does to a groove, and to a story
+    install:
+      - Nothing to install. It plays in your browser.
+    links:
+      - {label: Open The Cuts, url: "https://threecities.forrestjamesmusic.com/no-fixed-address/ledger/", main: true}
+
+  - id: african-rhythm-bible
+    name: African Rhythm Bible
+    kind: Rhythm reference
+    summary: Rhythms from across Africa as drummer's grids you can play, with their sources, places and history.
+    about:
+      - A reference of African rhythms laid out like a drummer's box notation, with a map, tempo, feel and the people and places they come from. Each part is labelled by how sure it is, from sourced to a producer's sketch.
+      - It starts with the timelines, like the 12-pulse standard pattern, son clave and tresillo, and runs through Ewe drumming, kpanlogo, highlife, Afrobeat, Afrobeats, jùjú, mbalax and more.
+    how:
+      - Pick a rhythm and its parts play together. Swing pushes the inner pulses of each beat later.
+      - "Drums map to a default Ableton Drum Rack: kick on C1 (36) up to hand drum slap on D#2 (51), channel 10."
+    learn:
+      - Timelines, the bell patterns everything else locks to
+      - How 12/8 and 4/4 versions of the same pattern relate
+      - Where Afrobeat, highlife and Afrobeats grooves come from
+    install:
+      - Nothing to install. It runs in your browser.
+    links:
+      - {label: Open the African Rhythm Bible, url: "https://claude.ai/artifact/Mn2avzxaCGU3sJrSKv8D3h", main: true}
+
+  - id: sound-shelf
+    name: Sound Shelf
+    kind: Sample browser
+    image: learning/sound-shelf.jpg
+    summary: Open-source instrument samples, drum machines and synths you can audition in the browser.
+    about:
+      - Pick a sound, then play the keys or pads, or press the phrase button to hear it in context.
+      - Samples stream from the smplr project, so you need to be online. The licence differs by sample set, so check each one before you release anything made with it.
+    learn:
+      - Finding free, open sounds to use in your own music
+      - Checking a sample's licence before you release
+    install:
+      - Nothing to install. Your computer keys play from middle C (A W S E D F T G Y H U J K O L P ;).
+    links:
+      - {label: Open Sound Shelf, url: "https://threecities.forrestjamesmusic.com/sound-shelf/", main: true}
