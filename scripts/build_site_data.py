@@ -175,7 +175,7 @@ def bandcamp_api_cover(artist, title, kind):
     for r in ((data.get("auto") or {}).get("results") or [])[:10]:
         if same_title(title, r.get("name", "")) and (words(artist) & words(r.get("band_name", "")) or "various" in artist.lower()):
             img = r.get("img") or ""
-            return re.sub(r"_\d+\.(jpg|png)$", r"_10.\1", img) if img else ""
+            return re.sub(r"_\d+(\.\w+)?$", "_16.jpg", img) if img else ""   # _16 is the 700px cover
     return ""
 
 
@@ -252,7 +252,7 @@ def other_cover(it):
             u = fn()
             if u and image_ok(u):
                 return u
-            why.append(f"{name}: {'no match' if not u else 'bad image'}")
+            why.append(f"{name}: {'no match' if not u else 'bad image ' + u}")
         except Exception as e:  # noqa: BLE001
             why.append(f"{name}: {e}")
     print(f"  Cover search for {artist} - {title}: " + "; ".join(why), file=sys.stderr)
