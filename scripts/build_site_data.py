@@ -69,6 +69,9 @@ EDITIONS, FOLDERS, MUSIC = {}, {}, []
 for _l in list_config.all_lists():
     EDITIONS[_l["id"]] = {"name": _l["name"], "type": _l["type"], "colour": _l.get("colour", ""),
                           "playlist": _l.get("playlist_url", "")}
+    if _l.get("sections"):   # The Weekly Dig's sides, with what each one is for
+        EDITIONS[_l["id"]]["sections"] = [{"name": x["name"], "about": " ".join(str(x.get("about", "")).split())}
+                                          for x in _l["sections"]]
     FOLDERS[_l["id"]] = ROOT / list_config.folder(_l)
     if _l["type"] in ("music", "dig"):   # lists whose covers come from Spotify
         MUSIC.append(_l["id"])
@@ -149,6 +152,53 @@ def resolve_on_spotify(token, item):
     return url, cover
 
 
+def itunes_cover(artist, title, kind):
+    """Apple's public search: a 600px cover when artist and title both match."""
+    q = urllib.parse.urlencode({"term": f"{artist} {title}", "entity": "song" if kind == "track" else "album", "limit": 8})
+    data = json.loads(fetch(f"https://itunes.apple.com/search?{q}"))
+    for r in data.get("results", []):
+        name = r.get("trackName") if kind == "track" else r.get("collectionName")
+        if same_title(title, name or "") and words(artist) & words(r.get("artistName", "")):
+            art = r.get("artworkUrl100", "")
+            return art.replace("100x100bb", "600x600bb") if art else ""
+    return ""
+
+
+def bandcamp_cover(artist, title):
+    """Bandcamp's own search, for records that only live there."""
+    q = urllib.parse.urlencode({"q": f"{artist} {title}"})
+    page = fetch(f"https://bandcamp.com/search?{q}")
+    for block in re.findall(r'<li class="searchresult.*?</li>', page, re.S)[:8]:
+        head = re.search(r'class="heading">\s*<a[^>]*>\s*([^<]+)', block)
+        by = re.search(r'class="subhead">\s*(?:by|from)\s+([^<]+)', block)
+        img = re.search(r'<img src="([^"]+)"', block)
+        if head and img and same_title(title, head.group(1).strip()) and (not by or words(artist) & words(by.group(1))):
+            return re.sub(r"_\d+\.jpg", "_10.jpg", img.group(1))   # _10 is the full-size cover
+    return ""
+
+
+def other_cover(it):
+    """A cover for a record Spotify doesn't have, or has without art."""
+    pages = [u for u in (it.get("bandcamp_url"), it.get("link")) if u and "spotify.com" not in u]
+    for page in dict.fromkeys(pages):
+        try:
+            imgs = good(page_images(page)[:1])
+            if imgs:
+                return imgs[0]
+        except Exception:  # noqa: BLE001
+            continue
+    kind = "track" if (it.get("kind") or "").lower() == "track" else "album"
+    for fn in (lambda: itunes_cover(it.get("artist", ""), it.get("title", ""), kind),
+               lambda: bandcamp_cover(it.get("artist", ""), it.get("title", ""))):
+        try:
+            u = fn()
+            if u and image_ok(u):
+                return u
+        except Exception:  # noqa: BLE001
+            continue
+    return ""
+
+
 def add_art(archive, previous):
     """Fills in "art" (and a missing "spotify_url") on every pick that lacks them."""
     known = {}
@@ -161,7 +211,13 @@ def add_art(archive, previous):
     todo = []
     for key in MUSIC:
         for week in archive[key]["weeks"]:
-            for it in week["items"]:
+            # The Weekly Dig's Record of the Week and Vinyl Wishlist get covers too
+            f = week.get("features") or {}
+            extra = [f["record_of_week"]] if isinstance(f.get("record_of_week"), dict) else []
+            extra += [x for x in f.get("vinyl_wishlist") or [] if isinstance(x, dict)]
+            for x in extra:
+                x.setdefault("kind", "album")
+            for it in week["items"] + extra:
                 if it.get("art"):
                     continue
                 old = known.get((it.get("artist"), it.get("title")))
@@ -177,10 +233,15 @@ def add_art(archive, previous):
     try:
         token = spotify_token()
     except sp.SpotifyError as e:
-        print(f"Skipping cover art lookup, Spotify token failed: {e}", file=sys.stderr)
-        return
+        print(f"Spotify token failed ({e}); trying the other cover sources only.", file=sys.stderr)
+        token = None
     if not token:
-        print(f"No Spotify keys set; {len(todo)} pick(s) left without cover art.")
+        filled = 0
+        for it in todo:
+            cover = other_cover(it)
+            if cover:
+                it["art"], filled = cover, filled + 1
+        print(f"No Spotify; covers from other sources for {filled} of {len(todo)} pick(s).")
         return
 
     found, failures, cache = 0, 0, {}
@@ -197,9 +258,15 @@ def add_art(archive, previous):
                 print(f"Spotify lookup failed for {key[0]} - {key[1]}: {e}", file=sys.stderr)
                 continue
         hit = cache[key]
-        if not hit:
-            print(f"Not found on Spotify: {key[0]} - {key[1]}")
-            continue
+        if not hit or not hit[1]:
+            cover = other_cover(it)
+            if cover:
+                it["art"] = cover
+                found += 1
+            else:
+                print(f"No cover anywhere for: {key[0]} - {key[1]}")
+            if not hit:
+                continue
         url, cover = hit
         if url and not it.get("spotify_url"):
             it["spotify_url"] = url
@@ -304,28 +371,68 @@ def shopify_product_images(url):
 
 
 def page_images(url):
-    """og:image, then twitter:image, then the first big-looking <img> on the page."""
+    """The page's main picture (og:image, then twitter:image), followed by the
+    other big pictures on the page, so a product gets a small gallery. Stops
+    reading at "related products" style sections, so other products don't
+    sneak in."""
     page = fetch(url)
+    found = []
     for pat in (r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]*content=["\']([^"\']+)',
                 r'<meta[^>]+content=["\']([^"\']+)["\'][^>]*property=["\']og:image',
                 r'<meta[^>]+name=["\']twitter:image["\'][^>]*content=["\']([^"\']+)',
                 r'<meta[^>]+content=["\']([^"\']+)["\'][^>]*name=["\']twitter:image'):
         m = re.search(pat, page, re.I)
         if m and not SKIP_IMG.search(m.group(1)):
-            return [absolute(m.group(1), url)]
-    found = []
-    for tag in sorted(re.findall(r"<img\b[^>]*>", page, re.I), key=lambda t: ".png" in t.lower()):  # photos before UI pngs
-        srcs = re.findall(r'(?:data-src|src|data-srcset|srcset)=["\']([^"\']+)', tag, re.I)
+            found.append(absolute(m.group(1), url))
+            break
+    body = page.split("</head>", 1)[-1]
+    cut = re.search(r"related products|you may also like|you might also like|recommended for you|recently viewed|"
+                    r"more from this|customers also|similar items|<footer", body, re.I)
+    body = body[:cut.start()] if cut else body
+    for tag in sorted(re.findall(r"<img\b[^>]*>", body, re.I), key=lambda t: ".png" in t.lower()):  # photos before UI pngs
+        srcs = re.findall(r'(?:data-zoom-image|data-large|data-src|src|data-srcset|srcset)=["\']([^"\']+)', tag, re.I)
         for src in srcs:
             src = src.split(",")[-1].strip().split(" ")[0]   # largest srcset entry
             if IMG_EXT.search(src) and not SKIP_IMG.search(src + tag):
                 u = absolute(src, url)
-                if u not in found:
+                base = re.sub(r"[?_].*$", "", u.rsplit("/", 1)[-1])
+                if u not in found and not any(base and base in f for f in found):
                     found.append(u)
                 break
         if len(found) >= MAX_IMAGES:
             break
     return found
+
+
+def gallery(it):
+    """Extra pictures for a shop pick that already has its main one: inside
+    spreads, other angles, more of a designer's work. Cover first."""
+    link = it.get("link", "")
+    cands = [it["art"]] if it.get("art") else []
+    cands += [u for u in it.get("images") or [] if u not in cands]
+    pages = []
+    if link and "/products/" in link:
+        try:
+            cands += shopify_product_images(link)
+        except Exception:  # noqa: BLE001
+            pass
+    if link:
+        pages.append(link)
+    pages += it.get("pictures_from") or []
+    for page in pages:
+        if len(cands) >= MAX_IMAGES * 2:
+            break
+        try:
+            cands += page_images(page)
+        except Exception:  # noqa: BLE001
+            continue
+    seen, out = set(), []
+    for u in cands:
+        key = re.sub(r"(\?.*|_\d+x\d*|-\d+x\d+)(?=\.\w+$)|\?.*$", "", u)
+        if key not in seen:
+            seen.add(key)
+            out.append(u)
+    return good(out)
 
 
 def shopify_search(host, title):
@@ -515,6 +622,21 @@ def find_pictures(it):
     return [], None
 
 
+def add_gallery(it):
+    """Gives a pick its extra pictures. Returns 1 if it gained any."""
+    it["images_checked"] = True
+    before = len(it.get("images") or [])
+    try:
+        pics = gallery(it)
+    except Exception as e:  # noqa: BLE001
+        print(f"  Gallery failed for {it.get('title')}: {e}", file=sys.stderr)
+        return 0
+    if len(pics) > max(1, before):
+        it["images"] = pics
+        return 1
+    return 0
+
+
 def add_design_art(archive, previous, key="design"):
     """Fills in "art" (and "images") on design picks that lack them.
 
@@ -529,15 +651,24 @@ def add_design_art(archive, previous, key="design"):
                 known[(it.get("title"), it.get("by"))] = it
     found = tried = 0
     missing = []
+    galleries = 0
     for week in archive[key]["weeks"]:
         for it in week["items"]:
+            # A pick with one picture gets a small gallery, once (saved as images_checked).
+            old = known.get((it.get("title"), it.get("by")))
+            if old and old.get("images_checked"):
+                it["images_checked"] = True
+                if old.get("images") and len(old["images"]) > len(it.get("images") or []):
+                    it["images"] = old["images"]
             if it.get("art"):
-                old = known.get((it.get("title"), it.get("by")))
                 if old and old.get("art") == it["art"] and old.get("art_checked"):
                     it["art_checked"] = True
+                    if not it.get("images_checked"):
+                        galleries += add_gallery(it)
                     continue
                 if image_ok(it["art"]):   # a picture set in the picks file: check it once
                     it["art_checked"] = True
+                    galleries += add_gallery(it)
                     continue
                 print(f"  Picture given for {it.get('title')} is broken or too small; searching instead.")
                 it.pop("art")
@@ -563,6 +694,8 @@ def add_design_art(archive, previous, key="design"):
                 it["art"], it["art_checked"] = pics[0], True
                 if len(pics) > 1:
                     it["images"] = pics
+                if len(pics) < 3:
+                    galleries += add_gallery(it)
                 if better and better != it.get("link"):
                     print(f"  Link moved for {it['title']}: {better}")
                     it["link"], it["link_fixed"] = better, True
@@ -571,6 +704,8 @@ def add_design_art(archive, previous, key="design"):
                 missing.append(it.get("title"))
     if tried:
         print(f"{EDITIONS[key]['name']} pictures: {found} of {tried} new pick(s) filled in.")
+    if galleries:
+        print(f"{EDITIONS[key]['name']}: {galleries} pick(s) got extra pictures.")
     if missing:
         print(f"::warning title={EDITIONS[key]['name']} picks without a picture::" + " | ".join(missing))
 

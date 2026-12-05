@@ -162,6 +162,7 @@ DESIGN_SHAPE = """{
      "instagram": ["@handle"], "shop": "Magma", "price": "£25",
      "link": "https://the real product or profile page",
      "art": "https://a real image url of the cover or work",
+     "images": ["https://the cover again", "https://an inside spread or another angle", "https://..."],
      "pictures_from": ["https://another page that shows the work"]}
   ]
 }"""
@@ -192,6 +193,7 @@ For every pick:
 - Instagram handles: include one for each designer, brand, studio, publisher, shop or magazine where it exists, but only after a web search returns the actual instagram.com profile. Never guess. Leave the list empty if you can't confirm one.
 - "link" is the real product or profile page you opened.
 - "art" must be a real image URL you found: the og:image, or the first image in a Shopify shop's product JSON (the product URL plus ".json"). Never guess one.
+- "images": two to five real picture URLs for the pick, cover first, then inside spreads, other angles or more of the work. A Shopify shop's product JSON lists them all. Never guess one.
 - "pictures_from": one or two more pages showing the work. Always fill it for designers and brands, and for any pick without "art".
 - "tags": two to four short lowercase tags. "note": two or three sentences.
 - The website is public, so nothing personal about me."""

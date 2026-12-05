@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T11:38:46Z",
+  "updated": "2026-12-05T16:22:13Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -472,7 +472,8 @@
           ],
           "shop": "Letterform Archive",
           "price": "$60",
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
           "title": "Tadanori Yokoo",
@@ -491,7 +492,8 @@
           ],
           "shop": "Thames & Hudson",
           "price": "$125",
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
           "title": "Doing design with kids",
@@ -510,7 +512,8 @@
           ],
           "shop": "Set Margins'",
           "price": "€29",
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
           "title": "Finding an Identity for Calder Gardens",
@@ -532,7 +535,8 @@
           "pictures_from": [
             "https://www.eyemagazine.com/blog/post/books-received-65"
           ],
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
           "title": "New New Typography: Adventures in Transborder Typography",
@@ -574,7 +578,8 @@
           ],
           "shop": "Letterform Archive",
           "price": "$65",
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
           "title": "Forward Magazine #7: Turn Ideas into Action",
@@ -615,7 +620,8 @@
           ],
           "shop": "Idea Books",
           "price": "$21",
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
           "title": "Dum Dum Studio",
@@ -635,7 +641,8 @@
           "pictures_from": [
             "https://www.itsnicethat.com/articles/dum-dum-studio-graphic-design-discover-121126"
           ],
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
           "title": "Yury Ostromentsky",
@@ -655,7 +662,8 @@
           "pictures_from": [
             "https://www.itsnicethat.com/articles/yury-ostromentsky-backslanted-graphic-design-project-251126"
           ],
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         }
       ]
     },
@@ -686,7 +694,8 @@
           "pictures_from": [
             "https://www.shopneighbour.com/collections/comoli-mens"
           ],
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
           "title": "Snap Cardigan, Cotton Washi Fade Black",
@@ -708,7 +717,8 @@
           "pictures_from": [
             "https://www.shopneighbour.com/collections/maatee-sons-mens"
           ],
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
           "title": "Brushed Linen Wool Collar Wide Shirt, Off White",
@@ -727,7 +737,8 @@
           "pictures_from": [
             "https://www.shopneighbour.com/collections/gorsch-mens"
           ],
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
           "title": "Merino Wool Pullover Long Sleeve, Beige",
@@ -746,7 +757,8 @@
           "pictures_from": [
             "https://www.shopneighbour.com/collections/gorsch-mens"
           ],
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
           "title": "Wool Long Scarf, Beige",
@@ -768,7 +780,8 @@
           "pictures_from": [
             "https://www.shopneighbour.com/collections/yoko-sakamoto-mens"
           ],
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
           "title": "Flannel Shirt -> 7 Cuts Wide Shirt / Over Dye, Dark Green",
@@ -1105,7 +1118,8 @@
           "pictures_from": [
             "https://kyoto.dk/en/collections/nyheder-maend"
           ],
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
           "title": "Rib Zip Sweat 999, Black",
@@ -1124,7 +1138,8 @@
           "pictures_from": [
             "https://kyoto.dk/en/collections/nyheder-maend"
           ],
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
           "title": "CIOTA",
@@ -1182,6 +1197,24 @@
       "type": "dig",
       "colour": "#e8b04a",
       "playlist": "",
+      "sections": [
+        {
+          "name": "Fresh Finds",
+          "about": "Recently released, newly reissued or newly stocked music. Prioritise discoveries from the past 30 days."
+        },
+        {
+          "name": "Deep Crate Digs",
+          "about": "Exceptional older recordings, forgotten artists, obscure releases and hidden gems from label archives."
+        },
+        {
+          "name": "Dancefloor Weapons",
+          "about": "Tracks with exceptional grooves, dancefloor energy and potential for DJ sets."
+        },
+        {
+          "name": "Producer's Ear",
+          "about": "Music with particularly interesting production characteristics: drum breaks and percussion, polyrhythms and unusual swing, basslines, guitar patterns, vintage synthesisers, vocal textures, unusual arrangements, analogue recording techniques, interesting sonic textures. Explain what I should listen for and how the musical ideas might inspire my own original productions in Ableton Live. Where relevant, identify potential sampling material, noting that commercial use of samples may require clearance."
+        }
+      ],
       "date": "2026-12-03",
       "items": [
         {
@@ -1782,8 +1815,8 @@
           "listen_for": "Listen for how the soprano, bass and double-bass timbila lock into interlocking patterns, and for the tuning, which sits outside equal temperament. In Ableton, try Microtuner (Live 12) on a mallet instrument, then write three short interlocking loops of different lengths for high, mid and low and let them phase against each other.",
           "sample_note": "Out 4 December. Respect the source: this is a tribute to a late master. Any sampling would need clearance from ATFA and the musicians.",
           "bandcamp_url": "https://timbilatavenancio.bandcamp.com/album/ecos-do-legado-chopi-timbila-music-from-southern-mozambique",
-          "spotify_url": "https://open.spotify.com/track/1nz07NVeVhYeDujn4uLQQ5",
-          "art": "https://i.scdn.co/image/ab67616d0000b2733a53436b355fc00a63079ed5"
+          "art": "https://i.scdn.co/image/ab67616d0000b2733a53436b355fc00a63079ed5",
+          "spotify_url": "https://open.spotify.com/track/1nz07NVeVhYeDujn4uLQQ5"
         },
         {
           "artist": "Bernard Xolotl",
@@ -1838,7 +1871,8 @@
           "label": "Analog Africa",
           "year": "2026",
           "why": "Twenty-two tracks of what the musicians called Township Soul: American soul, funk and disco bent until they belonged to Johannesburg, with jazz, Afrobeat and reggae in the mix. It came out of a buying trip to Johannesburg, where many records still carried scratches from the apartheid-era SABC censors. Collectors Roger Joffe, Chris Miller and Daniel Marire added their own favourites, including Reggie Msomi's ten-minute Swing Africa. The deluxe 2LP has a 16-page booklet. Out 4 December and already at Honest Jon's and Rush Hour.",
-          "link": "https://analogafrica.bandcamp.com/album/sound-city-joburg-south-africas-township-soul-1969-1981-analog-africa-nr-47"
+          "link": "https://analogafrica.bandcamp.com/album/sound-city-joburg-south-africas-township-soul-1969-1981-analog-africa-nr-47",
+          "kind": "album"
         },
         "artist_of_week": {
           "name": "Nkono Teles",
@@ -1907,7 +1941,8 @@
             "label": "Analog Africa",
             "price": "£27.99 (2LP)",
             "shop": "Honest Jon's",
-            "link": "https://honestjons.com/shop/artist/Sound_City_Joburg/release/South_Africas_Township_Soul_1969-1981"
+            "link": "https://honestjons.com/shop/artist/Sound_City_Joburg/release/South_Africas_Township_Soul_1969-1981",
+            "kind": "album"
           },
           {
             "artist": "Timbila Ta Venancio",
@@ -1915,7 +1950,8 @@
             "label": "Awesome Tapes From Africa",
             "price": "£22.00",
             "shop": "Honest Jon's",
-            "link": "https://honestjons.com/shop/artist/Timbila_Ta_Venancio/release/Ecos_Do_Legado_-_Chopi_Timbila_Music_from_Southern_Mozambique"
+            "link": "https://honestjons.com/shop/artist/Timbila_Ta_Venancio/release/Ecos_Do_Legado_-_Chopi_Timbila_Music_from_Southern_Mozambique",
+            "kind": "album"
           },
           {
             "artist": "Mankunku Big Band",
@@ -1923,7 +1959,8 @@
             "label": "Matsuli Music",
             "price": "£25.00",
             "shop": "Honest Jon's",
-            "link": "https://honestjons.com/shop/artist/Mankunku_Big_Band/release/In_Full_Flight"
+            "link": "https://honestjons.com/shop/artist/Mankunku_Big_Band/release/In_Full_Flight",
+            "kind": "album"
           },
           {
             "artist": "Dollar Brand",
@@ -1931,7 +1968,8 @@
             "label": "Matsuli Music",
             "price": "£25.00",
             "shop": "Honest Jon's",
-            "link": "https://honestjons.com/shop/artist/Dollar_Brand/release/Prelude_to_the_Sun"
+            "link": "https://honestjons.com/shop/artist/Dollar_Brand/release/Prelude_to_the_Sun",
+            "kind": "album"
           },
           {
             "artist": "Kazdoura",
@@ -1939,7 +1977,8 @@
             "label": "Habibi Funk",
             "price": "£22.00",
             "shop": "Honest Jon's",
-            "link": "https://honestjons.com/shop/artist/Kazdoura/release/Markab"
+            "link": "https://honestjons.com/shop/artist/Kazdoura/release/Markab",
+            "kind": "album"
           }
         ]
       },
