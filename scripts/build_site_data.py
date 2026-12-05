@@ -164,6 +164,21 @@ def itunes_cover(artist, title, kind):
     return ""
 
 
+def bandcamp_api_cover(artist, title, kind):
+    """Bandcamp's search box API (JSON), which its own site uses."""
+    body = json.dumps({"search_text": f"{artist} {title}", "search_filter": "t" if kind == "track" else "a",
+                       "full_page": False, "fan_id": None}).encode()
+    req = urllib.request.Request("https://bandcamp.com/api/bcsearch_public_api/1/autocomplete_elastic", data=body,
+                                 headers={"User-Agent": UA, "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=20) as res:
+        data = json.loads(res.read().decode("utf-8", "replace"))
+    for r in ((data.get("auto") or {}).get("results") or [])[:10]:
+        if same_title(title, r.get("name", "")) and (words(artist) & words(r.get("band_name", "")) or "various" in artist.lower()):
+            img = r.get("img") or ""
+            return re.sub(r"_\d+\.(jpg|png)$", r"_10.\1", img) if img else ""
+    return ""
+
+
 def bandcamp_cover(artist, title):
     """Bandcamp's own search, for records that only live there."""
     q = urllib.parse.urlencode({"q": f"{artist} {title}"})
@@ -193,7 +208,15 @@ def deezer_cover(artist, title, kind):
 def musicbrainz_cover(artist, title):
     """MusicBrainz plus the Cover Art Archive: good for older and reissued records."""
     q = urllib.parse.urlencode({"query": f'releasegroup:"{title}" AND artist:"{artist}"', "fmt": "json", "limit": 5})
-    data = json.loads(fetch(f"https://musicbrainz.org/ws/2/release-group/?{q}"))
+    import time
+    for attempt in range(3):   # MusicBrainz allows about one request a second
+        time.sleep(1.2)
+        try:
+            data = json.loads(fetch(f"https://musicbrainz.org/ws/2/release-group/?{q}"))
+            break
+        except urllib.error.HTTPError as e:
+            if e.code != 503 or attempt == 2:
+                raise
     for rg in data.get("release-groups", []):
         who = " ".join(a.get("name", "") for a in rg.get("artist-credit", []) if isinstance(a, dict))
         if same_title(title, rg.get("title", "")) and (words(artist) & words(who) or "various" in artist.lower()):
@@ -216,10 +239,12 @@ def other_cover(it):
     album = it.get("album") if kind == "track" and it.get("album") else ""
     tries = [("apple", lambda: itunes_cover(artist, title, kind)),
              ("deezer", lambda: deezer_cover(artist, title, kind)),
-             ("bandcamp", lambda: bandcamp_cover(artist, title))]
+             ("bandcamp", lambda: bandcamp_api_cover(artist, title, kind) or bandcamp_cover(artist, title))]
     if album:   # a track's album cover is just as good
         tries += [("apple album", lambda: itunes_cover(artist, album, "album")),
                   ("deezer album", lambda: deezer_cover(artist, album, "album"))]
+    if album:
+        tries.append(("bandcamp album", lambda: bandcamp_api_cover(artist, album, "album")))
     tries.append(("musicbrainz", lambda: musicbrainz_cover(artist, album or title)))
     why = []
     for name, fn in tries:
