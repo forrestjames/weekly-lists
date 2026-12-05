@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T16:22:13Z",
+  "updated": "2026-12-05T16:26:48Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -94,7 +94,8 @@
           "note": "Kavala keyboardist DjNiraha follows his Roma wedding-music debut on Heat Crimes with a darker record built on funeral laments. The microtonal keyboard runs are still there, but the label says they sound ghostly this time.",
           "source": "Resident Advisor",
           "source_url": "https://ra.co/news/86493",
-          "link": "https://heatcrimes.bandcamp.com/album/la-li-ka-rtec-pe-rre-c"
+          "link": "https://heatcrimes.bandcamp.com/album/la-li-ka-rtec-pe-rre-c",
+          "art": "https://f4.bcbits.com/img/a0811696024_5.jpg"
         },
         {
           "artist": "Rempis/Abrams/Ra + Baker",
@@ -137,7 +138,8 @@
           "note": "Three-track Ilian Tape EP, including the nearly ten-minute \"Porta Capuana\" and \"Messedub\". RA calls them ethereal cuts for early-morning dancefloors.",
           "source": "Resident Advisor",
           "source_url": "https://ra.co/news/86493",
-          "link": "https://iliantape.bandcamp.com/album/iss013-peacemanagement"
+          "link": "https://iliantape.bandcamp.com/album/iss013-peacemanagement",
+          "art": "https://f4.bcbits.com/img/a2840794384_5.jpg"
         },
         {
           "artist": "Regent",
@@ -189,7 +191,8 @@
           "note": "Three tracks on Ilian Tape, out 26 November. RA calls them ethereal cuts for early-morning dancefloors, and this is a separate release from his North Americans album.",
           "source": "Juno Techno (found via Resident Advisor)",
           "source_url": "https://ra.co/news/86493",
-          "link": "https://iliantape.bandcamp.com/album/iss013-peacemanagement"
+          "link": "https://iliantape.bandcamp.com/album/iss013-peacemanagement",
+          "art": "https://f4.bcbits.com/img/a2840794384_5.jpg"
         },
         {
           "artist": "Howie Lee",
@@ -203,7 +206,9 @@
           "note": "The Beijing producer, on Mais Um, mixes Chinese pop, hip-hop, R&B, trance and hyperpop with ambient classical interludes. Bandcamp Daily says it's disorienting at first and rewarding once it clicks.",
           "source": "Juno Leftfield (found via Bandcamp Daily)",
           "source_url": "https://daily.bandcamp.com/best-electronic/the-best-electronic-music-on-bandcamp-november-2026",
-          "link": "https://howielee.bandcamp.com/album/sun-dew-gold-arise-part-1"
+          "link": "https://howielee.bandcamp.com/album/sun-dew-gold-arise-part-1",
+          "spotify_url": "https://open.spotify.com/album/7hgrEAryzbb7BjbPkLP1wF",
+          "art": "https://i.scdn.co/image/ab67616d0000b2736fd07870f6cf714ca777a794"
         },
         {
           "artist": "D'Angelo",
@@ -246,7 +251,8 @@
           "note": "A second album on the Greek label Heat Crimes, going further into northern Greece's Roma music. The label says this one is darker than the wedding-party debut, built on funeral laments and microtonal keyboards.",
           "source": "Juno Leftfield (found via Resident Advisor)",
           "source_url": "https://ra.co/news/86493",
-          "link": "https://heatcrimes.bandcamp.com/album/la-li-ka-rtec-pe-rre-c"
+          "link": "https://heatcrimes.bandcamp.com/album/la-li-ka-rtec-pe-rre-c",
+          "art": "https://f4.bcbits.com/img/a0811696024_5.jpg"
         },
         {
           "artist": "NikNak",
@@ -260,7 +266,8 @@
           "note": "The Leeds artist's first record for Lapsus. Bandcamp Daily says it keeps drum & bass and rave at the core but adds more intimacy and feeling than her last album, Ireti.",
           "source": "Juno Leftfield (found via Bandcamp Daily)",
           "source_url": "https://daily.bandcamp.com/best-electronic/the-best-electronic-music-on-bandcamp-november-2026",
-          "link": "https://niknakdjmusic.bandcamp.com/album/azul"
+          "link": "https://niknakdjmusic.bandcamp.com/album/azul",
+          "art": "https://f4.bcbits.com/img/a1306492313_5.jpg"
         },
         {
           "artist": "Anton Anishchanka",
@@ -444,7 +451,8 @@
           "note": "Fourteen unreleased tracks from an anonymous Brazilian funk collective, rescued from MP3 rips and voice notes and released by the Colombian label TraTraTrax. Pitchfork gave it 6.7.",
           "source": "Pitchfork",
           "source_url": "https://pitchfork.com/reviews/albums/weird-baile-collected-rips-2004-2024/",
-          "link": "https://weirdbaile.bandcamp.com/album/collected-rips-2004-2024"
+          "link": "https://weirdbaile.bandcamp.com/album/collected-rips-2004-2024",
+          "art": "https://f4.bcbits.com/img/a3798891092_5.jpg"
         }
       ]
     },
@@ -473,7 +481,14 @@
           "shop": "Letterform Archive",
           "price": "$60",
           "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "images": [
+            "https://letterformarchive.org/wp-content/uploads/2026/09/9798991621274_cover__66829.1792620810.1280.1280.jpg",
+            "https://letterformarchive.org/wp-content/uploads/2022/05/WAD_square.jpg",
+            "https://letterformarchive.org/wp-content/uploads/2022/05/Ross-F-George-Round-Hand-Script-1536x1103.jpg",
+            "https://letterformarchive.org/wp-content/uploads/2022/05/corporate-identity-sampler.jpg",
+            "https://letterformarchive.org/wp-content/uploads/2022/05/Editorial7600-1536x1483.jpg"
+          ]
         },
         {
           "title": "Tadanori Yokoo",
@@ -493,7 +508,13 @@
           "shop": "Thames & Hudson",
           "price": "$125",
           "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "images": [
+            "https://cdn2.wwnorton.com/wwnproducts/T&H/9/8/9780500029589/9780500029589_300.jpg",
+            "https://cdn2.wwnorton.com/wwnproducts/T&H/3/0/9780500299203/9780500299203_198.jpg",
+            "https://cdn2.wwnorton.com/wwnproducts/T&H/1/8/9780500023181/9780500023181_198.jpg",
+            "https://cdn2.wwnorton.com/wwnproducts/T&H/0/4/9780500518540/9780500518540_198.jpg"
+          ]
         },
         {
           "title": "Doing design with kids",
@@ -513,7 +534,13 @@
           "shop": "Set Margins'",
           "price": "€29",
           "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "images": [
+            "https://www.ideabooks.nl/media/cd/ef/cd/1792455720/260748.doing.9789083682044.jpg.jpg?ts=1792455720",
+            "https://www.setmargins.press/wp-content/uploads/2026/05/SetMargins_DoingDesignwithKids_001-kopie.jpeg",
+            "https://www.setmargins.press/wp-content/uploads/2026/05/Doing-Design-With-Kids-2500x0-c-default.jpg",
+            "https://www.setmargins.press/wp-content/uploads/2024/08/ABE_SetMargins_Fractures_23-kopie-1500x0-c-default.jpg"
+          ]
         },
         {
           "title": "Finding an Identity for Calder Gardens",
@@ -536,7 +563,14 @@
             "https://www.eyemagazine.com/blog/post/books-received-65"
           ],
           "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "images": [
+            "https://www.lars-mueller-publishers.com/sites/default/files/styles/large_uncropped/public/2026-07/CalderGardens_INHALT_300dpi-2.jpg?itok=1rp_CByG",
+            "https://www.lars-mueller-publishers.com/sites/default/files/styles/open_graph_image/public/2026-08/Finding%20Calder%20Garden.png?itok=a5cv0iXn",
+            "https://www.lars-mueller-publishers.com/sites/default/files/styles/small_uncropped/public/2023-01/Visual-Coexistence.png?itok=VeDaFNV_",
+            "https://www.lars-mueller-publishers.com/sites/default/files/styles/small_uncropped/public/2023-01/dynamic-identities-in-cultural-and-public-contexts.png?itok=H5la6Cx1",
+            "https://www.lars-mueller-publishers.com/sites/default/files/styles/small_uncropped/public/2026-07/SBB%20reprint_0.png?itok=TEFxoCjy"
+          ]
         },
         {
           "title": "New New Typography: Adventures in Transborder Typography",
@@ -579,7 +613,14 @@
           "shop": "Letterform Archive",
           "price": "$65",
           "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "images": [
+            "https://letterformarchive.org/wp-content/uploads/2025/08/Lettres_cover__76142.1762818291.1280.1280.jpg",
+            "https://letterformarchive.org/wp-content/uploads/2022/05/WAD_square.jpg",
+            "https://letterformarchive.org/wp-content/uploads/2022/05/Ross-F-George-Round-Hand-Script-1536x1103.jpg",
+            "https://letterformarchive.org/wp-content/uploads/2022/05/corporate-identity-sampler.jpg",
+            "https://letterformarchive.org/wp-content/uploads/2022/05/Editorial7600-1536x1483.jpg"
+          ]
         },
         {
           "title": "Forward Magazine #7: Turn Ideas into Action",
@@ -621,7 +662,14 @@
           "shop": "Idea Books",
           "price": "$21",
           "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "images": [
+            "https://www.ideabooks.nl/media/8e/25/99/1793234602/260792.serving.9789464461169.jpg.jpg?ts=1793234602",
+            "https://www.ideabooks.nl/media/87/73/3a/1793234603/260792.serving.97894644611692.jpg.jpg?ts=1793234603",
+            "https://www.ideabooks.nl/media/a1/bf/4f/1795218578/260930.2.hinterland.9789464461183.jpg.jpg?ts=1795218578",
+            "https://www.ideabooks.nl/media/b5/ef/f0/1794010570/260869.marcopoulos.9789464461190.jpg.jpg?ts=1794010570",
+            "https://www.ideabooks.nl/media/3a/c6/7d/1793837643/260833.9789464461152.rigolini.jpg.jpg?ts=1793837643"
+          ]
         },
         {
           "title": "Dum Dum Studio",
@@ -642,7 +690,14 @@
             "https://www.itsnicethat.com/articles/dum-dum-studio-graphic-design-discover-121126"
           ],
           "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "images": [
+            "https://m.itsnicethat.com/original_images/Dum-Dum-Studio-graphic-design-itsnicethat-7.gif?class=w828",
+            "https://m.itsnicethat.com/original_images/Dum-Dum-Studio-graphic-design-itsnicethat-18.png?class=w1440",
+            "https://m.itsnicethat.com/original_images/Dum-Dum-Studio-graphic-design-itsnicethat-11_1.gif?class=w640",
+            "https://m.itsnicethat.com/original_images/MONTECOYOTE_-_MONTERREY_MEXICO.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/Dum-Dum-Studio-graphic-design-itsnicethat-8.gif?class=w828"
+          ]
         },
         {
           "title": "Yury Ostromentsky",
@@ -663,7 +718,14 @@
             "https://www.itsnicethat.com/articles/yury-ostromentsky-backslanted-graphic-design-project-251126"
           ],
           "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "images": [
+            "https://m.itsnicethat.com/original_images/yury-ostomentsky-graphic-design-itsnicethat-14.png?class=w1080",
+            "https://m.itsnicethat.com/original_images/26_0027_WKTY_CentralAvenue_Static-15_muNABET.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/nombril_01_cover.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/15-Masani-St-Urbain-Bag-1.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/Book_IHofGD_Cover_E_FINAL.jpg?class=w1080"
+          ]
         }
       ]
     },
@@ -695,7 +757,14 @@
             "https://www.shopneighbour.com/collections/comoli-mens"
           ],
           "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "images": [
+            "https://www.shopneighbour.com/cdn/shop/files/nbrmenoct272026saschaecomm-391.jpg?v=1793859195",
+            "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmenoct272026saschaecomm-391.jpg?v=1793859195",
+            "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmenoct272026saschaecomm-393.jpg?v=1793859194",
+            "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmenoct272026saschaecomm-392.jpg?v=1793859195",
+            "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmenoct272026saschaecomm-394.jpg?v=1793859195"
+          ]
         },
         {
           "title": "Snap Cardigan, Cotton Washi Fade Black",
@@ -718,7 +787,14 @@
             "https://www.shopneighbour.com/collections/maatee-sons-mens"
           ],
           "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "images": [
+            "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-1.jpg?v=1795266325",
+            "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-1.jpg?v=1795266325",
+            "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-4.jpg?v=1795266324",
+            "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-3.jpg?v=1795266324",
+            "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-2.jpg?v=1795266325"
+          ]
         },
         {
           "title": "Brushed Linen Wool Collar Wide Shirt, Off White",
@@ -738,7 +814,14 @@
             "https://www.shopneighbour.com/collections/gorsch-mens"
           ],
           "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "images": [
+            "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-204.jpg?v=1795358806",
+            "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-204.jpg?v=1795358806",
+            "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-207.jpg?v=1795358806",
+            "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-206.jpg?v=1795358806",
+            "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-205.jpg?v=1795358806"
+          ]
         },
         {
           "title": "Merino Wool Pullover Long Sleeve, Beige",
@@ -758,7 +841,14 @@
             "https://www.shopneighbour.com/collections/gorsch-mens"
           ],
           "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "images": [
+            "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-197.jpg?v=1795358736",
+            "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-197.jpg?v=1795358736",
+            "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-199.jpg?v=1795358736",
+            "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-198.jpg?v=1795358736",
+            "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-197_1024x.jpg?v=1795358736"
+          ]
         },
         {
           "title": "Wool Long Scarf, Beige",
@@ -781,7 +871,14 @@
             "https://www.shopneighbour.com/collections/yoko-sakamoto-mens"
           ],
           "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "images": [
+            "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-264.jpg?v=1795359894",
+            "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-264.jpg?v=1795359894",
+            "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-266.jpg?v=1795359894",
+            "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-265.jpg?v=1795359894",
+            "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-264_1024x.jpg?v=1795359894"
+          ]
         },
         {
           "title": "Flannel Shirt -> 7 Cuts Wide Shirt / Over Dye, Dark Green",
@@ -1119,7 +1216,14 @@
             "https://kyoto.dk/en/collections/nyheder-maend"
           ],
           "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "images": [
+            "https://kyoto.dk/cdn/shop/files/sunflower-super-wide-cinch-713-grey-fog-kyotosunflower-7142125.jpg?v=1786581612",
+            "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/sunflower-super-wide-cinch-713-grey-fog-kyotosunflower-5908278.jpg?v=1786581612",
+            "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/sunflower-super-wide-cinch-713-grey-fog-kyotosunflower-7142125.jpg?v=1786581612",
+            "https://kyoto.dk/cdn/shop/files/sunflower-super-wide-cinch-713-grey-fog-kyotosunflower-5908278.jpg?v=1786581612",
+            "https://kyoto.dk/cdn/shop/files/sunflower-zip-sweat-999-washed-black-kyotosunflower-2936652.webp?v=1795267208"
+          ]
         },
         {
           "title": "Rib Zip Sweat 999, Black",
@@ -1139,7 +1243,13 @@
             "https://kyoto.dk/en/collections/nyheder-maend"
           ],
           "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "images": [
+            "https://kyoto.dk/cdn/shop/files/sunflower-rib-zip-sweat-999-black-kyotosunflower-9526115.webp?v=1787612962",
+            "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/sunflower-rib-zip-sweat-999-black-kyotosunflower-9526115.webp?v=1787612962",
+            "https://kyoto.dk/cdn/shop/files/sunflower-zip-sweat-999-washed-black-kyotosunflower-2936652.webp?v=1795267208",
+            "https://kyoto.dk/cdn/shop/files/sunflower-zip-sweat-999-washed-black-kyotosunflower-3158363.webp?v=1795267208"
+          ]
         },
         {
           "title": "CIOTA",
@@ -1298,7 +1408,9 @@
           "genre": "South African big band jazz",
           "bpm": "unknown",
           "energy": 2,
-          "based_on": "sources"
+          "based_on": "sources",
+          "spotify_url": "https://open.spotify.com/track/4YbeLvK0OprMXghQUm8Z5i",
+          "art": "https://i.scdn.co/image/ab67616d0000b273641eb5b5a632966ef41945c7"
         },
         {
           "artist": "The Circling Sun",
@@ -1382,7 +1494,9 @@
           "bpm": "unknown",
           "energy": 3,
           "based_on": "sources",
-          "bandcamp_url": "https://analogafrica.bandcamp.com/album/sound-city-joburg-south-africas-township-soul-1969-1981-analog-africa-nr-47"
+          "bandcamp_url": "https://analogafrica.bandcamp.com/album/sound-city-joburg-south-africas-township-soul-1969-1981-analog-africa-nr-47",
+          "spotify_url": "https://open.spotify.com/track/5TEotCzsXdZaHMy9iybPDx",
+          "art": "https://i.scdn.co/image/ab67616d0000b273c86e7e6168219ae2bd0d23bb"
         },
         {
           "artist": "Tunji Oyelana and The Benders",
@@ -1424,7 +1538,8 @@
           "bpm": "unknown",
           "energy": 3,
           "based_on": "sources",
-          "bandcamp_url": "https://ostinatorecords.bandcamp.com/album/star-band-de-dakar-psicodelia-afro-cubana-de-senegal"
+          "bandcamp_url": "https://ostinatorecords.bandcamp.com/album/star-band-de-dakar-psicodelia-afro-cubana-de-senegal",
+          "art": "https://f4.bcbits.com/img/a4192392833_5.jpg"
         },
         {
           "artist": "Dur-Dur Band",
@@ -1468,7 +1583,8 @@
           "based_on": "sources",
           "listen_for": "Listen for how an 808 kit carries rhythms written for a live band, with Banaadiri melody and Bantu rhythms on top. In Ableton, take a live-band groove you love, play it into a Drum Rack with 808 samples, and keep the human timing rather than quantising it. The point is constraint: a small kit standing in for a whole band.",
           "sample_note": "Bandcamp-only release; any sampling would need clearance from Ostinato and the artists.",
-          "bandcamp_url": "https://ostinatorecords.bandcamp.com/album/808-xamar-exiled-digital-somali-sounds-from-1990s-saudi-arabia-bandcamp-exclusive"
+          "bandcamp_url": "https://ostinatorecords.bandcamp.com/album/808-xamar-exiled-digital-somali-sounds-from-1990s-saudi-arabia-bandcamp-exclusive",
+          "art": "https://f4.bcbits.com/img/a1204167743_5.jpg"
         },
         {
           "artist": "Antoine Dougbé et L'Orchestre Poly-Rythmo de Cotonou",
@@ -1556,7 +1672,9 @@
           "bpm": "unknown",
           "energy": 4,
           "based_on": "sources",
-          "bandcamp_url": "https://analogafrica.bandcamp.com/album/sound-city-joburg-south-africas-township-soul-1969-1981-analog-africa-nr-47"
+          "bandcamp_url": "https://analogafrica.bandcamp.com/album/sound-city-joburg-south-africas-township-soul-1969-1981-analog-africa-nr-47",
+          "spotify_url": "https://open.spotify.com/track/128gcc1AdhKBQm5tPTK1uX",
+          "art": "https://i.scdn.co/image/ab67616d0000b273c86e7e6168219ae2bd0d23bb"
         },
         {
           "artist": "Prince David Bull",
@@ -1872,7 +1990,8 @@
           "year": "2026",
           "why": "Twenty-two tracks of what the musicians called Township Soul: American soul, funk and disco bent until they belonged to Johannesburg, with jazz, Afrobeat and reggae in the mix. It came out of a buying trip to Johannesburg, where many records still carried scratches from the apartheid-era SABC censors. Collectors Roger Joffe, Chris Miller and Daniel Marire added their own favourites, including Reggie Msomi's ten-minute Swing Africa. The deluxe 2LP has a 16-page booklet. Out 4 December and already at Honest Jon's and Rush Hour.",
           "link": "https://analogafrica.bandcamp.com/album/sound-city-joburg-south-africas-township-soul-1969-1981-analog-africa-nr-47",
-          "kind": "album"
+          "kind": "album",
+          "art": "https://f4.bcbits.com/img/a3279719779_5.jpg"
         },
         "artist_of_week": {
           "name": "Nkono Teles",
@@ -1951,7 +2070,9 @@
             "price": "£22.00",
             "shop": "Honest Jon's",
             "link": "https://honestjons.com/shop/artist/Timbila_Ta_Venancio/release/Ecos_Do_Legado_-_Chopi_Timbila_Music_from_Southern_Mozambique",
-            "kind": "album"
+            "kind": "album",
+            "spotify_url": "https://open.spotify.com/album/6cMmWb8DXiCCdElnib1K8V",
+            "art": "https://i.scdn.co/image/ab67616d0000b273a37bf89da7976bb810b9724f"
           },
           {
             "artist": "Mankunku Big Band",
@@ -1960,7 +2081,9 @@
             "price": "£25.00",
             "shop": "Honest Jon's",
             "link": "https://honestjons.com/shop/artist/Mankunku_Big_Band/release/In_Full_Flight",
-            "kind": "album"
+            "kind": "album",
+            "spotify_url": "https://open.spotify.com/album/4SMHL9wQx04MoP8akxLCiV",
+            "art": "https://i.scdn.co/image/ab67616d0000b273641eb5b5a632966ef41945c7"
           },
           {
             "artist": "Dollar Brand",
@@ -1969,7 +2092,9 @@
             "price": "£25.00",
             "shop": "Honest Jon's",
             "link": "https://honestjons.com/shop/artist/Dollar_Brand/release/Prelude_to_the_Sun",
-            "kind": "album"
+            "kind": "album",
+            "spotify_url": "https://open.spotify.com/album/408h8VFZCStJbNtkx5ZVrG",
+            "art": "https://i.scdn.co/image/ab67616d0000b2738913c83df11900c88a675c22"
           },
           {
             "artist": "Kazdoura",
@@ -1978,7 +2103,9 @@
             "price": "£22.00",
             "shop": "Honest Jon's",
             "link": "https://honestjons.com/shop/artist/Kazdoura/release/Markab",
-            "kind": "album"
+            "kind": "album",
+            "spotify_url": "https://open.spotify.com/album/2yroLVUVbRYcYNuc9bTIqE",
+            "art": "https://i.scdn.co/image/ab67616d0000b273659703758d99e079fbea2f25"
           }
         ]
       },
