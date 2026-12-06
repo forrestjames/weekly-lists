@@ -310,7 +310,7 @@ body.learnmode{--bg:#0d0b0a;--panel:#171412;--panel2:#211d1a;--line:#2e2925;--te
 .learn-head h2{margin:0;font:800 clamp(64px,11vw,184px)/.86 "Besley",Georgia,serif;letter-spacing:-.02em;color:#f3ead6}
 .learn-head h2 span{display:block;color:#f2b100}
 .learn-head p{margin:26px 0 0;max-width:34em;font:400 clamp(18px,1.8vw,23px)/1.55 var(--serif);color:#cfc5b4}
-.mosaic{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(220px,24vw,380px);gap:6px;padding:0 6px 6px}
+.lmosaic{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(220px,24vw,380px);gap:6px;padding:0 6px 6px}
 .tile{position:relative;overflow:hidden;display:block;color:#fff;text-decoration:none;background:var(--tbg,#222);grid-column:span 4}
 .tile:nth-child(1){grid-column:span 8;grid-row:span 2}
 .tile:nth-child(4),.tile:nth-child(5){grid-column:span 6}
@@ -326,7 +326,7 @@ body.learnmode{--bg:#0d0b0a;--panel:#171412;--panel2:#211d1a;--line:#2e2925;--te
 .tile:hover p,.tile:focus-visible p,.tile:nth-child(1) p{max-height:6em;opacity:1}
 .tile .bar{display:block;height:4px;width:44px;background:var(--tacc,#f2b100);margin-top:14px;transition:width .5s ease}
 .tile:hover .bar{width:120px}
-@media (max-width:860px){.mosaic{grid-template-columns:minmax(0,1fr);grid-auto-rows:clamp(230px,62vw,360px)}.mosaic .tile{grid-column:1/-1;grid-row:auto}.mosaic .tile h3,.mosaic .tile:nth-child(1) h3{font-size:clamp(30px,8vw,44px)}.tile p{display:none}}
+@media (max-width:860px){.lmosaic{grid-template-columns:minmax(0,1fr);grid-auto-rows:clamp(230px,62vw,360px)}.lmosaic .tile{grid-column:1/-1;grid-row:auto}.lmosaic .tile h3,.lmosaic .tile:nth-child(1) h3{font-size:clamp(30px,8vw,44px)}.tile p{display:none}}
 
 .lp{color:var(--link)}
 .lp a{color:inherit}
@@ -572,7 +572,7 @@ function renderLearning() {
     main.innerHTML = `<div class="learn">
       <div class="learn-head"><h2>Music<span>Learning</span></h2>
         <p>Instruments, devices and experiments by Forrest James. Play them, take them apart, and use them in your own music.</p></div>
-      <div class="mosaic">${LEARN.map(x => `<a class="tile" href="#learn/${esc(x.id)}" style="--tbg:${hex(x.bg) || "#222"};--tacc:${hex(x.accent) || "#f2b100"}">
+      <div class="lmosaic">${LEARN.map(x => `<a class="tile" href="#learn/${esc(x.id)}" style="--tbg:${hex(x.bg) || "#222"};--tacc:${hex(x.accent) || "#f2b100"}">
         ${x.image ? `<img src="${esc(x.image)}" alt="" loading="lazy">` : ""}
         <div class="cap"><div class="kind">${esc(x.kind || "")}</div><h3>${esc(x.name)}</h3><p>${esc(x.summary || "")}</p><i class="bar"></i></div></a>`).join("")}</div></div>`;
     return;
