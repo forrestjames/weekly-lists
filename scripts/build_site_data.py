@@ -784,6 +784,34 @@ def write_learning():
     print(f"Music Learning: {len(data.get('projects', []))} project(s).")
 
 
+def write_feed(latest, updated):
+    """feed.xml: one entry per list per week, so any reader can follow the lists."""
+    from xml.sax.saxutils import escape
+    base = "https://forrestjames.github.io/weekly-lists/"
+    entries = []
+    for key, ed in latest.items():
+        d = ed.get("date")
+        if not d:
+            continue
+        names = ", ".join(str(i.get("title") or i.get("track") or "") for i in ed.get("items", [])[:5] if isinstance(i, dict))
+        title = f"{ed.get('name') or key}: {d}"
+        entries.append((d, f"<item><title>{escape(title)}</title><link>{base}#s={key}</link>"
+                           f"<guid isPermaLink=\"false\">{key}-{d}</guid><pubDate>{_rfc822(d)}</pubDate>"
+                           f"<description>{escape(names)}</description></item>"))
+    entries.sort(reverse=True)
+    xml = ('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Weekly Lists</title>'
+           f"<link>{base}</link><description>New picks from the weekly lists</description>"
+           + "".join(e for _, e in entries) + "</channel></rss>")
+    (ROOT / "site" / "feed.xml").write_text(xml, encoding="utf-8")
+
+
+def _rfc822(d):
+    try:
+        return datetime.strptime(d, "%Y-%m-%d").strftime("%a, %d %b %Y 08:00:00 +0000")
+    except ValueError:
+        return d
+
+
 def main():
     write_learning()
     latest, archive = {}, {}
@@ -815,6 +843,7 @@ def main():
 
     write(latest_path, {"updated": updated, "editions": latest})
     write(OUT / "archive.json", {"updated": updated, "editions": archive})
+    write_feed(latest, updated)
     for key in EDITIONS:
         print(f"{key}: {len(archive[key]['weeks'])} week(s), latest {latest[key]['date']}")
 
