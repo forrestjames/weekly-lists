@@ -272,10 +272,19 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
 
 @media (max-width:760px){
   .dig-rotw{grid-template-columns:1fr}
-  .trk{grid-template-columns:28px 92px minmax(0,1fr);gap:14px}
-  .trk .cover{width:92px}
-  .trk .num{font-size:20px}
-  .trk .stamp{grid-column:3;transform:none;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+  /* On a phone the cover and title sit side by side, then the text runs the
+     full width underneath instead of in a thin column. */
+  .trk{grid-template-columns:28px 104px minmax(0,1fr);gap:14px 14px;padding:22px 0}
+  .trk .bd{display:contents}
+  .trk .cover{width:104px}
+  .trk .num{font-size:20px;grid-row:1}
+  .trk .hd{grid-column:3;grid-row:1;align-self:center;min-width:0}
+  .trk .tt{font-size:clamp(22px,6.4vw,28px)}
+  .trk .ar{margin:4px 0 0;font-size:18px}
+  .trk .rest{grid-column:1/-1;min-width:0}
+  .trk .why{font-size:18px;line-height:1.6;max-width:none}
+  .trk .lf{max-width:none}
+  .trk .stamp{grid-column:1/-1;transform:none;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
   .trk .stamp .y{font-size:18px;margin:0}
   .dig-sleeve{grid-template-columns:1fr}
   .dig-roundel{left:auto;right:18px;bottom:-44px;width:96px;height:96px}
@@ -691,12 +700,12 @@ function renderDig() {
     const links = [extLink("Spotify", t.spotify_url), extLink("Bandcamp", t.bandcamp_url), extLink("YouTube", t.youtube_url), extLink("The record", t.link), extLink(t.source ? `Found at ${t.source}` : "Source", t.source_url)].filter(Boolean).join("");
     return `<article class="trk" id="trk-${i + 1}" style="--side:${s.colour}">
       <div class="num">${i + 1}</div><div class="cover">${sleeveArt(t)}</div>
-      <div><span class="sec" title="${esc(about[t.section] || "")}">${esc(t.section || "")}</span>
-        <h4 class="tt">${esc(t.title)}</h4><div class="ar">${esc(t.artist)}</div>
-        ${t.note ? `<p class="why">${esc(t.note)}${t.based_on ? `<span class="basis" title="${t.based_on === "metadata" ? "Claude's own read from the genre, label and context" : "From what the shop, label or a reviewer wrote"}">${t.based_on === "metadata" ? "Claude's read" : "From the source"}</span>` : ""}</p>` : ""}
+      <div class="bd"><div class="hd"><span class="sec" title="${esc(about[t.section] || "")}">${esc(t.section || "")}</span>
+        <h4 class="tt">${esc(t.title)}</h4><div class="ar">${esc(t.artist)}</div></div>
+        <div class="rest">${t.note ? `<p class="why">${esc(t.note)}${t.based_on ? `<span class="basis" title="${t.based_on === "metadata" ? "Claude's own read from the genre, label and context" : "From what the shop, label or a reviewer wrote"}">${t.based_on === "metadata" ? "Claude's read" : "From the source"}</span>` : ""}</p>` : ""}
         ${meta.length ? `<div class="meta">${meta.map(m => `<span>${esc(m)}</span>`).join("")}</div>` : ""}
         ${t.listen_for ? `<div class="lf"><strong>Listen for</strong>${esc(t.listen_for)}${t.sample_note ? `<div class="smp">${esc(t.sample_note)}</div>` : ""}</div>` : ""}
-        ${links ? `<div class="lnk">${links}</div>` : ""}</div>
+        ${links ? `<div class="lnk">${links}</div>` : ""}</div></div>
       <div class="stamp"><div class="c">${esc(country(t.country))}</div>${yearOf(t.year) ? `<div class="y">${esc(yearOf(t.year))}</div>` : ""}
         ${e ? `<div class="energy" role="img" aria-label="Energy ${e} of 5">${[1,2,3,4,5].map(k => `<i class="${k <= e ? "on" : ""}"></i>`).join("")}</div>` : ""}</div>
     </article>`; }).join("");
