@@ -664,6 +664,48 @@ main{padding:22px 20px 90px;max-width:1560px}
   .grid{gap:24px 14px}
   .chips{padding:2px 16px 10px}
 }
+
+/* ===== Designer pass: Inter, a real masthead, dated sections, tighter captions ===== */
+@font-face{font-family:"Inter";font-weight:100 900;font-display:swap;src:url(fonts/inter-latin-wght-normal.woff2) format("woff2-variations");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF}
+:root{--ui:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root,:root[data-theme="dark"]{--bg:#0B0B0C;--panel:#141416;--panel2:#1C1C1F;--line:#2A2A2E;--text:#EDEBE6;--dim:#8F8D88}
+:root[data-theme="light"],:root:not([data-theme="dark"]){--bg:#F4F2EE}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0B0B0C;--panel:#141416;--panel2:#1C1C1F;--line:#2A2A2E;--text:#EDEBE6;--dim:#8F8D88}}
+:root[data-theme="light"]{--bg:#F4F2EE;--panel:#FFFFFF;--panel2:#EAE7E0;--line:#D9D5CB;--text:#141413;--dim:#6F6C64}
+body{font-feature-settings:"tnum","cv11","ss03";letter-spacing:-.005em}
+/* masthead */
+header{align-items:flex-end;padding:30px 20px 18px;border-bottom:0}
+h1{font-size:clamp(42px,8.4vw,120px);font-weight:650;letter-spacing:-.055em;line-height:.86;margin:0}
+h1 span,#subtitle{display:none}
+.stats{text-align:right;font-size:12px;line-height:1.55;color:var(--dim);display:block}
+.stats b{display:inline;font-size:12px}
+.controls{border-top:1px solid var(--text);border-bottom:1px solid var(--line)}
+#source.seg button{font-weight:560;letter-spacing:-.01em}
+/* dated sections */
+.wkgrp{margin:0 0 56px}
+.wk{display:grid;grid-template-columns:auto 1fr auto;align-items:end;gap:14px;border-top:1px solid var(--text);padding:10px 0 20px}
+.wk-d{font-size:clamp(52px,8vw,112px);font-weight:300;letter-spacing:-.07em;line-height:.8;font-variant-numeric:tabular-nums}
+.wk-m{font-size:12px;line-height:1.35;font-weight:560;text-transform:none;color:var(--dim);padding-bottom:3px}
+.wk-n{font-size:12px;color:var(--dim);padding-bottom:3px}
+/* captions */
+.meta .t{font-weight:600;letter-spacing:-.012em}
+.meta .a{letter-spacing:-.005em}
+.art{outline-color:rgba(127,127,127,.14)}
+.art .dots span{width:7px;height:7px;border-radius:1px}
+.front{background:none;border-top:1px solid var(--text);border-bottom:1px solid var(--line);border-radius:0;padding:16px 0;margin-bottom:34px;grid-template-columns:auto 1fr auto}
+.front b{font-size:clamp(22px,3.4vw,40px);font-weight:620;letter-spacing:-.04em;line-height:1}
+.front small{font-size:13px;display:block;margin-top:6px}
+.front .go2{border-radius:0;background:var(--text);color:var(--bg);font-weight:600;padding:11px 16px}
+.front .pics{grid-template-columns:repeat(2,44px)}
+@media (max-width:760px){
+  header{padding:22px 16px 14px;display:block}
+  .stats{text-align:left;margin-top:10px}
+  h1{font-size:clamp(40px,13vw,64px)}
+  .wk-d{font-size:56px}
+  .wkgrp{margin-bottom:44px}
+  .front{grid-template-columns:1fr}
+  .front .pics{display:none}
+}
 </style>
 </head>
 <body>
@@ -1195,7 +1237,14 @@ function render() {
     return;
   }
   let html = "";
-  if (state.view === "grid") html = `<div class="grid">${items.map(cardHTML).join("")}</div>`;
+  if (state.view === "grid" && (state.sort === "date" || state.sort === "dateAsc") && !isSaved()) {
+    const groups = []; let cur = null;
+    for (const a of items) { if (!cur || cur.d !== a.added) groups.push(cur = {d: a.added, list: []}); cur.list.push(a); }
+    const total = new Map(); all.forEach(a => total.set(a.added, (total.get(a.added) || 0) + 1));
+    html = groups.map(g => { const dt = new Date(g.d + "T00:00:00");
+      return `<section class="wkgrp"><div class="wk"><span class="wk-d">${dt.getDate()}</span><span class="wk-m">${dt.toLocaleDateString("en-GB", {month: "long"})}<br>${dt.getFullYear()}</span><span class="wk-n">${total.get(g.d)} ${isDesign() ? "picks" : "albums"}</span></div><div class="grid">${g.list.map(cardHTML).join("")}</div></section>`; }).join("");
+  }
+  else if (state.view === "grid") html = `<div class="grid">${items.map(cardHTML).join("")}</div>`;
   else if (state.view === "mosaic") html = `<div class="mosaic">${items.map(a=>`<button class="card" data-k="${esc(a.key)}" title="${esc(a.artist)} — ${esc(a.title)}">${artHTML(a,false)}</button>`).join("")}</div>`;
   else if (state.view === "weeks") {
     const dates = [...new Set(items.flatMap(a => a.picks.map(p=>p.date)))].sort().reverse();
