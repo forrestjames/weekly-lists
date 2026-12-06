@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:25:45Z",
+  "updated": "2026-12-06T21:29:59Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -1964,7 +1964,8 @@
           "year": "2026",
           "why": "Twenty-two tracks of what the musicians called Township Soul: American soul, funk and disco bent until they belonged to Johannesburg, with jazz, Afrobeat and reggae in the mix. It came out of a buying trip to Johannesburg, where many records still carried scratches from the apartheid-era SABC censors. Collectors Roger Joffe, Chris Miller and Daniel Marire added their own favourites, including Reggie Msomi's ten-minute Swing Africa. The deluxe 2LP has a 16-page booklet. Out 4 December and already at Honest Jon's and Rush Hour.",
           "link": "https://analogafrica.bandcamp.com/album/sound-city-joburg-south-africas-township-soul-1969-1981-analog-africa-nr-47",
-          "kind": "album"
+          "kind": "album",
+          "art": "https://f4.bcbits.com/img/a3279719779_5.jpg"
         },
         "artist_of_week": {
           "name": "Nkono Teles",
@@ -2043,7 +2044,9 @@
             "price": "£22.00",
             "shop": "Honest Jon's",
             "link": "https://honestjons.com/shop/artist/Timbila_Ta_Venancio/release/Ecos_Do_Legado_-_Chopi_Timbila_Music_from_Southern_Mozambique",
-            "kind": "album"
+            "kind": "album",
+            "spotify_url": "https://open.spotify.com/album/6cMmWb8DXiCCdElnib1K8V",
+            "art": "https://i.scdn.co/image/ab67616d0000b273a37bf89da7976bb810b9724f"
           },
           {
             "artist": "Mankunku Big Band",
@@ -2052,7 +2055,9 @@
             "price": "£25.00",
             "shop": "Honest Jon's",
             "link": "https://honestjons.com/shop/artist/Mankunku_Big_Band/release/In_Full_Flight",
-            "kind": "album"
+            "kind": "album",
+            "spotify_url": "https://open.spotify.com/album/4SMHL9wQx04MoP8akxLCiV",
+            "art": "https://i.scdn.co/image/ab67616d0000b273641eb5b5a632966ef41945c7"
           },
           {
             "artist": "Dollar Brand",
@@ -2061,7 +2066,9 @@
             "price": "£25.00",
             "shop": "Honest Jon's",
             "link": "https://honestjons.com/shop/artist/Dollar_Brand/release/Prelude_to_the_Sun",
-            "kind": "album"
+            "kind": "album",
+            "spotify_url": "https://open.spotify.com/album/408h8VFZCStJbNtkx5ZVrG",
+            "art": "https://i.scdn.co/image/ab67616d0000b2738913c83df11900c88a675c22"
           },
           {
             "artist": "Kazdoura",
@@ -2070,7 +2077,9 @@
             "price": "£22.00",
             "shop": "Honest Jon's",
             "link": "https://honestjons.com/shop/artist/Kazdoura/release/Markab",
-            "kind": "album"
+            "kind": "album",
+            "spotify_url": "https://open.spotify.com/album/2yroLVUVbRYcYNuc9bTIqE",
+            "art": "https://i.scdn.co/image/ab67616d0000b273659703758d99e079fbea2f25"
           }
         ]
       },
