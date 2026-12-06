@@ -2,6 +2,7 @@
   "projects": [
     {
       "id": "three-cities",
+      "crop": "\\\"50 38 1.9\\\"",
       "name": "Three Cities",
       "kind": "Web instrument",
       "image": "learning/three-cities.jpg",
@@ -63,6 +64,7 @@
     },
     {
       "id": "three-cities-live",
+      "crop": "\\\"22 30 2.1\\\"",
       "name": "Three Cities for Ableton Live",
       "kind": "Max for Live devices",
       "image": "learning/three-cities-live.jpg",
@@ -117,6 +119,7 @@
     },
     {
       "id": "rhythm-geometry",
+      "crop": "\\\"50 52 2.0\\\"",
       "name": "Rhythm Geometry",
       "kind": "Web instrument",
       "image": "learning/rhythm-geometry.jpg",
@@ -187,6 +190,7 @@
     },
     {
       "id": "blue-wave",
+      "crop": "\\\"50 58 2.0\\\"",
       "name": "Blue Wave",
       "kind": "Web instrument",
       "image": "learning/blue-wave.jpg",
@@ -235,6 +239,7 @@
     },
     {
       "id": "ledger-of-homes",
+      "crop": "\\\"50 42 1.9\\\"",
       "name": "Ledger of Homes",
       "kind": "Data instrument",
       "image": "learning/ledger-of-homes.jpg",
@@ -273,6 +278,7 @@
     },
     {
       "id": "the-cuts",
+      "crop": "\\\"50 62 2.2\\\"",
       "name": "The Cuts",
       "kind": "Data instrument",
       "image": "learning/the-cuts.jpg",
@@ -313,6 +319,7 @@
     },
     {
       "id": "african-rhythm-bible",
+      "crop": "\\\"28 50 1.8\\\"",
       "name": "African Rhythm Bible",
       "kind": "Rhythm reference",
       "image": "learning/african-rhythm-bible.jpg",
@@ -351,6 +358,7 @@
     },
     {
       "id": "sound-shelf",
+      "crop": "\\\"35 28 1.7\\\"",
       "name": "Sound Shelf",
       "kind": "Sample browser",
       "image": "learning/sound-shelf.jpg",

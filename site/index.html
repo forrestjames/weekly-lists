@@ -350,7 +350,8 @@ body.learnmode{--bg:#0d0b0a;--panel:#171412;--panel2:#211d1a;--line:#2e2925;--te
 .lp{color:var(--link)}
 .lp a{color:inherit}
 .lp-hero{position:relative;min-height:min(86vh,860px);display:flex;align-items:flex-end;overflow:hidden;background:var(--lbg)}
-.lp-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:lpzoom 14s ease-out both}
+.lp-hero>.pic{position:absolute;inset:0}
+.lp-hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:lpzoom 14s ease-out both}
 @keyframes lpzoom{from{transform:scale(1.08)}to{transform:scale(1)}}
 .lp-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.4) 0%,transparent 24%,transparent 38%,var(--lbg) 96%),linear-gradient(90deg,color-mix(in srgb,var(--lbg) 80%,transparent) 0%,transparent 62%)}
 .lp-hero .in{position:relative;z-index:2;width:100%;max-width:1500px;margin:0 auto;padding:0 clamp(18px,5vw,72px) clamp(30px,5vw,64px)}
@@ -406,14 +407,24 @@ body.learnmode{--bg:#0d0b0a;--panel:#171412;--panel2:#211d1a;--line:#2e2925;--te
 body.learnmode.learnlight{--bg:#e9e9e9;--panel:#f4f4f4;--panel2:#dcdcdc;--line:#cfcfcf;--text:#141414;--dim:#555}
 @media (max-width:760px){
   .lp-lead,.lp-cols{grid-template-columns:1fr}.lp-gallery{grid-template-columns:1fr}
-  .lp-hero{min-height:76vh}
-  .lp-hero::after{background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,transparent 18%,color-mix(in srgb,var(--lbg) 70%,transparent) 42%,var(--lbg) 74%)}
-  .lp h2{font-size:clamp(46px,13vw,64px)}
+  /* Phones: a large, simple crop of the picture on top, then the title on a plain background */
+  .lp-hero{display:block;min-height:0;overflow:visible;padding-top:min(78vw,380px)}
+  .lp-hero>.pic{position:absolute;left:0;right:0;top:0;height:min(78vw,380px);overflow:hidden}
+  .lp-hero>.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--fx) var(--fy);transform-origin:var(--fx) var(--fy);transform:scale(var(--fz));animation:none}
+  body.learnmode #subtitle{display:none}
+  .lp-hero::before{content:"";position:absolute;left:0;right:0;top:0;height:min(78vw,380px);background:linear-gradient(180deg,rgba(0,0,0,.35),transparent 30%,transparent 70%,var(--lbg));z-index:1;pointer-events:none}
+  .lp-hero{overflow:hidden}
+  .lp-hero::after{display:none}
+  .lp-hero .in{padding:6px 20px 26px}
+  .lp h2{font:700 clamp(30px,8.6vw,38px)/1.08 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.015em;margin:10px 0 12px;max-width:none}
+  .lp .sum{font-size:18px;line-height:1.5;margin-bottom:20px}
+  .lp .btn{padding:15px 20px;width:100%;text-align:center}
+  .lp .btns{gap:10px}
   .stage{aspect-ratio:4/5}
   .stage .go{flex-direction:column;gap:14px;text-align:center;max-width:80%;text-shadow:0 2px 12px rgba(0,0,0,.6)}
   .stage .go i{width:78px;height:78px}
 }
-@media (prefers-reduced-motion:reduce){.lp-hero>img{animation:none}}
+@media (prefers-reduced-motion:reduce){.lp-hero .pic img{animation:none}}
 .by-m{display:none}
 @media (max-width:620px){
   /* header: stack the subtitle under the title */
@@ -710,8 +721,8 @@ function renderLearning() {
   const next = LEARN[(i + 1) % LEARN.length];
   const embed = safeUrl(p.embed);
   main.innerHTML = `<article class="lp">
-    <section class="lp-hero">
-      ${p.image ? `<img src="${esc(p.image)}" alt="">` : ""}
+    <section class="lp-hero" style="${(() => { const c = String(p.crop || "50 50 1.6").split(/\s+/).map(Number); return `--fx:${c[0] || 50}%;--fy:${c[1] || 50}%;--fz:${c[2] || 1.6}`; })()}">
+      ${p.image ? `<div class="pic"><img src="${esc(p.image)}" alt=""></div>` : ""}
       <a class="back" href="#learn">All projects</a>
       <div class="in"><div class="kind">${esc(p.kind || "")}</div><h2>${esc(p.name)}</h2>
         ${p.summary ? `<p class="sum">${esc(p.summary)}</p>` : ""}

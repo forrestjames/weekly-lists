@@ -12,6 +12,7 @@
 projects:
 
   - id: three-cities
+    crop: \"50 38 1.9\"   # focus x%, focus y%, zoom for the phone hero
     name: Three Cities
     kind: Web instrument
     image: learning/three-cities.jpg
@@ -47,6 +48,7 @@ projects:
       - {label: Read the manual, url: "https://threecities.forrestjamesmusic.com/manual"}
 
   - id: three-cities-live
+    crop: \"22 30 2.1\"   # focus x%, focus y%, zoom for the phone hero
     name: Three Cities for Ableton Live
     kind: Max for Live devices
     image: learning/three-cities-live.jpg
@@ -80,6 +82,7 @@ projects:
       - {label: Manual and quick start, url: "https://threecities.forrestjamesmusic.com/max-for-live/manual/manual.html"}
 
   - id: rhythm-geometry
+    crop: \"50 52 2.0\"   # focus x%, focus y%, zoom for the phone hero
     name: Rhythm Geometry
     kind: Web instrument
     image: learning/rhythm-geometry.jpg
@@ -115,6 +118,7 @@ projects:
       - {label: Duet version, url: "https://threecities.forrestjamesmusic.com/rhythm-geometry/duet/"}
 
   - id: blue-wave
+    crop: \"50 58 2.0\"   # focus x%, focus y%, zoom for the phone hero
     name: Blue Wave
     kind: Web instrument
     image: learning/blue-wave.jpg
@@ -143,6 +147,7 @@ projects:
       - {label: "Blue Wave Pad: play the waves with your hands", url: "https://threecities.forrestjamesmusic.com/rhythm-geometry/wave/"}
 
   - id: ledger-of-homes
+    crop: \"50 42 1.9\"   # focus x%, focus y%, zoom for the phone hero
     name: Ledger of Homes
     kind: Data instrument
     image: learning/ledger-of-homes.jpg
@@ -167,6 +172,7 @@ projects:
       - {label: Open Ledger of Homes, url: "https://threecities.forrestjamesmusic.com/no-fixed-address/", main: true}
 
   - id: the-cuts
+    crop: \"50 62 2.2\"   # focus x%, focus y%, zoom for the phone hero
     name: The Cuts
     kind: Data instrument
     image: learning/the-cuts.jpg
@@ -193,6 +199,7 @@ projects:
       - {label: Open The Cuts, url: "https://threecities.forrestjamesmusic.com/no-fixed-address/ledger/", main: true}
 
   - id: african-rhythm-bible
+    crop: \"28 50 1.8\"   # focus x%, focus y%, zoom for the phone hero
     name: African Rhythm Bible
     kind: Rhythm reference
     image: learning/african-rhythm-bible.jpg
@@ -217,6 +224,7 @@ projects:
       - {label: Open the African Rhythm Bible, url: "https://claude.ai/artifact/Mn2avzxaCGU3sJrSKv8D3h", main: true}
 
   - id: sound-shelf
+    crop: \"35 28 1.7\"   # focus x%, focus y%, zoom for the phone hero
     name: Sound Shelf
     kind: Sample browser
     image: learning/sound-shelf.jpg
