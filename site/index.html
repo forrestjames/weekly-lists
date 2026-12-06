@@ -241,6 +241,8 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
 .trk .stamp .c{font-weight:700}
 .trk .stamp .y{font:800 26px/1 var(--sign);margin:6px 0 8px}
 .energy{display:flex;gap:3px;align-items:center}
+.trk .energy{margin:10px 0 14px}
+.trk .energy i{width:10px;height:18px}
 .energy::before{content:"Energy";font:400 12px/1 var(--typed);color:var(--dim);margin-right:6px}
 .energy i{width:8px;height:14px;background:var(--line)}
 .energy i.on{background:var(--side)}
@@ -271,6 +273,8 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
 .crates span.no{color:var(--dim);text-decoration:line-through;border-style:dashed;background:transparent}
 
 @media (max-width:760px){
+  html,body{overflow-x:clip;max-width:100%;overscroll-behavior-x:none}
+  main,.dig{max-width:100%;overflow-x:clip}
   .dig-rotw{grid-template-columns:1fr}
   /* On a phone the cover and title sit side by side, then the text runs the
      full width underneath instead of in a thin column. */
@@ -707,13 +711,13 @@ function renderDig() {
     return `<article class="trk" id="trk-${i + 1}" style="--side:${s.colour}">
       <div class="num">${i + 1}</div><div class="cover">${sleeveArt(t)}</div>
       <div class="bd"><div class="hd"><span class="sec" title="${esc(about[t.section] || "")}">${esc(t.section || "")}</span>
-        <h4 class="tt">${esc(t.title)}</h4><div class="ar">${esc(t.artist)}</div></div>
+        <h4 class="tt">${esc(t.title)}</h4><div class="ar">${esc(t.artist)}</div>
+        ${e ? `<div class="energy" role="img" aria-label="Energy ${e} of 5">${[1,2,3,4,5].map(k => `<i class="${k <= e ? "on" : ""}"></i>`).join("")}</div>` : ""}</div>
         <div class="rest">${t.note ? `<p class="why">${esc(t.note)}${t.based_on ? `<span class="basis" title="${t.based_on === "metadata" ? "Claude's own read from the genre, label and context" : "From what the shop, label or a reviewer wrote"}">${t.based_on === "metadata" ? "Claude's read" : "From the source"}</span>` : ""}</p>` : ""}
         ${meta.length ? `<div class="meta">${meta.map(m => `<span>${esc(m)}</span>`).join("")}</div>` : ""}
         ${t.listen_for ? `<div class="lf"><strong>Listen for</strong>${esc(t.listen_for)}${t.sample_note ? `<div class="smp">${esc(t.sample_note)}</div>` : ""}</div>` : ""}
         ${links ? `<div class="lnk">${links}</div>` : ""}</div></div>
-      <div class="stamp"><div class="c">${esc(country(t.country))}</div>${yearOf(t.year) ? `<div class="y">${esc(yearOf(t.year))}</div>` : ""}
-        ${e ? `<div class="energy" role="img" aria-label="Energy ${e} of 5">${[1,2,3,4,5].map(k => `<i class="${k <= e ? "on" : ""}"></i>`).join("")}</div>` : ""}</div>
+      <div class="stamp"><div class="c">${esc(country(t.country))}</div>${yearOf(t.year) ? `<div class="y">${esc(yearOf(t.year))}</div>` : ""}</div>
     </article>`; }).join("");
   const sides = `<section class="dig-run" aria-labelledby="run-t"><h3 id="run-t">The running order</h3>
     <p>Warm and soulful first, up to the dancefloor, then somewhere unexpected to finish.</p>${filter}${rows}</section>`;
