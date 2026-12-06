@@ -13,7 +13,8 @@ projects:
 
   - id: three-cities
     crop: \"50 38 1.9\"   # focus x%, focus y%, zoom for the phone hero
-    tcrop: "50 30 2.6"   # close-up detail for the phone tile
+    tile: learning/three-cities-3.jpg   # the sunset skyline poster
+    tcrop: "50 90 1.85"
     name: Three Cities
     kind: Web instrument
     image: learning/three-cities.jpg

@@ -345,6 +345,7 @@ body.learnmode{--bg:#0d0b0a;--panel:#171412;--panel2:#211d1a;--line:#2e2925;--te
   .lmosaic .tile .cap{padding:16px 18px}
   .lmosaic .tile .kind{font:600 13px/1.2 system-ui,-apple-system,sans-serif;color:#e9e2d4;opacity:.85}
   .lmosaic .tile h3,.lmosaic .tile:nth-child(1) h3{font:700 clamp(22px,6.4vw,28px)/1.1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.01em;margin-top:6px;text-shadow:none}
+  .lmosaic .tile:first-child{grid-row:span 2}
   .lmosaic .tile .bar{display:none}
 }
 
@@ -711,7 +712,7 @@ function renderLearning() {
       <div class="learn-head"><h2>Music<span>Learning</span></h2>
         <p>Instruments, devices and experiments by Forrest James. Play them, take them apart, and use them in your own music.</p></div>
       <div class="lmosaic">${LEARN.map(x => `<a class="tile" href="#learn/${esc(x.id)}" style="--tbg:${hex(x.bg) || "#222"};--tacc:${hex(x.accent) || "#f2b100"};${(() => { const c = String(x.tcrop || x.crop || "50 50 2").split(/\s+/).map(Number); return `--tx:${c[0]}%;--ty:${c[1]}%;--tz:${c[2]}`; })()}">
-        ${x.image ? `<img src="${esc(x.image)}" alt="" loading="lazy">` : ""}
+        ${(x.tile || x.image) ? `<img src="${esc(x.tile || x.image)}" alt="" loading="lazy">` : ""}
         <div class="cap"><div class="kind">${esc(x.kind || "")}</div><h3>${esc(x.name)}</h3><p>${esc(x.summary || "")}</p><i class="bar"></i></div></a>`).join("")}</div></div>`;
     return;
   }
