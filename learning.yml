@@ -13,6 +13,7 @@ projects:
 
   - id: three-cities
     crop: \"50 38 1.9\"   # focus x%, focus y%, zoom for the phone hero
+    tcrop: "50 30 2.6"   # close-up detail for the phone tile
     name: Three Cities
     kind: Web instrument
     image: learning/three-cities.jpg
@@ -49,6 +50,7 @@ projects:
 
   - id: three-cities-live
     crop: \"22 30 2.1\"   # focus x%, focus y%, zoom for the phone hero
+    tcrop: "72 66 2.4"   # close-up detail for the phone tile
     name: Three Cities for Ableton Live
     kind: Max for Live devices
     image: learning/three-cities-live.jpg
@@ -83,6 +85,7 @@ projects:
 
   - id: rhythm-geometry
     crop: \"50 52 2.0\"   # focus x%, focus y%, zoom for the phone hero
+    tcrop: "50 48 2.6"   # close-up detail for the phone tile
     name: Rhythm Geometry
     kind: Web instrument
     image: learning/rhythm-geometry.jpg
@@ -119,6 +122,7 @@ projects:
 
   - id: blue-wave
     crop: \"50 58 2.0\"   # focus x%, focus y%, zoom for the phone hero
+    tcrop: "50 28 3"   # close-up detail for the phone tile
     name: Blue Wave
     kind: Web instrument
     image: learning/blue-wave.jpg
@@ -148,6 +152,7 @@ projects:
 
   - id: ledger-of-homes
     crop: \"50 42 1.9\"   # focus x%, focus y%, zoom for the phone hero
+    tcrop: "50 50 3.2"   # close-up detail for the phone tile
     name: Ledger of Homes
     kind: Data instrument
     image: learning/ledger-of-homes.jpg
@@ -173,6 +178,7 @@ projects:
 
   - id: the-cuts
     crop: \"50 62 2.2\"   # focus x%, focus y%, zoom for the phone hero
+    tcrop: "50 62 3"   # close-up detail for the phone tile
     name: The Cuts
     kind: Data instrument
     image: learning/the-cuts.jpg
@@ -200,6 +206,7 @@ projects:
 
   - id: african-rhythm-bible
     crop: \"28 50 1.8\"   # focus x%, focus y%, zoom for the phone hero
+    tcrop: "25 45 3"   # close-up detail for the phone tile
     name: African Rhythm Bible
     kind: Rhythm reference
     image: learning/african-rhythm-bible.jpg
@@ -225,6 +232,7 @@ projects:
 
   - id: sound-shelf
     crop: \"35 28 1.7\"   # focus x%, focus y%, zoom for the phone hero
+    tcrop: "28 30 2.6"   # close-up detail for the phone tile
     name: Sound Shelf
     kind: Sample browser
     image: learning/sound-shelf.jpg
