@@ -929,7 +929,7 @@ function artHTML(a, withBadges=true) {
   const u = artOf(a), h = hue(a.key);
   const ph = `<div class="ph" style="background:linear-gradient(135deg,hsl(${h} 45% 32%),hsl(${(h+50)%360} 55% 20%))">${esc(a.title)}</div>`;
   const img = u ? `<img src="${esc(u.replace("600x600","400x400"))}" data-k="${esc(a.key)}" data-u="${esc(u)}" alt="" loading="lazy" onerror="artFailed(this)">` : "";
-  const dots = withBadges && !a.design ? `<div class="badges">${a.lists.map(l=>`<span class="badge ${l}" title="${esc(SRC[l].name)}"></span>`).join("")}</div>${a.lists.length>1?`<span class="both-flag">${a.lists.length>2 ? a.lists.length+" LISTS" : "BOTH"}</span>`:""}` : "";
+  const dots = withBadges && !a.design ? `<div class="badges">${a.lists.map(l=>`<span class="badge ${l}" title="${esc(SRC[l].name)}"></span>`).join("")}</div>${a.lists.length>1?`<span class="both-flag">${a.lists.length} LISTS</span>`:""}` : "";
   return `<div class="art${a.design ? " fit" : ""}">${ph}${img}${dots}</div>`;
 }
 function cardHTML(a) {
