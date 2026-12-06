@@ -665,6 +665,75 @@ header h1 span{display:none}
   .front{grid-template-columns:1fr}
   .front .pics{display:none}
 }
+
+/* ===== Directions on One Masthead. Pick with ?dir=a | b | c ===== */
+.card .meta .rd{display:none}
+[data-dir="c"] .meta .rd{display:block;font:12px var(--mono);color:var(--red);margin-top:2px}
+[data-dir="a"] .meta .rd{display:block;font:11px var(--mono);color:var(--dim);margin-top:2px}
+.card .meta::after{display:none}
+/* shared: sleeve edge carries the list's ink */
+[data-dir] .card .art{--edge:var(--ink-c,var(--red))}
+
+/* ---------- A. BROADSHEET: Swiss grid, big numerals, rules, quiet colour ---------- */
+[data-dir="a"] header{border-top:0}
+[data-dir="a"] header h1{border-bottom:0;font-size:clamp(46px,12vw,132px);padding-top:22px}
+[data-dir="a"] .art{box-shadow:none;border-top:6px solid var(--edge)}
+[data-dir="a"] .card:focus-within .art{transform:none;box-shadow:none;outline:3px solid var(--ink);outline-offset:3px}
+[data-dir="a"] .card::before{content:attr(data-n);display:block;font:800 clamp(30px,5vw,54px)/1 var(--serif);letter-spacing:-.03em;color:var(--ink);margin:0 0 6px;opacity:.9}
+[data-dir="a"] .card{border-top:1px solid var(--line);padding-top:10px}
+[data-dir="a"] .meta .g{color:var(--edge)}
+[data-dir="a"] .grid{gap:34px 22px}
+[data-dir="a"] .art::after{opacity:.25}
+[data-dir="a"] .front{box-shadow:none}
+[data-dir="a"] .chip[aria-pressed="true"]{border-bottom-color:var(--ink)}
+
+/* ---------- B. POSTER WALL: every cover overprinted in its list's ink, big flat blocks ---------- */
+[data-dir="b"] .grid{gap:0;grid-template-columns:repeat(auto-fill,minmax(calc(var(--size) * .8),1fr))}
+[data-dir="b"] .card{padding:10px;background:var(--ink-c)}
+[data-dir="b"] .art{box-shadow:none;aspect-ratio:1;background:var(--ink-c)}
+[data-dir="b"] .art img{mix-blend-mode:multiply;filter:grayscale(1) contrast(1.35) brightness(1.05)}
+[data-dir="b"] .art .ph{background:var(--ink-c)!important}
+[data-dir="b"] .art::after{opacity:.9;background:radial-gradient(circle,rgba(27,23,20,.45) 1px,transparent 1.5px) 0 0/4px 4px}
+[data-dir="b"] .meta{padding:8px 2px 4px;color:var(--paper)}
+[data-dir="b"] .meta .t{color:var(--paper);font-size:17px}
+[data-dir="b"] .meta .a{color:var(--paper);opacity:.9}
+[data-dir="b"] .meta .g{color:var(--ink);background:var(--paper);display:inline-block;padding:1px 5px;margin-top:3px}
+[data-dir="b"] .card[data-l="pitchfork"],[data-dir="b"] .card[data-l="design"]{color:var(--ink)}
+[data-dir="b"] .card:focus-within .art{transform:none;box-shadow:none;outline:3px solid var(--paper);outline-offset:-3px}
+[data-dir="b"] .card[data-nl="2"]::after,[data-dir="b"] .card[data-nl="3"]::after{content:"x" attr(data-nl);position:absolute;top:10px;right:10px;background:var(--ink);color:var(--paper);font:700 12px var(--mono);padding:3px 6px;z-index:2}
+[data-dir="b"] main{padding-left:0;padding-right:0}
+@media (max-width:760px){[data-dir="b"] .grid{grid-template-columns:repeat(2,1fr)}[data-dir="b"] .meta .t{font-size:15px}[data-dir="b"] .heart{bottom:calc(4px + 70px)}[data-dir="a"] .heart{width:36px;height:36px;bottom:0;right:0}}
+[data-dir="b"] .front{margin:0 0 0;box-shadow:none}
+[data-dir="b"] .heart{background:var(--ink);right:12px;bottom:calc(4px + 56px)}
+[data-dir="b"] header{border-top:18px solid var(--ink)}
+[data-dir="b"] .both-flag{display:none}
+
+/* ---------- C. FIELD NOTES: kraft paper, mono, catalogue numbers, readouts, tiny sleeves ---------- */
+[data-dir="c"]{--paper:#E6DCC3;--bg:#E6DCC3;--panel:#DDD1B4;--panel2:#D2C5A4}
+[data-dir="c"] header{border-top:0;border-bottom:2px solid var(--ink)}
+[data-dir="c"] header h1{font:700 clamp(26px,6vw,44px)/1 var(--mono);letter-spacing:-.04em;padding:16px 0 4px}
+[data-dir="c"] header h1::before{content:"WL/";color:var(--red)}
+[data-dir="c"] .controls{border-top:0}
+[data-dir="c"] .grid{display:block}
+[data-dir="c"] .card{display:grid;grid-template-columns:52px 1fr;column-gap:12px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--ink);position:relative}
+[data-dir="c"] .card-open{display:grid!important;grid-template-columns:76px 1fr;gap:12px;align-items:center;grid-column:2}
+[data-dir="c"] .card::before{content:attr(data-n);grid-column:1;grid-row:1;font:700 22px var(--mono);color:var(--edge,var(--red))}
+[data-dir="c"] .art{width:76px;box-shadow:none;border:2px solid var(--ink)}
+[data-dir="c"] .art::after{opacity:.35}
+[data-dir="c"] .meta{min-width:0}
+[data-dir="c"] .meta .t{font:700 16px/1.2 var(--mono)}
+[data-dir="c"] .meta .a{font:13px var(--mono)}
+[data-dir="c"] .card .meta .g{color:var(--ink);opacity:.8}
+[data-dir="c"] .card:focus-within .art{transform:none;box-shadow:none}
+[data-dir="c"] .heart{opacity:1;position:static;grid-column:3;background:none;color:var(--ink);width:44px;height:44px}
+[data-dir="c"] .card{grid-template-columns:52px 1fr 44px}
+[data-dir="c"] .both-flag{display:none}
+[data-dir="c"] .front{box-shadow:none;border:2px solid var(--ink);background:transparent;color:var(--ink)}
+[data-dir="c"] .front b,[data-dir="c"] .front small{color:var(--ink)}
+[data-dir="c"] .front b{font:700 clamp(20px,4vw,32px)/1.1 var(--mono)}
+@media (min-width:900px){
+  [data-dir="c"] .grid{display:grid;grid-template-columns:repeat(2,1fr);column-gap:40px}
+}
 </style>
 </head>
 <body>
@@ -706,6 +775,7 @@ header h1 span{display:none}
   <div class="chips" id="chips"></div>
 </div>
 
+<script>try{var q=new URLSearchParams(location.search).get("dir");if(q)localStorage.setItem("wl-dir",q);document.documentElement.dataset.dir=localStorage.getItem("wl-dir")||"a"}catch(e){document.documentElement.dataset.dir="a"}</script>
 <main id="main" tabindex="-1"><div class="sk" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></main>
 <div id="live" class="sr" aria-live="polite" role="status"></div>
 <div id="toast" role="status"></div>
@@ -1144,9 +1214,11 @@ function artHTML(a, withBadges=true) {
 const heartBtn = a => `<button type="button" class="heart" data-save="${esc(a.key)}" aria-pressed="${saved.has(a.key)}" aria-label="${saved.has(a.key) ? "Remove from saved" : "Save"}: ${esc(a.title)}">${saved.has(a.key) ? "♥" : "♡"}</button>`;
 function cardHTML(a) {
   // a real button inside a wrapper, so the heart is its own control
-  return `<div class="card" role="group" data-k="${esc(a.key)}" style="position:relative">
+  const wk = a.added ? new Date(a.added + "T00:00:00").toLocaleDateString("en-GB", {day: "numeric", month: "short"}) : "";
+  const n = String(state.albums.indexOf(a) + 1).padStart(3, "0");
+  return `<div class="card" role="group" data-k="${esc(a.key)}" data-l="${esc(a.lists[0] || "")}" data-n="${n}" data-wk="${esc(wk)}" data-nl="${a.lists.length}" style="position:relative;--ink-c:var(--ink-${esc(a.lists[0] || "x")},var(--red))">
     <button class="card-open" type="button" data-k="${esc(a.key)}" title="${esc(a.artist)} — ${esc(a.title)}" style="all:unset;cursor:pointer;display:block;width:100%">${artHTML(a)}
-    <div class="meta"><div class="t">${esc(a.title)}</div><div class="a">${esc(a.artist)}</div><div class="g">${esc(genreOf(a)||" ")}</div></div></button>${heartBtn(a)}</div>`;
+    <div class="meta"><div class="t">${esc(a.title)}</div><div class="a">${esc(a.artist)}</div><div class="g">${esc(genreOf(a)||" ")}</div><div class="rd">${esc(wk)} · ${a.lists.length} list${a.lists.length > 1 ? "s" : ""}</div></div></button>${heartBtn(a)}</div>`;
 }
 /* Where a pick came from. A pick's own "source_url" (the exact article) wins.
    Otherwise each name in its "source" text that matches a publication below
@@ -1590,6 +1662,10 @@ function buildTabs() {
 function boot() {
   load().then(() => {
     // "New" = added since the last visit on this device
+    { const INKS = ["#D12E1F", "#2B4BD8", "#0F7A4B", "#F2B100", "#7B3FA0", "#E8590C"];
+      let css = ":root{", rules = "";
+      ["rob", "juno", "pitchfork", "dig", "design", "fashion"].forEach((id, i) => { css += `--ink-${id}:${INKS[i % 6]};`; rules += `#source button[data-v="${id}"] .dot{background:var(--ink-${id})!important}`; });
+      const st = document.createElement("style"); st.textContent = css + "}" + rules; document.head.appendChild(st); }
     seenBefore = store.get("wl-seen", "");
     const newest = state.albums.reduce((m, a) => a.added > m ? a.added : m, "");
     if (newest) store.set("wl-seen", newest);
