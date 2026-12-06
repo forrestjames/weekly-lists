@@ -234,8 +234,8 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
 .trk .lf{margin:14px 0 0;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--side);font:400 16px/1.6 var(--serif);max-width:40em}
 .trk .lf strong{font:700 14px/1.2 var(--typed);display:block;margin-bottom:6px}
 .trk .lf .smp{margin-top:8px;color:var(--dim);font-size:14.5px}
-.trk .lnk{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font:700 14px/1 var(--typed)}
-.trk .lnk a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px}
+.trk .lnk{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font:700 15px/1 var(--typed)}
+.trk .lnk a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px;padding:6px 0}
 /* A typed stock card: where and when it's from, and how hard it hits */
 .trk .stamp{background:var(--card);border:1px solid var(--line);padding:12px 12px 10px;font:400 14px/1.35 var(--typed);transform:rotate(1deg)}
 .trk .stamp .c{font-weight:700}
@@ -284,6 +284,12 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
   .trk .rest{grid-column:1/-1;min-width:0}
   .trk .why{font-size:18px;line-height:1.6;max-width:none}
   .trk .lf{max-width:none}
+  /* Links become real tap targets */
+  .trk .lnk{gap:10px;margin-top:16px}
+  .trk .lnk a{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;font:700 17px/1.2 var(--typed);text-decoration:none;border:2px solid var(--side,var(--text));border-radius:999px}
+  .trk .lnk a:first-child{background:var(--side,var(--text));color:#fff}
+  .trk .lnk a:active{opacity:.7}
+  .trk .meta{font-size:15px}
   .trk .stamp{grid-column:1/-1;transform:none;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
   .trk .stamp .y{font-size:18px;margin:0}
   .dig-sleeve{grid-template-columns:1fr}
