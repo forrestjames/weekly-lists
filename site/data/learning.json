@@ -67,7 +67,7 @@
     {
       "id": "three-cities-live",
       "crop": "\\\"22 30 2.1\\\"",
-      "tcrop": "72 66 2.4",
+      "tcrop": "58 56 2.0",
       "name": "Three Cities for Ableton Live",
       "kind": "Max for Live devices",
       "image": "learning/three-cities-live.jpg",
@@ -123,7 +123,7 @@
     {
       "id": "rhythm-geometry",
       "crop": "\\\"50 52 2.0\\\"",
-      "tcrop": "50 48 2.6",
+      "tcrop": "50 30 3",
       "name": "Rhythm Geometry",
       "kind": "Web instrument",
       "image": "learning/rhythm-geometry.jpg",
@@ -195,7 +195,7 @@
     {
       "id": "blue-wave",
       "crop": "\\\"50 58 2.0\\\"",
-      "tcrop": "50 28 3",
+      "tcrop": "3 24 1.9",
       "name": "Blue Wave",
       "kind": "Web instrument",
       "image": "learning/blue-wave.jpg",
@@ -285,7 +285,7 @@
     {
       "id": "the-cuts",
       "crop": "\\\"50 62 2.2\\\"",
-      "tcrop": "50 62 3",
+      "tcrop": "2 22 1.9",
       "name": "The Cuts",
       "kind": "Data instrument",
       "image": "learning/the-cuts.jpg",
@@ -327,7 +327,7 @@
     {
       "id": "african-rhythm-bible",
       "crop": "\\\"28 50 1.8\\\"",
-      "tcrop": "25 45 3",
+      "tcrop": "10 30 2.2",
       "name": "African Rhythm Bible",
       "kind": "Rhythm reference",
       "image": "learning/african-rhythm-bible.jpg",
@@ -367,7 +367,7 @@
     {
       "id": "sound-shelf",
       "crop": "\\\"35 28 1.7\\\"",
-      "tcrop": "28 30 2.6",
+      "tcrop": "30 25 2.0",
       "name": "Sound Shelf",
       "kind": "Sample browser",
       "image": "learning/sound-shelf.jpg",

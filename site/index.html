@@ -338,11 +338,11 @@ body.learnmode{--bg:#0d0b0a;--panel:#171412;--panel2:#211d1a;--line:#2e2925;--te
   .learn-head p{margin-top:14px;font-size:17px;line-height:1.5}}
 /* Phones: quieter tiles. The picture becomes a dim backdrop, one clean title, no underline. */
 @media (max-width:860px){
-  .lmosaic{grid-auto-rows:clamp(170px,46vw,230px);gap:8px;padding:0 12px 12px}
+  .lmosaic{grid-auto-rows:clamp(190px,52vw,250px);gap:8px;padding:0 12px 12px}
   .lmosaic .tile{border-radius:14px}
   .lmosaic .tile img{filter:none;object-position:var(--tx) var(--ty);transform-origin:var(--tx) var(--ty);transform:scale(var(--tz));transition:none}
-  .lmosaic .tile::after{background:linear-gradient(180deg,transparent 0%,transparent 50%,rgba(0,0,0,.72) 100%)}
-  .lmosaic .tile .cap{padding:16px 18px}
+  .lmosaic .tile::after{display:none}
+  .lmosaic .tile .cap{padding:12px 18px 14px;background:linear-gradient(180deg,rgba(10,10,12,.0),rgba(10,10,12,.86) 38%);margin-top:auto}
   .lmosaic .tile .kind{font:600 13px/1.2 system-ui,-apple-system,sans-serif;color:#e9e2d4;opacity:.85}
   .lmosaic .tile h3,.lmosaic .tile:nth-child(1) h3{font:700 clamp(22px,6.4vw,28px)/1.1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.01em;margin-top:6px;text-shadow:none}
   .lmosaic .tile:first-child{grid-row:span 2}
