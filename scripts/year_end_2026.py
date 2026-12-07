@@ -911,6 +911,28 @@ def build(kind):
     return out
 
 albums, songs = build("albums"), build("songs")
+
+# Reuse Spotify links and cover art the weekly lists already found for the same record
+def known_links():
+    root = pathlib.Path(__file__).resolve().parent.parent / "site" / "data"
+    out = {}
+    for f in ("archive.json", "latest.json"):
+        try: d = json.loads((root / f).read_text())
+        except Exception: continue
+        for ed in d.get("editions", {}).values():
+            for wk in ed.get("weeks", []):
+                for it in wk.get("items", []):
+                    if not it.get("artist") or not it.get("title"): continue
+                    k = akey(it["artist"]) + "|" + norm(it["title"])
+                    cur = out.setdefault(k, {})
+                    if it.get("spotify_url") and "spotify" not in cur: cur["spotify"] = it["spotify_url"]
+                    if it.get("art") and "art" not in cur: cur["art"] = it["art"]
+    return out
+KL = known_links()
+for it in albums + songs:
+    k = akey(it["artist"]) + "|" + norm(it["title"])
+    for f in ("spotify", "art"):
+        if KL.get(k, {}).get(f): it[f] = KL[k][f]
 data = {
     "updated": datetime.date.today().isoformat(),
     "sources": [{k: v for k, v in s.items() if k != "items"} | {"count": len(s["items"])} for s in SOURCES.values()],
