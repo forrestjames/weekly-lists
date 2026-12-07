@@ -977,6 +977,18 @@ body:not(.landing) .stats{margin-top:6px}
 .spemb{flex:1 1 auto;min-width:0;width:100%;min-height:152px}.spemb iframe{width:100%;border:0;border-radius:12px;color-scheme:normal}
 /* Theme toggle: centred square on desktop */
 @media (min-width:761px){#theme{display:inline-grid!important;place-items:center;align-content:center;width:44px!important;height:44px;min-height:44px;padding:0!important;text-align:center;font-size:0;line-height:0;border-radius:8px;flex:none}#theme::before{content:"";width:18px;height:18px;border-radius:50%;border:2px solid currentColor;box-sizing:border-box;background:linear-gradient(90deg,currentColor 50%,transparent 50%)}}
+/* Player dock */
+#dock{position:fixed;left:0;right:0;bottom:0;z-index:100;display:flex;gap:8px;align-items:flex-start;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line)}
+#dock[hidden]{display:none}
+#dockMount{flex:1;min-width:0}
+#dockMount iframe{width:100%;border:0;border-radius:12px;display:block;color-scheme:normal}
+#dock .dk{display:flex;flex-direction:column;gap:6px}
+#dock .dk button{width:40px;height:36px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--text);cursor:pointer;font-size:16px;line-height:1}
+#dock.big #dockSize{transform:rotate(180deg)}
+body.docked{padding-bottom:110px}
+body.docked #dlgBody{padding-bottom:110px}
+dialog.page[open]:not(:modal){position:fixed;inset:0;z-index:40;overflow:auto}
+a.primary.on{opacity:.75}
 </style>
 <script>
 /* Type trial: open the site with ?type=a, b or c to try a headline and body pairing. Nothing changes without it. */
@@ -1038,6 +1050,7 @@ body:not(.landing) .stats{margin-top:6px}
 <div id="toast" role="status"></div>
 <div class="hints" id="hints"><kbd>/</kbd> search · <kbd>[</kbd> <kbd>]</kbd> change list · <kbd>←</kbd> <kbd>→</kbd> browse an open album · <kbd>s</kbd> save it</div>
 
+<div id="dock" hidden><div id="dockMount"></div><div class="dk"><button type="button" id="dockSize" aria-label="Show track list">⌃</button><button type="button" id="dockX" aria-label="Close player">✕</button></div></div>
 <dialog id="dlg"><button class="close" id="dlgClose" aria-label="Close">✕</button><div id="dlgBody"></div></dialog>
 
 <script>
@@ -1695,13 +1708,23 @@ function toggleSave(key) {
 /* Listening: one service of your choice. If it has no direct link for this
    record but another does, that one is used. The rest sit in the ... menu. */
 const SVC = {spotify:"Spotify", apple:"Apple Music", other:"Bandcamp"};
-function spEmbed(el, uri) {
-  const box = document.createElement("div"), mount = document.createElement("div");
-  box.className = "spemb"; box.appendChild(mount); el.replaceWith(box);
-  const go = API => API.createController(mount, {uri, width: "100%", height: 152}, c => { c.addListener("ready", () => { try { c.play(); } catch {} }); });
-  if (window.__spApi) return go(window.__spApi);
-  window.onSpotifyIframeApiReady = API => { window.__spApi = API; go(API); };
+let dockCtl = null, dockUri = "";
+const spUri = url => { const m = String(url).match(/open\.spotify\.com\/(?:embed\/)?(album|track|playlist)\/([A-Za-z0-9]+)/); return m ? `spotify:${m[1]}:${m[2]}` : ""; };
+function dockPlay(uri) {
+  if (!uri || uri === dockUri) return;
+  dockUri = uri; $("#dock").hidden = false; document.body.classList.add("docked");
+  const make = API => {
+    if (dockCtl) { try { dockCtl.loadUri(uri); dockCtl.play(); } catch {} return; }
+    API.createController($("#dockMount"), {uri, width: "100%", height: 80}, c => { dockCtl = c; c.addListener("ready", () => { try { c.play(); } catch {} }); });
+  };
+  if (window.__spApi) return make(window.__spApi);
+  window.onSpotifyIframeApiReady = API => { window.__spApi = API; make(API); };
   if (!document.getElementById("spapi")) { const sc = document.createElement("script"); sc.id = "spapi"; sc.src = "https://open.spotify.com/embed/iframe-api/v1"; sc.async = true; document.head.appendChild(sc); }
+}
+function dockClose() {
+  try { dockCtl && dockCtl.destroy && dockCtl.destroy(); } catch {}
+  dockCtl = null; dockUri = ""; $("#dockMount").innerHTML = ""; $("#dockMount").style.height = "";
+  $("#dock").hidden = true; $("#dock").classList.remove("big"); document.body.classList.remove("docked");
 }
 function listen(a) {
   const i = info(a), q = encodeURIComponent(a.artist + " " + a.title);
@@ -1717,7 +1740,7 @@ function listen(a) {
 let current = null;
 function showDlg() {
   const d = $("#dlg");
-  if (!d.open) d.showModal();
+  if (!d.open) { if (d.classList.contains("page")) d.show(); else d.showModal(); }
   d.scrollTop = 0;
 }
 function step(dir) {
@@ -1847,7 +1870,7 @@ $("#theme").onclick = () => {
 $("#home").onclick = e => { e.preventDefault(); history.pushState(null, "", location.pathname + location.search); applyHash(); window.scrollTo(0, 0); };
 $("#chips").onclick = e => { const b = e.target.closest(".chip"); if (!b) return; state.genre = b.dataset.g; refresh(false); };
 $("#main").onclick = e => {
-  const pl = e.target.closest("[data-play]"); if (pl) { e.stopPropagation(); const a = state.albums.find(x => x.key === pl.dataset.play); if (a) window.open(listen(a).primary.url, "_blank", "noopener"); return; }
+  const pl = e.target.closest("[data-play]"); if (pl) { e.stopPropagation(); const a = state.albums.find(x => x.key === pl.dataset.play); if (a) { const u = listen(a).primary.url, id = spUri(u); if (id) dockPlay(id); else window.open(u, "_blank", "noopener"); } return; }
   const sv = e.target.closest("[data-save]"); if (sv) { e.stopPropagation(); return toggleSave(sv.dataset.save); }
   const mo = e.target.closest("[data-more]"); if (mo) return showMore();
   const go = e.target.closest("[data-go]"); if (go) { state.source = go.dataset.go; state.genre = ""; return refresh(true); }
@@ -1865,7 +1888,7 @@ document.addEventListener("keydown", e => {
   const typing = /^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement?.tagName);
   if (e.key === "Escape" && $("#more").classList.contains("open")) return sheet(false);
   if (typing) return;
-  if ($("#dlg").open) { if (e.key === "s" && current) toggleSave(current); return; }
+  if ($("#dlg").open) { if (e.key === "Escape") { $("#dlg").close(); return; } if (e.key === "s" && current) toggleSave(current); return; }
   if (e.key === "/") { e.preventDefault(); $("#q").focus(); }
   if (e.key === "[" || e.key === "]") stepTab(e.key === "]" ? 1 : -1);
 });
@@ -1900,10 +1923,12 @@ addEventListener("hashchange", () => { if (location.hash.startsWith("#learn")) a
 addEventListener("offline", () => toast("You're offline. Showing what was saved on this device."));
 addEventListener("online", () => toast("Back online"));
 $("#dlgClose").onclick = () => $("#dlg").close();
+$("#dockX").onclick = dockClose;
+$("#dockSize").onclick = () => { const big = $("#dock").classList.toggle("big"); const f = $("#dockMount iframe"); if (f) f.style.height = big ? "352px" : "80px"; $("#dockSize").setAttribute("aria-label", big ? "Hide track list" : "Show track list"); };
 $("#dlg").addEventListener("close", () => { if (history.state?.dlg) history.back(); });
 $("#dlgBody").addEventListener("click", e => {
   const em = e.target.closest("a[data-embed]");
-  if (em) { e.preventDefault(); const m = em.dataset.embed.match(/embed\/(album|track|playlist)\/([A-Za-z0-9]+)/); if (m) spEmbed(em, `spotify:${m[1]}:${m[2]}`); return; }
+  if (em) { e.preventDefault(); dockPlay(spUri(em.dataset.embed)); em.classList.add("on"); em.textContent = "Playing in the player below"; return; }
   const sv = e.target.closest("[data-save]"); if (sv) return toggleSave(sv.dataset.save);
   const sh = e.target.closest("[data-share]"); if (sh) return shareAlbum(sh.dataset.share);
   const t = e.target.closest(".imm-thumbs button"); if (t) return showPic(+t.dataset.i);
