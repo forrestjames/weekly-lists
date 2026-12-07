@@ -1,0 +1,145 @@
+{
+  "list": "juno",
+  "date": "2026-12-07",
+  "items": [
+    {
+      "artist": "Damon Locks & D-Composed",
+      "title": "Dawning",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/1t6CAhS1upCZ7aI2FfkkT1",
+      "tags": [
+        "jazz",
+        "experimental",
+        "strings"
+      ],
+      "note": "Recorded live in Chicago, with Locks' live sampling and spoken word set against a string quartet treated as an equal voice. It moves from hypnotic grooves to tense, dissonant passages and fractured record-noise collage.",
+      "source": "Juno Jazz",
+      "source_url": "https://daily.bandcamp.com/album-of-the-day/damon-locks-d-composed-dawning-review"
+    },
+    {
+      "artist": "Supersilent",
+      "title": "15",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/4u3HHGqOUPaS1JfDrLht6m",
+      "tags": [
+        "improvisation",
+        "experimental",
+        "jazz"
+      ],
+      "note": "The Norwegian improvisers' first album since 2018, recorded live at Victoria Nasjonal Jazzscene in Oslo. Fifteen tracks of dark, genreless improvisation that leaves jazz forms behind.",
+      "source": "Juno Ambient / Drone / Experimental",
+      "source_url": "https://supersilent.bandcamp.com/album/15"
+    },
+    {
+      "artist": "Burial",
+      "title": "Shy Occult",
+      "kind": "track",
+      "spotify_url": "https://open.spotify.com/track/7ClpbsNtkHJ7LYpq732TFy",
+      "tags": [
+        "garage",
+        "jungle",
+        "leftfield"
+      ],
+      "note": "A surprise Hyperdub drop, close to 15 minutes long, slowly building through shifting jungle-style textures and a half-buried vocal. RA found it too familiar for Burial, but a new long-form piece from him is still worth hearing.",
+      "source": "Juno Leftfield",
+      "source_url": "https://ra.co/reviews/36365"
+    },
+    {
+      "artist": "Kazdoura",
+      "title": "Markab",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/2yroLVUVbRYcYNuc9bTIqE",
+      "tags": [
+        "arabic",
+        "psych",
+        "funk"
+      ],
+      "note": "A rare new recording on Habibi Funk, from a Syrian-Lebanese duo based in Toronto. Arabic maqamat meet psych and Anatolian rock, jazz, Afrobeat and Gnawa, with Leen Hamo singing and John Abou Chacra on guitar, sax and flute.",
+      "source": "Juno Soul / Funk",
+      "source_url": "https://kazdoura.bandcamp.com/album/habibi-funk-037-markab"
+    },
+    {
+      "artist": "Dudu Tassa & Jonny Greenwood",
+      "title": "Jalsa",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/4dwoYoeur6bwwIOMECdSvf",
+      "tags": [
+        "arabic",
+        "world",
+        "psych"
+      ],
+      "note": "The second Jarak Qaribak record, where guest singers take on songs from countries other than their own. Greenwood plays piano, Tassa handles guitars and bass, and the nine songs run just under 40 minutes.",
+      "source": "Juno Balearic / Downtempo",
+      "source_url": "https://www.uncut.co.uk/news/jonny-greenwood-and-dudu-tassa-announce-new-jalsa-album-157106/"
+    },
+    {
+      "artist": "Michael Grigoni & Pan•American",
+      "title": "Love's Pure Light",
+      "kind": "album",
+      "link": "https://panamerican.bandcamp.com/album/loves-pure-light",
+      "tags": [
+        "ambient",
+        "pedal steel",
+        "guitar"
+      ],
+      "note": "A quiet holiday record of pedal steel, guitar and Omnichord, mixing originals with carols like In the Bleak Midwinter and Silent Night. All proceeds go to the Young Center for Immigrant Children's Rights.",
+      "source": "Juno Ambient / Drone / Experimental",
+      "source_url": "https://panamerican.bandcamp.com/album/loves-pure-light"
+    },
+    {
+      "artist": "Anna von Hausswolff",
+      "title": "The Mouth (London)",
+      "kind": "track",
+      "spotify_url": "https://open.spotify.com/track/1sqcOxUbEbrG1YU6V1Xmzp",
+      "tags": [
+        "experimental",
+        "drone",
+        "live"
+      ],
+      "note": "A London live recording shared ahead of her live album In The Crumbled Chest Of Kindness, due 22 January on YEAR0001. Clash calls it ominous and intense.",
+      "source": "Juno Ambient / Drone / Experimental",
+      "source_url": "https://www.clashmusic.com/?p=467106"
+    },
+    {
+      "artist": "Ghost Funk Orchestra",
+      "title": "Yours In The Ranks Of Death",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/6duYoXpXe0YTlZMhcqKwFi",
+      "tags": [
+        "soul",
+        "funk",
+        "psych"
+      ],
+      "note": "Seth Applebaum's fifth album with the band is sparer than before, with more room for the rhythm section and more personal lyrics. It closes on a seven-minute piece built on brass and wind interplay.",
+      "source": "Juno Soul / Funk",
+      "source_url": "https://ghostfunkorchestra.bandcamp.com/album/yours-in-the-ranks-of-death"
+    },
+    {
+      "artist": "serpentwithfeet",
+      "title": "sentinel",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/0OuGrDXwswecpwiIIZjlfg",
+      "tags": [
+        "soul",
+        "choral",
+        "leftfield"
+      ],
+      "note": "A seven-track EP, his first for One Little Independent. Clash hears church-informed vocal phrasing over modern classical arrangements, and the title track pairs a distorted beat with rising strings.",
+      "source": "Juno Leftfield",
+      "source_url": "https://www.clashmusic.com/?p=467141"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "Pop Ambient 2027",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/7xhw2PjsNlCRm9UWrJpu0x",
+      "tags": [
+        "ambient",
+        "electronic"
+      ],
+      "note": "The 27th edition of Kompakt's yearly ambient compilation, with Kenneth James Gibson, Wolfgang Voigt as Silver Machine, and a Mikkel Metal remix of Ahn Trio's cover of Michael Nyman. The label describes it as music that fills the room without demanding anything.",
+      "source": "Juno Ambient / Drone / Experimental",
+      "source_url": "https://kompakt.bandcamp.com/album/pop-ambient-2027"
+    }
+  ]
+}

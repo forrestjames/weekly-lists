@@ -1,0 +1,73 @@
+{
+  "list": "pitchfork",
+  "date": "2026-12-07",
+  "items": [
+    {
+      "artist": "Trá Pháidín",
+      "title": "Cloch's Claí",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/4jc3keHhQiFE4hlTgZYMQA",
+      "tags": [
+        "irish trad",
+        "experimental",
+        "folk"
+      ],
+      "note": "Pitchfork 7.8. This Irish-language band builds ten songs from the improvising and ornament of traditional music. It is a satire about Ireland and its language, and Pitchfork says they \"put it to its best use.\" It came out in September on World of Echo.",
+      "source": "Pitchfork (via Metacritic)",
+      "source_url": "https://www.metacritic.com/publication/pitchfork/"
+    },
+    {
+      "artist": "Willi Carlisle",
+      "title": "The Universal Bubba",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/12nyB0HBhKLnGGzSkckxL1",
+      "tags": [
+        "folk",
+        "country"
+      ],
+      "note": "Pitchfork 8.0, the best score of the week. It is a double album produced by Tyler Childers, and Pitchfork calls it his best and most affecting record. It came out on November 6.",
+      "source": "Pitchfork (via Metacritic)",
+      "source_url": "https://www.metacritic.com/publication/pitchfork/"
+    },
+    {
+      "artist": "PISS",
+      "title": "you made me / skin on linen",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/4L3aQdOW11hKFGRbpkw3wN",
+      "tags": [
+        "noise rock",
+        "post-punk"
+      ],
+      "note": "Pitchfork 7.9. This Vancouver band's debut on Sub Pop is hard going. It is about childhood violence and abuse, and Pitchfork praises how the singer \"pleads, sighs, and gasps for breath.\" It came out on October 30.",
+      "source": "Pitchfork (via Metacritic)",
+      "source_url": "https://www.metacritic.com/publication/pitchfork/"
+    },
+    {
+      "artist": "Star Moles",
+      "title": "Highway to Hell",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/1zRzmOFaTP1xz8HuYFQPwY",
+      "tags": [
+        "folk-pop",
+        "bedroom pop",
+        "lo-fi"
+      ],
+      "note": "Pitchfork 7.7. Emily Moales mixes '70s folk-pop with Bandcamp-era home recording. The album first came out in February, and Dead Oceans reissued it on December 4.",
+      "source": "Pitchfork (via Metacritic)",
+      "source_url": "https://www.metacritic.com/publication/pitchfork/"
+    },
+    {
+      "artist": "2nd Grade",
+      "title": "Girls and Boys",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/2KQYmiE599UJgGGqQGAz43",
+      "tags": [
+        "power pop",
+        "indie rock"
+      ],
+      "note": "Pitchfork 7.5. The Philadelphia band plays 20 short guitar-pop songs, ten about girls and ten about boys. Pitchfork says it keeps their \"restless charm.\" It came out digitally on December 4.",
+      "source": "Pitchfork (via Metacritic)",
+      "source_url": "https://www.metacritic.com/publication/pitchfork/"
+    }
+  ]
+}

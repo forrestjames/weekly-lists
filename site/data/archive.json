@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:29:59Z",
+  "updated": "2026-12-07T11:15:00Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -7,6 +7,158 @@
       "colour": "#ff8a3d",
       "playlist": "https://open.spotify.com/playlist/6YpWmU0EK7fFa62dpR8Ip7",
       "weeks": [
+        {
+          "date": "2026-12-07",
+          "items": [
+            {
+              "artist": "Kazdoura",
+              "title": "Markab (Habibi Funk 037)",
+              "kind": "album",
+              "tags": [
+                "arabic",
+                "psych",
+                "groove"
+              ],
+              "note": "A rare new band on Habibi Funk, not a reissue. A Syrian-Lebanese duo from Toronto mixing Anatolian psych rock, jazz, Afrobeat and Gnawa, with guitar, sax and flute under Leen Hamo's voice.",
+              "source": "Habibi Funk",
+              "source_url": "https://kazdoura.bandcamp.com/album/habibi-funk-037-markab",
+              "spotify_url": "https://open.spotify.com/album/2yroLVUVbRYcYNuc9bTIqE",
+              "art": "https://i.scdn.co/image/ab67616d0000b273659703758d99e079fbea2f25"
+            },
+            {
+              "artist": "Supersilent",
+              "title": "15",
+              "kind": "album",
+              "tags": [
+                "improv",
+                "experimental",
+                "jazz"
+              ],
+              "note": "The Norwegian trio's first record in eight years. It's a double album of live improvisation taped at Victoria Nasjonal Jazzscene, 64 minutes across fifteen untitled parts.",
+              "source": "Smalltown Supersound",
+              "source_url": "https://supersilent.bandcamp.com/album/15",
+              "spotify_url": "https://open.spotify.com/album/4u3HHGqOUPaS1JfDrLht6m",
+              "art": "https://i.scdn.co/image/ab67616d0000b2731a32062d5bd6b19f73a3fbb9"
+            },
+            {
+              "artist": "Viiaan",
+              "title": "On Demons and Diamonds",
+              "kind": "track",
+              "tags": [
+                "breaks",
+                "club"
+              ],
+              "note": "Driving breakbeats from a Berlin producer, broken up by hazy synth passages. It's from the Delusional Biomes compilation, and odd enough to stand out.",
+              "source": "Inverted Audio",
+              "source_url": "https://inverted-audio.com/premiere-viiaan-on-demons-and-diamonds/",
+              "spotify_url": "https://open.spotify.com/track/3UblZcsA5QjsVFmXAB37rZ",
+              "art": "https://i.scdn.co/image/ab67616d0000b273228344de18c6f0c28940dec0"
+            },
+            {
+              "artist": "Mayo Thompson",
+              "title": "Quiet Days in Cliché",
+              "kind": "album",
+              "tags": [
+                "guitar",
+                "improv",
+                "solo"
+              ],
+              "note": "The Red Krayola founder's first solo album in decades, all solo guitar improvisations recorded on an iPhone. Lo-fi and personal, from someone who has never done the obvious thing.",
+              "source": "Drag City",
+              "source_url": "https://www.dragcity.com/products/quiet-days-in-cliche",
+              "spotify_url": "https://open.spotify.com/album/3I8P7EcenvDjkYQtxJObzb",
+              "art": "https://i.scdn.co/image/ab67616d0000b2731f680eacddda26e3a7233ef2"
+            },
+            {
+              "artist": "Kory Reeder",
+              "title": "Grids",
+              "kind": "album",
+              "tags": [
+                "modern composition",
+                "ambient",
+                "minimal"
+              ],
+              "note": "Four still pieces for flute, bass clarinet, vibraphone, harp, piano and strings, with liner notes by Antoine Beuger. Foxy Digitalis says the sustained notes seem to hover in place.",
+              "source": "Foxy Digitalis",
+              "source_url": "https://foxydigitalis.zone/2026/12/03/the-capsule-garden-vol-5-11-december-3-2026/",
+              "link": "https://grannyrecords.bandcamp.com/album/grids-2",
+              "art": "https://f4.bcbits.com/img/a1845476793_5.jpg"
+            },
+            {
+              "artist": "Various Artists",
+              "title": "Sound City Joburg: South Africa's Township Soul 1969-1981 (Analog Africa Nr. 47)",
+              "kind": "album",
+              "tags": [
+                "township soul",
+                "funk",
+                "south africa"
+              ],
+              "note": "22 tracks from 21 acts, among them The Soul Prophets, Reggie Msomi and the Elite Swingsters, mixing soul and funk with jazz, Afrobeat and reggae. Analog Africa digs deep, and most of these names will be new.",
+              "source": "Analog Africa",
+              "source_url": "https://analogafrica.bandcamp.com/album/sound-city-joburg-south-africas-township-soul-1969-1981-analog-africa-nr-47",
+              "link": "https://analogafrica.bandcamp.com/album/sound-city-joburg-south-africas-township-soul-1969-1981-analog-africa-nr-47",
+              "art": "https://f4.bcbits.com/img/a3279719779_5.jpg"
+            },
+            {
+              "artist": "Paul Cousins",
+              "title": "Magnetic Bricolage",
+              "kind": "album",
+              "tags": [
+                "ambient",
+                "tape loops",
+                "synth"
+              ],
+              "note": "Reel-to-reel tape loops, old synths and plucked guitar from a London tape obsessive. The label calls it his most personal record, and Foxy Digitalis hears it as forlorn and full of memory.",
+              "source": "Foxy Digitalis",
+              "source_url": "https://foxydigitalis.zone/2026/12/03/the-capsule-garden-vol-5-11-december-3-2026/",
+              "link": "https://quietdetails.bandcamp.com/album/magnetic-bricolage",
+              "art": "https://f4.bcbits.com/img/a3937316759_5.jpg"
+            },
+            {
+              "artist": "IPI",
+              "title": "Morgentau",
+              "kind": "track",
+              "tags": [
+                "ambient"
+              ],
+              "note": "Kompakt flags IPI as the one debut on this year's Pop Ambient. Seven minutes long, and a good way into the compilation without starting at the top.",
+              "source": "Kompakt",
+              "source_url": "https://kompakt.bandcamp.com/album/pop-ambient-2027",
+              "spotify_url": "https://open.spotify.com/track/64oKEs5bt4t2MtYOVMTUv9",
+              "art": "https://i.scdn.co/image/ab67616d0000b27364cfe38a996b1bf535f339b5"
+            },
+            {
+              "artist": "The Garment District",
+              "title": "Parlance Lost",
+              "kind": "album",
+              "tags": [
+                "psych",
+                "instrumental",
+                "guitar"
+              ],
+              "note": "Two side-long instrumental pieces from a Pittsburgh trio, recorded live with keys, melodica and two guitars. Foxy Digitalis calls it joyful, disjointed psychedelia with slippery guitar lines.",
+              "source": "Foxy Digitalis",
+              "source_url": "https://foxydigitalis.zone/2026/12/03/the-capsule-garden-vol-5-11-december-3-2026/",
+              "link": "https://feedingtuberecords.bandcamp.com/album/parlance-lost",
+              "art": "https://f4.bcbits.com/img/a2734175695_5.jpg"
+            },
+            {
+              "artist": "soccer Committee & Fergus Jones",
+              "title": "belongs",
+              "kind": "album",
+              "tags": [
+                "slowcore",
+                "ambient",
+                "folk"
+              ],
+              "note": "Mariska Baars and Fergus Jones's first album together. Sparse slowcore songs with a lot of silence in them, good for a quiet winter night.",
+              "source": "The Line of Best Fit",
+              "source_url": "https://www.thelineofbestfit.com/news/soccer-committee-fergus-jones-team-up-for-debut-collaborative-album-belongs",
+              "spotify_url": "https://open.spotify.com/album/3NSTGi8Sv3KqixiU7lKrbx",
+              "art": "https://i.scdn.co/image/ab67616d0000b273bca4fcb3cb5cbf11759dc701"
+            }
+          ]
+        },
         {
           "date": "2026-11-30",
           "items": [
@@ -1021,6 +1173,160 @@
       "colour": "#4fd1c5",
       "playlist": "",
       "weeks": [
+        {
+          "date": "2026-12-07",
+          "items": [
+            {
+              "artist": "Damon Locks & D-Composed",
+              "title": "Dawning",
+              "kind": "album",
+              "tags": [
+                "jazz",
+                "experimental",
+                "strings"
+              ],
+              "note": "Recorded live in Chicago, with Locks' live sampling and spoken word set against a string quartet treated as an equal voice. It moves from hypnotic grooves to tense, dissonant passages and fractured record-noise collage.",
+              "source": "Juno Jazz",
+              "source_url": "https://daily.bandcamp.com/album-of-the-day/damon-locks-d-composed-dawning-review",
+              "spotify_url": "https://open.spotify.com/album/1t6CAhS1upCZ7aI2FfkkT1",
+              "art": "https://i.scdn.co/image/ab67616d0000b273e057ba90781b3b32c0032b99"
+            },
+            {
+              "artist": "Supersilent",
+              "title": "15",
+              "kind": "album",
+              "tags": [
+                "improvisation",
+                "experimental",
+                "jazz"
+              ],
+              "note": "The Norwegian improvisers' first album since 2018, recorded live at Victoria Nasjonal Jazzscene in Oslo. Fifteen tracks of dark, genreless improvisation that leaves jazz forms behind.",
+              "source": "Juno Ambient / Drone / Experimental",
+              "source_url": "https://supersilent.bandcamp.com/album/15",
+              "spotify_url": "https://open.spotify.com/album/4u3HHGqOUPaS1JfDrLht6m",
+              "art": "https://i.scdn.co/image/ab67616d0000b2731a32062d5bd6b19f73a3fbb9"
+            },
+            {
+              "artist": "Burial",
+              "title": "Shy Occult",
+              "kind": "track",
+              "tags": [
+                "garage",
+                "jungle",
+                "leftfield"
+              ],
+              "note": "A surprise Hyperdub drop, close to 15 minutes long, slowly building through shifting jungle-style textures and a half-buried vocal. RA found it too familiar for Burial, but a new long-form piece from him is still worth hearing.",
+              "source": "Juno Leftfield",
+              "source_url": "https://ra.co/reviews/36365",
+              "spotify_url": "https://open.spotify.com/track/7ClpbsNtkHJ7LYpq732TFy",
+              "art": "https://i.scdn.co/image/ab67616d0000b2734f9df4e52e408e6cc612cde5"
+            },
+            {
+              "artist": "Kazdoura",
+              "title": "Markab",
+              "kind": "album",
+              "tags": [
+                "arabic",
+                "psych",
+                "funk"
+              ],
+              "note": "A rare new recording on Habibi Funk, from a Syrian-Lebanese duo based in Toronto. Arabic maqamat meet psych and Anatolian rock, jazz, Afrobeat and Gnawa, with Leen Hamo singing and John Abou Chacra on guitar, sax and flute.",
+              "source": "Juno Soul / Funk",
+              "source_url": "https://kazdoura.bandcamp.com/album/habibi-funk-037-markab",
+              "spotify_url": "https://open.spotify.com/album/2yroLVUVbRYcYNuc9bTIqE",
+              "art": "https://i.scdn.co/image/ab67616d0000b273659703758d99e079fbea2f25"
+            },
+            {
+              "artist": "Dudu Tassa & Jonny Greenwood",
+              "title": "Jalsa",
+              "kind": "album",
+              "tags": [
+                "arabic",
+                "world",
+                "psych"
+              ],
+              "note": "The second Jarak Qaribak record, where guest singers take on songs from countries other than their own. Greenwood plays piano, Tassa handles guitars and bass, and the nine songs run just under 40 minutes.",
+              "source": "Juno Balearic / Downtempo",
+              "source_url": "https://www.uncut.co.uk/news/jonny-greenwood-and-dudu-tassa-announce-new-jalsa-album-157106/",
+              "spotify_url": "https://open.spotify.com/album/4dwoYoeur6bwwIOMECdSvf",
+              "art": "https://i.scdn.co/image/ab67616d0000b273537d19a6cb2956499a38f8b8"
+            },
+            {
+              "artist": "Michael Grigoni & Pan•American",
+              "title": "Love's Pure Light",
+              "kind": "album",
+              "tags": [
+                "ambient",
+                "pedal steel",
+                "guitar"
+              ],
+              "note": "A quiet holiday record of pedal steel, guitar and Omnichord, mixing originals with carols like In the Bleak Midwinter and Silent Night. All proceeds go to the Young Center for Immigrant Children's Rights.",
+              "source": "Juno Ambient / Drone / Experimental",
+              "source_url": "https://panamerican.bandcamp.com/album/loves-pure-light",
+              "link": "https://panamerican.bandcamp.com/album/loves-pure-light",
+              "art": "https://f4.bcbits.com/img/a0036528335_5.jpg"
+            },
+            {
+              "artist": "Anna von Hausswolff",
+              "title": "The Mouth (London)",
+              "kind": "track",
+              "tags": [
+                "experimental",
+                "drone",
+                "live"
+              ],
+              "note": "A London live recording shared ahead of her live album In The Crumbled Chest Of Kindness, due 22 January on YEAR0001. Clash calls it ominous and intense.",
+              "source": "Juno Ambient / Drone / Experimental",
+              "source_url": "https://www.clashmusic.com/?p=467106",
+              "spotify_url": "https://open.spotify.com/track/1sqcOxUbEbrG1YU6V1Xmzp",
+              "art": "https://i.scdn.co/image/ab67616d0000b273f31e6b61588697f53a48292a"
+            },
+            {
+              "artist": "Ghost Funk Orchestra",
+              "title": "Yours In The Ranks Of Death",
+              "kind": "album",
+              "tags": [
+                "soul",
+                "funk",
+                "psych"
+              ],
+              "note": "Seth Applebaum's fifth album with the band is sparer than before, with more room for the rhythm section and more personal lyrics. It closes on a seven-minute piece built on brass and wind interplay.",
+              "source": "Juno Soul / Funk",
+              "source_url": "https://ghostfunkorchestra.bandcamp.com/album/yours-in-the-ranks-of-death",
+              "spotify_url": "https://open.spotify.com/album/6duYoXpXe0YTlZMhcqKwFi",
+              "art": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194"
+            },
+            {
+              "artist": "serpentwithfeet",
+              "title": "sentinel",
+              "kind": "album",
+              "tags": [
+                "soul",
+                "choral",
+                "leftfield"
+              ],
+              "note": "A seven-track EP, his first for One Little Independent. Clash hears church-informed vocal phrasing over modern classical arrangements, and the title track pairs a distorted beat with rising strings.",
+              "source": "Juno Leftfield",
+              "source_url": "https://www.clashmusic.com/?p=467141",
+              "spotify_url": "https://open.spotify.com/album/0OuGrDXwswecpwiIIZjlfg",
+              "art": "https://i.scdn.co/image/ab67616d0000b273cac22fbfecdd2845843545f7"
+            },
+            {
+              "artist": "Various Artists",
+              "title": "Pop Ambient 2027",
+              "kind": "album",
+              "tags": [
+                "ambient",
+                "electronic"
+              ],
+              "note": "The 27th edition of Kompakt's yearly ambient compilation, with Kenneth James Gibson, Wolfgang Voigt as Silver Machine, and a Mikkel Metal remix of Ahn Trio's cover of Michael Nyman. The label describes it as music that fills the room without demanding anything.",
+              "source": "Juno Ambient / Drone / Experimental",
+              "source_url": "https://kompakt.bandcamp.com/album/pop-ambient-2027",
+              "spotify_url": "https://open.spotify.com/album/7xhw2PjsNlCRm9UWrJpu0x",
+              "art": "https://i.scdn.co/image/ab67616d0000b27364cfe38a996b1bf535f339b5"
+            }
+          ]
+        },
         {
           "date": "2026-11-30",
           "items": [
@@ -2133,6 +2439,83 @@
       "colour": "#ff4f70",
       "playlist": "https://open.spotify.com/playlist/3dpMdHl7DgSw0ORy7GumJo",
       "weeks": [
+        {
+          "date": "2026-12-07",
+          "items": [
+            {
+              "artist": "Trá Pháidín",
+              "title": "Cloch's Claí",
+              "kind": "album",
+              "tags": [
+                "irish trad",
+                "experimental",
+                "folk"
+              ],
+              "note": "Pitchfork 7.8. This Irish-language band builds ten songs from the improvising and ornament of traditional music. It is a satire about Ireland and its language, and Pitchfork says they \"put it to its best use.\" It came out in September on World of Echo.",
+              "source": "Pitchfork (via Metacritic)",
+              "source_url": "https://www.metacritic.com/publication/pitchfork/",
+              "spotify_url": "https://open.spotify.com/album/4jc3keHhQiFE4hlTgZYMQA",
+              "art": "https://i.scdn.co/image/ab67616d0000b273b1714a5033c64c246646a568"
+            },
+            {
+              "artist": "Willi Carlisle",
+              "title": "The Universal Bubba",
+              "kind": "album",
+              "tags": [
+                "folk",
+                "country"
+              ],
+              "note": "Pitchfork 8.0, the best score of the week. It is a double album produced by Tyler Childers, and Pitchfork calls it his best and most affecting record. It came out on November 6.",
+              "source": "Pitchfork (via Metacritic)",
+              "source_url": "https://www.metacritic.com/publication/pitchfork/",
+              "spotify_url": "https://open.spotify.com/album/12nyB0HBhKLnGGzSkckxL1",
+              "art": "https://i.scdn.co/image/ab67616d0000b2731a569c3dd62869885de5fffb"
+            },
+            {
+              "artist": "PISS",
+              "title": "you made me / skin on linen",
+              "kind": "album",
+              "tags": [
+                "noise rock",
+                "post-punk"
+              ],
+              "note": "Pitchfork 7.9. This Vancouver band's debut on Sub Pop is hard going. It is about childhood violence and abuse, and Pitchfork praises how the singer \"pleads, sighs, and gasps for breath.\" It came out on October 30.",
+              "source": "Pitchfork (via Metacritic)",
+              "source_url": "https://www.metacritic.com/publication/pitchfork/",
+              "spotify_url": "https://open.spotify.com/album/4L3aQdOW11hKFGRbpkw3wN",
+              "art": "https://i.scdn.co/image/ab67616d0000b27364dd93c7a3c89fa6dac3f7f6"
+            },
+            {
+              "artist": "Star Moles",
+              "title": "Highway to Hell",
+              "kind": "album",
+              "tags": [
+                "folk-pop",
+                "bedroom pop",
+                "lo-fi"
+              ],
+              "note": "Pitchfork 7.7. Emily Moales mixes '70s folk-pop with Bandcamp-era home recording. The album first came out in February, and Dead Oceans reissued it on December 4.",
+              "source": "Pitchfork (via Metacritic)",
+              "source_url": "https://www.metacritic.com/publication/pitchfork/",
+              "spotify_url": "https://open.spotify.com/album/1zRzmOFaTP1xz8HuYFQPwY",
+              "art": "https://i.scdn.co/image/ab67616d0000b2737f7c12b29541d4d1128f8590"
+            },
+            {
+              "artist": "2nd Grade",
+              "title": "Girls and Boys",
+              "kind": "album",
+              "tags": [
+                "power pop",
+                "indie rock"
+              ],
+              "note": "Pitchfork 7.5. The Philadelphia band plays 20 short guitar-pop songs, ten about girls and ten about boys. Pitchfork says it keeps their \"restless charm.\" It came out digitally on December 4.",
+              "source": "Pitchfork (via Metacritic)",
+              "source_url": "https://www.metacritic.com/publication/pitchfork/",
+              "spotify_url": "https://open.spotify.com/album/2KQYmiE599UJgGGqQGAz43",
+              "art": "https://i.scdn.co/image/ab67616d0000b273944694aa1e92f87cbc0b3815"
+            }
+          ]
+        },
         {
           "date": "2026-11-30",
           "items": [
@@ -5268,6 +5651,598 @@
       "colour": "#8b7cf6",
       "playlist": "",
       "weeks": [
+        {
+          "date": "2026-12-07",
+          "items": [
+            {
+              "title": "U.S. Navy Wide-Fit Utility Pants, Black",
+              "kind": "piece",
+              "tags": [
+                "trousers",
+                "wide",
+                "military",
+                "japanese"
+              ],
+              "note": "orSlow's wide-fit take on the old U.S. Navy utility trouser, here in plain black. It's in Neighbour's newest men's drop next to a faded one-wash version. A roomy everyday trouser without any branding on show.",
+              "link": "https://www.shopneighbour.com/collections/new-arrivals-mens/products/orslow-mens-u-s-navy-wide-fit-utility-pants-black",
+              "art": "https://www.shopneighbour.com/cdn/shop/files/nbrmennov262026jamesecomm-142.jpg?v=1796423619",
+              "by": "orSlow",
+              "instagram": [
+                "@orslow"
+              ],
+              "shop": "Neighbour",
+              "price": "CA$395",
+              "images": [
+                "https://www.shopneighbour.com/cdn/shop/files/nbrmennov262026jamesecomm-142.jpg?v=1796423619",
+                "https://www.shopneighbour.com/cdn/shop/files/nbrmennov262026jamesecomm-144.jpg?v=1796423620",
+                "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov262026jamesecomm-142.jpg?v=1796423619",
+                "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov262026jamesecomm-144.jpg?v=1796423620",
+                "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov262026jamesecomm-143.jpg?v=1796423620"
+              ],
+              "pictures_from": [
+                "https://www.shopneighbour.com/collections/new-arrivals-mens"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Relaxed Fit Melange Flannel Shirt, Grey Check",
+              "kind": "piece",
+              "tags": [
+                "shirt",
+                "flannel",
+                "relaxed"
+              ],
+              "note": "A relaxed-fit flannel shirt in a soft grey melange check. It's an easy winter layer over a tee or under a coat, and it goes well with the black Navy trousers above.",
+              "link": "https://www.shopneighbour.com/collections/new-arrivals-mens/products/orslow-mens-relaxed-fit-melange-flannel-shirt-grey-check",
+              "art": "https://www.shopneighbour.com/cdn/shop/files/nbrmennov262026jamesecomm-249.jpg?v=1796424869",
+              "by": "orSlow",
+              "instagram": [
+                "@orslow"
+              ],
+              "shop": "Neighbour",
+              "price": "CA$380",
+              "images": [
+                "https://www.shopneighbour.com/cdn/shop/files/nbrmennov262026jamesecomm-249.jpg?v=1796424869",
+                "https://www.shopneighbour.com/cdn/shop/files/nbrmennov262026jamesecomm-252.jpg?v=1796424868",
+                "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov262026jamesecomm-249.jpg?v=1796424869",
+                "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov262026jamesecomm-252.jpg?v=1796424868",
+                "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov262026jamesecomm-251.jpg?v=1796424869"
+              ],
+              "pictures_from": [
+                "https://www.shopneighbour.com/collections/new-arrivals-mens"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Feeling Yak Wool Sweater, Beige",
+              "kind": "piece",
+              "tags": [
+                "knitwear",
+                "yak wool",
+                "japanese"
+              ],
+              "note": "A yak wool sweater in beige from Nonnative's Feeling range. Neighbour has it in beige and navy. Yak wool is a nice change from the usual lambswool or merino.",
+              "link": "https://www.shopneighbour.com/collections/new-arrivals-mens/products/nonnative-mens-feeling-yak-wool-sweater-beige",
+              "art": "https://www.shopneighbour.com/cdn/shop/files/nbrmennov262026jamesecomm-1.jpg?v=1796420823",
+              "by": "Nonnative",
+              "instagram": [
+                "@nonnative"
+              ],
+              "shop": "Neighbour",
+              "price": "CA$450",
+              "images": [
+                "https://www.shopneighbour.com/cdn/shop/files/nbrmennov262026jamesecomm-1.jpg?v=1796420823",
+                "https://www.shopneighbour.com/cdn/shop/files/nbrmennov262026jamesecomm-4.jpg?v=1796420824",
+                "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov262026jamesecomm-1.jpg?v=1796420823",
+                "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov262026jamesecomm-4.jpg?v=1796420824",
+                "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov262026jamesecomm-3.jpg?v=1796420824"
+              ],
+              "pictures_from": [
+                "https://www.shopneighbour.com/collections/new-arrivals-mens"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Azuma Terry Pullover Polo Sweat, Black",
+              "kind": "piece",
+              "tags": [
+                "sweatshirt",
+                "polo",
+                "japanese"
+              ],
+              "note": "A terry sweatshirt with a polo collar from the Tokyo label Graphpaper. It sits between a sweat and a knit polo. A plain black piece that's easy to dress up or down.",
+              "link": "https://www.shopneighbour.com/collections/new-arrivals-mens/products/graphpaper-mens-azuma-terry-pullover-polo-sweat-black",
+              "art": "https://www.shopneighbour.com/cdn/shop/files/nbrmennov262026jamesecomm-40.jpg?v=1796421025",
+              "by": "Graphpaper",
+              "instagram": [
+                "@graphpaper_official"
+              ],
+              "shop": "Neighbour",
+              "price": "CA$385",
+              "images": [
+                "https://www.shopneighbour.com/cdn/shop/files/nbrmennov262026jamesecomm-40.jpg?v=1796421025",
+                "https://www.shopneighbour.com/cdn/shop/files/nbrmennov262026jamesecomm-43.jpg?v=1796421025",
+                "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov262026jamesecomm-40.jpg?v=1796421025",
+                "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov262026jamesecomm-43.jpg?v=1796421025",
+                "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov262026jamesecomm-42.jpg?v=1796421026"
+              ],
+              "pictures_from": [
+                "https://www.shopneighbour.com/collections/new-arrivals-mens"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Crepe Tuck Jersey, Black",
+              "kind": "piece",
+              "tags": [
+                "top",
+                "jersey",
+                "japanese"
+              ],
+              "note": "A black crepe jersey top with tucks from IM Men, the Issey Miyake menswear line. Most of IM Men at Neighbour is well over £300, so this is the easy way in.",
+              "link": "https://www.shopneighbour.com/collections/new-arrivals-mens/products/im-mens-crepe-tuck-jersey-black",
+              "art": "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-156.jpg?v=1795357244",
+              "by": "IM Men",
+              "shop": "Neighbour",
+              "price": "CA$345",
+              "images": [
+                "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-156.jpg?v=1795357244",
+                "https://www.shopneighbour.com/cdn/shop/files/nbrmennov122026jamesecomm-159.jpg?v=1795357245",
+                "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-156.jpg?v=1795357244",
+                "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-159.jpg?v=1795357245",
+                "https://cdn.shopify.com/s/files/1/0070/6402/files/nbrmennov122026jamesecomm-158.jpg?v=1795357244"
+              ],
+              "pictures_from": [
+                "https://www.shopneighbour.com/collections/new-arrivals-mens"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Chunky Wool Knit Crew, D.Charcoal",
+              "kind": "piece",
+              "tags": [
+                "knitwear",
+                "wool",
+                "japanese"
+              ],
+              "note": "A chunky wool crew neck in dark charcoal from TOHNAI. Haven says the label was started in 2022 by Hiroshi Tohnai, who used to lead design and fabric work at Margaret Howell and MHL. It's the most affordable piece in their new drop.",
+              "link": "https://havenshop.com/products/tohnai-chunky-wool-knit-crew-d-charcoal-fw26",
+              "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/TOHNAI-Chanky-Wool-Knit-Crew-D.CHARCOAL-1.jpg?v=1796315422",
+              "by": "TOHNAI",
+              "instagram": [
+                "@tohnai_design"
+              ],
+              "shop": "Haven",
+              "price": "CA$407",
+              "images": [
+                "https://cdn.shopify.com/s/files/1/0051/7042/files/TOHNAI-Chanky-Wool-Knit-Crew-D.CHARCOAL-1.jpg?v=1796315422",
+                "https://cdn.shopify.com/s/files/1/0051/7042/files/TOHNAI-Chanky-Wool-Knit-Crew-D.CHARCOAL-2.jpg?v=1796315422",
+                "https://cdn.havenshop.com/3e6f60c1db7e9bbb55181b86be2eb136439b4d1b-1200x682.jpg"
+              ],
+              "pictures_from": [
+                "https://havenshop.com/collections/tohnai"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "for HAVEN Distressed Gradient Scarf, Green",
+              "kind": "piece",
+              "tags": [
+                "scarf",
+                "accessories",
+                "japanese"
+              ],
+              "note": "A distressed scarf with a green gradient, made by YOKE for Haven. It's part of a small run that also has a matching sweater and half-zip. A simple way to add some colour to dark winter clothes.",
+              "link": "https://havenshop.com/products/yoke-for-haven-distressed-gradient-scarf-green-fw26",
+              "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/Yoke-for-HAVEN-Distressed-Gradient-Scarf-Green-1_4399a971-582a-4927-aa23-a62373c82bf8.jpg?v=1795668204",
+              "by": "YOKE",
+              "instagram": [
+                "@yoke_tokyo"
+              ],
+              "shop": "Haven",
+              "price": "CA$300",
+              "images": [
+                "https://cdn.shopify.com/s/files/1/0051/7042/files/Yoke-for-HAVEN-Distressed-Gradient-Scarf-Green-1_4399a971-582a-4927-aa23-a62373c82bf8.jpg?v=1795668204",
+                "https://cdn.shopify.com/s/files/1/0051/7042/files/Yoke-for-HAVEN-Distressed-Gradient-Scarf-Green-2_487bdda4-485d-4ff6-859d-0e8126b9fed3.jpg?v=1795668204",
+                "https://cdn.shopify.com/s/files/1/0051/7042/collections/yoke_556f2213-4385-4f0e-936d-fe2eaaeca5ad.jpg?v=1728765663"
+              ],
+              "pictures_from": [
+                "https://havenshop.com/collections/yoke"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Fluid Cable-Knit V-neck Sweater, Black",
+              "kind": "piece",
+              "tags": [
+                "knitwear",
+                "cable knit",
+                "japanese"
+              ],
+              "note": "A black cable-knit V-neck from YOKE. Haven describes the label, started by Norio Terada in 2018, as known for muted tones and oversized shapes. It's close to the top of the budget, at roughly £260.",
+              "link": "https://havenshop.com/products/yoke-fluid-cable-knit-v-neck-sweater-black-fw26",
+              "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/Yoke-Fluid-Cable-Knit-V-neck-Sweater-Black-1.jpg?v=1795667998",
+              "by": "YOKE",
+              "instagram": [
+                "@yoke_tokyo"
+              ],
+              "shop": "Haven",
+              "price": "CA$486",
+              "images": [
+                "https://cdn.shopify.com/s/files/1/0051/7042/files/Yoke-Fluid-Cable-Knit-V-neck-Sweater-Black-1.jpg?v=1795667998",
+                "https://cdn.shopify.com/s/files/1/0051/7042/files/Yoke-Fluid-Cable-Knit-V-neck-Sweater-Black-2.jpg?v=1795667998",
+                "https://cdn.shopify.com/s/files/1/0051/7042/collections/yoke_556f2213-4385-4f0e-936d-fe2eaaeca5ad.jpg?v=1728765663"
+              ],
+              "pictures_from": [
+                "https://havenshop.com/collections/yoke"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Southwark Pant, Faded Charcoal",
+              "kind": "piece",
+              "tags": [
+                "trousers",
+                "herringbone",
+                "workwear"
+              ],
+              "note": "A herringbone work pant in faded charcoal from AUBERGE. There's a matching Jose work jacket if you want the set, but the jacket is well over budget. At about £265, the trouser is the way in.",
+              "link": "https://havenshop.com/products/auberge-southwark-faded-charcoal-fw26",
+              "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/AUBERGE-Southwark-Herringbone-Work-Pant-Faded-Charcoal-1.jpg?v=1796249765",
+              "by": "AUBERGE",
+              "instagram": [
+                "@auberge_official"
+              ],
+              "shop": "Haven",
+              "price": "CA$493",
+              "images": [
+                "https://cdn.shopify.com/s/files/1/0051/7042/files/AUBERGE-Southwark-Herringbone-Work-Pant-Faded-Charcoal-1.jpg?v=1796249765",
+                "https://cdn.shopify.com/s/files/1/0051/7042/files/AUBERGE-Southwark-Herringbone-Work-Pant-Faded-Charcoal-2.jpg?v=1796249765",
+                "https://cdn.havenshop.com/3e6f60c1db7e9bbb55181b86be2eb136439b4d1b-1200x682.jpg"
+              ],
+              "pictures_from": [
+                "https://havenshop.com/collections/auberge"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Wild Thermal Crew, Natural",
+              "kind": "piece",
+              "tags": [
+                "thermal",
+                "basics",
+                "japanese"
+              ],
+              "note": "A thermal crew in natural from Unlikely's autumn and winter range. It's the cheapest way into the label, at roughly £135. Some sizes have already sold out.",
+              "link": "https://havenshop.com/products/unlikely-wild-thermal-crew-natural-fw26",
+              "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/Unlikely-Wild-Thermal-Crew-Natural-1.jpg?v=1791843367",
+              "by": "Unlikely",
+              "instagram": [
+                "@unlikely_drygoods"
+              ],
+              "shop": "Haven",
+              "price": "CA$247",
+              "pictures_from": [
+                "https://havenshop.com/collections/unlikely"
+              ],
+              "art_checked": true,
+              "images_checked": true,
+              "images": [
+                "https://cdn.shopify.com/s/files/1/0051/7042/files/Unlikely-Wild-Thermal-Crew-Natural-1.jpg?v=1791843367",
+                "https://cdn.shopify.com/s/files/1/0051/7042/files/Unlikely-Wild-Thermal-Crew-Black-1.jpg?v=1791843359&width=200",
+                "https://cdn.havenshop.com/3e6f60c1db7e9bbb55181b86be2eb136439b4d1b-1200x682.jpg"
+              ]
+            },
+            {
+              "title": "Copenhagen Shirt 640, Purple",
+              "kind": "piece",
+              "tags": [
+                "shirt",
+                "colour",
+                "copenhagen"
+              ],
+              "note": "A new shirt in purple from the Copenhagen label Sunflower, at the top of Kyoto's new arrivals. It isn't Japanese, but it fits the same relaxed look.",
+              "link": "https://kyoto.dk/en/collections/nyheder-maend/products/sunflower-copenhagen-shirt-640-purple",
+              "art": "https://kyoto.dk/cdn/shop/files/sunflower-copenhagen-shirt-640-purple-kyotosunflower-1606408.webp?v=1795267210",
+              "by": "Sunflower",
+              "instagram": [
+                "@kyotoistedgade"
+              ],
+              "shop": "Kyoto",
+              "price": "DKK 1,600",
+              "images": [
+                "https://kyoto.dk/cdn/shop/files/sunflower-copenhagen-shirt-640-purple-kyotosunflower-1606408.webp?v=1795267210",
+                "https://kyoto.dk/cdn/shop/files/sunflower-copenhagen-shirt-640-purple-kyotosunflower-7563983.webp?v=1795267209",
+                "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/sunflower-copenhagen-shirt-640-purple-kyotosunflower-7563983.webp?v=1795267209",
+                "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/sunflower-copenhagen-shirt-640-purple-kyotosunflower-1606408.webp?v=1795267210"
+              ],
+              "pictures_from": [
+                "https://kyoto.dk/en/collections/nyheder-maend"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Zip Sweat 1.0 JPN, Black",
+              "kind": "piece",
+              "tags": [
+                "sweatshirt",
+                "zip",
+                "copenhagen"
+              ],
+              "note": "A plain black zip sweat from the Copenhagen label Another Aspect. The brand says it designs everyday clothes to last, and there's no logo on show. It costs about £210.",
+              "link": "https://kyoto.dk/en/collections/nyheder-maend/products/another-aspect-zip-sweat-1-0-jpn-black",
+              "art": "https://kyoto.dk/cdn/shop/files/another-aspect-zip-sweat-10-jpn-black-kyotoanother-aspect-8606860.jpg?v=1783501158",
+              "by": "ANOTHER ASPECT",
+              "instagram": [
+                "@another_aspect",
+                "@kyotoistedgade"
+              ],
+              "shop": "Kyoto",
+              "price": "DKK 1,800",
+              "images": [
+                "https://kyoto.dk/cdn/shop/files/another-aspect-zip-sweat-10-jpn-black-kyotoanother-aspect-8606860.jpg?v=1783501158",
+                "https://kyoto.dk/cdn/shop/files/another-aspect-zip-sweat-10-jpn-black-kyotoanother-aspect-2601926.jpg?v=1783501158",
+                "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/another-aspect-zip-sweat-10-jpn-black-kyotoanother-aspect-2601926.jpg?v=1783501158",
+                "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/another-aspect-zip-sweat-10-jpn-black-kyotoanother-aspect-8606860.jpg?v=1783501158",
+                "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/another-aspect-zip-sweat-10-jpn-black-kyotoanother-aspect-7811713.jpg?v=1783501158"
+              ],
+              "pictures_from": [
+                "https://kyoto.dk/en/collections/nyheder-maend"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Soba Yasubé T-Shirt, Grey Marl",
+              "kind": "piece",
+              "tags": [
+                "t-shirt",
+                "basics",
+                "denim brand"
+              ],
+              "note": "A grey marl tee from Edwin, the denim label with Japanese roots. It's the cheapest pick this week, at around £45. A good everyday tee to wear under the knits.",
+              "link": "https://kyoto.dk/en/collections/nyheder-maend/products/edwin-soba-yasube-t-shirt-gey-marl",
+              "art": "https://kyoto.dk/cdn/shop/files/edwin-soba-yasube-t-shirt-gey-marl-kyotoedwin-6328598.jpg?v=1789396761",
+              "by": "EDWIN",
+              "instagram": [
+                "@edwineurope",
+                "@kyotoistedgade"
+              ],
+              "shop": "Kyoto",
+              "price": "DKK 400",
+              "images": [
+                "https://kyoto.dk/cdn/shop/files/edwin-soba-yasube-t-shirt-gey-marl-kyotoedwin-6328598.jpg?v=1789396761",
+                "https://kyoto.dk/cdn/shop/files/edwin-soba-yasube-t-shirt-gey-marl-kyotoedwin-6181263.jpg?v=1786494374",
+                "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/edwin-soba-yasube-t-shirt-gey-marl-kyotoedwin-6181263.jpg?v=1786494374",
+                "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/edwin-soba-yasube-t-shirt-gey-marl-kyotoedwin-6328598.jpg?v=1789396761",
+                "https://kyoto.dk/cdn/shop/files/sunflower-copenhagen-shirt-640-purple-kyotosunflower-1606408.webp?v=1795267210"
+              ],
+              "pictures_from": [
+                "https://kyoto.dk/en/collections/nyheder-maend"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Gadget Pant, Double Navy",
+              "kind": "piece",
+              "tags": [
+                "trousers",
+                "relaxed",
+                "outdoor"
+              ],
+              "note": "Gramicci's Gadget Pant in navy, in Kyoto's new men's stock. It's a relaxed outdoor trouser at a fair price, about £130.",
+              "link": "https://kyoto.dk/en/collections/nyheder-maend/products/gadget-pant-navy-double",
+              "art": "https://kyoto.dk/cdn/shop/products/gramicci-gadget-pant-navy-double-kyoto-457128.jpg?v=1693593762",
+              "by": "GRAMICCI",
+              "instagram": [
+                "@gramicci",
+                "@kyotoistedgade"
+              ],
+              "shop": "Kyoto",
+              "price": "DKK 1,100",
+              "images": [
+                "https://kyoto.dk/cdn/shop/products/gramicci-gadget-pant-navy-double-kyoto-457128.jpg?v=1693593762",
+                "https://kyoto.dk/cdn/shop/products/gramicci-gadget-pant-navy-double-kyoto-491666.jpg?v=1693593762",
+                "https://cdn.shopify.com/s/files/1/0345/9134/2651/products/gramicci-gadget-pant-navy-double-kyoto-491666.jpg?v=1693593762",
+                "https://cdn.shopify.com/s/files/1/0345/9134/2651/products/gramicci-gadget-pant-navy-double-kyoto-457128.jpg?v=1693593762",
+                "https://kyoto.dk/cdn/shop/files/sunflower-copenhagen-shirt-640-purple-kyotosunflower-1606408.webp?v=1795267210"
+              ],
+              "pictures_from": [
+                "https://kyoto.dk/en/collections/nyheder-maend"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "ONI-200ZR Wide Straight, 20oz Secret Denim",
+              "kind": "piece",
+              "tags": [
+                "denim",
+                "wide",
+                "heavyweight",
+                "japanese"
+              ],
+              "note": "Oni's wide straight jean in their 20oz Secret Denim, a heavy Japanese selvedge. Stockists describe a high rise with a roomy top and a straight leg that barely tapers. It's about £215 at Blue in Green.",
+              "link": "https://www.blueingreensoho.com/collections/new-arrivals-1/products/oni-200zr-20oz-wide-straight-secret-denim",
+              "by": "Oni Denim",
+              "instagram": [
+                "@onidenimco",
+                "@blueingreensoho"
+              ],
+              "shop": "Blue in Green",
+              "price": "US$285",
+              "pictures_from": [
+                "https://www.blueingreensoho.com/collections/new-arrivals-1"
+              ],
+              "art": "https://cdn.shopify.com/s/files/1/0789/4323/files/big-12-1-26_0003s_0009_Layer2.jpg?v=1796160076",
+              "art_checked": true,
+              "images": [
+                "https://cdn.shopify.com/s/files/1/0789/4323/files/big-12-1-26_0003s_0009_Layer2.jpg?v=1796160076",
+                "https://cdn.shopify.com/s/files/1/0789/4323/files/big-12-1-26_0003s_0008_Layer3.jpg?v=1796160076",
+                "https://cdn.shopify.com/s/files/1/0789/4323/files/big-12-1-26_0003s_0007_BiG-8-26-26--335.jpg?v=1796160076",
+                "https://cdn.shopify.com/s/files/1/0789/4323/files/big-12-1-26_0003s_0006_BiG-8-26-26--336.jpg?v=1796160076",
+                "https://cdn.shopify.com/s/files/1/0789/4323/files/big-12-1-26_0003s_0005_BiG-8-26-26--337.jpg?v=1796160076"
+              ]
+            },
+            {
+              "title": "AMUSE Knit Pocket Long Sleeve T, Charcoal",
+              "kind": "piece",
+              "tags": [
+                "t-shirt",
+                "long sleeve",
+                "japanese"
+              ],
+              "note": "A charcoal long-sleeve tee from Kapital with a knitted pocket. It comes in pink, charcoal and black. It's one of the cheaper ways into Kapital's new drop at Blue in Green.",
+              "link": "https://www.blueingreensoho.com/collections/new-arrivals-1/products/amuse-knit-pocket-long-sleeve-t-charcoal",
+              "by": "Kapital",
+              "instagram": [
+                "@kapitalglobal",
+                "@blueingreensoho"
+              ],
+              "shop": "Blue in Green",
+              "price": "US$220",
+              "pictures_from": [
+                "https://www.blueingreensoho.com/collections/new-arrivals-1"
+              ],
+              "art": "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_5757-Edit.jpg?v=1796341873",
+              "art_checked": true,
+              "images": [
+                "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_5757-Edit.jpg?v=1796341873",
+                "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_5758_395c8745-0bcb-4ce2-9ab0-4b3f30d7ea64.jpg?v=1796341873",
+                "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_5759_9521887d-e4ed-4fb0-99c1-d392d55b48ff.jpg?v=1796341873",
+                "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_5760_c6c26433-50a1-43a6-a43f-21a7d47810bf.jpg?v=1796341873",
+                "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_5761_7c91ba2d-ca12-4636-afc7-68aed58a79a5.jpg?v=1796341873"
+              ]
+            },
+            {
+              "title": "5G NICKEL \"2\" Babushka, Black",
+              "kind": "piece",
+              "tags": [
+                "knit",
+                "headwear",
+                "accessories"
+              ],
+              "note": "A 5-gauge knit babushka in black from Kapital, for keeping your head and ears warm. It's new in at Blue in Green and costs about £215.",
+              "link": "https://www.blueingreensoho.com/collections/new-arrivals-1/products/5g-nickel-2-babushka-black",
+              "by": "Kapital",
+              "instagram": [
+                "@kapitalglobal",
+                "@blueingreensoho"
+              ],
+              "shop": "Blue in Green",
+              "price": "US$284",
+              "pictures_from": [
+                "https://www.blueingreensoho.com/collections/new-arrivals-1"
+              ],
+              "art": "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_5808-Edit.jpg?v=1796342172",
+              "art_checked": true,
+              "images": [
+                "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_5808-Edit.jpg?v=1796342172",
+                "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_5809_f5292d41-afeb-4367-970b-aad7f5259fcf.jpg?v=1796342172",
+                "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_5810_84046ae6-c663-48a8-b027-188c0b924adf.jpg?v=1796342172",
+                "https://cdn.shopify.com/s/files/1/0789/4323/files/IMG_5811_694309c9-8488-4461-90b8-d9b6b3fd4931.jpg?v=1796342172"
+              ]
+            },
+            {
+              "title": "Pleated Balloon Trousers, Black",
+              "kind": "piece",
+              "tags": [
+                "trousers",
+                "balloon",
+                "baggy"
+              ],
+              "note": "Pleated balloon trousers in black from Estudio Niksen, a Montreal label with a big new drop at Goodhood. It isn't Japanese, but the shape is properly baggy. There's also a side-pleat big jean at the same price.",
+              "link": "https://goodhoodstore.com/products/estudio-niksen-pleated-balloon-trousers-black",
+              "by": "Estudio Niksen",
+              "instagram": [
+                "@estudio.niksen"
+              ],
+              "shop": "Goodhood",
+              "price": "£135",
+              "pictures_from": [
+                "https://goodhoodstore.com/collections/mens-latest"
+              ],
+              "art": "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Estudio_Niksen_Pleated_Balloon_Trousers_-_Black.jpg?v=1796312463",
+              "art_checked": true,
+              "images": [
+                "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Estudio_Niksen_Pleated_Balloon_Trousers_-_Black.jpg?v=1796312463",
+                "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Estudio_Niksen_Pleated_Balloon_Trousers_-_Black_45b29efa-06a2-4203-9f42-869e52fbe489.jpg?v=1796403310",
+                "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Estudio_Niksen_Pleated_Balloon_Trousers_-_Black_1.jpg?v=1796312464",
+                "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Estudio_Niksen_Pleated_Balloon_Trousers_-_Black_2.jpg?v=1796312463",
+                "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Estudio_Niksen_Pleated_Balloon_Trousers_-_Black_3.jpg?v=1796312463"
+              ]
+            },
+            {
+              "title": "Unlikely",
+              "kind": "brand",
+              "tags": [
+                "brand to follow",
+                "americana",
+                "japanese"
+              ],
+              "note": "Unlikely is a Japanese label started in 2023 by Shinsuke Nakada, a former creative director at BEAMS. It works from American military, workwear and Ivy clothes, with small twists. Its Time Travel jean mixes details from different decades into one wide pair.",
+              "link": "https://havenshop.com/collections/unlikely",
+              "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/Unlikely-Reversible-Trucker-Jacket-Indigo-Brown-1.jpg?v=1796332037",
+              "by": "Unlikely",
+              "instagram": [
+                "@unlikely_drygoods"
+              ],
+              "images": [
+                "https://cdn.shopify.com/s/files/1/0051/7042/files/Unlikely-Reversible-Trucker-Jacket-Indigo-Brown-1.jpg?v=1796332037",
+                "https://cdn.shopify.com/s/files/1/0051/7042/files/Unlikely-Reversible-Trucker-Jacket-Indigo-Brown-2.jpg?v=1796332038",
+                "https://cdn.shopify.com/s/files/1/0051/7042/files/Unlikely-Short-Mackinaw-Jacket-Charcoal-1.jpg?v=1796332048",
+                "https://cdn.shopify.com/s/files/1/0051/7042/files/Unlikely-Old-Hunter-Jacket-Used-Black-1.jpg?v=1791843323",
+                "https://cdn.havenshop.com/3e6f60c1db7e9bbb55181b86be2eb136439b4d1b-1200x682.jpg"
+              ],
+              "pictures_from": [
+                "https://havenshop.com/collections/unlikely",
+                "https://havenshop.com/collections/new-arrivals?page=2"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "AUBERGE",
+              "kind": "brand",
+              "tags": [
+                "brand to follow",
+                "workwear",
+                "japanese"
+              ],
+              "note": "AUBERGE is run by Manabu Kobayashi, who worked in denim in Okayama, started Slowgun & Co in 1998 and launched AUBERGE in 2018. The name comes from the French word for an inn, and the clothes draw on military, work and tailoring archives. The basque shirts are what it's best known for in Japan.",
+              "link": "https://havenshop.com/collections/auberge",
+              "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/AUBGERGE-Jose-Herringbone-Work-Jacket-Faded-Charcoal-1.jpg?v=1796249778",
+              "by": "AUBERGE",
+              "instagram": [
+                "@auberge_official"
+              ],
+              "images": [
+                "https://cdn.shopify.com/s/files/1/0051/7042/files/AUBGERGE-Jose-Herringbone-Work-Jacket-Faded-Charcoal-1.jpg?v=1796249778",
+                "https://cdn.shopify.com/s/files/1/0051/7042/files/AUBGERGE-Jose-Herringbone-Work-Jacket-Faded-Charcoal-2.jpg?v=1796249778",
+                "https://cdn.shopify.com/s/files/1/0051/7042/files/AUBERGE-Tucson-Alpaca-Wool-Jacket-Natural-Black-1.jpg?v=1796249786",
+                "https://cdn.shopify.com/s/files/1/0051/7042/files/AUBERGE-Pantin-Two-Pleat-Corduroy-Pant-Dusty-D.Khaki-1.jpg?v=1796249772",
+                "https://cdn.havenshop.com/3e6f60c1db7e9bbb55181b86be2eb136439b4d1b-1200x682.jpg"
+              ],
+              "pictures_from": [
+                "https://www.houyhnhnm.jp/en/feature/450559",
+                "https://havenshop.com/collections/new-arrivals?page=2"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            }
+          ]
+        },
         {
           "date": "2026-11-30",
           "items": [
