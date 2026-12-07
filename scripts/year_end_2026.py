@@ -870,6 +870,30 @@ src("pitchfork-s", "Pitchfork", "https://pitchfork.com/story/best-songs-2026/", 
 100|Adéla|Nicole Kidman
 """, note="Only six entries of Pitchfork's 100 were readable (Pitchfork blocks automated reading).")
 
+# ---- genres for the site's "For your taste" filter ---------------------------
+# Words match the taste filter on the site (electronic, experimental, ambient, jazz, soul, world,
+# guitar, beats...). Only albums on 3+ lists and songs on 2+ lists are tagged; anything else is
+# shown under "Everything" unless it is on The Wire.
+ALBUM_GENRES = {
+ "Tinashe":"soul electronic","Olivia Rodrigo":"pop rock","Charli XCX":"electronic pop","Phoebe Bridgers":"guitar indie",
+ "underscores":"electronic","Kelela":"electronic r&b","Aldous Harding":"guitar folk","Boards of Canada":"electronic ambient",
+ "Slayyyter":"pop","Wendy Eisenberg":"experimental guitar jazz","Madonna":"pop","PISS":"experimental","Fontaines D.C.":"post-punk guitar",
+ "Robyn":"electronic pop","Cameron Winter":"songwriter","Gilla Band":"post-punk noise","Neurosis":"metal","L'Rain":"experimental soul",
+ "Ratboys":"indie rock","Tara Clerkin Trio":"experimental","Grace Ives":"pop","Vince Staples":"hip-hop","Westside Cowboy":"country",
+ "Mandy, Indiana":"electronic industrial","Twisted Teens":"indie rock","Gorillaz":"electronic","Paul McCartney":"rock","@":"experimental",
+ "Beck":"country","Nia Archives":"jungle","Lambchop":"country","Kevin Morby":"guitar","Sophia Stel":"electronic","My New Band Believe":"guitar",
+ "Armand Hammer":"hip-hop","Angine de Poitrine":"experimental","Mitski":"indie","Nirosta Steel":"experimental","Chat Pile":"noise rock",
+ "Feeble Little Horse":"shoegaze","This Is Lorelei":"indie","Fine":"jazz","Jeff Parker ETA IVtet":"jazz","Ana Roxanne":"ambient",
+ "The Tubs":"guitar","SML":"jazz","RAYE":"soul pop","Fcukers":"electronic","Star Moles":"indie","Marina Herlop":"experimental",
+ "Erykah Badu & The Alchemist":"soul hip-hop","ear":"experimental","Kim Gordon":"experimental noise guitar","Kacey Musgraves":"country",
+ "Ecco2k":"electronic","Bill Orcutt & Mabe Fratti":"experimental guitar","Quiet Light":"experimental","Jill Scott":"soul","Xaviersobased":"hip-hop",
+}
+SONG_GENRES = {
+ "Tinashe":"soul electronic","Yung Miami":"hip-hop","Adéla":"electronic","Slayyyter":"pop","@":"experimental","Karol G":"pop",
+ "Ella Langley":"country","Olivia Rodrigo":"pop","Belly Gang Kushington & 21 Savage":"hip-hop","Madonna":"pop","Drake":"hip-hop",
+ "The War On Drugs":"guitar","Lana Del Rey":"pop","Kurt Vile":"guitar",
+}
+
 # ---- matching ------------------------------------------------------------
 def norm(s):
     s = s.replace("$", "s").replace("@", " at ").replace("&", " and ")
@@ -940,6 +964,12 @@ data = {
     "albums": albums,
     "songs": songs,
 }
+for it in albums:
+    g = {akey(k): v for k, v in ALBUM_GENRES.items()}.get(akey(it["artist"]))
+    if g and it["n"] >= 3: it["genre"] = g
+for it in songs:
+    g = {akey(k): v for k, v in SONG_GENRES.items()}.get(akey(it["artist"]))
+    if g and it["n"] >= 2: it["genre"] = g
 out = pathlib.Path(__file__).resolve().parent.parent / "site" / "data" / "year-2026.json"
 out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
 n_alb = sum(1 for s in SOURCES.values() if s["kind"] == "albums")
