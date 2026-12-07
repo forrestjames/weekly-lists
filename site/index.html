@@ -930,16 +930,29 @@ html[data-type="c"]{--ui:"Schibsted Grotesk",system-ui,sans-serif}
 html[data-type="c"] :is(h1,.wk-d,.sec h2,.page h3,.learn-head h2,.tile h3,.lp h3,.lp-next b,.imm-cap .t2){font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-variation-settings:"wdth" 75,"opsz" 96;letter-spacing:-.045em}
 html[data-type="c"] .wk-d{font-weight:300;font-variation-settings:"wdth" 100,"opsz" 96}
 html[data-type] .digmode h1,html[data-type] .dig,html[data-type] .front{font-family:inherit}
+
+/* Type D: Bricolage headlines, mono for small labels, serif for reading */
+html[data-type="d"]{--ui:"Instrument Sans",system-ui,sans-serif}
+html[data-type="d"] :is(h1,.wk-d,.sec h2,.page h3,.learn-head h2,.tile h3,.lp h3,.lp-next b,.imm-cap .t2){font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-variation-settings:"wdth" 75,"opsz" 96;letter-spacing:-.045em}
+html[data-type="d"] .wk-d{font-weight:300;font-variation-settings:"wdth" 100,"opsz" 96}
+html[data-type="d"] :is(.kicker,.facts .k,.pick .when,.sec .sub,.wk-m,.wk-n,.stats,.chip .n,.meta .g,.tile .cap small,.lp .eyebrow,.lp-kick){font-family:"DM Mono",ui-monospace,monospace;font-weight:400;letter-spacing:0}
+html[data-type="d"] :is(.pick p,.learn-head p,.lp p,.lp .sum,.tile p,.by-m){font-family:"Newsreader",Georgia,serif;font-weight:400;letter-spacing:0}
+html[data-type="d"] .page .pick p{font-size:clamp(18px,2.4vh,24px);line-height:1.4}
+.learnpage #svc{display:none}
+/* One big title at a time: the masthead is big on the landing page only */
+body:not(.landing) h1{font-size:clamp(28px,4.4vw,56px);letter-spacing:-.045em;line-height:.95}
+body:not(.landing) header{padding-bottom:12px}
+body:not(.landing) .stats{margin-top:6px}
 </style>
 <script>
 /* Type trial: open the site with ?type=a, b or c to try a headline and body pairing. Nothing changes without it. */
 (function(){
-  var F={a:"Archivo:wdth,wght@62..125,100..900",b:"Instrument+Serif:ital@0;1&family=Instrument+Sans:wdth,wght@75..100,400..700",c:"Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Schibsted+Grotesk:wght@400..800"};
-  var t=(location.search.match(/[?&]type=([abc])\b/)||[])[1]; if(!t) return;
+  var F={a:"Archivo:wdth,wght@62..125,100..900",b:"Instrument+Serif:ital@0;1&family=Instrument+Sans:wdth,wght@75..100,400..700",c:"Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Schibsted+Grotesk:wght@400..800",d:"Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Instrument+Sans:wdth,wght@75..100,400..700&family=DM+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400"};
+  var t=(location.search.match(/[?&]type=([abcd])\b/)||[])[1]; if(!t) return;
   document.documentElement.dataset.type=t;
   var l=document.createElement("link"); l.rel="stylesheet"; l.href="https://fonts.googleapis.com/css2?family="+F[t]+"&display=swap"; document.head.appendChild(l);
   addEventListener("DOMContentLoaded",function(){
-    var n={"":"Original",a:"A Swiss",b:"B Editorial",c:"C Poster"}, d=document.createElement("div"); d.className="typebar";
+    var n={"":"Original",a:"A Swiss",b:"B Editorial",c:"C Poster",d:"D Poster+"}, d=document.createElement("div"); d.className="typebar";
     d.innerHTML=Object.keys(n).map(function(k){return '<a href="?'+(k?"type="+k:"x=1")+location.hash+'"'+(k===t?' aria-current="true"':"")+'>'+n[k]+'</a>'}).join("");
     document.body.appendChild(d);
   });
@@ -1456,6 +1469,7 @@ const fmtDate = d => new Date(d+"T12:00:00").toLocaleDateString(undefined,{month
 
 function render() {
   document.body.classList.toggle("digmode", isDig());
+  document.body.classList.toggle("learnpage", state.source === "learn");
   document.body.classList.toggle("landing", state.source === "all" && !state.q && !state.genre && state.view === "grid" && !!Object.keys(DIG)[0]);
   document.body.classList.toggle("learnmode", isLearn());
   if (!isLearn()) learnTheme(null);
