@@ -706,6 +706,31 @@ h1 span,#subtitle{display:none}
   .front{grid-template-columns:1fr}
   .front .pics{display:none}
 }
+
+/* ===== Designer pass 2: album page in Inter, portrait covers for the Design Shelf ===== */
+.detail{gap:clamp(28px,5vw,72px)}
+.detail article{border-top:1px solid var(--text);padding-top:14px}
+.detail{padding-top:76px}
+.kicker{font-size:12px;font-weight:560;letter-spacing:.02em;text-transform:none;color:var(--dim);font-variant-numeric:tabular-nums}
+.detail h3{font:650 clamp(40px,6vw,84px)/.94 var(--ui);letter-spacing:-.055em;margin:18px 0 14px;text-wrap:balance}
+.detail .by{font:400 clamp(18px,2vw,24px)/1.3 var(--ui);letter-spacing:-.015em;color:var(--dim);margin:0 0 24px;padding-bottom:0;border-bottom:0}
+.pick{border-left:0;padding-left:0;margin-bottom:30px;border-top:1px solid var(--line);padding-top:14px}
+.pick .who{font-size:12px;font-weight:600;letter-spacing:.02em;text-transform:none}
+.pick .when{font-size:13px}
+.pick p{font:400 clamp(16px,1.5vw,18px)/1.6 var(--ui);letter-spacing:-.005em;max-width:38em}
+.facts{gap:18px 40px;border-top:1px solid var(--line);padding-top:18px}
+.facts .k{font-size:12px;font-weight:560;letter-spacing:.02em;text-transform:none}
+.facts .v{font:500 16px/1.3 var(--ui);letter-spacing:-.01em}
+.links a{border-radius:4px;font-weight:600;font-size:15px;padding:13px 22px}
+.act{border-radius:4px}
+.detail .art{border-radius:4px;box-shadow:none;outline:1px solid rgba(127,127,127,.2)}
+.close{border-radius:4px}
+@media (max-width:640px){.detail h3{font-size:clamp(38px,12vw,52px)}.detail .by{font-size:18px}}
+/* Design Shelf: books and posters are portrait, so show them whole */
+.art.fit{aspect-ratio:4/5;background:var(--panel2)}
+.art.fit img{object-fit:contain;padding:0;background:transparent}
+.grid .art.fit .ph{font-size:12px}
+.list .art.fit,.mosaic .art.fit{aspect-ratio:1}
 </style>
 </head>
 <body>
