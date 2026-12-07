@@ -962,8 +962,8 @@ body:not(.landing) .stats{margin-top:6px}
 }
 
 /* Dig poster: fit the screen */
-.landing .front{height:calc(100svh - 335px);min-height:400px;max-height:640px;align-content:stretch}
-.landing .front .f-t{font-size:clamp(44px,min(7.2vw,12svh),104px)}
+.landing .front{overflow:hidden;height:calc(100svh - 335px);min-height:400px;max-height:640px;align-content:stretch}
+.landing .front .f-t{font-size:clamp(40px,min(7.2vw,9.5svh),104px)}
 .landing .front .f-s{margin:12px 0 16px}
 @media (max-width:760px){
   .landing .front{height:calc(100svh - 185px);min-height:500px;max-height:none;grid-template-rows:auto auto auto minmax(0,1fr) auto!important;padding:16px var(--pad) 16px!important}
@@ -974,6 +974,9 @@ body:not(.landing) .stats{margin-top:6px}
   .landing .front .pics span img{width:100%;height:100%;object-fit:cover}
   .landing .front .go2{padding:13px 16px!important}
 }
+.spemb{flex:1 1 auto;min-width:0;width:100%;height:152px;border:0;border-radius:12px;color-scheme:normal;background:transparent}
+/* Theme toggle: centred square on desktop */
+@media (min-width:761px){#theme{display:inline-grid!important;place-items:center;align-content:center;width:44px!important;height:44px;min-height:44px;padding:0!important;text-align:center;font-size:0;line-height:0;border-radius:8px;flex:none}#theme::before{content:"";width:18px;height:18px;border-radius:50%;border:2px solid currentColor;box-sizing:border-box;background:linear-gradient(90deg,currentColor 50%,transparent 50%)}}
 </style>
 <script>
 /* Type trial: open the site with ?type=a, b or c to try a headline and body pairing. Nothing changes without it. */
@@ -1370,7 +1373,8 @@ function artFailed(img) {
   img.remove();
 }
 const cap = s => s ? s.charAt(0).toUpperCase() + s.slice(1) : "";
-const genreOf = a => a.design ? cap(a.tags[0]) : (a.tags && a.tags[0]) || info(a).genre || "";
+const canonG = g => String(g || "").trim().toLowerCase().replace(/\s*&\s*/g, " and ").replace(/[\s_]+/g, " ").replace(/\bhip[ -]hop\b/g, "hip-hop").replace(/\bsynth[ -]pop\b/g, "synth-pop").replace(/\br(?:\s*(?:and|n)\s*|&)b\b/g, "r and b").replace(/\blo[ -]fi\b/g, "lo-fi");
+const genreOf = a => { const g = a.design ? a.tags[0] : (a.tags && a.tags[0]) || info(a).genre || ""; return g ? cap(canonG(g)) : ""; };
 
 /* ---------- data ---------- */
 async function load() {
@@ -1391,7 +1395,7 @@ async function load() {
       let a = map.get(key);
       if (!a) map.set(key, a = {key, artist:it.artist, title:it.title, kind:it.kind||"album", tags:[], picks:[], links:{}});
       a.picks.push({list:ed, date:w.date, source:it.source||"", sourceUrl:it.source_url||"", note:it.note||""});
-      if (it.tags) it.tags.forEach(t => a.tags.includes(t) || a.tags.push(t));
+      if (it.tags) it.tags.forEach(t => { t = canonG(t); a.tags.includes(t) || a.tags.push(t); });
       if (it.spotify_url) a.links.spotify = it.spotify_url;
       if (it.art) a.art = it.art;
       if (it.link) a.links.other = it.link;
@@ -1415,7 +1419,7 @@ function loadDesign(e, map, ed) {
     if (!a) map.set(key, a = {key, design:true, artist:it.by||"", title:it.title, kind:it.kind||"book", tags:[], picks:[], links:{},
       instagram:[], shop:it.shop||"", price:it.price||"", images:[]});
     a.picks.push({list:ed, date:w.date, source:[it.shop, it.price].filter(Boolean).join(", "), sourceUrl:"", note:it.note||""});
-    (it.tags||[]).forEach(t => a.tags.includes(t) || a.tags.push(t));
+    (it.tags||[]).forEach(t => { t = canonG(t); a.tags.includes(t) || a.tags.push(t); });
     (it.instagram||[]).forEach(h => a.instagram.includes(h) || a.instagram.push(h));
     if (it.link) a.links.other = it.link;
     if (it.art) a.art = it.art;
@@ -1746,7 +1750,7 @@ function openDetail(key, fromPop) {
   const kind = a.kind ? a.kind.charAt(0).toUpperCase() + a.kind.slice(1) : "";
   const L = listen(a);
   const srcs = [...new Map(a.picks.map(sourceLink).filter(Boolean).map(s => [s.url, s])).values()];
-  const links = `<div class="links"><div class="listen"><a class="primary" href="${esc(L.primary.url)}" target="_blank" rel="noopener">Listen on ${esc(L.primary.label)}</a>
+  const links = `<div class="links"><div class="listen"><a class="primary" href="${esc(L.primary.url)}" ${/^https:\/\/open\.spotify\.com\/(album|track|playlist)\/[A-Za-z0-9]+/.test(L.primary.url) ? `data-embed="${esc(L.primary.url.replace("open.spotify.com/", "open.spotify.com/embed/").split("?")[0])}"` : ""} target="_blank" rel="noopener">Listen on ${esc(L.primary.label)}</a>
     <details class="svcmenu"><summary aria-label="Listen somewhere else">\u22EF</summary><div class="menu">${L.others.map(o => `<a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.label)}${o.search ? ' <span class="dim">search</span>' : ""}</a>`).join("")}${srcs.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">Source: ${esc(s.name)}</a>`).join("")}</div></details></div></div>`;
   const c0 = (/^#[0-9a-f]{3,8}$/i.test(SRC[a.lists[0]].colour || "") ? SRC[a.lists[0]].colour : "") || `var(--${a.lists[0]})`;
   $("#dlg").classList.add("page"); $("#dlg").style.setProperty("--lc", c0);
@@ -1890,6 +1894,8 @@ addEventListener("online", () => toast("Back online"));
 $("#dlgClose").onclick = () => $("#dlg").close();
 $("#dlg").addEventListener("close", () => { if (history.state?.dlg) history.back(); });
 $("#dlgBody").addEventListener("click", e => {
+  const em = e.target.closest("a[data-embed]");
+  if (em) { e.preventDefault(); const f = document.createElement("iframe"); f.className = "spemb"; f.src = em.dataset.embed; f.height = "152"; f.loading = "lazy"; f.allow = "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"; f.title = "Spotify player"; em.replaceWith(f); return; }
   const sv = e.target.closest("[data-save]"); if (sv) return toggleSave(sv.dataset.save);
   const sh = e.target.closest("[data-share]"); if (sh) return shareAlbum(sh.dataset.share);
   const t = e.target.closest(".imm-thumbs button"); if (t) return showPic(+t.dataset.i);
