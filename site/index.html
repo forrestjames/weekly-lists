@@ -608,11 +608,284 @@ dialog.immersive .close{position:fixed;top:16px;right:16px;float:none;margin:0;b
 .hints{max-width:1500px;margin:0 auto;padding:0 16px 40px;color:var(--dim);font-size:13px}
 .hints kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;font:inherit;font-size:12px}
 @media (pointer:coarse){.hints{display:none}}
+
+/* ===== Refined original: same grid, better craft. Type system, calmer chrome, clearer cards. ===== */
+:root{--ui:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--radius:6px}
+body{font-family:var(--ui);font-feature-settings:"ss01","tnum";-webkit-font-smoothing:antialiased}
+/* header: one quiet line */
+header{display:flex;align-items:baseline;justify-content:space-between;padding:22px 20px 6px;gap:16px}
+h1{font-size:20px;font-weight:650;letter-spacing:-.015em}
+.stats{font-size:12px;letter-spacing:.01em}
+/* controls: no boxes, just type and underline */
+.controls{border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--bg) 92%,transparent)}
+.controls-inner{padding:8px 20px;gap:8px 18px}
+#source.seg{background:none;border:0;padding:0;gap:2px;border-radius:0}
+#source.seg button{border-radius:0;padding:10px 12px 9px;font-size:14px;font-weight:550;color:var(--dim);border-bottom:2px solid transparent;background:none;box-shadow:none}
+#source.seg button:hover{color:var(--text)}
+#source.seg button[aria-selected="true"]{color:var(--text);border-bottom-color:var(--text);background:none;box-shadow:none}
+#source.seg .dot{width:7px;height:7px;margin-right:7px;vertical-align:1px}
+.search{background:var(--panel2);border:0;border-radius:var(--radius);padding:9px 12px}
+.search:focus{outline:2px solid var(--text);outline-offset:-2px}
+select{background:var(--panel2);border:0;border-radius:var(--radius)}
+.seg{background:var(--panel2);border:0;border-radius:var(--radius)}
+.seg button[aria-pressed="true"]{background:var(--text);color:var(--bg);box-shadow:none}
+.chips{padding:2px 20px 12px;gap:4px}
+.chip{background:none;border:0;border-radius:var(--radius);padding:5px 9px;font-size:13px;color:var(--dim)}
+.chip:hover{background:var(--panel2);color:var(--text)}
+.chip[aria-pressed="true"]{background:var(--text);color:var(--bg)}
+/* grid: more air, edge to edge feel */
+main{padding:22px 20px 90px;max-width:1560px}
+.grid{gap:30px 18px}
+/* cards: the cover leads, three lines of type, nothing else */
+.art{border-radius:var(--radius);box-shadow:none;outline:1px solid rgba(127,127,127,.18);outline-offset:-1px;transition:transform .16s cubic-bezier(.2,0,0,1),filter .16s}
+.card:focus-within .art,.card:hover .art{transform:translateY(-3px);box-shadow:none;filter:brightness(1.06)}
+.art .ph{font-size:12px}
+.meta{padding-top:10px}
+.meta .t{font-size:14px;font-weight:620;line-height:1.25;letter-spacing:-.005em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;white-space:normal}
+.meta .a{font-size:13px;color:var(--dim);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta .g{font-size:12px;color:var(--dim);opacity:.75;margin-top:3px}
+/* list markers: small, square, tucked in the corner */
+.art .dots{top:8px;left:8px}
+.both-flag{border-radius:3px;font-size:12px;font-weight:700;letter-spacing:.02em;padding:3px 6px}
+.newtag{border-radius:3px;font-size:12px;letter-spacing:.02em}
+.heart{background:none;text-shadow:0 1px 8px rgba(0,0,0,.65)}
+/* the Dig lead: a slim feature row, not a poster */
+.front{border:0;border-radius:var(--radius);background:var(--panel);padding:12px 14px;gap:16px;margin-bottom:28px}
+.front .pics{grid-template-columns:repeat(2,48px);gap:2px}
+.front b{font-size:16px;font-weight:650}
+.front small{font-size:13px}
+.front .go2{border-radius:var(--radius);padding:9px 14px;font-size:14px}
+.front:hover{background:var(--panel2)}
+@media (max-width:760px){
+  header{padding:16px 16px 4px}
+  #subtitle{display:none}
+  .controls-inner{padding:6px 16px}
+  main{padding:16px 16px 90px}
+  .grid{gap:24px 14px}
+  .chips{padding:2px 16px 10px}
+}
+
+/* ===== Designer pass: Inter, a real masthead, dated sections, tighter captions ===== */
+@font-face{font-family:"Inter";font-weight:100 900;font-display:swap;src:url(fonts/inter-latin-wght-normal.woff2) format("woff2-variations");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF}
+:root{--ui:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root,:root[data-theme="dark"]{--bg:#0B0B0C;--panel:#141416;--panel2:#1C1C1F;--line:#2A2A2E;--text:#EDEBE6;--dim:#8F8D88}
+:root[data-theme="light"],:root:not([data-theme="dark"]){--bg:#F4F2EE}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0B0B0C;--panel:#141416;--panel2:#1C1C1F;--line:#2A2A2E;--text:#EDEBE6;--dim:#8F8D88}}
+:root[data-theme="light"]{--bg:#F4F2EE;--panel:#FFFFFF;--panel2:#EAE7E0;--line:#D9D5CB;--text:#141413;--dim:#6F6C64}
+body{font-feature-settings:"tnum","cv11","ss03";letter-spacing:-.005em}
+/* masthead */
+header{align-items:flex-end;padding:30px 20px 18px;border-bottom:0}
+h1{font-size:clamp(42px,8.4vw,120px);font-weight:650;letter-spacing:-.055em;line-height:.86;margin:0}
+h1 span,#subtitle{display:none}
+.stats{text-align:right;font-size:12px;line-height:1.55;color:var(--dim);display:block}
+.stats b{display:inline;font-size:12px}
+.controls{border-top:1px solid var(--text);border-bottom:1px solid var(--line)}
+#source.seg button{font-weight:560;letter-spacing:-.01em}
+/* dated sections */
+.wkgrp{margin:0 0 56px}
+.wk{display:grid;grid-template-columns:auto 1fr auto;align-items:end;gap:14px;border-top:1px solid var(--text);padding:10px 0 20px}
+.wk-d{font-size:clamp(52px,8vw,112px);font-weight:300;letter-spacing:-.07em;line-height:.8;font-variant-numeric:tabular-nums}
+.wk-m{font-size:12px;line-height:1.35;font-weight:560;text-transform:none;color:var(--dim);padding-bottom:3px}
+.wk-n{font-size:12px;color:var(--dim);padding-bottom:3px}
+/* captions */
+.meta .t{font-weight:600;letter-spacing:-.012em}
+.meta .a{letter-spacing:-.005em}
+.art{outline-color:rgba(127,127,127,.14)}
+.art .dots span{width:7px;height:7px;border-radius:1px}
+.front{background:none;border-top:1px solid var(--text);border-bottom:1px solid var(--line);border-radius:0;padding:16px 0;margin-bottom:34px;grid-template-columns:auto 1fr auto}
+.front b{font-size:clamp(22px,3.4vw,40px);font-weight:620;letter-spacing:-.04em;line-height:1}
+.front small{font-size:13px;display:block;margin-top:6px}
+.front .go2{border-radius:0;background:var(--text);color:var(--bg);font-weight:600;padding:11px 16px}
+.front .pics{grid-template-columns:repeat(2,44px)}
+@media (max-width:760px){
+  header{padding:22px 16px 14px;display:block}
+  .stats{text-align:left;margin-top:10px}
+  h1{font-size:clamp(40px,13vw,64px)}
+  .wk-d{font-size:56px}
+  .wkgrp{margin-bottom:44px}
+  .front{grid-template-columns:1fr}
+  .front .pics{display:none}
+}
+
+/* ===== Designer pass 2: album page in Inter, portrait covers for the Design Shelf ===== */
+.detail{gap:clamp(28px,5vw,72px)}
+.detail article{border-top:1px solid var(--text);padding-top:14px}
+.detail{padding-top:76px}
+.kicker{font-size:12px;font-weight:560;letter-spacing:.02em;text-transform:none;color:var(--dim);font-variant-numeric:tabular-nums}
+.detail h3{font:650 clamp(40px,6vw,84px)/.94 var(--ui);letter-spacing:-.055em;margin:18px 0 14px;text-wrap:balance}
+.detail .by{font:400 clamp(18px,2vw,24px)/1.3 var(--ui);letter-spacing:-.015em;color:var(--dim);margin:0 0 24px;padding-bottom:0;border-bottom:0}
+.pick{border-left:0;padding-left:0;margin-bottom:30px;border-top:1px solid var(--line);padding-top:14px}
+.pick .who{font-size:12px;font-weight:600;letter-spacing:.02em;text-transform:none}
+.pick .when{font-size:13px}
+.pick p{font:400 clamp(16px,1.5vw,18px)/1.6 var(--ui);letter-spacing:-.005em;max-width:38em}
+.facts{gap:18px 40px;border-top:1px solid var(--line);padding-top:18px}
+.facts .k{font-size:12px;font-weight:560;letter-spacing:.02em;text-transform:none}
+.facts .v{font:500 16px/1.3 var(--ui);letter-spacing:-.01em}
+.links a{border-radius:4px;font-weight:600;font-size:15px;padding:13px 22px}
+.act{border-radius:4px}
+.detail .art{border-radius:4px;box-shadow:none;outline:1px solid rgba(127,127,127,.2)}
+.close{border-radius:4px}
+@media (max-width:640px){.detail h3{font-size:clamp(38px,12vw,52px)}.detail .by{font-size:18px}}
+/* Design Shelf: books and posters are portrait, so show them whole */
+.art.fit{aspect-ratio:4/5;background:var(--panel2)}
+.art.fit img{object-fit:contain;padding:0;background:transparent}
+.grid .art.fit .ph{font-size:12px}
+.list .art.fit,.mosaic .art.fit{aspect-ratio:1}
+
+/* ===== Weekly Dig: its own funky, full-bleed masthead. The shared masthead steps back. ===== */
+.digmode header{padding:16px 20px 12px;border-bottom:0}
+.digmode h1{font-size:22px;letter-spacing:-.03em;line-height:1}
+.digmode .stats{display:none}
+.digmode .controls{border-top:0}
+.digmode main{overflow-x:clip;padding-top:0}
+.digmode .dig{overflow-x:visible!important;max-width:none!important}
+.digmode .dig-sleeve{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);border-left:0;border-right:0;box-shadow:none;border-top-width:clamp(14px,2.2vw,28px);border-bottom-width:clamp(14px,2.2vw,28px)}
+.digmode .dig-face h2{font-size:clamp(64px,10.5vw,176px);line-height:.92;letter-spacing:-.03em}
+.digmode .dig-face{padding:clamp(24px,4vw,64px)}
+.digmode .dig-roundel{transform:rotate(-8deg)}
+@media (max-width:640px){.digmode .dig-face h2{font-size:clamp(60px,20vw,96px)}}
+
+/* ===== Front door: one clear welcome. The Dig is a poster, the rest steps back. ===== */
+.landing .stats,.landing #chips{display:none}
+.landing .controls-inner{padding-bottom:8px}
+.front{--sign:"Besley","Clarendon","Rockwell",Georgia,serif;--typed:"Courier Prime","Courier New",monospace;display:grid!important;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr)!important;grid-template-rows:auto auto auto auto;grid-template-areas:"top top" "t pics" "s pics" "go pics";align-content:start;gap:0 clamp(18px,3vw,40px)!important;align-items:end;
+  background:#cf2e1f!important;color:#f3ead6;border:0!important;border-top:12px solid #f2b100!important;border-bottom:12px solid #0f6b47!important;border-radius:0!important;
+  padding:clamp(20px,3vw,40px)!important;margin:0 calc(50% - 50vw) clamp(36px,5vw,64px)!important;width:100vw!important;max-width:none;text-align:left}
+.front:hover{background:#d8362a!important}
+.front .f-top{grid-area:top;display:flex;justify-content:space-between;font:700 14px/1.3 var(--typed);color:#f2b100;margin-bottom:clamp(14px,2.4vw,28px)}
+.front .f-t{grid-area:t;align-self:end;font:800 clamp(52px,7.2vw,112px)/.92 var(--sign);letter-spacing:-.03em;color:#f3ead6;padding-bottom:.08em}
+.front .f-t em{display:inline;font-style:normal;color:#f2b100}
+.front .f-s{grid-area:s;font:400 15px/1.5 var(--typed);margin:18px 0 22px;max-width:30em;color:#f3ead6}
+.front .go2{grid-area:go;justify-self:start;background:#f2b100!important;color:#141414!important;border-radius:2px!important;font:700 15px/1 var(--typed)!important;padding:15px 20px!important}
+.front .pics{grid-area:pics;display:grid!important;grid-template-columns:repeat(2,1fr)!important;gap:0!important;align-self:end;width:min(100%,340px);justify-self:end;grid-row:2/5}
+.front .pics span{aspect-ratio:1;background:#0f6b47}
+.front .pics span:nth-child(2){background:#f2b100}.front .pics span:nth-child(3){background:#f2b100}.front .pics span:nth-child(4){background:#0f6b47}
+.front .pics img{filter:grayscale(1) contrast(1.2);mix-blend-mode:multiply}
+@media (max-width:760px){
+  header{padding:14px 16px 10px}
+  h1{font-size:clamp(34px,10.5vw,48px)}
+  .front{grid-template-columns:1fr!important;grid-template-areas:"top" "t" "s" "pics" "go";padding:20px 16px!important}
+  .front .pics{display:grid!important;grid-template-columns:repeat(4,1fr)!important;margin:0 0 18px;width:100%;grid-row:auto}
+  .front .f-t{font-size:clamp(52px,17vw,76px)}
+  .front .f-t em{display:inline}
+  .front .f-s{margin:12px 0 18px}
+  .front .go2{justify-self:stretch;text-align:center}
+}
+
+/* ===== Album page: cover and title side by side, listen first ===== */
+select{line-height:1.3;min-height:44px}
+#more select{height:auto;padding:12px 14px;line-height:1.3}
+dialog.page{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;border:0;border-radius:0;background:var(--bg)}
+dialog.page::backdrop{background:var(--bg)}
+dialog.page .close{position:fixed;top:14px;right:14px;z-index:5;border-radius:4px;background:var(--bg);border:1px solid var(--line)}
+.page .dband{height:clamp(12px,1.6vw,20px);background:var(--lc,var(--text))}
+.page .detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,6vw,96px);align-items:start;max-width:1500px;margin:0 auto;padding:clamp(28px,5vw,72px) clamp(20px,4vw,60px) 90px}
+.page .side{position:sticky;top:clamp(20px,4vw,56px)}
+.page .detail .art{border-radius:var(--radius);box-shadow:none;outline:1px solid rgba(127,127,127,.2)}
+.page article{border:0;padding:0;min-width:0}
+.page .kicker{font-size:14px;font-weight:560;color:var(--dim);padding-right:56px}
+.page h3{font:650 clamp(44px,6.4vw,108px)/.9 var(--ui);letter-spacing:-.06em;margin:clamp(14px,2vw,26px) 0 0;text-wrap:balance;overflow-wrap:anywhere}
+.page .by{font:400 clamp(22px,2.6vw,38px)/1.1 var(--ui);letter-spacing:-.03em;color:var(--dim);margin:clamp(10px,1.4vw,18px) 0 clamp(24px,3vw,40px);padding:0;border:0}
+.page .links{flex-direction:row;flex-wrap:wrap;gap:10px;margin:0 0 10px;align-items:center}
+.page .side .links{margin:0}
+.page .links a.primary{background:var(--lc,var(--text));color:#141414;border-radius:4px;padding:16px 24px;font-size:16px;flex:1 1 100%}
+.page .links a.alt{background:none;border:1px solid var(--line);border-radius:4px;padding:11px 16px;font-size:14px;flex:0 0 auto}
+.page .links a.src{border:0;padding:6px 0;color:var(--dim);text-decoration:underline;text-underline-offset:3px;font-weight:500;flex:0 0 auto;margin-right:12px}
+.page .acts{margin:0 0 clamp(28px,4vw,48px)}
+.page .picks{border-top:1px solid var(--text)}
+.page .pick{border:0;padding:18px 0 0;margin:0 0 clamp(18px,2.6vw,30px)}
+.page .pick .who{font-size:14px;font-weight:650;display:flex;align-items:center;gap:8px;color:var(--text)}
+.page .pick .who::before{content:"";width:9px;height:9px;border-radius:50%;background:currentColor}
+.page .pick .who.rob{color:var(--rob)}.page .pick .who.juno{color:var(--juno)}
+.page .pick p{font:400 clamp(19px,1.9vw,26px)/1.45 var(--ui);letter-spacing:-.018em;max-width:28em;margin:12px 0 0}
+.page .facts{margin:0;padding-top:20px;border-top:1px solid var(--line)}
+@media (max-width:760px){
+  .page .detail{grid-template-columns:1fr;gap:22px;padding:0 20px 80px}
+  .page .side{position:static;margin:0 -20px;width:calc(100% + 40px);max-width:none}
+  .page .side .art{width:100%}
+  .page .detail .art{border-radius:0;outline:0}
+  .page h3{font-size:clamp(46px,14.5vw,72px);margin-top:6px}
+  .page .kicker{padding-right:0}
+}
+
+/* ===== Listening: one chosen service, the rest behind a menu; play from the list ===== */
+.page .links{display:block}
+.page .listen{display:flex;gap:8px;align-items:stretch;margin:0 0 10px}
+.page .listen .primary{flex:1 1 auto;display:block}
+.svcmenu{position:relative}
+.svcmenu summary{list-style:none;cursor:pointer;display:grid;place-items:center;width:54px;height:100%;min-height:50px;border:1px solid var(--line);border-radius:4px;font-size:22px;line-height:1;color:var(--text);user-select:none}
+.svcmenu summary::-webkit-details-marker{display:none}
+.svcmenu[open] summary{background:var(--panel2)}
+.svcmenu .menu{position:absolute;right:0;top:calc(100% + 6px);z-index:8;min-width:240px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px;box-shadow:0 12px 32px rgba(0,0,0,.35)}
+.page .svcmenu .menu a{display:block;background:none;border:0;border-radius:4px;color:var(--text);font-size:15px;font-weight:500;padding:12px 12px;text-align:left;text-decoration:none}
+.page .svcmenu .menu a:hover{background:var(--panel2)}
+.list .play{width:44px;padding-right:0}
+.list .pl{width:36px;height:36px;border-radius:50%;border:0;background:var(--text);color:var(--bg);font-size:12px;padding:0 0 0 2px;cursor:pointer;display:grid;place-items:center}
+.list .pl:hover{transform:scale(1.08)}
+.list .pl:focus-visible{outline:2px solid var(--text);outline-offset:3px}
+@media (max-width:760px){.list .pl{width:40px;height:40px}.list .play{width:48px}}
+
+/* ===== Every page except the Dig: one voice (Inter, tight titles, hairlines, square corners) ===== */
+.sec{border-top:1px solid var(--text);padding-top:14px;margin-bottom:clamp(36px,5vw,64px)}
+.sec h2{font:650 clamp(30px,4.6vw,60px)/.95 var(--ui);letter-spacing:-.05em;margin:0 0 6px}
+.sec h2 small{font:400 14px/1 var(--ui);letter-spacing:0;color:var(--dim)}
+.sec .sub{text-transform:none;letter-spacing:0;font-size:13px;margin:8px 0 6px}
+/* Music Learning */
+.learn-head h2,.lp h2{font-family:var(--ui);font-weight:650;letter-spacing:-.06em;line-height:.9}
+.learn-head h2{font-size:clamp(56px,10vw,160px)}
+.learn-head h2 span{color:inherit;display:inline;margin-left:.24em}
+@media (max-width:640px){.learn-head h2{font-size:clamp(40px,11.5vw,64px)}}
+.learn-head p,.lp .sum,.lp-lead p,.lp ul li,.lp .needs,.lp .plain,.lp-more a,.tile p{font-family:var(--ui);letter-spacing:-.01em}
+.learn-head p{font-size:clamp(18px,1.8vw,24px);line-height:1.45}
+.tile h3,.lp h3,.lp-next b,.lp ol.steps li::before{font-family:var(--ui);font-weight:650;letter-spacing:-.045em}
+.tile h3{line-height:.98}
+.lp h3{font-size:clamp(24px,2.4vw,32px);line-height:1.1;color:var(--lacc)}
+.lp .btn{border-radius:4px;font-family:var(--ui)}
+.lp .back{border-radius:4px;font-family:var(--ui)}
+.lp-next b{line-height:.92}
+.stage{border-radius:var(--radius)}
+.lp ol.steps li{border-radius:var(--radius)}
+/* Design Shelf gallery */
+.imm-cap .t2{font:650 clamp(26px,3.4vw,48px)/.98 var(--ui);letter-spacing:-.05em}
+.imm-cap .b2{font:400 clamp(17px,1.6vw,22px)/1.25 var(--ui);letter-spacing:-.015em;font-style:normal}
+.imm-cap .k2{text-transform:none;letter-spacing:0;font-size:13px;font-weight:560}
+
+/* ===== List: cover first and big, small play at the far right; Filters sheet tidied ===== */
+h1 a{color:inherit;text-decoration:none}
+h1 a:focus-visible{outline:2px solid var(--text);outline-offset:4px}
+.list .thumb{width:84px;padding-right:0}
+.list .thumb .art{width:72px;border-radius:var(--radius)}
+.list .ttl b{font-size:16px;letter-spacing:-.015em}
+.list .by-m.srcs{display:none}
+.list .play{width:48px;padding:0 0 0 4px;text-align:right}
+.list .pl{width:30px;height:30px;font-size:10px;background:transparent;color:var(--text);border:1px solid var(--text);padding:0 0 0 2px}
+.list .pl:hover{background:var(--text);color:var(--bg);transform:none}
+@media (max-width:760px){
+  .list .thumb{width:88px}.list .thumb .art{width:76px}
+  .list .by-m.srcs{display:block;margin-top:6px}
+  .list .by-m.srcs .src-tag{margin:0 6px 0 0}
+  .list .pl{width:34px;height:34px}.list .play{width:46px}
+  .list thead{display:none}
+  .list{table-layout:fixed;width:100%}
+  .list .ttl{overflow-wrap:anywhere;white-space:normal}
+}
+#more #theme{min-width:44px}
+#more select{-webkit-appearance:none;appearance:none;height:52px;min-height:52px;line-height:normal;padding:0 44px 0 14px;background:var(--panel2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23999' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 16px center;border:1px solid var(--line);border-radius:6px;font-size:16px;color:var(--text)}
+#more #theme{height:52px;text-align:left;padding:0 14px;border-radius:6px}
+#more{gap:12px}
+
+/* ===== Swipe between entries; mosaic shows covers clean ===== */
+.pn{position:fixed;top:14px;left:14px;z-index:5;display:flex;gap:6px}
+.pn button{width:44px;height:44px;border-radius:4px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:26px;line-height:1;padding:0 0 3px;cursor:pointer}
+.page .dband+.pn+.detail{touch-action:pan-y}
+.art.fit:has(img){background:var(--panel2)!important}
+.art.fit:has(img) .ph{display:none}
+.mosaic .art.fit img{object-fit:contain;padding:6px}
 </style>
 </head>
 <body>
 <header>
-  <h1>Weekly Lists <span id="subtitle"></span></h1>
+  <h1><a href="./" id="home" aria-label="Weekly Lists, back to start">Weekly Lists</a> <span id="subtitle"></span></h1>
   <div class="stats" id="stats"></div>
 </header>
 
@@ -640,6 +913,7 @@ dialog.immersive .close{position:fixed;top:16px;right:16px;float:none;margin:0;b
         <option value="title" id="sortTitle">Album A–Z</option>
         <option value="genre" id="sortGenre">Genre</option>
       </select>
+      <select id="svc" aria-label="Listen with"><option value="spotify">Listen with Spotify</option><option value="apple">Listen with Apple Music</option><option value="other">Listen with Bandcamp</option></select>
       <label class="size">Size <input type="range" id="size" min="140" max="440" value="250"></label>
       <button class="seg" id="theme" style="padding:7px 10px;cursor:pointer" aria-label="Toggle theme">◐<span class="tl"> Light or dark</span></button>
       <button class="act done" id="sheetDone" type="button">Done</button>
@@ -1119,6 +1393,7 @@ const fmtDate = d => new Date(d+"T12:00:00").toLocaleDateString(undefined,{month
 
 function render() {
   document.body.classList.toggle("digmode", isDig());
+  document.body.classList.toggle("landing", state.source === "all" && !state.q && !state.genre && state.view === "grid" && !!Object.keys(DIG)[0]);
   document.body.classList.toggle("learnmode", isLearn());
   if (!isLearn()) learnTheme(null);
   if (isLearn()) return renderLearning();
@@ -1139,7 +1414,14 @@ function render() {
     return;
   }
   let html = "";
-  if (state.view === "grid") html = `<div class="grid">${items.map(cardHTML).join("")}</div>`;
+  if (state.view === "grid" && (state.sort === "date" || state.sort === "dateAsc") && !isSaved()) {
+    const groups = []; let cur = null;
+    for (const a of items) { if (!cur || cur.d !== a.added) groups.push(cur = {d: a.added, list: []}); cur.list.push(a); }
+    const total = new Map(); all.forEach(a => total.set(a.added, (total.get(a.added) || 0) + 1));
+    html = groups.map(g => { const dt = new Date(g.d + "T00:00:00");
+      return `<section class="wkgrp"><div class="wk"><span class="wk-d">${dt.getDate()}</span><span class="wk-m">${dt.toLocaleDateString("en-GB", {month: "long"})}<br>${dt.getFullYear()}</span><span class="wk-n">${total.get(g.d)} ${isDesign() ? "picks" : "albums"}</span></div><div class="grid">${g.list.map(cardHTML).join("")}</div></section>`; }).join("");
+  }
+  else if (state.view === "grid") html = `<div class="grid">${items.map(cardHTML).join("")}</div>`;
   else if (state.view === "mosaic") html = `<div class="mosaic">${items.map(a=>`<button class="card" data-k="${esc(a.key)}" title="${esc(a.artist)} — ${esc(a.title)}">${artHTML(a,false)}</button>`).join("")}</div>`;
   else if (state.view === "weeks") {
     const dates = [...new Set(items.flatMap(a => a.picks.map(p=>p.date)))].sort().reverse();
@@ -1159,10 +1441,10 @@ function render() {
       `<section class="sec"><h2>${esc(g)} <small>${list.length}</small></h2><div class="grid">${list.map(cardHTML).join("")}</div></section>`).join("");
   } else {
     const d = isDesign();
-    html = `<table class="list"><thead><tr><th></th><th>${d ? "Title" : "Album"}</th><th class="hide-m">${d ? "By" : "Artist"}</th><th class="hide-m">${d ? "Tag" : "Genre"}</th><th>${d ? "Shop" : "Source"}</th><th class="hide-m">Added</th></tr></thead><tbody>${items.map(a => `
-      <tr class="row" data-k="${esc(a.key)}"><td class="thumb">${artHTML(a,false)}</td><td><b>${esc(a.title)}</b><div class="by-m dim">${esc(a.artist)}</div></td><td class="hide-m">${esc(a.artist)}</td>
-      <td class="hide-m dim">${esc(genreOf(a))}</td><td>${a.design ? `<span class="src-tag ${esc(a.lists[0])}">${esc(a.shop || SRC[a.lists[0]].name)}</span>` : a.lists.map(l=>`<span class="src-tag ${l}">${esc(SRC[l].name)}</span>`).join("")}</td>
-      <td class="hide-m dim">${fmtDate(a.added)}</td></tr>`).join("")}</tbody></table>`;
+    html = `<table class="list ${d ? "nolp" : ""}"><thead><tr><th></th><th>${d ? "Title" : "Album"}</th><th class="hide-m">${d ? "By" : "Artist"}</th><th class="hide-m">${d ? "Tag" : "Genre"}</th><th class="hide-m">${d ? "Shop" : "Source"}</th><th class="hide-m">Added</th>${d ? "" : "<th></th>"}</tr></thead><tbody>${items.map(a => `
+      <tr class="row" data-k="${esc(a.key)}"><td class="thumb">${artHTML(a,false)}</td><td class="ttl"><b>${esc(a.title)}</b><div class="by-m dim">${esc(a.artist)}</div><div class="by-m srcs">${a.design ? "" : a.lists.map(l=>`<span class="src-tag ${l}">${esc(SRC[l].name)}</span>`).join("")}</div></td><td class="hide-m">${esc(a.artist)}</td>
+      <td class="hide-m dim">${esc(genreOf(a))}</td><td class="hide-m">${a.design ? `<span class="src-tag ${esc(a.lists[0])}">${esc(a.shop || SRC[a.lists[0]].name)}</span>` : a.lists.map(l=>`<span class="src-tag ${l}">${esc(SRC[l].name)}</span>`).join("")}</td>
+      <td class="hide-m dim">${fmtDate(a.added)}</td>${a.design ? "" : `<td class="play"><button type="button" class="pl" data-play="${esc(a.key)}" aria-label="Play ${esc(a.title)}">\u25B6</button></td>`}</tr>`).join("")}</tbody></table>`;
   }
   const more = paged && all.length > items.length
     ? `<div class="more-row" id="moreRow"><button class="act" type="button" data-more>Show ${Math.min(60, all.length - items.length)} more <span class="dim">(${all.length - items.length} left)</span></button></div>` : "";
@@ -1189,8 +1471,12 @@ function frontDoor() {
   const id = Object.keys(DIG)[0], wk = id && DIG[id]?.[0]; if (!wk) return "";
   const arts = (wk.items || []).map(t => safeUrl(t.art)).filter(Boolean).slice(0, 4);
   const n = (wk.items || []).length;
-  return `<button class="front" type="button" data-go="${esc(id)}"><span class="pics">${arts.map(u => `<span><img src="${esc(u)}" alt="" width="64" height="64" loading="lazy" decoding="async" onerror="this.remove()"></span>`).join("") || "<span></span>"}</span>
-    <span><b>${esc(SRC[id].name)}${wk.volume ? ` · Vol. ${esc(String(wk.volume).padStart(3, "0"))}` : ""}</b><small>${n} tracks from Africa and its diasporas, every Friday</small></span>
+  const date = wk.date ? fmtDate(wk.date) : "";
+  return `<button class="front" type="button" data-go="${esc(id)}">
+    <span class="f-top"><span>${wk.volume ? `Dig ${esc(String(wk.volume).padStart(3, "0"))}` : "Dig"}</span><span>${esc(date)}</span></span>
+    <span class="f-t">The Weekly <em>Dig</em></span>
+    <span class="f-s">${n} tracks from Africa and its diasporas, every Friday</span>
+    <span class="pics">${arts.map(u => `<span><img src="${esc(u)}" alt="" width="96" height="96" loading="lazy" decoding="async" onerror="this.remove()"></span>`).join("")}</span>
     <span class="go2">Open this week's issue</span></button>`;
 }
 
@@ -1294,6 +1580,20 @@ function toggleSave(key) {
 }
 /* Overlay: opening it, and stepping through entries with the arrow keys in
    the same order they're shown on the page (whatever view, filter or sort). */
+/* Listening: one service of your choice. If it has no direct link for this
+   record but another does, that one is used. The rest sit in the ... menu. */
+const SVC = {spotify:"Spotify", apple:"Apple Music", other:"Bandcamp"};
+function listen(a) {
+  const i = info(a), q = encodeURIComponent(a.artist + " " + a.title);
+  const direct = {spotify: safeUrl(a.links.spotify), apple: safeUrl(i.apple), other: safeUrl(a.links.other)};
+  const search = {spotify: `https://open.spotify.com/search/${q}`, apple: `https://music.apple.com/search?term=${q}`, other: `https://bandcamp.com/search?q=${q}`};
+  const pref = SVC[store.get("wl-svc", "spotify")] ? store.get("wl-svc", "spotify") : "spotify";
+  const have = Object.keys(SVC).filter(k => direct[k]);
+  const first = direct[pref] ? pref : (have.find(k => k !== pref) || pref);
+  const primary = {id: first, label: SVC[first], url: direct[first] || search[first]};
+  const others = Object.keys(SVC).filter(k => k !== first).map(k => ({id: k, label: SVC[k], url: direct[k] || search[k], search: !direct[k]}));
+  return {primary, others};
+}
 let current = null;
 function showDlg() {
   const d = $("#dlg");
@@ -1324,7 +1624,7 @@ function openDetail(key, fromPop) {
     const h = hashFor({k: key});
     if (history.state?.dlg) history.replaceState({dlg: 1}, "", h); else history.pushState({dlg: 1}, "", h);
   }
-  if (a.design) return openDesign(a);
+  if (a.design) { $("#dlg").classList.remove("page"); return openDesign(a); }
   $("#dlg").classList.remove("immersive");
   const i = info(a);
   const spot = safeUrl(a.links.spotify) || `https://open.spotify.com/search/${encodeURIComponent(a.artist+" "+a.title)}`;
@@ -1336,16 +1636,17 @@ function openDetail(key, fromPop) {
   const fact = (k, v) => v ? `<div><span class="k">${k}</span><span class="v">${esc(v)}</span></div>` : "";
   const genres = genreOf(a) ? [genreOf(a), ...a.tags.slice(genreOf(a) === a.tags[0] ? 1 : 0)].join(", ") : "";
   const kind = a.kind ? a.kind.charAt(0).toUpperCase() + a.kind.slice(1) : "";
-  // Listen: the service you used last comes first, as the big button.
-  const svcs = [{id:"spotify", label:"Spotify", url:spot}, {id:"apple", label:"Apple Music", url:safeUrl(i.apple)}, {id:"other", label:"Bandcamp and others", url:safeUrl(a.links.other)}].filter(x => x.url);
-  const pref = store.get("wl-svc", "spotify");
-  svcs.sort((x, y) => (y.id === pref) - (x.id === pref));
-  const links = `<div class="links">${svcs.map((x, n) => `<a class="${n ? "alt" : "primary"}" data-svc="${x.id}" href="${esc(x.url)}" target="_blank" rel="noopener">${n ? x.label : "Listen on " + x.label}</a>`).join("")}
-    ${[...new Map(a.picks.map(sourceLink).filter(Boolean).map(s => [s.url, s])).values()].map(s => `<a class="alt src" href="${esc(s.url)}" target="_blank" rel="noopener">Source: ${esc(s.name)}</a>`).join("")}</div>`;
-  $("#dlgBody").innerHTML = `<div class="detail"><div class="side">${artHTML(a,false)}${links}${actsHTML(a)}</div><article>
+  const L = listen(a);
+  const srcs = [...new Map(a.picks.map(sourceLink).filter(Boolean).map(s => [s.url, s])).values()];
+  const links = `<div class="links"><div class="listen"><a class="primary" href="${esc(L.primary.url)}" target="_blank" rel="noopener">Listen on ${esc(L.primary.label)}</a>
+    <details class="svcmenu"><summary aria-label="Listen somewhere else">\u22EF</summary><div class="menu">${L.others.map(o => `<a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.label)}${o.search ? ' <span class="dim">search</span>' : ""}</a>`).join("")}${srcs.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">Source: ${esc(s.name)}</a>`).join("")}</div></details></div></div>`;
+  const c0 = (/^#[0-9a-f]{3,8}$/i.test(SRC[a.lists[0]].colour || "") ? SRC[a.lists[0]].colour : "") || `var(--${a.lists[0]})`;
+  $("#dlg").classList.add("page"); $("#dlg").style.setProperty("--lc", c0);
+  $("#dlgBody").innerHTML = `<div class="dband"></div><div class="pn"><button type="button" data-step="-1" aria-label="Previous entry">\u2039</button><button type="button" data-step="1" aria-label="Next entry">\u203A</button></div><div class="detail"><div class="side">${artHTML(a,false)}</div><article>
     <div class="kicker">${kicker}</div>
     <h3>${esc(a.title)}</h3><div class="by">${esc(a.artist)}</div>
-    ${picks}
+    ${links}${actsHTML(a)}
+    <div class="picks">${picks}</div>
     <div class="facts">${fact("Genre", genres)}${fact("Released", i.year)}${fact("Format", kind)}</div>
   </article></div>`;
   showDlg();
@@ -1422,8 +1723,11 @@ $("#theme").onclick = () => {
   const cur = document.documentElement.dataset.theme || (dark ? "dark" : "light");
   document.documentElement.dataset.theme = cur === "dark" ? "light" : "dark"; save();
 };
+{ const sv = $("#svc"); sv.value = SVC[store.get("wl-svc", "spotify")] ? store.get("wl-svc", "spotify") : "spotify"; sv.onchange = () => { store.set("wl-svc", sv.value); toast("Listening with " + SVC[sv.value]); }; }
+$("#home").onclick = e => { e.preventDefault(); history.pushState(null, "", location.pathname + location.search); applyHash(); window.scrollTo(0, 0); };
 $("#chips").onclick = e => { const b = e.target.closest(".chip"); if (!b) return; state.genre = b.dataset.g; refresh(false); };
 $("#main").onclick = e => {
+  const pl = e.target.closest("[data-play]"); if (pl) { e.stopPropagation(); const a = state.albums.find(x => x.key === pl.dataset.play); if (a) window.open(listen(a).primary.url, "_blank", "noopener"); return; }
   const sv = e.target.closest("[data-save]"); if (sv) { e.stopPropagation(); return toggleSave(sv.dataset.save); }
   const mo = e.target.closest("[data-more]"); if (mo) return showMore();
   const go = e.target.closest("[data-go]"); if (go) { state.source = go.dataset.go; state.genre = ""; return refresh(true); }
@@ -1480,7 +1784,6 @@ $("#dlg").addEventListener("close", () => { if (history.state?.dlg) history.back
 $("#dlgBody").addEventListener("click", e => {
   const sv = e.target.closest("[data-save]"); if (sv) return toggleSave(sv.dataset.save);
   const sh = e.target.closest("[data-share]"); if (sh) return shareAlbum(sh.dataset.share);
-  const ls = e.target.closest("a[data-svc]"); if (ls) store.set("wl-svc", ls.dataset.svc);
   const t = e.target.closest(".imm-thumbs button"); if (t) return showPic(+t.dataset.i);
   const n = e.target.closest(".imm-nav"); if (n) return showPic(imm.i + +n.dataset.d);
   if (e.target.closest(".imm-more")) return $("#dlgBody .imm-details").scrollIntoView({behavior:"smooth"});
@@ -1489,13 +1792,15 @@ $("#dlgBody").addEventListener("click", e => {
   }
 });
 // Swipe left and right on the picture stage (phones).
-let touchX = null;
-$("#dlgBody").addEventListener("touchstart", e => { touchX = e.target.closest(".imm-stage") ? e.touches[0].clientX : null; }, {passive:true});
+let touchX = null, touchY = 0, touchStage = false;
+$("#dlgBody").addEventListener("touchstart", e => { touchStage = !!e.target.closest(".imm-stage") && imm.pics.length > 1; touchX = e.touches[0].clientX; touchY = e.touches[0].clientY; }, {passive:true});
 $("#dlgBody").addEventListener("touchend", e => {
   if (touchX === null) return;
-  const dx = e.changedTouches[0].clientX - touchX; touchX = null;
-  if (Math.abs(dx) > 40 && imm.pics.length > 1) showPic(imm.i + (dx < 0 ? 1 : -1));
+  const dx = e.changedTouches[0].clientX - touchX, dy = e.changedTouches[0].clientY - touchY; touchX = null;
+  if (touchStage) { if (Math.abs(dx) > 40) showPic(imm.i + (dx < 0 ? 1 : -1)); return; }   // pictures inside a gallery item
+  if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 2 && !e.target.closest("details[open]")) step(dx < 0 ? 1 : -1);   // swipe to the next or previous entry
 });
+$("#dlgBody").addEventListener("click", e => { const b = e.target.closest("[data-step]"); if (b) step(+b.dataset.step); });
 $("#dlg").addEventListener("click", e => { if (e.target === $("#dlg")) $("#dlg").close(); });
 
 /* One tab per list, coloured from lists.yml. */
