@@ -923,7 +923,7 @@ dialog.page .close{background:color-mix(in srgb,var(--bg) 45%,transparent);backd
 
 .yearmode #view,.yearmode #sort,.yearmode .size,.yearmode #q,.yearmode #chips{display:none}
 .y26{max-width:1100px;margin:0 auto;padding:0 20px 140px}
-.yh{font-weight:800;letter-spacing:-.045em;line-height:.9;font-size:clamp(56px,13vw,150px);margin:12px 0 18px}
+.yh{font-weight:800;letter-spacing:-.045em;line-height:.9;font-size:clamp(44px,9vw,104px);margin:12px 0 16px}
 .ylede{max-width:34em;font-size:clamp(17px,2.2vw,20px);margin:0 0 6px}
 .ymeta{color:var(--dim);font-size:14px;margin:0 0 20px}
 .ypend{border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:14px;color:var(--dim);margin:0 0 24px}.ypend b{color:var(--text)}
@@ -934,17 +934,17 @@ dialog.page .close{background:color-mix(in srgb,var(--bg) 45%,transparent);backd
 .y26 h3{font-size:22px;margin:28px 0 6px}
 .ysub{color:var(--dim);margin:0 0 20px;font-size:15px}
 .ychips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}.ychips button{border:1px solid var(--line);background:var(--panel);color:var(--dim);font-weight:600;font-size:14px;font-family:inherit;padding:10px 14px;border-radius:999px;cursor:pointer;min-height:44px}.ychips button[aria-pressed=true]{background:var(--text);color:var(--bg);border-color:var(--text)}.ychips small{margin-left:7px;opacity:.7;font-weight:500}
-.ygrp{display:grid;grid-template-columns:clamp(96px,14vw,170px) 1fr;gap:0 18px;border-top:2px solid var(--text);padding:14px 0 26px}
-.yn{font-weight:800;letter-spacing:-.05em;line-height:.8;font-size:clamp(56px,9vw,104px);color:#cf2e1f;padding-top:6px}
-.yn small{display:block;font-weight:600;font-size:12px;font-family:inherit;letter-spacing:0;color:var(--dim);margin-top:6px}
-.yitems{display:grid;gap:14px}
-.yit{display:grid;grid-template-columns:72px 1fr auto;gap:14px;align-items:center}
-.ygrp.big .yit{grid-template-columns:104px 1fr auto}
-.yart{aspect-ratio:1;border-radius:4px;overflow:hidden;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:7px;color:#fff;line-height:1.05}
+.ygrp{border-top:2px solid var(--text);padding:14px 0 30px}
+.yhd{display:flex;align-items:baseline;gap:12px;margin:0 0 18px;font-weight:600;color:var(--dim)}
+.yn{font-weight:800;letter-spacing:-.045em;line-height:.85;font-size:clamp(44px,7vw,80px);color:#cf2e1f}
+.yitems{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px 36px}
+.yit{display:grid;grid-template-columns:64px 1fr 44px;gap:14px;align-items:center}
+.ygrp.big .yit{grid-template-columns:88px 1fr 44px}
+.yart{aspect-ratio:1;border-radius:3px;overflow:hidden;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:6px;color:#141414;line-height:1.05}
 .yart img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .yart b{font-weight:800;letter-spacing:-.02em;font-size:clamp(11px,3.2vw,15px);overflow:hidden;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow-wrap:anywhere}
 .yart i{font-style:normal;font-weight:600;font-size:10px;opacity:.85;margin-top:3px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.yt{font-weight:700;letter-spacing:-.015em;line-height:1.15;font-size:17px;overflow-wrap:anywhere}.ygrp.big .yt{font-size:clamp(20px,3vw,28px)}
+.yt{font-weight:700;letter-spacing:-.015em;line-height:1.15;font-size:16px;overflow-wrap:anywhere}.ygrp.big .yt{font-size:clamp(18px,2.4vw,24px)}
 .ya{color:var(--dim);font-size:15px}
 .yon{margin-top:4px;font-size:13px;color:var(--dim)}.yon summary{cursor:pointer;list-style:none;display:inline-block}.yon summary::-webkit-details-marker{display:none}.yon summary:after{content:" +"}.yon[open] summary:after{content:" −"}.yon p{margin:6px 0 0;line-height:1.6}
 .ygo{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;color:var(--text);text-decoration:none}
@@ -953,7 +953,6 @@ dialog.page .close{background:color-mix(in srgb,var(--bg) 45%,transparent);backd
 .ysrc{border-top:1px solid var(--line)}.ysrc>summary{display:flex;gap:10px;align-items:baseline;padding:16px 0;cursor:pointer;list-style:none;font-weight:700;font-size:18px}.ysrc>summary::-webkit-details-marker{display:none}.ysrc>summary small{color:var(--dim);font-weight:500;font-size:13px;margin-left:auto}
 .ysrc ol{list-style:none;margin:0 0 20px;padding:0}.ysrc li{display:grid;grid-template-columns:36px 1fr;gap:8px;padding:6px 0;font-size:15px}.ysrc li b{color:var(--dim);font-weight:600}
 .ynote{color:var(--dim);font-size:13px;margin:0 0 12px}.yorig{font-size:13px;margin:0 0 14px;display:inline-block}
-@media (max-width:620px){.ygrp{grid-template-columns:1fr}.yn{display:flex;align-items:baseline;gap:10px;font-size:64px}.yn small{display:inline;margin:0}}
 .learnpage #svc{display:none}
 /* One big title at a time: the masthead is big on the landing page only */
 body:not(.landing) h1{font-size:clamp(28px,4.4vw,56px);letter-spacing:-.045em;line-height:.95}
@@ -1728,8 +1727,11 @@ function toggleSave(key) {
 const SVC = {spotify:"Spotify", apple:"Apple Music", other:"Bandcamp"};
 let dockCtl = null, dockUri = "";
 const spUri = url => { const m = String(url).match(/open\.spotify\.com\/(?:embed\/)?(album|track|playlist)\/([A-Za-z0-9]+)/); return m ? `spotify:${m[1]}:${m[2]}` : ""; };
+const onPhone = () => matchMedia("(max-width:760px), (pointer:coarse) and (max-width:1024px)").matches;
 function dockPlay(uri) {
-  if (!uri || uri === dockUri) return;
+  if (!uri) return;
+  { const m = uri.match(/^spotify:(\w+):(\w+)$/); if (m && onPhone()) { window.open(`https://open.spotify.com/${m[1]}/${m[2]}`, "_blank", "noopener"); return; } }
+  if (uri === dockUri) return;
   { const m = uri.match(/^spotify:(\w+):(\w+)$/); if (m) $("#dockOpen").href = `https://open.spotify.com/${m[1]}/${m[2]}`; }
   dockUri = uri; $("#dock").hidden = false; document.body.classList.add("docked");
   { let big = false; try { big = localStorage.getItem("wl-dockbig") === "1"; } catch {} $("#dock").classList.toggle("big", big); $("#dockSize").setAttribute("aria-label", big ? "Hide track list" : "Show track list"); }
@@ -1742,6 +1744,7 @@ function dockPlay(uri) {
   if (!document.getElementById("spapi")) { const sc = document.createElement("script"); sc.id = "spapi"; sc.src = "https://open.spotify.com/embed/iframe-api/v1"; sc.async = true; document.head.appendChild(sc); }
 }
 function dockApple(url) {
+  if (onPhone()) { window.open(url.replace("embed.music.apple.com", "music.apple.com"), "_blank", "noopener"); return; }
   try { dockCtl && dockCtl.destroy && dockCtl.destroy(); } catch {} dockCtl = null; dockUri = url; $("#dockOpen").href = url.replace("embed.music.apple.com", "music.apple.com");
   $("#dock").hidden = false; document.body.classList.add("docked");
   { let big = false; try { big = localStorage.getItem("wl-dockbig") === "1"; } catch {} $("#dock").classList.toggle("big", big); }
@@ -1777,7 +1780,7 @@ function yRow(it, kind, big) {
   const key = kind + "|" + it.artist + "|" + it.title; yItem[key] = it;
   const lists = Object.entries(it.ranks).sort((x, y) => (x[1] || 999) - (y[1] || 999)).map(([id, r]) => `${esc(Y.src[id].name)}${r ? " #" + r : ""}`).join(" · ");
   const L = listenFor(it.artist, it.title, {spotify: it.spotify});
-  return `<div class="yit"><div class="yart" style="background:linear-gradient(160deg,hsl(${yHue(it)} 55% 38%),hsl(${(yHue(it) + 40) % 360} 60% 22%))" data-yart="${esc(key)}" data-q="${esc(it.artist + " " + it.title)}" data-kind="${kind}"><b>${esc(it.title)}</b><i>${esc(it.artist)}</i></div>
+  return `<div class="yit"><div class="yart" style="background:hsl(${yHue(it)} 72% 66%)" data-yart="${esc(key)}" data-q="${esc(it.artist + " " + it.title)}" data-kind="${kind}"><b>${esc(it.title)}</b><i>${esc(it.artist)}</i></div>
     <div><div class="yt">${esc(it.title)}</div><div class="ya">${esc(it.artist)}</div>
     <details class="yon"><summary>On ${it.n} ${it.n === 1 ? "list" : "lists"}</summary><p>${lists}</p></details></div>
     <a class="ygo" data-yk="${esc(key)}" data-sp="${esc(it.spotify || "")}" href="${esc(L.primary.url)}" target="_blank" rel="noopener" aria-label="Play ${esc(it.title)}"><i class="pi"></i></a></div>`;
@@ -1800,7 +1803,7 @@ function renderYear() {
     body = `<div class="ychips"><button type="button" data-ytaste="1" aria-pressed="${state.taste}">For your taste<small>${nFit}</small></button><button type="button" data-ytaste="0" aria-pressed="${!state.taste}">Everything<small>${all.length}</small></button></div>
       ${state.taste ? `<p class="ysub">Electronic, experimental, ambient, jazz, soul, world, guitar and beat-based. ${yView === "albums" ? "Albums" : "Songs"} on fewer than ${yView === "albums" ? 3 : 2} lists aren't sorted by genre yet, so they only show under Everything, unless The Wire picked them.</p>` : ""}
       <h2>Most agreed on</h2><p class="ysub">${yView === "albums" ? "Albums" : "Songs"} grouped by how many of the ${nLists} ${yView === "albums" ? "album" : "song"} lists they are on.</p>` +
-      [...by.entries()].sort((a, b) => b[0] - a[0]).map(([n, arr]) => `<section class="ygrp ${n >= 8 ? "big" : ""}"><div class="yn">${n}<small>lists</small></div><div class="yitems">${arr.map(i => yRow(i, yView, n >= 8)).join("")}</div></section>`).join("") +
+      [...by.entries()].sort((a, b) => b[0] - a[0]).map(([n, arr]) => `<section class="ygrp ${n >= 8 ? "big" : ""}"><div class="yhd"><span class="yn">${n}</span><span>of ${nLists} lists</span></div><div class="yitems">${arr.map(i => yRow(i, yView, n >= 8)).join("")}</div></section>`).join("") +
       (min > 1 ? `<button class="ymore" data-ymore>Show ${yView} on ${min - 1} ${min - 1 === 1 ? "list" : "lists"} too</button>` : `<p class="ysub">That is everything: ${items.length} ${yView} in all.</p>`);
   } else {
     body = `<h2>Every list</h2><p class="ysub">Each source as published.</p>` + ["albums", "songs"].map(k => `<h3>${k === "albums" ? "Albums" : "Songs"}</h3>` + Y.sources.filter(x => x.kind === k).map(x => `<details class="ysrc"><summary>${esc(x.name)}<small>${x.count}${x.count < x.size ? " of " + x.size : ""}</small></summary>
@@ -2041,7 +2044,7 @@ $("#dockSize").onclick = () => { const big = $("#dock").classList.toggle("big");
 $("#dlg").addEventListener("close", () => { if (history.state?.dlg) history.back(); });
 $("#dlgBody").addEventListener("click", e => {
   const em = e.target.closest("a[data-embed]");
-  if (em) { e.preventDefault(); dockPlay(spUri(em.dataset.embed)); em.classList.add("on"); em.textContent = "Playing in the player below"; return; }
+  if (em) { e.preventDefault(); dockPlay(spUri(em.dataset.embed)); if (!onPhone()) { em.classList.add("on"); em.textContent = "Playing in the player below"; } return; }
   const sv = e.target.closest("[data-save]"); if (sv) return toggleSave(sv.dataset.save);
   const sh = e.target.closest("[data-share]"); if (sh) return shareAlbum(sh.dataset.share);
   const t = e.target.closest(".imm-thumbs button"); if (t) return showPic(+t.dataset.i);
