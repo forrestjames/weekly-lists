@@ -824,6 +824,31 @@ dialog.page .close{position:fixed;top:14px;right:14px;z-index:5;border-radius:4p
 .list .pl:hover{transform:scale(1.08)}
 .list .pl:focus-visible{outline:2px solid var(--text);outline-offset:3px}
 @media (max-width:760px){.list .pl{width:40px;height:40px}.list .play{width:48px}}
+
+/* ===== Every page except the Dig: one voice (Inter, tight titles, hairlines, square corners) ===== */
+.sec{border-top:1px solid var(--text);padding-top:14px;margin-bottom:clamp(36px,5vw,64px)}
+.sec h2{font:650 clamp(30px,4.6vw,60px)/.95 var(--ui);letter-spacing:-.05em;margin:0 0 6px}
+.sec h2 small{font:400 14px/1 var(--ui);letter-spacing:0;color:var(--dim)}
+.sec .sub{text-transform:none;letter-spacing:0;font-size:13px;margin:8px 0 6px}
+/* Music Learning */
+.learn-head h2,.lp h2{font-family:var(--ui);font-weight:650;letter-spacing:-.06em;line-height:.9}
+.learn-head h2{font-size:clamp(56px,10vw,160px)}
+.learn-head h2 span{color:inherit;display:inline;margin-left:.24em}
+@media (max-width:640px){.learn-head h2{font-size:clamp(40px,11.5vw,64px)}}
+.learn-head p,.lp .sum,.lp-lead p,.lp ul li,.lp .needs,.lp .plain,.lp-more a,.tile p{font-family:var(--ui);letter-spacing:-.01em}
+.learn-head p{font-size:clamp(18px,1.8vw,24px);line-height:1.45}
+.tile h3,.lp h3,.lp-next b,.lp ol.steps li::before{font-family:var(--ui);font-weight:650;letter-spacing:-.045em}
+.tile h3{line-height:.98}
+.lp h3{font-size:clamp(24px,2.4vw,32px);line-height:1.1;color:var(--lacc)}
+.lp .btn{border-radius:4px;font-family:var(--ui)}
+.lp .back{border-radius:4px;font-family:var(--ui)}
+.lp-next b{line-height:.92}
+.stage{border-radius:var(--radius)}
+.lp ol.steps li{border-radius:var(--radius)}
+/* Design Shelf gallery */
+.imm-cap .t2{font:650 clamp(26px,3.4vw,48px)/.98 var(--ui);letter-spacing:-.05em}
+.imm-cap .b2{font:400 clamp(17px,1.6vw,22px)/1.25 var(--ui);letter-spacing:-.015em;font-style:normal}
+.imm-cap .k2{text-transform:none;letter-spacing:0;font-size:13px;font-weight:560}
 </style>
 </head>
 <body>
