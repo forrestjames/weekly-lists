@@ -31,7 +31,10 @@ h2{font-weight:800;letter-spacing:-.03em;font-size:clamp(28px,5vw,44px);line-hei
 .items{display:grid;gap:14px}
 .it{display:grid;grid-template-columns:72px 1fr auto;gap:14px;align-items:center}
 .big .it{grid-template-columns:104px 1fr auto}
-.art{aspect-ratio:1;border-radius:4px;background:var(--panel);overflow:hidden;position:relative;display:grid;place-items:center;font-weight:800;font-size:20px;color:var(--dim)}
+.art{aspect-ratio:1;border-radius:4px;overflow:hidden;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:7px;color:#fff;line-height:1.05;text-align:left}
+.art b{font-weight:800;letter-spacing:-.02em;font-size:clamp(11px,3.2vw,15px);overflow:hidden;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow-wrap:anywhere}
+.art i{font-style:normal;font-weight:600;font-size:10px;opacity:.85;margin-top:3px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.big .art b{font-size:clamp(14px,2.2vw,20px)}
 .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .t{font-weight:700;letter-spacing:-.015em;line-height:1.15;font-size:17px;overflow-wrap:anywhere}
 .big .t{font-size:clamp(20px,3vw,28px)}
@@ -91,14 +94,16 @@ let D, view = "albums", extra = {albums: 0, songs: 0};
 const SRC = {}; 
 const artCache = (() => { try { return JSON.parse(localStorage.getItem("wl-art26b") || "{}"); } catch { return {}; } })();
 const saveArt = () => { try { localStorage.setItem("wl-art26b", JSON.stringify(artCache)); } catch {} };
-const ini = a => (a.artist.replace(/^the /i, "")[0] || "?").toUpperCase();
+const hue = a => { let h = 0; for (const c of a.artist + a.title) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
+const tile = a => `<b>${esc(a.title)}</b><i>${esc(a.artist)}</i>`;
+const tileBg = a => `background:linear-gradient(160deg,hsl(${hue(a)} 55% 38%),hsl(${(hue(a) + 40) % 360} 60% 22%))`;
 
 function whichLists(it) {
   return Object.entries(it.ranks).sort((x, y) => (x[1] || 999) - (y[1] || 999)).map(([id, r]) => `${esc(SRC[id].name)}${r ? " #" + r : ""}`).join(" · ");
 }
 function row(it, kind, big) {
   const key = kind + "|" + it.artist + "|" + it.title; ITEM[key] = it;
-  return `<div class="it"><div class="art" data-art="${esc(key)}" data-q="${esc(it.artist + " " + it.title)}" data-kind="${kind}">${esc(ini(it))}</div>
+  return `<div class="it"><div class="art" style="${tileBg(it)}" data-art="${esc(key)}" data-q="${esc(it.artist + " " + it.title)}" data-kind="${kind}">${tile(it)}</div>
     <div><div class="t">${esc(it.title)}</div><div class="a">${esc(it.artist)}</div>
     <details class="on"><summary>On ${it.n} ${it.n === 1 ? "list" : "lists"}</summary><p>${whichLists(it)}</p></details></div>
     <a class="go" data-k="${esc(key)}" data-sp="${esc(it.spotify || "")}" href="${esc(listen(it, kind))}" target="_blank" rel="noopener" aria-label="Play ${esc(it.title)}">▶</a></div>`;
@@ -133,7 +138,7 @@ const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.
 function loadArt() { document.querySelectorAll(".art[data-art]").forEach(el => { const c = artCache[el.dataset.art]; if (c) return paint(el, c.art); io ? io.observe(el) : fetchArt(el); }); }
 const ITEM = {}; // key -> item, for spotify art
 
-function paint(el, url) { if (!url || el.querySelector("img")) return; const i = new Image(); i.alt = ""; i.onload = () => el.appendChild(i); i.src = url; }
+function paint(el, url) { if (!url || el.querySelector("img")) return; const i = new Image(); i.alt = ""; i.onload = () => { el.appendChild(i); el.querySelectorAll("b,i").forEach(x => { if (x !== i) x.style.visibility = "hidden"; }); }; i.src = url; }
 function fetchArt(el) {
   const it = ITEM[el.dataset.art];
   if (it && it.art) { artCache[el.dataset.art] = {art: it.art}; return paint(el, it.art); }
@@ -142,8 +147,11 @@ function fetchArt(el) {
 function lookup(key, q, kind) {
   if (artCache[key] && artCache[key].apple !== undefined) return Promise.resolve(artCache[key]);
   const e = kind === "songs" ? "song" : "album";
-  return fetch(`https://itunes.apple.com/search?media=music&entity=${e}&limit=1&term=${encodeURIComponent(q)}`).then(r => r.json()).then(j => {
-    const r = j.results && j.results[0]; if (!r) return null;
+  const clean = q.replace(/\(.*?\)|\[.*?\]|feat\.?.*$/gi, " ").replace(/\s+/g, " ").trim();
+  const go = term => fetch(`https://itunes.apple.com/search?media=music&entity=${e}&limit=5&term=${encodeURIComponent(term)}`).then(r => r.json()).then(j => (j.results || []));
+  return go(q).then(rs => rs.length ? rs : go(clean)).then(rs => {
+    const w = (clean.toLowerCase().split(" ").filter(x => x.length > 2));
+    const r = rs.find(x => w.filter(t => ((x.artistName || "") + " " + (x.collectionName || x.trackName || "")).toLowerCase().includes(t)).length >= Math.min(2, w.length)) || rs[0]; if (!r) return null;
     const url = r.collectionViewUrl || r.trackViewUrl || "";
     const c = {art: (ITEM[key] && ITEM[key].art) || (r.artworkUrl100 || "").replace("100x100bb", "400x400bb"), apple: url ? url.replace("https://music.apple.com", "https://embed.music.apple.com").split("&uo=")[0] : ""};
     artCache[key] = c; saveArt(); return c;
