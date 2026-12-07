@@ -943,6 +943,23 @@ html[data-type="d"] .page .pick p{font-size:clamp(18px,2.4vh,24px);line-height:1
 body:not(.landing) h1{font-size:clamp(28px,4.4vw,56px);letter-spacing:-.045em;line-height:.95}
 body:not(.landing) header{padding-bottom:12px}
 body:not(.landing) .stats{margin-top:6px}
+
+/* Dig poster: the covers carry it */
+@media (min-width:761px){.front .pics{grid-auto-rows:1fr}.front .pics span{aspect-ratio:auto!important;min-height:0}.front .pics span img{width:100%;height:100%;object-fit:cover}}
+.front{--pad:clamp(20px,3vw,40px);grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)!important;grid-template-areas:"top pics" "t pics" "s pics" "go pics";padding:var(--pad) 0 var(--pad) var(--pad)!important}
+.front .f-top,.front .f-t,.front .f-s,.front .go2{margin-right:var(--pad)}
+.front .f-top{margin-right:var(--pad)}
+.front .pics{grid-row:1/5;grid-column:2;width:auto!important;justify-self:stretch;align-self:stretch;grid-template-columns:repeat(4,1fr)!important;margin:calc(-1*var(--pad)) 0 calc(-1*var(--pad)) 0;align-content:stretch}
+.front .pics span{background:#0f6b47}
+.front .pics span:nth-child(3n+2){background:#f2b100}
+.front .pics span:nth-child(3n){background:#1b1b1b}
+.front .pics span:nth-child(n+9){display:none}
+@media (max-width:760px){
+  .front{--pad:16px;grid-template-columns:1fr!important;grid-template-areas:"top" "t" "s" "pics" "go";padding:20px var(--pad)!important}
+  .front .pics{grid-row:auto;grid-column:auto;margin:6px calc(-1*var(--pad)) 18px!important}
+  .front .pics span:nth-child(n+9){display:block}
+  .front .f-top,.front .f-t,.front .f-s,.front .go2{margin-right:0}
+}
 </style>
 <script>
 /* Type trial: open the site with ?type=a, b or c to try a headline and body pairing. Nothing changes without it. */
@@ -1546,7 +1563,7 @@ function showMore() {
 function frontDoor() {
   if (state.source !== "all" || state.q || state.genre || state.view !== "grid") return "";
   const id = Object.keys(DIG)[0], wk = id && DIG[id]?.[0]; if (!wk) return "";
-  const arts = (wk.items || []).map(t => safeUrl(t.art)).filter(Boolean).slice(0, 4);
+  const arts = (wk.items || []).map(t => safeUrl(t.art)).filter(Boolean).slice(0, 12);
   const n = (wk.items || []).length;
   const date = wk.date ? fmtDate(wk.date) : "";
   return `<button class="front" type="button" data-go="${esc(id)}">
