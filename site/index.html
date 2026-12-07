@@ -801,12 +801,29 @@ dialog.page .close{position:fixed;top:14px;right:14px;z-index:5;border-radius:4p
 .page .facts{margin:0;padding-top:20px;border-top:1px solid var(--line)}
 @media (max-width:760px){
   .page .detail{grid-template-columns:1fr;gap:22px;padding:0 20px 80px}
-  .page .side{position:static;margin:0 -20px;width:calc(100% + 40px)}
+  .page .side{position:static;margin:0 -20px;width:calc(100% + 40px);max-width:none}
   .page .side .art{width:100%}
   .page .detail .art{border-radius:0;outline:0}
   .page h3{font-size:clamp(46px,14.5vw,72px);margin-top:6px}
   .page .kicker{padding-right:0}
 }
+
+/* ===== Listening: one chosen service, the rest behind a menu; play from the list ===== */
+.page .links{display:block}
+.page .listen{display:flex;gap:8px;align-items:stretch;margin:0 0 10px}
+.page .listen .primary{flex:1 1 auto;display:block}
+.svcmenu{position:relative}
+.svcmenu summary{list-style:none;cursor:pointer;display:grid;place-items:center;width:54px;height:100%;min-height:50px;border:1px solid var(--line);border-radius:4px;font-size:22px;line-height:1;color:var(--text);user-select:none}
+.svcmenu summary::-webkit-details-marker{display:none}
+.svcmenu[open] summary{background:var(--panel2)}
+.svcmenu .menu{position:absolute;right:0;top:calc(100% + 6px);z-index:8;min-width:240px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px;box-shadow:0 12px 32px rgba(0,0,0,.35)}
+.page .svcmenu .menu a{display:block;background:none;border:0;border-radius:4px;color:var(--text);font-size:15px;font-weight:500;padding:12px 12px;text-align:left;text-decoration:none}
+.page .svcmenu .menu a:hover{background:var(--panel2)}
+.list .play{width:44px;padding-right:0}
+.list .pl{width:36px;height:36px;border-radius:50%;border:0;background:var(--text);color:var(--bg);font-size:12px;padding:0 0 0 2px;cursor:pointer;display:grid;place-items:center}
+.list .pl:hover{transform:scale(1.08)}
+.list .pl:focus-visible{outline:2px solid var(--text);outline-offset:3px}
+@media (max-width:760px){.list .pl{width:40px;height:40px}.list .play{width:48px}}
 </style>
 </head>
 <body>
@@ -839,6 +856,7 @@ dialog.page .close{position:fixed;top:14px;right:14px;z-index:5;border-radius:4p
         <option value="title" id="sortTitle">Album A–Z</option>
         <option value="genre" id="sortGenre">Genre</option>
       </select>
+      <select id="svc" aria-label="Listen with"><option value="spotify">Listen with Spotify</option><option value="apple">Listen with Apple Music</option><option value="other">Listen with Bandcamp</option></select>
       <label class="size">Size <input type="range" id="size" min="140" max="440" value="250"></label>
       <button class="seg" id="theme" style="padding:7px 10px;cursor:pointer" aria-label="Toggle theme">◐<span class="tl"> Light or dark</span></button>
       <button class="act done" id="sheetDone" type="button">Done</button>
@@ -1366,8 +1384,8 @@ function render() {
       `<section class="sec"><h2>${esc(g)} <small>${list.length}</small></h2><div class="grid">${list.map(cardHTML).join("")}</div></section>`).join("");
   } else {
     const d = isDesign();
-    html = `<table class="list"><thead><tr><th></th><th>${d ? "Title" : "Album"}</th><th class="hide-m">${d ? "By" : "Artist"}</th><th class="hide-m">${d ? "Tag" : "Genre"}</th><th>${d ? "Shop" : "Source"}</th><th class="hide-m">Added</th></tr></thead><tbody>${items.map(a => `
-      <tr class="row" data-k="${esc(a.key)}"><td class="thumb">${artHTML(a,false)}</td><td><b>${esc(a.title)}</b><div class="by-m dim">${esc(a.artist)}</div></td><td class="hide-m">${esc(a.artist)}</td>
+    html = `<table class="list"><thead><tr><th></th><th></th><th>${d ? "Title" : "Album"}</th><th class="hide-m">${d ? "By" : "Artist"}</th><th class="hide-m">${d ? "Tag" : "Genre"}</th><th>${d ? "Shop" : "Source"}</th><th class="hide-m">Added</th></tr></thead><tbody>${items.map(a => `
+      <tr class="row" data-k="${esc(a.key)}"><td class="play">${a.design ? "" : `<button type="button" class="pl" data-play="${esc(a.key)}" aria-label="Play ${esc(a.title)}">\u25B6</button>`}</td><td class="thumb">${artHTML(a,false)}</td><td><b>${esc(a.title)}</b><div class="by-m dim">${esc(a.artist)}</div></td><td class="hide-m">${esc(a.artist)}</td>
       <td class="hide-m dim">${esc(genreOf(a))}</td><td>${a.design ? `<span class="src-tag ${esc(a.lists[0])}">${esc(a.shop || SRC[a.lists[0]].name)}</span>` : a.lists.map(l=>`<span class="src-tag ${l}">${esc(SRC[l].name)}</span>`).join("")}</td>
       <td class="hide-m dim">${fmtDate(a.added)}</td></tr>`).join("")}</tbody></table>`;
   }
@@ -1505,6 +1523,20 @@ function toggleSave(key) {
 }
 /* Overlay: opening it, and stepping through entries with the arrow keys in
    the same order they're shown on the page (whatever view, filter or sort). */
+/* Listening: one service of your choice. If it has no direct link for this
+   record but another does, that one is used. The rest sit in the ... menu. */
+const SVC = {spotify:"Spotify", apple:"Apple Music", other:"Bandcamp"};
+function listen(a) {
+  const i = info(a), q = encodeURIComponent(a.artist + " " + a.title);
+  const direct = {spotify: safeUrl(a.links.spotify), apple: safeUrl(i.apple), other: safeUrl(a.links.other)};
+  const search = {spotify: `https://open.spotify.com/search/${q}`, apple: `https://music.apple.com/search?term=${q}`, other: `https://bandcamp.com/search?q=${q}`};
+  const pref = SVC[store.get("wl-svc", "spotify")] ? store.get("wl-svc", "spotify") : "spotify";
+  const have = Object.keys(SVC).filter(k => direct[k]);
+  const first = direct[pref] ? pref : (have.find(k => k !== pref) || pref);
+  const primary = {id: first, label: SVC[first], url: direct[first] || search[first]};
+  const others = Object.keys(SVC).filter(k => k !== first).map(k => ({id: k, label: SVC[k], url: direct[k] || search[k], search: !direct[k]}));
+  return {primary, others};
+}
 let current = null;
 function showDlg() {
   const d = $("#dlg");
@@ -1547,12 +1579,10 @@ function openDetail(key, fromPop) {
   const fact = (k, v) => v ? `<div><span class="k">${k}</span><span class="v">${esc(v)}</span></div>` : "";
   const genres = genreOf(a) ? [genreOf(a), ...a.tags.slice(genreOf(a) === a.tags[0] ? 1 : 0)].join(", ") : "";
   const kind = a.kind ? a.kind.charAt(0).toUpperCase() + a.kind.slice(1) : "";
-  // Listen: the service you used last comes first, as the big button.
-  const svcs = [{id:"spotify", label:"Spotify", url:spot}, {id:"apple", label:"Apple Music", url:safeUrl(i.apple)}, {id:"other", label:"Bandcamp and others", url:safeUrl(a.links.other)}].filter(x => x.url);
-  const pref = store.get("wl-svc", "spotify");
-  svcs.sort((x, y) => (y.id === pref) - (x.id === pref));
-  const links = `<div class="links">${svcs.map((x, n) => `<a class="${n ? "alt" : "primary"}" data-svc="${x.id}" href="${esc(x.url)}" target="_blank" rel="noopener">${n ? x.label : "Listen on " + x.label}</a>`).join("")}
-    ${[...new Map(a.picks.map(sourceLink).filter(Boolean).map(s => [s.url, s])).values()].map(s => `<a class="alt src" href="${esc(s.url)}" target="_blank" rel="noopener">Source: ${esc(s.name)}</a>`).join("")}</div>`;
+  const L = listen(a);
+  const srcs = [...new Map(a.picks.map(sourceLink).filter(Boolean).map(s => [s.url, s])).values()];
+  const links = `<div class="links"><div class="listen"><a class="primary" href="${esc(L.primary.url)}" target="_blank" rel="noopener">Listen on ${esc(L.primary.label)}</a>
+    <details class="svcmenu"><summary aria-label="Listen somewhere else">\u22EF</summary><div class="menu">${L.others.map(o => `<a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.label)}${o.search ? ' <span class="dim">search</span>' : ""}</a>`).join("")}${srcs.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">Source: ${esc(s.name)}</a>`).join("")}</div></details></div></div>`;
   const c0 = (/^#[0-9a-f]{3,8}$/i.test(SRC[a.lists[0]].colour || "") ? SRC[a.lists[0]].colour : "") || `var(--${a.lists[0]})`;
   $("#dlg").classList.add("page"); $("#dlg").style.setProperty("--lc", c0);
   $("#dlgBody").innerHTML = `<div class="dband"></div><div class="detail"><div class="side">${artHTML(a,false)}</div><article>
@@ -1636,8 +1666,10 @@ $("#theme").onclick = () => {
   const cur = document.documentElement.dataset.theme || (dark ? "dark" : "light");
   document.documentElement.dataset.theme = cur === "dark" ? "light" : "dark"; save();
 };
+{ const sv = $("#svc"); sv.value = SVC[store.get("wl-svc", "spotify")] ? store.get("wl-svc", "spotify") : "spotify"; sv.onchange = () => { store.set("wl-svc", sv.value); toast("Listening with " + SVC[sv.value]); }; }
 $("#chips").onclick = e => { const b = e.target.closest(".chip"); if (!b) return; state.genre = b.dataset.g; refresh(false); };
 $("#main").onclick = e => {
+  const pl = e.target.closest("[data-play]"); if (pl) { e.stopPropagation(); const a = state.albums.find(x => x.key === pl.dataset.play); if (a) window.open(listen(a).primary.url, "_blank", "noopener"); return; }
   const sv = e.target.closest("[data-save]"); if (sv) { e.stopPropagation(); return toggleSave(sv.dataset.save); }
   const mo = e.target.closest("[data-more]"); if (mo) return showMore();
   const go = e.target.closest("[data-go]"); if (go) { state.source = go.dataset.go; state.genre = ""; return refresh(true); }
@@ -1694,7 +1726,6 @@ $("#dlg").addEventListener("close", () => { if (history.state?.dlg) history.back
 $("#dlgBody").addEventListener("click", e => {
   const sv = e.target.closest("[data-save]"); if (sv) return toggleSave(sv.dataset.save);
   const sh = e.target.closest("[data-share]"); if (sh) return shareAlbum(sh.dataset.share);
-  const ls = e.target.closest("a[data-svc]"); if (ls) store.set("wl-svc", ls.dataset.svc);
   const t = e.target.closest(".imm-thumbs button"); if (t) return showPic(+t.dataset.i);
   const n = e.target.closest(".imm-nav"); if (n) return showPic(imm.i + +n.dataset.d);
   if (e.target.closest(".imm-more")) return $("#dlgBody .imm-details").scrollIntoView({behavior:"smooth"});
