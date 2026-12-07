@@ -873,6 +873,14 @@ h1 a:focus-visible{outline:2px solid var(--text);outline-offset:4px}
 #more select{-webkit-appearance:none;appearance:none;height:52px;min-height:52px;line-height:normal;padding:0 44px 0 14px;background:var(--panel2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23999' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 16px center;border:1px solid var(--line);border-radius:6px;font-size:16px;color:var(--text)}
 #more #theme{height:52px;text-align:left;padding:0 14px;border-radius:6px}
 #more{gap:12px}
+
+/* ===== Swipe between entries; mosaic shows covers clean ===== */
+.pn{position:fixed;top:14px;left:14px;z-index:5;display:flex;gap:6px}
+.pn button{width:44px;height:44px;border-radius:4px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:26px;line-height:1;padding:0 0 3px;cursor:pointer}
+.page .dband+.pn+.detail{touch-action:pan-y}
+.art.fit:has(img){background:var(--panel2)!important}
+.art.fit:has(img) .ph{display:none}
+.mosaic .art.fit img{object-fit:contain;padding:6px}
 </style>
 </head>
 <body>
@@ -1634,7 +1642,7 @@ function openDetail(key, fromPop) {
     <details class="svcmenu"><summary aria-label="Listen somewhere else">\u22EF</summary><div class="menu">${L.others.map(o => `<a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.label)}${o.search ? ' <span class="dim">search</span>' : ""}</a>`).join("")}${srcs.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">Source: ${esc(s.name)}</a>`).join("")}</div></details></div></div>`;
   const c0 = (/^#[0-9a-f]{3,8}$/i.test(SRC[a.lists[0]].colour || "") ? SRC[a.lists[0]].colour : "") || `var(--${a.lists[0]})`;
   $("#dlg").classList.add("page"); $("#dlg").style.setProperty("--lc", c0);
-  $("#dlgBody").innerHTML = `<div class="dband"></div><div class="detail"><div class="side">${artHTML(a,false)}</div><article>
+  $("#dlgBody").innerHTML = `<div class="dband"></div><div class="pn"><button type="button" data-step="-1" aria-label="Previous entry">\u2039</button><button type="button" data-step="1" aria-label="Next entry">\u203A</button></div><div class="detail"><div class="side">${artHTML(a,false)}</div><article>
     <div class="kicker">${kicker}</div>
     <h3>${esc(a.title)}</h3><div class="by">${esc(a.artist)}</div>
     ${links}${actsHTML(a)}
@@ -1784,13 +1792,15 @@ $("#dlgBody").addEventListener("click", e => {
   }
 });
 // Swipe left and right on the picture stage (phones).
-let touchX = null;
-$("#dlgBody").addEventListener("touchstart", e => { touchX = e.target.closest(".imm-stage") ? e.touches[0].clientX : null; }, {passive:true});
+let touchX = null, touchY = 0, touchStage = false;
+$("#dlgBody").addEventListener("touchstart", e => { touchStage = !!e.target.closest(".imm-stage") && imm.pics.length > 1; touchX = e.touches[0].clientX; touchY = e.touches[0].clientY; }, {passive:true});
 $("#dlgBody").addEventListener("touchend", e => {
   if (touchX === null) return;
-  const dx = e.changedTouches[0].clientX - touchX; touchX = null;
-  if (Math.abs(dx) > 40 && imm.pics.length > 1) showPic(imm.i + (dx < 0 ? 1 : -1));
+  const dx = e.changedTouches[0].clientX - touchX, dy = e.changedTouches[0].clientY - touchY; touchX = null;
+  if (touchStage) { if (Math.abs(dx) > 40) showPic(imm.i + (dx < 0 ? 1 : -1)); return; }   // pictures inside a gallery item
+  if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 2 && !e.target.closest("details[open]")) step(dx < 0 ? 1 : -1);   // swipe to the next or previous entry
 });
+$("#dlgBody").addEventListener("click", e => { const b = e.target.closest("[data-step]"); if (b) step(+b.dataset.step); });
 $("#dlg").addEventListener("click", e => { if (e.target === $("#dlg")) $("#dlg").close(); });
 
 /* One tab per list, coloured from lists.yml. */
