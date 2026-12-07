@@ -999,7 +999,8 @@ body:not(.landing) .stats{margin-top:6px}
 #dockMount{flex:1;min-width:0}
 #dockMount iframe{width:100%;border:0;border-radius:12px;display:block;color-scheme:normal;height:80px!important}
 #dock.big #dockMount iframe{height:352px!important}
-#dock .dk{display:flex;flex-direction:column;gap:6px}
+#dock .dk{display:flex;flex-direction:row;flex-wrap:wrap;width:86px;gap:6px}
+#dock .dk a{width:40px;height:36px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--text);font-size:16px;line-height:34px;text-align:center;text-decoration:none}
 #dock .dk button{width:40px;height:36px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--text);cursor:pointer;font-size:16px;line-height:1}
 #dock.big #dockSize{transform:rotate(180deg)}
 body.docked{padding-bottom:110px}
@@ -1053,7 +1054,7 @@ a.primary.on{opacity:.75}
 <div id="toast" role="status"></div>
 <div class="hints" id="hints"><kbd>/</kbd> search · <kbd>[</kbd> <kbd>]</kbd> change list · <kbd>←</kbd> <kbd>→</kbd> browse an open album · <kbd>s</kbd> save it</div>
 
-<div id="dock" hidden><div id="dockMount"></div><div class="dk"><button type="button" id="dockSize" aria-label="Show track list">⌃</button><button type="button" id="dockX" aria-label="Close player">✕</button></div></div>
+<div id="dock" hidden><div id="dockMount"></div><div class="dk"><button type="button" id="dockSize" aria-label="Show track list">⌃</button><button type="button" id="dockX" aria-label="Close player">✕</button><a id="dockOpen" href="#" target="_blank" rel="noopener" aria-label="Open in the music app for the full track" title="Open in the app for the full track">↗</a></div></div>
 <dialog id="dlg"><button class="close" id="dlgClose" aria-label="Close">✕</button><div id="dlgBody"></div></dialog>
 
 <script>
@@ -1729,6 +1730,7 @@ let dockCtl = null, dockUri = "";
 const spUri = url => { const m = String(url).match(/open\.spotify\.com\/(?:embed\/)?(album|track|playlist)\/([A-Za-z0-9]+)/); return m ? `spotify:${m[1]}:${m[2]}` : ""; };
 function dockPlay(uri) {
   if (!uri || uri === dockUri) return;
+  { const m = uri.match(/^spotify:(\w+):(\w+)$/); if (m) $("#dockOpen").href = `https://open.spotify.com/${m[1]}/${m[2]}`; }
   dockUri = uri; $("#dock").hidden = false; document.body.classList.add("docked");
   { let big = false; try { big = localStorage.getItem("wl-dockbig") === "1"; } catch {} $("#dock").classList.toggle("big", big); $("#dockSize").setAttribute("aria-label", big ? "Hide track list" : "Show track list"); }
   const make = API => {
@@ -1740,7 +1742,7 @@ function dockPlay(uri) {
   if (!document.getElementById("spapi")) { const sc = document.createElement("script"); sc.id = "spapi"; sc.src = "https://open.spotify.com/embed/iframe-api/v1"; sc.async = true; document.head.appendChild(sc); }
 }
 function dockApple(url) {
-  try { dockCtl && dockCtl.destroy && dockCtl.destroy(); } catch {} dockCtl = null; dockUri = url;
+  try { dockCtl && dockCtl.destroy && dockCtl.destroy(); } catch {} dockCtl = null; dockUri = url; $("#dockOpen").href = url.replace("embed.music.apple.com", "music.apple.com");
   $("#dock").hidden = false; document.body.classList.add("docked");
   { let big = false; try { big = localStorage.getItem("wl-dockbig") === "1"; } catch {} $("#dock").classList.toggle("big", big); }
   $("#dockMount").innerHTML = `<iframe allow="autoplay *; encrypted-media *" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation-by-user-activation" src="${esc(url)}" title="Apple Music player"></iframe>`;
