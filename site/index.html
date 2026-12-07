@@ -849,11 +849,35 @@ dialog.page .close{position:fixed;top:14px;right:14px;z-index:5;border-radius:4p
 .imm-cap .t2{font:650 clamp(26px,3.4vw,48px)/.98 var(--ui);letter-spacing:-.05em}
 .imm-cap .b2{font:400 clamp(17px,1.6vw,22px)/1.25 var(--ui);letter-spacing:-.015em;font-style:normal}
 .imm-cap .k2{text-transform:none;letter-spacing:0;font-size:13px;font-weight:560}
+
+/* ===== List: cover first and big, small play at the far right; Filters sheet tidied ===== */
+h1 a{color:inherit;text-decoration:none}
+h1 a:focus-visible{outline:2px solid var(--text);outline-offset:4px}
+.list .thumb{width:84px;padding-right:0}
+.list .thumb .art{width:72px;border-radius:var(--radius)}
+.list .ttl b{font-size:16px;letter-spacing:-.015em}
+.list .by-m.srcs{display:none}
+.list .play{width:48px;padding:0 0 0 4px;text-align:right}
+.list .pl{width:30px;height:30px;font-size:10px;background:transparent;color:var(--text);border:1px solid var(--text);padding:0 0 0 2px}
+.list .pl:hover{background:var(--text);color:var(--bg);transform:none}
+@media (max-width:760px){
+  .list .thumb{width:88px}.list .thumb .art{width:76px}
+  .list .by-m.srcs{display:block;margin-top:6px}
+  .list .by-m.srcs .src-tag{margin:0 6px 0 0}
+  .list .pl{width:34px;height:34px}.list .play{width:46px}
+  .list thead{display:none}
+  .list{table-layout:fixed;width:100%}
+  .list .ttl{overflow-wrap:anywhere;white-space:normal}
+}
+#more #theme{min-width:44px}
+#more select{-webkit-appearance:none;appearance:none;height:52px;min-height:52px;line-height:normal;padding:0 44px 0 14px;background:var(--panel2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23999' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 16px center;border:1px solid var(--line);border-radius:6px;font-size:16px;color:var(--text)}
+#more #theme{height:52px;text-align:left;padding:0 14px;border-radius:6px}
+#more{gap:12px}
 </style>
 </head>
 <body>
 <header>
-  <h1>Weekly Lists <span id="subtitle"></span></h1>
+  <h1><a href="./" id="home" aria-label="Weekly Lists, back to start">Weekly Lists</a> <span id="subtitle"></span></h1>
   <div class="stats" id="stats"></div>
 </header>
 
@@ -1409,10 +1433,10 @@ function render() {
       `<section class="sec"><h2>${esc(g)} <small>${list.length}</small></h2><div class="grid">${list.map(cardHTML).join("")}</div></section>`).join("");
   } else {
     const d = isDesign();
-    html = `<table class="list"><thead><tr><th></th><th></th><th>${d ? "Title" : "Album"}</th><th class="hide-m">${d ? "By" : "Artist"}</th><th class="hide-m">${d ? "Tag" : "Genre"}</th><th>${d ? "Shop" : "Source"}</th><th class="hide-m">Added</th></tr></thead><tbody>${items.map(a => `
-      <tr class="row" data-k="${esc(a.key)}"><td class="play">${a.design ? "" : `<button type="button" class="pl" data-play="${esc(a.key)}" aria-label="Play ${esc(a.title)}">\u25B6</button>`}</td><td class="thumb">${artHTML(a,false)}</td><td><b>${esc(a.title)}</b><div class="by-m dim">${esc(a.artist)}</div></td><td class="hide-m">${esc(a.artist)}</td>
-      <td class="hide-m dim">${esc(genreOf(a))}</td><td>${a.design ? `<span class="src-tag ${esc(a.lists[0])}">${esc(a.shop || SRC[a.lists[0]].name)}</span>` : a.lists.map(l=>`<span class="src-tag ${l}">${esc(SRC[l].name)}</span>`).join("")}</td>
-      <td class="hide-m dim">${fmtDate(a.added)}</td></tr>`).join("")}</tbody></table>`;
+    html = `<table class="list ${d ? "nolp" : ""}"><thead><tr><th></th><th>${d ? "Title" : "Album"}</th><th class="hide-m">${d ? "By" : "Artist"}</th><th class="hide-m">${d ? "Tag" : "Genre"}</th><th class="hide-m">${d ? "Shop" : "Source"}</th><th class="hide-m">Added</th>${d ? "" : "<th></th>"}</tr></thead><tbody>${items.map(a => `
+      <tr class="row" data-k="${esc(a.key)}"><td class="thumb">${artHTML(a,false)}</td><td class="ttl"><b>${esc(a.title)}</b><div class="by-m dim">${esc(a.artist)}</div><div class="by-m srcs">${a.design ? "" : a.lists.map(l=>`<span class="src-tag ${l}">${esc(SRC[l].name)}</span>`).join("")}</div></td><td class="hide-m">${esc(a.artist)}</td>
+      <td class="hide-m dim">${esc(genreOf(a))}</td><td class="hide-m">${a.design ? `<span class="src-tag ${esc(a.lists[0])}">${esc(a.shop || SRC[a.lists[0]].name)}</span>` : a.lists.map(l=>`<span class="src-tag ${l}">${esc(SRC[l].name)}</span>`).join("")}</td>
+      <td class="hide-m dim">${fmtDate(a.added)}</td>${a.design ? "" : `<td class="play"><button type="button" class="pl" data-play="${esc(a.key)}" aria-label="Play ${esc(a.title)}">\u25B6</button></td>`}</tr>`).join("")}</tbody></table>`;
   }
   const more = paged && all.length > items.length
     ? `<div class="more-row" id="moreRow"><button class="act" type="button" data-more>Show ${Math.min(60, all.length - items.length)} more <span class="dim">(${all.length - items.length} left)</span></button></div>` : "";
@@ -1692,6 +1716,7 @@ $("#theme").onclick = () => {
   document.documentElement.dataset.theme = cur === "dark" ? "light" : "dark"; save();
 };
 { const sv = $("#svc"); sv.value = SVC[store.get("wl-svc", "spotify")] ? store.get("wl-svc", "spotify") : "spotify"; sv.onchange = () => { store.set("wl-svc", sv.value); toast("Listening with " + SVC[sv.value]); }; }
+$("#home").onclick = e => { e.preventDefault(); history.pushState(null, "", location.pathname + location.search); applyHash(); window.scrollTo(0, 0); };
 $("#chips").onclick = e => { const b = e.target.closest(".chip"); if (!b) return; state.genre = b.dataset.g; refresh(false); };
 $("#main").onclick = e => {
   const pl = e.target.closest("[data-play]"); if (pl) { e.stopPropagation(); const a = state.albums.find(x => x.key === pl.dataset.play); if (a) window.open(listen(a).primary.url, "_blank", "noopener"); return; }
