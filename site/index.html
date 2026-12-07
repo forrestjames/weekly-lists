@@ -1207,7 +1207,7 @@ function renderDig() {
   const vols = issues.map((i, n) => `<option value="${esc(i.date)}"${i === w ? " selected" : ""}>Vol. ${String(i.volume || issues.length - n).padStart(3, "0")}, ${fmtDate(i.date)}</option>`).join("");
   const archive = w.playlist_url || conf.playlist;
   const actions = [
-    safeUrl(w.weekly_playlist_url) && `<a class="play" href="${esc(w.weekly_playlist_url)}" target="_blank" rel="noopener">Play Vol. ${vol} on Spotify</a>`,
+    safeUrl(w.weekly_playlist_url) && (store.get("wl-svc", "spotify") === "spotify" ? listenBtn({primary: {url: safeUrl(w.weekly_playlist_url)}}, "play", `Play Vol. ${vol}`) : `<a class="play" href="${esc(w.weekly_playlist_url)}" target="_blank" rel="noopener">Play Vol. ${vol} on Spotify</a>`),
     safeUrl(archive) && `<a class="arch" href="${esc(archive)}" target="_blank" rel="noopener">Every track so far</a>`,
     issues.length > 1 && `<select id="digIssue" aria-label="Choose an edition">${vols}</select>`].filter(Boolean).join("");
 
@@ -1224,7 +1224,7 @@ function renderDig() {
       <div><p class="what">Record of the Week</p><h4 id="rotw-t">${esc(r.title)}</h4>
         <p class="who">${esc([r.artist, [r.label, yearOf(r.year)].filter(Boolean).join(", ")].filter(Boolean).join(" on "))}</p>
         ${r.why ? `<p>${esc(r.why)}</p>` : ""}
-        ${safeUrl(r.spotify_url || r.link) ? `<a class="go" href="${esc(safeUrl(r.spotify_url || r.link))}" target="_blank" rel="noopener">${r.spotify_url ? "Listen on Spotify" : "See the record"}</a>` : ""}</div>
+        ${safeUrl(r.spotify_url) ? listenBtn(listenFor(r.artist || "", r.title || "", {spotify: r.spotify_url, other: r.bandcamp_url}), "go") : safeUrl(r.link) ? `<a class="go" href="${esc(safeUrl(r.link))}" target="_blank" rel="noopener">See the record</a>` : ""}</div>
     </section>` : "";
   const pair = (ar || lb) ? `<div class="dig-pair">
     ${ar ? `<section class="panel artist"><p class="what">Artist of the Week</p><h4>${esc(ar.name)}</h4>${ar.background ? `<p>${esc(ar.background)}</p>` : ""}
@@ -1245,7 +1245,8 @@ function renderDig() {
   const rows = items.map((t, i) => [t, i]).filter(([t]) => !dig.section || t.section === dig.section).map(([t, i]) => {
     const s = sideOf(t.section), e = Number(t.energy) || 0;
     const meta = [t.album && t.album !== t.title ? t.album : "", t.label, t.genre || (t.tags || []).join(", "), known(t.bpm) && `${t.bpm} BPM`, known(t.reissue) && `Reissued ${t.reissue}`].filter(Boolean);
-    const links = [extLink("Spotify", t.spotify_url), extLink("Bandcamp", t.bandcamp_url), extLink("YouTube", t.youtube_url), extLink("The record", t.link), extLink(t.source ? `Found at ${t.source}` : "Source", t.source_url)].filter(Boolean).join("");
+    const LT = listenFor(t.artist || "", t.title || "", {spotify: t.spotify_url, other: t.bandcamp_url});
+    const links = [(t.spotify_url || t.bandcamp_url) && listenBtn(LT, "", `Listen on ${esc(LT.primary.label)}`), ...LT.others.filter(o => !o.search).map(o => extLink(o.label, o.url)), extLink("YouTube", t.youtube_url), extLink("The record", t.link), extLink(t.source ? `Found at ${t.source}` : "Source", t.source_url)].filter(Boolean).join("");
     return `<article class="trk" id="trk-${i + 1}" style="--side:${s.colour}">
       <div class="num">${i + 1}</div><div class="cover">${sleeveArt(t)}</div>
       <div class="bd"><div class="hd"><span class="sec" title="${esc(about[t.section] || "")}">${esc(t.section || "")}</span>
@@ -1726,9 +1727,9 @@ function dockClose() {
   dockCtl = null; dockUri = ""; $("#dockMount").innerHTML = ""; $("#dockMount").style.height = "";
   $("#dock").hidden = true; $("#dock").classList.remove("big"); document.body.classList.remove("docked");
 }
-function listen(a) {
-  const i = info(a), q = encodeURIComponent(a.artist + " " + a.title);
-  const direct = {spotify: safeUrl(a.links.spotify), apple: safeUrl(i.apple), other: safeUrl(a.links.other)};
+function listenFor(artist, title, d) {
+  const q = encodeURIComponent(artist + " " + title);
+  const direct = {spotify: safeUrl(d.spotify), apple: safeUrl(d.apple), other: safeUrl(d.other)};
   const search = {spotify: `https://open.spotify.com/search/${q}`, apple: `https://music.apple.com/search?term=${q}`, other: `https://bandcamp.com/search?q=${q}`};
   const pref = SVC[store.get("wl-svc", "spotify")] ? store.get("wl-svc", "spotify") : "spotify";
   const have = Object.keys(SVC).filter(k => direct[k]);
@@ -1737,6 +1738,10 @@ function listen(a) {
   const others = Object.keys(SVC).filter(k => k !== first).map(k => ({id: k, label: SVC[k], url: direct[k] || search[k], search: !direct[k]}));
   return {primary, others};
 }
+function listen(a) { const i = info(a); return listenFor(a.artist, a.title, {spotify: a.links.spotify, apple: i.apple, other: a.links.other}); }
+// One listen button for every page: plays in the docked player when it can, otherwise opens the service.
+const isSpotifyItem = u => /^https:\/\/open\.spotify\.com\/(album|track|playlist)\/[A-Za-z0-9]+/.test(u);
+const listenBtn = (L, cls, text) => `<a class="${cls}" href="${esc(L.primary.url)}" ${isSpotifyItem(L.primary.url) ? `data-embed="${esc(L.primary.url.split("?")[0])}"` : ""} target="_blank" rel="noopener">${text || "Listen on " + esc(L.primary.label)}</a>`;
 let current = null;
 function showDlg() {
   const d = $("#dlg");
@@ -1781,7 +1786,7 @@ function openDetail(key, fromPop) {
   const kind = a.kind ? a.kind.charAt(0).toUpperCase() + a.kind.slice(1) : "";
   const L = listen(a);
   const srcs = [...new Map(a.picks.map(sourceLink).filter(Boolean).map(s => [s.url, s])).values()];
-  const links = `<div class="links"><div class="listen"><a class="primary" href="${esc(L.primary.url)}" ${/^https:\/\/open\.spotify\.com\/(album|track|playlist)\/[A-Za-z0-9]+/.test(L.primary.url) ? `data-embed="${esc(L.primary.url.replace("open.spotify.com/", "open.spotify.com/embed/").split("?")[0])}"` : ""} target="_blank" rel="noopener">Listen on ${esc(L.primary.label)}</a>
+  const links = `<div class="links"><div class="listen">${listenBtn(L, "primary")}
     <details class="svcmenu"><summary aria-label="Listen somewhere else">\u22EF</summary><div class="menu">${L.others.map(o => `<a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.label)}${o.search ? ' <span class="dim">search</span>' : ""}</a>`).join("")}${srcs.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">Source: ${esc(s.name)}</a>`).join("")}</div></details></div></div>`;
   const c0 = (/^#[0-9a-f]{3,8}$/i.test(SRC[a.lists[0]].colour || "") ? SRC[a.lists[0]].colour : "") || `var(--${a.lists[0]})`;
   $("#dlg").classList.add("page"); $("#dlg").style.setProperty("--lc", c0);
@@ -1866,10 +1871,11 @@ $("#theme").onclick = () => {
   const cur = document.documentElement.dataset.theme || (dark ? "dark" : "light");
   document.documentElement.dataset.theme = cur === "dark" ? "light" : "dark"; save();
 };
-{ const sv = $("#svc"); sv.value = SVC[store.get("wl-svc", "spotify")] ? store.get("wl-svc", "spotify") : "spotify"; sv.onchange = () => { store.set("wl-svc", sv.value); toast("Listening with " + SVC[sv.value]); }; }
+{ const sv = $("#svc"); sv.value = SVC[store.get("wl-svc", "spotify")] ? store.get("wl-svc", "spotify") : "spotify"; sv.onchange = () => { store.set("wl-svc", sv.value); toast("Listening with " + SVC[sv.value]); if (isDig()) render(); }; }
 $("#home").onclick = e => { e.preventDefault(); history.pushState(null, "", location.pathname + location.search); applyHash(); window.scrollTo(0, 0); };
 $("#chips").onclick = e => { const b = e.target.closest(".chip"); if (!b) return; state.genre = b.dataset.g; refresh(false); };
 $("#main").onclick = e => {
+  const em = e.target.closest("a[data-embed]"); if (em) { e.preventDefault(); dockPlay(spUri(em.dataset.embed)); document.querySelectorAll("#main a.on").forEach(x => x.classList.remove("on")); em.classList.add("on"); return; }
   const pl = e.target.closest("[data-play]"); if (pl) { e.stopPropagation(); const a = state.albums.find(x => x.key === pl.dataset.play); if (a) { const u = listen(a).primary.url, id = spUri(u); if (id) dockPlay(id); else window.open(u, "_blank", "noopener"); } return; }
   const sv = e.target.closest("[data-save]"); if (sv) { e.stopPropagation(); return toggleSave(sv.dataset.save); }
   const mo = e.target.closest("[data-more]"); if (mo) return showMore();
