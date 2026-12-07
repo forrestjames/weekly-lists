@@ -1835,7 +1835,7 @@ function refresh(push) {   // one place that redraws after any change
   vt(() => render()); save(); writeHash(push);
 }
 const syncSegs = () => { $("#view").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === state.view)); $("#sort").value = state.sort; $("#q").value = state.q; };
-$("#source").addEventListener("click", e => { const b = e.target.closest("button"); if (!b || b.dataset.v === state.source) return; state.source = b.dataset.v; state.genre = ""; if (b.dataset.v !== "learn" && location.hash.startsWith("#learn")) history.replaceState(null, "", location.pathname + location.search); buzz(6); if (b.dataset.v === "learn") { learnTheme(null); history.pushState(null, "", "#learn"); refresh(false); } else refresh(true); });
+$("#source").addEventListener("click", e => { const b = e.target.closest("button"); if (b && b.dataset.go) { location.href = b.dataset.go; return; } if (!b || b.dataset.v === state.source) return; state.source = b.dataset.v; state.genre = ""; if (b.dataset.v !== "learn" && location.hash.startsWith("#learn")) history.replaceState(null, "", location.pathname + location.search); buzz(6); if (b.dataset.v === "learn") { learnTheme(null); history.pushState(null, "", "#learn"); refresh(false); } else refresh(true); });
 // Arrow keys move between tabs, as on any tab list
 $("#source").addEventListener("keydown", e => {
   const k = e.key; if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(k)) return;
@@ -1970,7 +1970,8 @@ function buildTabs() {
     (MUSIC.length > 1 ? tab("both", MUSIC.length > 2 ? "On 2+ lists" : "On both", "var(--both)") : "") +
     (LEARN.length ? tab("learn", "Music Learning", "#2E3A8C") : "") +
     design.map(id => tab(id, SRC[id].name, safe(SRC[id].colour) || "var(--design)")).join("") +
-    (saved.size ? tab("saved", `Saved (${saved.size})`, "#ff6b81") : "");
+    (saved.size ? tab("saved", `Saved (${saved.size})`, "#ff6b81") : "") +
+    `<button data-go="2026/"><span class="dot" style="background:var(--accent,#cf2e1f)"></span>2026 in review</button>`;
   { const sc = $("#source"); sc.setAttribute("role", "tablist"); sc.setAttribute("aria-label", "Lists");
     sc.querySelectorAll("button").forEach(b => { b.setAttribute("role", "tab"); b.removeAttribute("aria-pressed"); }); }
   // The Dig's accent colour, used by its page
