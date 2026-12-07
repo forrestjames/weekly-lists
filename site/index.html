@@ -731,6 +731,19 @@ h1 span,#subtitle{display:none}
 .art.fit img{object-fit:contain;padding:0;background:transparent}
 .grid .art.fit .ph{font-size:12px}
 .list .art.fit,.mosaic .art.fit{aspect-ratio:1}
+
+/* ===== Weekly Dig: its own funky, full-bleed masthead. The shared masthead steps back. ===== */
+.digmode header{padding:16px 20px 12px;border-bottom:0}
+.digmode h1{font-size:22px;letter-spacing:-.03em;line-height:1}
+.digmode .stats{display:none}
+.digmode .controls{border-top:0}
+.digmode main{overflow-x:clip;padding-top:0}
+.digmode .dig{overflow-x:visible!important;max-width:none!important}
+.digmode .dig-sleeve{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);border-left:0;border-right:0;box-shadow:none;border-top-width:clamp(14px,2.2vw,28px);border-bottom-width:clamp(14px,2.2vw,28px)}
+.digmode .dig-face h2{font-size:clamp(64px,10.5vw,176px);line-height:.92;letter-spacing:-.03em}
+.digmode .dig-face{padding:clamp(24px,4vw,64px)}
+.digmode .dig-roundel{transform:rotate(-8deg)}
+@media (max-width:640px){.digmode .dig-face h2{font-size:clamp(60px,20vw,96px)}}
 </style>
 </head>
 <body>
