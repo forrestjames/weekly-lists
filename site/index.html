@@ -921,6 +921,38 @@ dialog.page .close{background:color-mix(in srgb,var(--bg) 45%,transparent);backd
   .page .pick p{font-size:clamp(15px,2.1vh,19px)}
 }
 
+.yearmode #view,.yearmode #sort,.yearmode .size,.yearmode #q,.yearmode #chips{display:none}
+.y26{max-width:1100px;margin:0 auto;padding:0 20px 140px}
+.yh{font-weight:800;letter-spacing:-.045em;line-height:.9;font-size:clamp(56px,13vw,150px);margin:12px 0 18px}
+.ylede{max-width:34em;font-size:clamp(17px,2.2vw,20px);margin:0 0 6px}
+.ymeta{color:var(--dim);font-size:14px;margin:0 0 20px}
+.ypend{border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:14px;color:var(--dim);margin:0 0 24px}.ypend b{color:var(--text)}
+.ytabs{display:flex;gap:4px;padding:4px;background:var(--panel);border-radius:10px;width:max-content;max-width:100%;margin:0 0 24px}
+.ytabs button{border:0;background:none;color:var(--dim);font:600 15px inherit;font-family:inherit;padding:10px 16px;border-radius:7px;cursor:pointer;min-height:44px}
+.ytabs button[aria-pressed=true]{background:var(--bg);color:var(--text)}
+.y26 h2{font-weight:800;letter-spacing:-.03em;font-size:clamp(28px,5vw,44px);line-height:1;margin:36px 0 6px}
+.y26 h3{font-size:22px;margin:28px 0 6px}
+.ysub{color:var(--dim);margin:0 0 20px;font-size:15px}
+.ygrp{display:grid;grid-template-columns:clamp(96px,14vw,170px) 1fr;gap:0 18px;border-top:2px solid var(--text);padding:14px 0 26px}
+.yn{font-weight:800;letter-spacing:-.05em;line-height:.8;font-size:clamp(56px,9vw,104px);color:#cf2e1f;padding-top:6px}
+.yn small{display:block;font:600 12px inherit;font-family:inherit;letter-spacing:0;color:var(--dim);margin-top:6px}
+.yitems{display:grid;gap:14px}
+.yit{display:grid;grid-template-columns:72px 1fr auto;gap:14px;align-items:center}
+.ygrp.big .yit{grid-template-columns:104px 1fr auto}
+.yart{aspect-ratio:1;border-radius:4px;overflow:hidden;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:7px;color:#fff;line-height:1.05}
+.yart img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.yart b{font-weight:800;letter-spacing:-.02em;font-size:clamp(11px,3.2vw,15px);overflow:hidden;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow-wrap:anywhere}
+.yart i{font-style:normal;font-weight:600;font-size:10px;opacity:.85;margin-top:3px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.yt{font-weight:700;letter-spacing:-.015em;line-height:1.15;font-size:17px;overflow-wrap:anywhere}.ygrp.big .yt{font-size:clamp(20px,3vw,28px)}
+.ya{color:var(--dim);font-size:15px}
+.yon{margin-top:4px;font-size:13px;color:var(--dim)}.yon summary{cursor:pointer;list-style:none;display:inline-block}.yon summary::-webkit-details-marker{display:none}.yon summary:after{content:" +"}.yon[open] summary:after{content:" −"}.yon p{margin:6px 0 0;line-height:1.6}
+.ygo{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;color:var(--text);text-decoration:none}
+.ygo .pi{margin:0 0 0 3px}.ygo.on{background:var(--text);color:var(--bg)}
+.ymore{display:block;width:100%;margin:8px 0 0;border:1px solid var(--line);background:none;color:var(--text);font:600 15px inherit;font-family:inherit;padding:14px;border-radius:8px;cursor:pointer;min-height:48px}
+.ysrc{border-top:1px solid var(--line)}.ysrc>summary{display:flex;gap:10px;align-items:baseline;padding:16px 0;cursor:pointer;list-style:none;font-weight:700;font-size:18px}.ysrc>summary::-webkit-details-marker{display:none}.ysrc>summary small{color:var(--dim);font-weight:500;font-size:13px;margin-left:auto}
+.ysrc ol{list-style:none;margin:0 0 20px;padding:0}.ysrc li{display:grid;grid-template-columns:36px 1fr;gap:8px;padding:6px 0;font-size:15px}.ysrc li b{color:var(--dim);font-weight:600}
+.ynote{color:var(--dim);font-size:13px;margin:0 0 12px}.yorig{font-size:13px;margin:0 0 14px;display:inline-block}
+@media (max-width:620px){.ygrp{grid-template-columns:1fr}.yn{display:flex;align-items:baseline;gap:10px;font-size:64px}.yn small{display:inline;margin:0}}
 .learnpage #svc{display:none}
 /* One big title at a time: the masthead is big on the landing page only */
 body:not(.landing) h1{font-size:clamp(28px,4.4vw,56px);letter-spacing:-.045em;line-height:.95}
@@ -1039,6 +1071,7 @@ const isDesign = () => (SRC[state.source] || {}).type === "design";   // Design 
 const isDig = () => (SRC[state.source] || {}).type === "dig";         // The Weekly Dig: its own issue page
 const DIG = {};
 const LEARN = [];                                                      // Music Learning projects (data/learning.json)
+const isYear = () => state.source === "y2026";
 const isLearn = () => state.source === "learn";                                                        // dig id -> its weeks (issues), newest first
 
 const state = { taste: (() => { try { return localStorage.getItem("wl-taste") !== "0"; } catch { return true; } })(), source:"all", view:"grid", q:"", sort:"date", genre:"" , albums:[], meta:{}, limit:60 };
@@ -1125,6 +1158,7 @@ addEventListener("hashchange", () => {
   // Back and forward between the project list and a project page
   if (location.hash.startsWith("#learn")) { if (!isLearn()) { state.source = "learn"; buildTabs(); } render(); scrollTo({top: 0}); }
   else if (isLearn()) { render(); scrollTo({top: 0}); }
+  if (location.hash.startsWith("#2026")) { if (!isYear()) { state.source = "y2026"; buildTabs(); syncTabs(); } render(); scrollTo({top: 0}); }
 });
 
 /* ---------- The Weekly Dig ---------- */
@@ -1498,7 +1532,9 @@ function render() {
   document.body.classList.toggle("landing", state.source === "all" && !state.q && !state.genre && state.view === "grid" && !!Object.keys(DIG)[0]);
   document.body.classList.toggle("learnmode", isLearn());
   if (!isLearn()) learnTheme(null);
+  document.body.classList.toggle("yearmode", isYear());
   if (isLearn()) return renderLearning();
+  if (isYear()) return renderYear();
   if (isDig()) return renderDig();
   const all = filtered(), main = $("#main");
   const paged = ["grid", "mosaic", "list"].includes(state.view);
@@ -1696,11 +1732,17 @@ function dockPlay(uri) {
   { let big = false; try { big = localStorage.getItem("wl-dockbig") === "1"; } catch {} $("#dock").classList.toggle("big", big); $("#dockSize").setAttribute("aria-label", big ? "Hide track list" : "Show track list"); }
   const make = API => {
     if (dockCtl) { try { dockCtl.loadUri(uri); dockCtl.play(); } catch {} return; }
-    const host = document.createElement("div"); $("#dockMount").appendChild(host); API.createController(host, {uri, width: "100%", height: 80}, c => { dockCtl = c; c.addListener("ready", () => { try { c.play(); } catch {} }); });
+    $("#dockMount").innerHTML = ""; const host = document.createElement("div"); $("#dockMount").appendChild(host); API.createController(host, {uri, width: "100%", height: 80}, c => { dockCtl = c; c.addListener("ready", () => { try { c.play(); } catch {} }); });
   };
   if (window.__spApi) return make(window.__spApi);
   window.onSpotifyIframeApiReady = API => { window.__spApi = API; make(API); };
   if (!document.getElementById("spapi")) { const sc = document.createElement("script"); sc.id = "spapi"; sc.src = "https://open.spotify.com/embed/iframe-api/v1"; sc.async = true; document.head.appendChild(sc); }
+}
+function dockApple(url) {
+  try { dockCtl && dockCtl.destroy && dockCtl.destroy(); } catch {} dockCtl = null; dockUri = url;
+  $("#dock").hidden = false; document.body.classList.add("docked");
+  { let big = false; try { big = localStorage.getItem("wl-dockbig") === "1"; } catch {} $("#dock").classList.toggle("big", big); }
+  $("#dockMount").innerHTML = `<iframe allow="autoplay *; encrypted-media *" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation-by-user-activation" src="${esc(url)}" title="Apple Music player"></iframe>`;
 }
 function dockClose() {
   try { dockCtl && dockCtl.destroy && dockCtl.destroy(); } catch {}
@@ -1722,6 +1764,79 @@ function listen(a) { const i = info(a); return listenFor(a.artist, a.title, {spo
 // One listen button for every page: plays in the docked player when it can, otherwise opens the service.
 const isSpotifyItem = u => /^https:\/\/open\.spotify\.com\/(album|track|playlist)\/[A-Za-z0-9]+/.test(u);
 const listenBtn = (L, cls, text) => `<a class="${cls}" href="${esc(L.primary.url)}" ${isSpotifyItem(L.primary.url) ? `data-embed="${esc(L.primary.url.split("?")[0])}"` : ""} target="_blank" rel="noopener">${text || "Listen on " + esc(L.primary.label)}</a>`;
+
+/* ---------- 2026 in review (a page of the site, so the player keeps going) ---------- */
+let Y = null, yView = "albums"; const yExtra = {albums: 0, songs: 0}, yItem = {};
+const yArt = (() => { try { return JSON.parse(localStorage.getItem("wl-art26b") || "{}"); } catch { return {}; } })();
+const ySaveArt = () => { try { localStorage.setItem("wl-art26b", JSON.stringify(yArt)); } catch {} };
+const yHue = a => { let h = 0; for (const c of a.artist + a.title) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
+function yRow(it, kind, big) {
+  const key = kind + "|" + it.artist + "|" + it.title; yItem[key] = it;
+  const lists = Object.entries(it.ranks).sort((x, y) => (x[1] || 999) - (y[1] || 999)).map(([id, r]) => `${esc(Y.src[id].name)}${r ? " #" + r : ""}`).join(" · ");
+  const L = listenFor(it.artist, it.title, {spotify: it.spotify});
+  return `<div class="yit"><div class="yart" style="background:linear-gradient(160deg,hsl(${yHue(it)} 55% 38%),hsl(${(yHue(it) + 40) % 360} 60% 22%))" data-yart="${esc(key)}" data-q="${esc(it.artist + " " + it.title)}" data-kind="${kind}"><b>${esc(it.title)}</b><i>${esc(it.artist)}</i></div>
+    <div><div class="yt">${esc(it.title)}</div><div class="ya">${esc(it.artist)}</div>
+    <details class="yon"><summary>On ${it.n} ${it.n === 1 ? "list" : "lists"}</summary><p>${lists}</p></details></div>
+    <a class="ygo" data-yk="${esc(key)}" data-sp="${esc(it.spotify || "")}" href="${esc(L.primary.url)}" target="_blank" rel="noopener" aria-label="Play ${esc(it.title)}"><i class="pi"></i></a></div>`;
+}
+function renderYear() {
+  const main = $("#main"); $("#stats").innerHTML = "<b>2026 in review</b>";
+  if (!Y) {
+    main.innerHTML = `<div class="empty">Loading the lists…</div>`;
+    fetch("data/year-2026.json").then(r => r.json()).then(d => { Y = d; Y.src = {}; d.sources.forEach(x => Y.src[x.id] = x); if (isYear()) renderYear(); })
+      .catch(() => { main.innerHTML = `<div class="empty">Could not load the lists. Try again in a moment.</div>`; });
+    return;
+  }
+  const na = Y.sources.filter(x => x.kind === "albums").length, ns = Y.sources.length - na, top = Y.albums.filter(a => a.n >= 10).length;
+  const dt = new Date(Y.updated + "T12:00:00").toLocaleDateString("en-GB", {day: "numeric", month: "long", year: "numeric"});
+  let body = "";
+  if (yView === "albums" || yView === "songs") {
+    const items = Y[yView], nLists = Y.sources.filter(x => x.kind === yView).length, base = yView === "albums" ? 4 : 2, min = Math.max(base - yExtra[yView], 1);
+    const by = new Map(); items.filter(i => i.n >= min).forEach(i => (by.get(i.n) || by.set(i.n, []).get(i.n)).push(i));
+    body = `<h2>Most agreed on</h2><p class="ysub">${yView === "albums" ? "Albums" : "Songs"} grouped by how many of the ${nLists} ${yView === "albums" ? "album" : "song"} lists they are on.</p>` +
+      [...by.entries()].sort((a, b) => b[0] - a[0]).map(([n, arr]) => `<section class="ygrp ${n >= 8 ? "big" : ""}"><div class="yn">${n}<small>lists</small></div><div class="yitems">${arr.map(i => yRow(i, yView, n >= 8)).join("")}</div></section>`).join("") +
+      (min > 1 ? `<button class="ymore" data-ymore>Show ${yView} on ${min - 1} ${min - 1 === 1 ? "list" : "lists"} too</button>` : `<p class="ysub">That is everything: ${items.length} ${yView} in all.</p>`);
+  } else {
+    body = `<h2>Every list</h2><p class="ysub">Each source as published.</p>` + ["albums", "songs"].map(k => `<h3>${k === "albums" ? "Albums" : "Songs"}</h3>` + Y.sources.filter(x => x.kind === k).map(x => `<details class="ysrc"><summary>${esc(x.name)}<small>${x.count}${x.count < x.size ? " of " + x.size : ""}</small></summary>
+        ${x.note ? `<p class="ynote">${esc(x.note)}</p>` : ""}<a class="yorig" href="${esc(x.url)}" target="_blank" rel="noopener">Open the original list ↗</a>
+        <ol>${Y.lists[x.id].map(r => `<li><b>${r.rank || "·"}</b><span>${esc(r.artist)} – ${esc(r.title)}</span></li>`).join("")}</ol></details>`).join("")).join("");
+  }
+  main.innerHTML = `<div class="y26"><h1 class="yh">2026<br>in review</h1>
+    <p class="ylede">Every year-end list I could read, put together. ${top} albums are on ten or more of the ${na} album lists.</p>
+    <p class="ymeta">${na} album lists and ${ns} song lists. Updated ${dt}.</p>
+    <div class="ypend"><b>Not in yet:</b> I couldn't find 2026 lists from The New York Times, The Quietus, Bandcamp Daily or NPR, and The Guardian's albums list was not out. The Guardian's songs list is out but I couldn't read it reliably, so it is left out. Only part of Pitchfork's songs list and the top 20 of Rolling Stone's 100 could be read, so those count for less than they should.</div>
+    <div class="ytabs" role="tablist">${[["albums", "Albums"], ["songs", "Songs"], ["lists", "Every list"]].map(([v, l]) => `<button type="button" data-yv="${v}" aria-pressed="${yView === v}">${l}</button>`).join("")}</div>
+    ${body}</div>`;
+  document.querySelectorAll(".yart[data-yart]").forEach(el => { const c = yArt[el.dataset.yart]; if (c && c.art) return yPaint(el, c.art); yIO ? yIO.observe(el) : yFetchArt(el); });
+}
+const yIO = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { yIO.unobserve(e.target); yFetchArt(e.target); } }), {rootMargin: "300px"}) : null;
+function yPaint(el, url) { if (!url || el.querySelector("img")) return; const i = new Image(); i.alt = ""; i.onload = () => { el.appendChild(i); el.querySelectorAll("b,i").forEach(x => { if (x !== i) x.style.visibility = "hidden"; }); }; i.src = url; }
+function yFetchArt(el) { const it = yItem[el.dataset.yart]; if (it && it.art) { yArt[el.dataset.yart] = {art: it.art}; return yPaint(el, it.art); } yLookup(el.dataset.yart, el.dataset.q, el.dataset.kind).then(c => c && yPaint(el, c.art)); }
+function yLookup(key, q, kind) {
+  if (yArt[key] && yArt[key].apple !== undefined) return Promise.resolve(yArt[key]);
+  const e = kind === "songs" ? "song" : "album", clean = q.replace(/\(.*?\)|\[.*?\]|feat\.?.*$/gi, " ").replace(/\s+/g, " ").trim();
+  const go = term => fetch(`https://itunes.apple.com/search?media=music&entity=${e}&limit=5&term=${encodeURIComponent(term)}`).then(r => r.json()).then(j => j.results || []);
+  return go(q).then(rs => rs.length ? rs : go(clean)).then(rs => {
+    const w = clean.toLowerCase().split(" ").filter(x => x.length > 2);
+    const r = rs.find(x => w.filter(t => ((x.artistName || "") + " " + (x.collectionName || x.trackName || "")).toLowerCase().includes(t)).length >= Math.min(2, w.length)) || rs[0]; if (!r) return null;
+    const url = r.collectionViewUrl || r.trackViewUrl || "";
+    const c = {art: (yItem[key] && yItem[key].art) || (r.artworkUrl100 || "").replace("100x100bb", "400x400bb"), apple: url ? url.replace("https://music.apple.com", "https://embed.music.apple.com").split("&uo=")[0] : ""};
+    yArt[key] = c; ySaveArt(); return c;
+  }).catch(() => null);
+}
+$("#main").addEventListener("click", async e => {
+  if (!isYear()) return;
+  const t = e.target.closest("[data-yv]"); if (t) { yView = t.dataset.yv; renderYear(); scrollTo(0, 0); return; }
+  if (e.target.closest("[data-ymore]")) { yExtra[yView]++; renderYear(); return; }
+  const g = e.target.closest("a.ygo"); if (!g) return;
+  const pref = store.get("wl-svc", "spotify"), sp = spUri(g.dataset.sp), it = yItem[g.dataset.yk];
+  const mark = () => { document.querySelectorAll("a.ygo.on").forEach(x => x.classList.remove("on")); g.classList.add("on"); };
+  if (pref === "spotify" && sp) { e.preventDefault(); dockPlay(sp); return mark(); }
+  if (pref === "other") return;
+  e.preventDefault();
+  const c = it && await yLookup(g.dataset.yk, it.artist + " " + it.title, g.closest(".yit").querySelector(".yart").dataset.kind);
+  if (c && c.apple) { dockApple(c.apple); mark(); } else window.open(g.href, "_blank", "noopener");
+});
 let current = null;
 function showDlg() {
   const d = $("#dlg");
@@ -1795,6 +1910,7 @@ const HASH_KEYS = {s:"source", v:"view", g:"genre", q:"q", o:"sort"};
 const DEFAULTS = {source:"all", view:"grid", genre:"", q:"", sort:"date"};
 function hashFor(extra = {}) {
   if (state.source === "learn") return location.hash.startsWith("#learn") ? location.hash : "#learn";
+  if (isYear()) return "#2026";
   const ps = new URLSearchParams();
   for (const [k, f] of Object.entries(HASH_KEYS)) if (state[f] !== DEFAULTS[f]) ps.set(k, state[f]);
   for (const [k, v] of Object.entries(extra)) ps.set(k, v);
@@ -1808,8 +1924,9 @@ function writeHash(push) {
 function readHash() {
   const h = location.hash;
   if (h.startsWith("#learn")) { state.source = "learn"; return null; }
+  if (h.startsWith("#2026")) { state.source = "y2026"; return null; }
   const ps = new URLSearchParams(h.slice(1));
-  if (state.source === "learn") state.source = "all";
+  if (state.source === "learn" || isYear()) state.source = "all";
   for (const [k, f] of Object.entries(HASH_KEYS)) state[f] = ps.get(k) ?? DEFAULTS[f];
   return ps.get("k");
 }
@@ -1851,7 +1968,7 @@ $("#theme").onclick = () => {
   const cur = document.documentElement.dataset.theme || (dark ? "dark" : "light");
   document.documentElement.dataset.theme = cur === "dark" ? "light" : "dark"; save();
 };
-{ const sv = $("#svc"); sv.value = SVC[store.get("wl-svc", "spotify")] ? store.get("wl-svc", "spotify") : "spotify"; sv.onchange = () => { store.set("wl-svc", sv.value); toast("Listening with " + SVC[sv.value]); if (isDig()) render(); }; }
+{ const sv = $("#svc"); sv.value = SVC[store.get("wl-svc", "spotify")] ? store.get("wl-svc", "spotify") : "spotify"; sv.onchange = () => { store.set("wl-svc", sv.value); toast("Listening with " + SVC[sv.value]); if (isDig() || isYear()) render(); }; }
 $("#home").onclick = e => { e.preventDefault(); history.pushState(null, "", location.pathname + location.search); applyHash(); window.scrollTo(0, 0); };
 $("#chips").onclick = e => { const b = e.target.closest(".chip"); if (!b) return; state.taste = !!b.dataset.t; try { localStorage.setItem("wl-taste", state.taste ? "1" : "0"); } catch {} state.genre = b.dataset.g || ""; refresh(false); };
 $("#main").onclick = e => {
@@ -1899,7 +2016,7 @@ $("#main").addEventListener("touchend", e => {
 /* Back and forward */
 function applyHash() {
   const k = readHash();
-  if (state.source === "learn") { buildChips(); syncTabs(); render(); scrollTo(0, 0); return; }
+  if (state.source === "learn" || isYear()) { buildChips(); syncTabs(); render(); scrollTo(0, 0); return; }
   relabel(); buildChips(); syncTabs(); syncSegs(); render();
   if (k && state.albums.some(a => a.key === k)) { if (!$("#dlg").open) openDetail(k, true); }
   else if ($("#dlg").open) $("#dlg").close();
@@ -1957,7 +2074,7 @@ function buildTabs() {
     (LEARN.length ? tab("learn", "Music Learning", "#2E3A8C") : "") +
     design.map(id => tab(id, SRC[id].name, safe(SRC[id].colour) || "var(--design)")).join("") +
     (saved.size ? tab("saved", `Saved (${saved.size})`, "#ff6b81") : "") +
-    `<button data-go="2026/"><span class="dot" style="background:var(--accent,#cf2e1f)"></span>2026 in review</button>`;
+    tab("y2026", "2026 in review", "#cf2e1f");
   { const sc = $("#source"); sc.setAttribute("role", "tablist"); sc.setAttribute("aria-label", "Lists");
     sc.querySelectorAll("button").forEach(b => { b.setAttribute("role", "tab"); b.removeAttribute("aria-pressed"); }); }
   // The Dig's accent colour, used by its page
