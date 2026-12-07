@@ -1844,7 +1844,7 @@ $("#main").addEventListener("click", async e => {
   const g = e.target.closest("a.ygo"); if (!g) return;
   const pref = store.get("wl-svc", "spotify"), sp = spUri(g.dataset.sp), it = yItem[g.dataset.yk];
   const mark = () => { document.querySelectorAll("a.ygo.on").forEach(x => x.classList.remove("on")); g.classList.add("on"); };
-  if (pref === "spotify" && sp) { e.preventDefault(); dockPlay(sp); return mark(); }
+  if (pref === "spotify") { if (sp) { e.preventDefault(); dockPlay(sp); mark(); } return; }   // no Spotify link: the button opens a Spotify search
   if (pref === "other") return;
   e.preventDefault();
   const c = it && await yLookup(g.dataset.yk, it.artist + " " + it.title, g.closest(".yit").querySelector(".yart").dataset.kind);

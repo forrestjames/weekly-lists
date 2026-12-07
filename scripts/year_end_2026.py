@@ -894,6 +894,42 @@ SONG_GENRES = {
  "The War On Drugs":"guitar","Lana Del Rey":"pop","Kurt Vile":"guitar",
 }
 
+
+# Spotify album ids and covers, looked up with Spotify search and checked by hand (artist and title match).
+# Key = artist as written in the lists. Albums not here fall back to a Spotify search link.
+SP = lambda i, c: {"spotify": f"https://open.spotify.com/album/{i}", "art": f"https://i.scdn.co/image/ab67616d0000b273{c}"}
+SPOTIFY_ALBUMS = {
+ "Tinashe": SP("06CjF89lLSSiVWXujVVtQs","f8dc54881b35310061266cdf"),
+ "Charli XCX": SP("4bR7pd6TVS53l24qFV4wI8","238e2ff91714a8db91b8a64d"),
+ "Phoebe Bridgers": SP("2NSzwyYvQvdOQAoEjrlw9c","25a647ace83ba32770ab5d0f"),
+ "Kelela": SP("0t1I0Ic8IzTND3sesj9tDE","15c00fa655da7d2b186a470c"),
+ "Aldous Harding": SP("0AePRMHymMl4oHBb5EuGiV","73870381d130b608e2deb080"),
+ "Boards of Canada": SP("0mu3EvWYfNwBfISSg0q03p","c0588d9dcd8bd9e7a7845844"),
+ "Slayyyter": SP("7u2puM5UcBisapXsAMG5jA","ae88eba898aaa0458dc2806b"),
+ "Wendy Eisenberg": SP("461pbwQf3k7oOQ43DZjzf5","272a63020eaf0549aaec739f"),
+ "Madonna": SP("1CWY6mfnuLlF4BKRLFcUDQ","2e45924aa55275c64280cada"),
+ "Robyn": SP("6RYCig4T2bEZu2gnM0OxRL","95462e3fa8aca9db0fdd8c19"),
+ "Gilla Band": SP("5pTvVhdMVV24CQep4GA38F","9816a8a78822e098f7f4458e"),
+ "Neurosis": SP("0RgxfKNGhyiKlbkO4DO5rR","bd767c768b96b538e09be7af"),
+ "L'Rain": SP("6jqiV5zozY66Gaw6YiFW2g","9ea5a26ce4370090fc6698f4"),
+ "Ratboys": SP("74sjx2H7SMLQkZrJscHw8Y","36759abf53baa9daf1e49c7e"),
+ "Tara Clerkin Trio": SP("4dGGdBotbFZuEYfuTdtFB6","eca1b78d8aa6be72c94ba0a8"),
+ "Mandy, Indiana": SP("2W2pytiTdjR0VArgmbQD3M","515f91e90266ff3cdc78e7c8"),
+ "Gorillaz": SP("1RvJmGd47lKS4XMXs9j8hD","eeb01b41f48210d032d1b6a4"),
+ "@": SP("53a19c7TkUcgvZ1lnPLQCr","93c812017763535bb202b703"),
+ "Lambchop": SP("4rcilPF4UhNyu09ahQt5zM","9e938c9a43d7bdc1b8b3c905"),
+ "Kevin Morby": SP("4SE1kVQva7akjFCMxFiP7U","470e488aa6f4be979eefc329"),
+ "Angine de Poitrine": SP("3FqqIeynZXFBcyLS9FlWMo","4821b77fd92093513d7634b5"),
+ "Mitski": SP("2M9F3AsbWy7n4LwmJ8pqEu","be1cdc30c83c5822adac15a9"),
+ "Nirosta Steel": SP("0yZchhNCCIzegjc1ElL5Em","ee4d016041b30616091da153"),
+ "Chat Pile": SP("2ITnf8HOokOJxjv483Dszk","ab1229a45362b56b4d06a405"),
+ "Feeble Little Horse": SP("5wpfyoOxAVSVtzszRHVcIZ","b89878a9b4cf4b7b71625711"),
+ "This Is Lorelei": SP("24cxezS5U9YTFapgKpYG16","c456875e0df6d8195f4b5545"),
+}
+SPOTIFY_SONGS = {  # single-release albums on Spotify
+ "Tinashe": {"spotify": "https://open.spotify.com/album/228ian0XYKvFtY1UchZy5d", "art": "https://i.scdn.co/image/ab67616d0000b27351a09fe2151501375959f883"},
+}
+
 # ---- matching ------------------------------------------------------------
 def norm(s):
     s = s.replace("$", "s").replace("@", " at ").replace("&", " and ")
@@ -970,6 +1006,12 @@ for it in albums:
 for it in songs:
     g = {akey(k): v for k, v in SONG_GENRES.items()}.get(akey(it["artist"]))
     if g and it["n"] >= 2: it["genre"] = g
+for it in albums:
+    d = {akey(k): v for k, v in SPOTIFY_ALBUMS.items()}.get(akey(it["artist"]))
+    if d and it["n"] >= 3: it.update(d)   # n>=3 so a second album by the same artist is not mislabelled
+for it in songs:
+    d = {akey(k): v for k, v in SPOTIFY_SONGS.items()}.get(akey(it["artist"]))
+    if d: it.update(d)
 out = pathlib.Path(__file__).resolve().parent.parent / "site" / "data" / "year-2026.json"
 out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
 n_alb = sum(1 for s in SOURCES.values() if s["kind"] == "albums")
