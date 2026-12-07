@@ -928,15 +928,15 @@ dialog.page .close{background:color-mix(in srgb,var(--bg) 45%,transparent);backd
 .ymeta{color:var(--dim);font-size:14px;margin:0 0 20px}
 .ypend{border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:14px;color:var(--dim);margin:0 0 24px}.ypend b{color:var(--text)}
 .ytabs{display:flex;gap:4px;padding:4px;background:var(--panel);border-radius:10px;width:max-content;max-width:100%;margin:0 0 24px}
-.ytabs button{border:0;background:none;color:var(--dim);font:600 15px inherit;font-family:inherit;padding:10px 16px;border-radius:7px;cursor:pointer;min-height:44px}
+.ytabs button{border:0;background:none;color:var(--dim);font-weight:600;font-size:15px;font-family:inherit;padding:10px 16px;border-radius:7px;cursor:pointer;min-height:44px}
 .ytabs button[aria-pressed=true]{background:var(--bg);color:var(--text)}
 .y26 h2{font-weight:800;letter-spacing:-.03em;font-size:clamp(28px,5vw,44px);line-height:1;margin:36px 0 6px}
 .y26 h3{font-size:22px;margin:28px 0 6px}
 .ysub{color:var(--dim);margin:0 0 20px;font-size:15px}
-.ychips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}.ychips button{border:1px solid var(--line);background:var(--panel);color:var(--dim);font:600 14px inherit;font-family:inherit;padding:10px 14px;border-radius:999px;cursor:pointer;min-height:44px}.ychips button[aria-pressed=true]{background:var(--text);color:var(--bg);border-color:var(--text)}.ychips small{margin-left:7px;opacity:.7;font-weight:500}
+.ychips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}.ychips button{border:1px solid var(--line);background:var(--panel);color:var(--dim);font-weight:600;font-size:14px;font-family:inherit;padding:10px 14px;border-radius:999px;cursor:pointer;min-height:44px}.ychips button[aria-pressed=true]{background:var(--text);color:var(--bg);border-color:var(--text)}.ychips small{margin-left:7px;opacity:.7;font-weight:500}
 .ygrp{display:grid;grid-template-columns:clamp(96px,14vw,170px) 1fr;gap:0 18px;border-top:2px solid var(--text);padding:14px 0 26px}
 .yn{font-weight:800;letter-spacing:-.05em;line-height:.8;font-size:clamp(56px,9vw,104px);color:#cf2e1f;padding-top:6px}
-.yn small{display:block;font:600 12px inherit;font-family:inherit;letter-spacing:0;color:var(--dim);margin-top:6px}
+.yn small{display:block;font-weight:600;font-size:12px;font-family:inherit;letter-spacing:0;color:var(--dim);margin-top:6px}
 .yitems{display:grid;gap:14px}
 .yit{display:grid;grid-template-columns:72px 1fr auto;gap:14px;align-items:center}
 .ygrp.big .yit{grid-template-columns:104px 1fr auto}
@@ -949,7 +949,7 @@ dialog.page .close{background:color-mix(in srgb,var(--bg) 45%,transparent);backd
 .yon{margin-top:4px;font-size:13px;color:var(--dim)}.yon summary{cursor:pointer;list-style:none;display:inline-block}.yon summary::-webkit-details-marker{display:none}.yon summary:after{content:" +"}.yon[open] summary:after{content:" −"}.yon p{margin:6px 0 0;line-height:1.6}
 .ygo{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;color:var(--text);text-decoration:none}
 .ygo .pi{margin:0 0 0 3px}.ygo.on{background:var(--text);color:var(--bg)}
-.ymore{display:block;width:100%;margin:8px 0 0;border:1px solid var(--line);background:none;color:var(--text);font:600 15px inherit;font-family:inherit;padding:14px;border-radius:8px;cursor:pointer;min-height:48px}
+.ymore{display:block;width:100%;margin:8px 0 0;border:1px solid var(--line);background:none;color:var(--text);font-weight:600;font-size:15px;font-family:inherit;padding:14px;border-radius:8px;cursor:pointer;min-height:48px}
 .ysrc{border-top:1px solid var(--line)}.ysrc>summary{display:flex;gap:10px;align-items:baseline;padding:16px 0;cursor:pointer;list-style:none;font-weight:700;font-size:18px}.ysrc>summary::-webkit-details-marker{display:none}.ysrc>summary small{color:var(--dim);font-weight:500;font-size:13px;margin-left:auto}
 .ysrc ol{list-style:none;margin:0 0 20px;padding:0}.ysrc li{display:grid;grid-template-columns:36px 1fr;gap:8px;padding:6px 0;font-size:15px}.ysrc li b{color:var(--dim);font-weight:600}
 .ynote{color:var(--dim);font-size:13px;margin:0 0 12px}.yorig{font-size:13px;margin:0 0 14px;display:inline-block}
@@ -1821,12 +1821,15 @@ function yFetchArt(el) { const it = yItem[el.dataset.yart]; if (it && it.art) { 
 function yLookup(key, q, kind) {
   if (yArt[key] && yArt[key].apple !== undefined) return Promise.resolve(yArt[key]);
   const e = kind === "songs" ? "song" : "album", clean = q.replace(/\(.*?\)|\[.*?\]|feat\.?.*$/gi, " ").replace(/\s+/g, " ").trim();
-  const go = term => fetch(`https://itunes.apple.com/search?media=music&entity=${e}&limit=5&term=${encodeURIComponent(term)}`).then(r => r.json()).then(j => j.results || []);
-  return go(q).then(rs => rs.length ? rs : go(clean)).then(rs => {
+  const go = term => fetch(`https://itunes.apple.com/search?media=music&entity=${e}&limit=10&term=${encodeURIComponent(term)}`).then(r => r.json()).then(j => j.results || []);
+  const mbArt = it => kind === "songs" || !it ? Promise.resolve("") : fetch(`https://musicbrainz.org/ws/2/release-group/?query=${encodeURIComponent(`releasegroup:"${it.title}" AND artist:"${it.artist.replace(/ & .*/, "")}"`)}&fmt=json&limit=1`).then(r => r.json()).then(j => { const g = (j["release-groups"] || [])[0]; return g ? `https://coverartarchive.org/release-group/${g.id}/front-500` : ""; }).catch(() => "");
+  return go(q).then(rs => rs.length ? rs : go(clean)).then(async rs => {
     const w = clean.toLowerCase().split(" ").filter(x => x.length > 2);
-    const r = rs.find(x => w.filter(t => ((x.artistName || "") + " " + (x.collectionName || x.trackName || "")).toLowerCase().includes(t)).length >= Math.min(2, w.length)) || rs[0]; if (!r) return null;
+    const r = rs.find(x => w.filter(t => ((x.artistName || "") + " " + (x.collectionName || x.trackName || "")).toLowerCase().includes(t)).length >= Math.min(2, w.length));
+    const known = yItem[key] && yItem[key].art;
+    if (!r) { const art = known || await mbArt(yItem[key]); if (!art) return null; const c = {art, apple: ""}; yArt[key] = c; ySaveArt(); return c; }
     const url = r.collectionViewUrl || r.trackViewUrl || "";
-    const c = {art: (yItem[key] && yItem[key].art) || (r.artworkUrl100 || "").replace("100x100bb", "400x400bb"), apple: url ? url.replace("https://music.apple.com", "https://embed.music.apple.com").split("&uo=")[0] : ""};
+    const c = {art: known || (r.artworkUrl100 || "").replace("100x100bb", "400x400bb") || await mbArt(yItem[key]), apple: url ? url.replace("https://music.apple.com", "https://embed.music.apple.com").split("&uo=")[0] : ""};
     yArt[key] = c; ySaveArt(); return c;
   }).catch(() => null);
 }
