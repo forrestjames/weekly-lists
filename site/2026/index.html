@@ -66,8 +66,11 @@ details.on p{margin:6px 0 0;line-height:1.6}
 #dock{position:fixed;left:0;right:0;bottom:0;z-index:100;display:flex;gap:8px;align-items:flex-start;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line)}
 #dock[hidden]{display:none}
 #dockMount{flex:1;min-width:0}
-#dockMount iframe{width:100%;border:0;border-radius:12px;display:block}
-#dock button{border:1px solid var(--line);background:none;color:var(--text);width:44px;height:44px;border-radius:50%;font-size:16px;cursor:pointer}
+#dockMount iframe{width:100%;border:0;border-radius:12px;display:block;height:80px!important}
+#dock.big #dockMount iframe{height:352px!important}
+#dock .dk{display:flex;flex-direction:column;gap:6px}
+#dock.big #dockSize{transform:rotate(180deg)}
+#dock button{border:1px solid var(--line);background:none;color:var(--text);width:44px;height:40px;border-radius:10px;font-size:16px;cursor:pointer}
 body.docked .wrap{padding-bottom:200px}
 </style>
 </head>
@@ -82,7 +85,7 @@ body.docked .wrap{padding-bottom:200px}
   <div class="tabs" role="tablist"><button data-v="albums" aria-pressed="true">Albums</button><button data-v="songs" aria-pressed="false">Songs</button><button data-v="lists" aria-pressed="false">Every list</button></div>
   <div id="out"></div>
 </div>
-<div id="dock" hidden><div id="dockMount"></div><button id="dockX" aria-label="Close player">✕</button></div>
+<div id="dock" hidden><div id="dockMount"></div><div class="dk"><button id="dockSize" aria-label="Show track list">⌃</button><button id="dockX" aria-label="Close player">✕</button></div></div>
 <script>
 (() => {
 const $ = s => document.querySelector(s);
@@ -160,10 +163,11 @@ function lookup(key, q, kind) {
 /* ---- docked player: same behaviour as the main site ---- */
 let dockCtl = null, dockUri = "";
 const spUri = u => { const m = String(u || "").match(/open\.spotify\.com\/(?:embed\/)?(album|track|playlist)\/([A-Za-z0-9]+)/); return m ? `spotify:${m[1]}:${m[2]}` : ""; };
-function showDock() { $("#dock").hidden = false; document.body.classList.add("docked"); }
+function showDock() { $("#dock").hidden = false; document.body.classList.add("docked"); let big = false; try { big = localStorage.getItem("wl-dockbig") === "1"; } catch {} $("#dock").classList.toggle("big", big); }
+$("#dockSize").onclick = () => { const big = $("#dock").classList.toggle("big"); try { localStorage.setItem("wl-dockbig", big ? "1" : "0"); } catch {} };
 function dockSpotify(uri) {
   if (uri === dockUri) return; dockUri = uri; showDock();
-  const make = API => { if (dockCtl) { dockCtl.loadUri(uri); dockCtl.play(); return; } API.createController($("#dockMount"), {uri, width: "100%", height: 80}, c => { dockCtl = c; c.addListener("ready", () => c.play()); }); };
+  const make = API => { if (dockCtl) { dockCtl.loadUri(uri); dockCtl.play(); return; } const host = document.createElement("div"); $("#dockMount").appendChild(host); API.createController(host, {uri, width: "100%", height: 80}, c => { dockCtl = c; c.addListener("ready", () => c.play()); }); };
   if (window.SpotifyIframeApi) return make(window.SpotifyIframeApi);
   window.onSpotifyIframeApiReady = API => { window.SpotifyIframeApi = API; make(API); };
   if (!document.getElementById("spapi")) { const t = document.createElement("script"); t.id = "spapi"; t.src = "https://open.spotify.com/embed/iframe-api/v1"; t.async = true; document.head.appendChild(t); }

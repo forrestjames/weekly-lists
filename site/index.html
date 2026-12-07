@@ -1693,6 +1693,7 @@ const spUri = url => { const m = String(url).match(/open\.spotify\.com\/(?:embed
 function dockPlay(uri) {
   if (!uri || uri === dockUri) return;
   dockUri = uri; $("#dock").hidden = false; document.body.classList.add("docked");
+  { let big = false; try { big = localStorage.getItem("wl-dockbig") === "1"; } catch {} $("#dock").classList.toggle("big", big); $("#dockSize").setAttribute("aria-label", big ? "Hide track list" : "Show track list"); }
   const make = API => {
     if (dockCtl) { try { dockCtl.loadUri(uri); dockCtl.play(); } catch {} return; }
     const host = document.createElement("div"); $("#dockMount").appendChild(host); API.createController(host, {uri, width: "100%", height: 80}, c => { dockCtl = c; c.addListener("ready", () => { try { c.play(); } catch {} }); });
@@ -1704,7 +1705,7 @@ function dockPlay(uri) {
 function dockClose() {
   try { dockCtl && dockCtl.destroy && dockCtl.destroy(); } catch {}
   dockCtl = null; dockUri = ""; $("#dockMount").innerHTML = ""; $("#dockMount").style.height = "";
-  $("#dock").hidden = true; $("#dock").classList.remove("big"); document.body.classList.remove("docked");
+  $("#dock").hidden = true; document.body.classList.remove("docked");
 }
 function listenFor(artist, title, d) {
   const q = encodeURIComponent(artist + " " + title);
@@ -1909,7 +1910,7 @@ addEventListener("offline", () => toast("You're offline. Showing what was saved 
 addEventListener("online", () => toast("Back online"));
 $("#dlgClose").onclick = () => $("#dlg").close();
 $("#dockX").onclick = dockClose;
-$("#dockSize").onclick = () => { const big = $("#dock").classList.toggle("big"); $("#dockSize").setAttribute("aria-label", big ? "Hide track list" : "Show track list"); };
+$("#dockSize").onclick = () => { const big = $("#dock").classList.toggle("big"); try { localStorage.setItem("wl-dockbig", big ? "1" : "0"); } catch {} $("#dockSize").setAttribute("aria-label", big ? "Hide track list" : "Show track list"); };
 $("#dlg").addEventListener("close", () => { if (history.state?.dlg) history.back(); });
 $("#dlgBody").addEventListener("click", e => {
   const em = e.target.closest("a[data-embed]");
