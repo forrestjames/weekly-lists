@@ -974,7 +974,7 @@ body:not(.landing) .stats{margin-top:6px}
   .landing .front .pics span img{width:100%;height:100%;object-fit:cover}
   .landing .front .go2{padding:13px 16px!important}
 }
-.spemb{flex:1 1 auto;min-width:0;width:100%;height:152px;border:0;border-radius:12px;color-scheme:normal;background:transparent}
+.spemb{flex:1 1 auto;min-width:0;width:100%;min-height:152px}.spemb iframe{width:100%;border:0;border-radius:12px;color-scheme:normal}
 /* Theme toggle: centred square on desktop */
 @media (min-width:761px){#theme{display:inline-grid!important;place-items:center;align-content:center;width:44px!important;height:44px;min-height:44px;padding:0!important;text-align:center;font-size:0;line-height:0;border-radius:8px;flex:none}#theme::before{content:"";width:18px;height:18px;border-radius:50%;border:2px solid currentColor;box-sizing:border-box;background:linear-gradient(90deg,currentColor 50%,transparent 50%)}}
 </style>
@@ -1695,6 +1695,14 @@ function toggleSave(key) {
 /* Listening: one service of your choice. If it has no direct link for this
    record but another does, that one is used. The rest sit in the ... menu. */
 const SVC = {spotify:"Spotify", apple:"Apple Music", other:"Bandcamp"};
+function spEmbed(el, uri) {
+  const box = document.createElement("div"), mount = document.createElement("div");
+  box.className = "spemb"; box.appendChild(mount); el.replaceWith(box);
+  const go = API => API.createController(mount, {uri, width: "100%", height: 152}, c => { c.addListener("ready", () => { try { c.play(); } catch {} }); });
+  if (window.__spApi) return go(window.__spApi);
+  window.onSpotifyIframeApiReady = API => { window.__spApi = API; go(API); };
+  if (!document.getElementById("spapi")) { const sc = document.createElement("script"); sc.id = "spapi"; sc.src = "https://open.spotify.com/embed/iframe-api/v1"; sc.async = true; document.head.appendChild(sc); }
+}
 function listen(a) {
   const i = info(a), q = encodeURIComponent(a.artist + " " + a.title);
   const direct = {spotify: safeUrl(a.links.spotify), apple: safeUrl(i.apple), other: safeUrl(a.links.other)};
@@ -1895,7 +1903,7 @@ $("#dlgClose").onclick = () => $("#dlg").close();
 $("#dlg").addEventListener("close", () => { if (history.state?.dlg) history.back(); });
 $("#dlgBody").addEventListener("click", e => {
   const em = e.target.closest("a[data-embed]");
-  if (em) { e.preventDefault(); const f = document.createElement("iframe"); f.className = "spemb"; f.src = em.dataset.embed; f.height = "152"; f.loading = "lazy"; f.allow = "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"; f.title = "Spotify player"; em.replaceWith(f); return; }
+  if (em) { e.preventDefault(); const m = em.dataset.embed.match(/embed\/(album|track|playlist)\/([A-Za-z0-9]+)/); if (m) spEmbed(em, `spotify:${m[1]}:${m[2]}`); return; }
   const sv = e.target.closest("[data-save]"); if (sv) return toggleSave(sv.dataset.save);
   const sh = e.target.closest("[data-share]"); if (sh) return shareAlbum(sh.dataset.share);
   const t = e.target.closest(".imm-thumbs button"); if (t) return showPic(+t.dataset.i);
