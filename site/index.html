@@ -881,6 +881,12 @@ h1 a:focus-visible{outline:2px solid var(--text);outline-offset:4px}
 .art.fit:has(img){background:var(--panel2)!important}
 .art.fit:has(img) .ph{display:none}
 .mosaic .art.fit img{object-fit:contain;padding:6px}
+
+/* Prev/next sit in their own row above the cover; close is see-through */
+.pn{position:static;padding:14px 14px 0;height:58px;box-sizing:content-box;max-width:1500px;margin:0 auto}
+@media (min-width:761px){.pn{padding-left:clamp(20px,4vw,60px)}}
+.pn button{background:color-mix(in srgb,var(--bg) 70%,transparent)}
+dialog.page .close{background:color-mix(in srgb,var(--bg) 45%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-color:color-mix(in srgb,var(--text) 18%,transparent)}
 </style>
 </head>
 <body>
