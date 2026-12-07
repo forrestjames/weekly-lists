@@ -32,16 +32,6 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      # Preview of the design branch at /preview/. The live root is untouched.
-      - name: Add design preview
-        continue-on-error: true
-        run: |
-          git fetch --depth=1 origin prototype/refined
-          git worktree add ../preview FETCH_HEAD
-          mkdir -p site/preview
-          cp -r ../preview/site/. site/preview/
-          cp -r site/data/. site/preview/data/
-          rm -f site/preview/sw.js
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
