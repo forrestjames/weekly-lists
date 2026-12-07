@@ -915,7 +915,36 @@ dialog.page .close{background:color-mix(in srgb,var(--bg) 45%,transparent);backd
   .page .detail{padding-top:0;min-height:calc(100dvh - 72px)}
   .page .pick p{font-size:clamp(15px,2.1vh,19px)}
 }
+
+/* ===== Type trial (only with ?type=) ===== */
+.typebar{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:50;display:flex;gap:2px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:4px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.typebar a{color:var(--dim);text-decoration:none;font:500 13px/1 var(--ui);padding:10px 12px;border-radius:4px;white-space:nowrap}
+.typebar a[aria-current]{background:var(--text);color:var(--bg)}
+html[data-type="a"]{--ui:"Inter",system-ui,sans-serif}
+html[data-type="a"] :is(h1,.wk-d,.sec h2,.page h3,.learn-head h2,.tile h3,.lp h3,.lp-next b,.imm-cap .t2){font-family:"Archivo",system-ui,sans-serif;font-stretch:78%;font-variation-settings:"wdth" 78;font-weight:700;letter-spacing:-.035em}
+html[data-type="b"]{--ui:"Instrument Sans",system-ui,sans-serif}
+html[data-type="b"] :is(h1,.wk-d,.sec h2,.page h3,.learn-head h2,.tile h3,.lp h3,.lp-next b,.imm-cap .t2){font-family:"Instrument Serif",Georgia,serif;font-weight:400;letter-spacing:-.025em;line-height:.9}
+html[data-type="b"] h1{font-size:clamp(48px,9.4vw,136px)}
+html[data-type="b"] .page h3{font-size:clamp(48px,7vw,120px)}
+html[data-type="c"]{--ui:"Schibsted Grotesk",system-ui,sans-serif}
+html[data-type="c"] :is(h1,.wk-d,.sec h2,.page h3,.learn-head h2,.tile h3,.lp h3,.lp-next b,.imm-cap .t2){font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-variation-settings:"wdth" 75,"opsz" 96;letter-spacing:-.045em}
+html[data-type="c"] .wk-d{font-weight:300;font-variation-settings:"wdth" 100,"opsz" 96}
+html[data-type] .digmode h1,html[data-type] .dig,html[data-type] .front{font-family:inherit}
 </style>
+<script>
+/* Type trial: open the site with ?type=a, b or c to try a headline and body pairing. Nothing changes without it. */
+(function(){
+  var F={a:"Archivo:wdth,wght@62..125,100..900",b:"Instrument+Serif:ital@0;1&family=Instrument+Sans:wdth,wght@75..100,400..700",c:"Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Schibsted+Grotesk:wght@400..800"};
+  var t=(location.search.match(/[?&]type=([abc])\b/)||[])[1]; if(!t) return;
+  document.documentElement.dataset.type=t;
+  var l=document.createElement("link"); l.rel="stylesheet"; l.href="https://fonts.googleapis.com/css2?family="+F[t]+"&display=swap"; document.head.appendChild(l);
+  addEventListener("DOMContentLoaded",function(){
+    var n={"":"Original",a:"A Swiss",b:"B Editorial",c:"C Poster"}, d=document.createElement("div"); d.className="typebar";
+    d.innerHTML=Object.keys(n).map(function(k){return '<a href="?'+(k?"type="+k:"x=1")+location.hash+'"'+(k===t?' aria-current="true"':"")+'>'+n[k]+'</a>'}).join("");
+    document.body.appendChild(d);
+  });
+})();
+</script>
 </head>
 <body>
 <header>
