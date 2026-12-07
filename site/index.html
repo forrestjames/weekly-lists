@@ -887,6 +887,34 @@ h1 a:focus-visible{outline:2px solid var(--text);outline-offset:4px}
 @media (min-width:761px){.pn{padding-left:clamp(20px,4vw,60px)}}
 .pn button{background:color-mix(in srgb,var(--bg) 70%,transparent)}
 dialog.page .close{background:color-mix(in srgb,var(--bg) 45%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-color:color-mix(in srgb,var(--text) 18%,transparent)}
+
+/* Desktop album page fits one screen: cover and text sized from the window height */
+@media (min-width:761px) and (min-height:560px){
+  .page .detail{align-items:center;padding-top:6px;padding-bottom:20px;gap:clamp(24px,4vw,64px);min-height:calc(100dvh - 76px)}
+  .page .side{position:static}
+  .page .side .art{width:min(100%,calc(100dvh - 124px))}
+  .page h3{font-size:clamp(38px,min(6vw,10.5vh),96px);margin-top:1.4vh}
+  .page .by{font-size:clamp(19px,3.2vh,30px);margin:1vh 0 2.6vh}
+  .page .links a.primary{padding:14px 22px}
+  .page .acts{margin-bottom:2.8vh}
+  .page .pick{padding-top:12px;margin-bottom:1.6vh}
+  .page .pick p{font-size:clamp(16px,2.5vh,22px);line-height:1.4;margin-top:8px}
+  .page .facts{padding-top:12px;gap:10px 36px}
+  .page article{display:flex;flex-direction:column}
+  .page article>*{order:5}
+  .page .kicker{order:0}.page h3{order:1}.page .by{order:2}
+  .page .facts{order:3;border-top:0;padding:0;margin:0 0 2.2vh;gap:6px 28px}
+  .page .facts .k{font-size:11px}.page .facts .v{font-size:14px}
+  .page .links{order:4}.page .acts{order:4}
+  .page .picks{order:6}
+  .page h3{font-size:clamp(38px,min(5.6vw,9vh),88px)}
+  .page .links{margin-bottom:8px}.page .acts{margin-bottom:1.4vh}
+  .page .links a.primary{padding:12px 22px}
+  .page .pick{padding-top:8px;margin-bottom:1vh}
+  .page .pick p{margin-top:4px}
+  .page .detail{padding-top:0;min-height:calc(100dvh - 72px)}
+  .page .pick p{font-size:clamp(15px,2.1vh,19px)}
+}
 </style>
 </head>
 <body>
