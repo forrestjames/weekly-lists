@@ -1133,6 +1133,9 @@ body:not(.landing) .dateline b{font-size:13px;font-family:var(--typed);font-weig
 .ysrc li .yt{font-size:16px}
 @media (min-width:900px){.ysrc ol{columns:auto 420px;column-gap:48px}}
 @media (max-width:760px){.yit{grid-template-columns:76px 1fr 44px}.ygrp.big .yit{grid-template-columns:96px 1fr 44px}.ysrc li{grid-template-columns:26px 64px minmax(0,1fr) 40px;gap:12px}}
+/* 8. A genre on every 2026 entry, set like the captions on the weekly covers */
+.yg{display:block;margin-top:5px;font:400 11px/1.2 var(--typed);text-transform:uppercase;letter-spacing:.03em;color:var(--dim);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.yg:empty{display:none}
 </style>
 </head>
 <body>
@@ -1936,12 +1939,14 @@ const yArtTile = (it, kind, key) => { const ink = INKS[yHue(it) % INKS.length]; 
 // The play button always goes to the chosen service: Spotify plays its link (or searches), Apple Music
 // finds the record on click and plays it, Bandcamp opens a search.
 const yGo = (it, kind, key) => { const pref = SVC[store.get("wl-svc", "spotify")] ? store.get("wl-svc", "spotify") : "spotify", L = listenFor(it.artist, it.title, pref === "spotify" ? {spotify: it.spotify} : {}); return `<a class="ygo" data-yk="${esc(key)}" data-kind="${kind}" data-sp="${esc(it.spotify || "")}" href="${esc(L.primary.url)}" target="_blank" rel="noopener" aria-label="Play ${esc(it.title)} on ${esc(L.primary.label)}" title="Play on ${esc(L.primary.label)}"><i class="pi"></i></a>`; };
+const yGenre = it => it.g || it.genre || "";
+const yGenreEl = (it, key) => `<span class="yg" data-yg="${esc(key)}">${esc(yGenre(it))}</span>`;
 const yOpen = new Set();   // which of the published lists are open, so a re-render (new service) keeps them open
 function yRow(it, kind, big) {
   const key = kind + "|" + it.artist + "|" + it.title; yItem[key] = it;
   const lists = Object.entries(it.ranks).sort((x, y) => (x[1] || 999) - (y[1] || 999)).map(([id, r]) => `${esc(Y.src[id].name)}${r ? " #" + r : ""}`).join(" · ");
   return `<div class="yit">${yArtTile(it, kind, key)}
-    <div><div class="yt">${esc(it.title)}</div><div class="ya">${esc(it.artist)}</div>
+    <div><div class="yt">${esc(it.title)}</div><div class="ya">${esc(it.artist)}</div>${yGenreEl(it, key)}
     <details class="yon"><summary>On ${it.n} ${it.n === 1 ? "list" : "lists"}</summary><p>${lists}</p></details></div>
     ${yGo(it, kind, key)}</div>`;
 }
@@ -1949,7 +1954,7 @@ function yRow(it, kind, big) {
 function yLi(r, kind) {
   const it = (r.i != null && Y[kind][r.i]) || {artist: r.artist, title: r.title, ranks: {}, n: 0};
   const key = kind + "|" + it.artist + "|" + it.title; yItem[key] = it;
-  return `<li><b>${r.rank || "·"}</b>${yArtTile(it, kind, key)}<span><span class="yt">${esc(r.title)}</span><span class="ya">${esc(r.artist)}</span></span>${yGo(it, kind, key)}</li>`;
+  return `<li><b>${r.rank || "·"}</b>${yArtTile(it, kind, key)}<span><span class="yt">${esc(r.title)}</span><span class="ya">${esc(r.artist)}</span>${yGenreEl(it, key)}</span>${yGo(it, kind, key)}</li>`;
 }
 function renderYear() {
   const main = $("#main"); $("#stats").innerHTML = "<b>2026 in review</b>";
@@ -1983,13 +1988,19 @@ function renderYear() {
     <div class="ytabs" role="tablist">${[["albums", "Albums"], ["songs", "Songs"], ["lists", "Every list"]].map(([v, l]) => `<button type="button" data-yv="${v}" aria-pressed="${yView === v}">${l}</button>`).join("")}</div>
     ${body}</div>`;
   main.querySelectorAll("details[data-ysrc]").forEach(d => d.addEventListener("toggle", () => d.open ? yOpen.add(d.dataset.ysrc) : yOpen.delete(d.dataset.ysrc)));
-  document.querySelectorAll(".yart[data-yart]").forEach(el => { const c = yArt[el.dataset.yart]; if (c && c.art) return yPaint(el, c.art); yIO ? yIO.observe(el) : yFetchArt(el); });
+  document.querySelectorAll(".yart[data-yart]").forEach(el => { const c = yArt[el.dataset.yart], it = yItem[el.dataset.yart]; if (c && c.genre) yPaintGenre(el.dataset.yart, c.genre); if (c && c.art && (c.genre !== undefined || (it && yGenre(it)))) return yPaint(el, c.art); yIO ? yIO.observe(el) : yFetchArt(el); });
 }
 const yIO = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { yIO.unobserve(e.target); yFetchArt(e.target); } }), {rootMargin: "300px"}) : null;
 function yPaint(el, url) { if (!url || el.querySelector("img")) return; const i = new Image(); i.alt = ""; i.onload = () => { el.appendChild(i); el.querySelectorAll("b,i").forEach(x => { if (x !== i) x.style.visibility = "hidden"; }); }; i.src = url; }
-function yFetchArt(el) { const it = yItem[el.dataset.yart]; if (it && it.art) { yArt[el.dataset.yart] = {art: it.art}; return yPaint(el, it.art); } yLookup(el.dataset.yart, el.dataset.q, el.dataset.kind).then(c => c && yPaint(el, c.art)); }
+// Shows a genre found in the browser on every row of that record that has none yet
+function yPaintGenre(key, g) { if (!g) return; document.querySelectorAll(`.yg[data-yg="${CSS.escape(key)}"]`).forEach(x => { if (!x.textContent) x.textContent = g; }); }
+function yFetchArt(el) {
+  const key = el.dataset.yart, it = yItem[key];
+  if (it && it.art) { yPaint(el, it.art); if (yGenre(it)) return; }
+  yLookup(key, el.dataset.q, el.dataset.kind).then(c => { if (!c) return; if (!(it && it.art)) yPaint(el, c.art); yPaintGenre(key, c.genre); });
+}
 function yLookup(key, q, kind) {
-  if (yArt[key] && yArt[key].apple !== undefined) return Promise.resolve(yArt[key]);
+  if (yArt[key] && yArt[key].genre !== undefined) return Promise.resolve(yArt[key]);   // saved before genres were kept: look again
   const e = kind === "songs" ? "song" : "album", clean = q.replace(/\(.*?\)|\[.*?\]|feat\.?.*$/gi, " ").replace(/\s+/g, " ").trim();
   const go = term => fetch(`https://itunes.apple.com/search?media=music&entity=${e}&limit=10&term=${encodeURIComponent(term)}`).then(r => r.json()).then(j => j.results || []);
   const mbArt = it => kind === "songs" || !it ? Promise.resolve("") : fetch(`https://musicbrainz.org/ws/2/release-group/?query=${encodeURIComponent(`releasegroup:"${it.title}" AND artist:"${it.artist.replace(/ & .*/, "")}"`)}&fmt=json&limit=1`).then(r => r.json()).then(j => { const g = (j["release-groups"] || [])[0]; return g ? `https://coverartarchive.org/release-group/${g.id}/front-500` : ""; }).catch(() => "");
@@ -1997,9 +2008,9 @@ function yLookup(key, q, kind) {
     const w = clean.toLowerCase().split(" ").filter(x => x.length > 2);
     const r = rs.find(x => w.filter(t => ((x.artistName || "") + " " + (x.collectionName || x.trackName || "")).toLowerCase().includes(t)).length >= Math.min(2, w.length));
     const known = yItem[key] && yItem[key].art;
-    if (!r) { const art = known || await mbArt(yItem[key]); if (!art) return null; const c = {art, apple: ""}; yArt[key] = c; ySaveArt(); return c; }
+    if (!r) { const art = known || await mbArt(yItem[key]); const c = {art, apple: "", genre: ""}; yArt[key] = c; ySaveArt(); return art ? c : null; }
     const url = r.collectionViewUrl || r.trackViewUrl || "";
-    const c = {art: known || (r.artworkUrl100 || "").replace("100x100bb", "400x400bb") || await mbArt(yItem[key]), apple: url ? url.replace("https://music.apple.com", "https://embed.music.apple.com").split("&uo=")[0] : ""};
+    const c = {art: known || (r.artworkUrl100 || "").replace("100x100bb", "400x400bb") || await mbArt(yItem[key]), apple: url ? url.replace("https://music.apple.com", "https://embed.music.apple.com").split("&uo=")[0] : "", genre: r.primaryGenreName && r.primaryGenreName !== "Music" ? r.primaryGenreName.toLowerCase() : ""};
     yArt[key] = c; ySaveArt(); return c;
   }).catch(() => null);
 }
