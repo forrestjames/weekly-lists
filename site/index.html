@@ -1859,9 +1859,21 @@ const SVC = {spotify:"Spotify", apple:"Apple Music", other:"Bandcamp"};
 let dockCtl = null, dockUri = "";
 const spUri = url => { const m = String(url).match(/open\.spotify\.com\/(?:embed\/)?(album|track|playlist)\/([A-Za-z0-9]+)/); return m ? `spotify:${m[1]}:${m[2]}` : ""; };
 const onPhone = () => matchMedia("(max-width:760px), (pointer:coarse) and (max-width:1024px)").matches;
+/* Spotify and Apple Music links hand off to their app on a phone. Opened in a new tab, that hand-off
+   leaves an empty tab behind, so on a phone these links open in this tab instead: the app takes
+   them, or, without the app, the web player opens here and Back returns to the list. */
+const isAppLink = u => /^https:\/\/(open\.spotify\.com|(embed\.)?music\.apple\.com)\//.test(String(u));
+function openOut(url) {
+  if (onPhone() && isAppLink(url)) location.assign(url);
+  else window.open(url, "_blank", "noopener");
+}
+document.addEventListener("click", e => {   // plain links: same tab on a phone (runs first, so the page's own handlers still decide)
+  const a = e.target.closest && e.target.closest("a[target=_blank]");
+  if (a && onPhone() && isAppLink(a.href)) a.removeAttribute("target");
+}, true);
 function dockPlay(uri) {
   if (!uri) return;
-  { const m = uri.match(/^spotify:(\w+):(\w+)$/); if (m && onPhone()) { window.open(`https://open.spotify.com/${m[1]}/${m[2]}`, "_blank", "noopener"); return; } }
+  { const m = uri.match(/^spotify:(\w+):(\w+)$/); if (m && onPhone()) { openOut(`https://open.spotify.com/${m[1]}/${m[2]}`); return; } }
   if (uri === dockUri) return;
   { const m = uri.match(/^spotify:(\w+):(\w+)$/); if (m) $("#dockOpen").href = `https://open.spotify.com/${m[1]}/${m[2]}`; }
   dockUri = uri; $("#dock").hidden = false; document.body.classList.add("docked");
@@ -1875,7 +1887,7 @@ function dockPlay(uri) {
   if (!document.getElementById("spapi")) { const sc = document.createElement("script"); sc.id = "spapi"; sc.src = "https://open.spotify.com/embed/iframe-api/v1"; sc.async = true; document.head.appendChild(sc); }
 }
 function dockApple(url) {
-  if (onPhone()) { window.open(url.replace("embed.music.apple.com", "music.apple.com"), "_blank", "noopener"); return; }
+  if (onPhone()) { openOut(url.replace("embed.music.apple.com", "music.apple.com")); return; }
   try { dockCtl && dockCtl.destroy && dockCtl.destroy(); } catch {} dockCtl = null; dockUri = url; $("#dockOpen").href = url.replace("embed.music.apple.com", "music.apple.com");
   $("#dock").hidden = false; document.body.classList.add("docked");
   { let big = false; try { big = localStorage.getItem("wl-dockbig") === "1"; } catch {} $("#dock").classList.toggle("big", big); }
@@ -1991,7 +2003,7 @@ $("#main").addEventListener("click", async e => {
   if (pref === "other") return;
   e.preventDefault();
   const c = it && await yLookup(g.dataset.yk, it.artist + " " + it.title, g.dataset.kind);
-  if (c && c.apple) { dockApple(c.apple); mark(); } else window.open(g.href, "_blank", "noopener");
+  if (c && c.apple) { dockApple(c.apple); mark(); } else openOut(g.href);
 });
 let current = null;
 function showDlg() {
@@ -2129,7 +2141,7 @@ $("#home").onclick = e => { e.preventDefault(); history.pushState(null, "", loca
 $("#chips").onclick = e => { const b = e.target.closest(".chip"); if (!b) return; state.taste = !!b.dataset.t; try { localStorage.setItem("wl-taste", state.taste ? "1" : "0"); } catch {} state.genre = b.dataset.g || ""; refresh(false); };
 $("#main").onclick = e => {
   const em = e.target.closest("a[data-embed]"); if (em) { e.preventDefault(); dockPlay(spUri(em.dataset.embed)); document.querySelectorAll("#main a.on").forEach(x => x.classList.remove("on")); em.classList.add("on"); return; }
-  const pl = e.target.closest("[data-play]"); if (pl) { e.stopPropagation(); const a = state.albums.find(x => x.key === pl.dataset.play); if (a) { const u = listen(a).primary.url, id = spUri(u); if (id) dockPlay(id); else window.open(u, "_blank", "noopener"); } return; }
+  const pl = e.target.closest("[data-play]"); if (pl) { e.stopPropagation(); const a = state.albums.find(x => x.key === pl.dataset.play); if (a) { const u = listen(a).primary.url, id = spUri(u); if (id) dockPlay(id); else openOut(u); } return; }
   const sv = e.target.closest("[data-save]"); if (sv) { e.stopPropagation(); return toggleSave(sv.dataset.save); }
   const mo = e.target.closest("[data-more]"); if (mo) return showMore();
   const go = e.target.closest("[data-go]"); if (go) { state.source = go.dataset.go; state.genre = ""; return refresh(true); }
