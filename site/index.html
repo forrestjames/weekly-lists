@@ -1121,6 +1121,18 @@ body:not(.landing) .dateline b{font-size:13px;font-family:var(--typed);font-weig
 .ysrc li .ya{font-size:14px}
 .ysrc li .ygo{width:40px;height:40px}
 @media (min-width:900px){.ysrc ol{columns:2;column-gap:40px}.ysrc li{break-inside:avoid}}
+/* 7. 2026 in review across the full width of the page, with bigger covers */
+.y26{max-width:none;padding:0 0 140px}
+.ylede,.ymeta,.ypend,.ysub{max-width:72ch}
+.yitems{grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:24px 40px}
+.yit{grid-template-columns:84px 1fr 44px;gap:16px}
+.ygrp.big .yit{grid-template-columns:120px 1fr 44px}
+.ysrc li{grid-template-columns:30px 72px minmax(0,1fr) 40px;gap:14px;padding:10px 0}
+.ysrc li .yart{padding:6px}
+.ysrc li .yart b{font-size:11px}
+.ysrc li .yt{font-size:16px}
+@media (min-width:900px){.ysrc ol{columns:auto 420px;column-gap:48px}}
+@media (max-width:760px){.yit{grid-template-columns:76px 1fr 44px}.ygrp.big .yit{grid-template-columns:96px 1fr 44px}.ysrc li{grid-template-columns:26px 64px minmax(0,1fr) 40px;gap:12px}}
 </style>
 </head>
 <body>
