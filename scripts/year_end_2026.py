@@ -957,7 +957,7 @@ def build(kind):
         for rank, a, t in s["items"]:
             key = akey(a) + "|" + norm(t)
             key = ALIASES.get(key, key)
-            it = items.setdefault(key, dict(artist=a, title=TITLE_OVERRIDE.get(key, t), ranks={}, score=0.0))
+            it = items.setdefault(key, dict(artist=a, title=TITLE_OVERRIDE.get(key, t), ranks={}, score=0.0, _k=key))
             it["ranks"][s["id"]] = rank
             # points: ranked lists give 1 down to ~0 by position; unranked give 0.5
             it["score"] += (1 - (rank - 1) / s["size"]) if rank else 0.5
@@ -1012,7 +1012,61 @@ for it in albums:
 for it in songs:
     d = {akey(k): v for k, v in SPOTIFY_SONGS.items()}.get(akey(it["artist"]))
     if d: it.update(d)
+
+# ---- cover art and Spotify links for every entry --------------------------
+# Results are kept in scripts/year-2026-links.json, so each record is looked up
+# once. With SPOTIFY_CLIENT_ID / SPOTIFY_CLIENT_SECRET set, anything not looked
+# up yet is searched on Spotify.
+# Without them the build uses the saved results only, and the page finds the
+# rest of the covers in the browser.
+LINKS = pathlib.Path(__file__).resolve().parent / "year-2026-links.json"
+def lookup_links(items, kind):
+    try: cache = json.loads(LINKS.read_text())
+    except Exception: cache = {}
+    token = None
+    try:
+        import sys; sys.path.insert(0, str(LINKS.parent.parent)); sys.path.insert(0, str(LINKS.parent))
+        from build_site_data import spotify_token
+        import add_tracks as sp
+        token = spotify_token()
+    except Exception as e:
+        print("Spotify lookup off:", e)
+    for it in items:
+        ck = kind + "|" + it["_k"]
+        if ck not in cache and token and not (it.get("spotify") and it.get("art")):
+            t = "album" if kind == "albums" else "track"
+            try: r = sp.search(token, it["artist"].split(" & ")[0], it["title"].split(" / ")[0], t)
+            except Exception as e: print("lookup failed:", it["artist"], it["title"], e); r = None
+            hit = {}
+            if r:
+                imgs = (r.get("images") or (r.get("album") or {}).get("images") or [])
+                hit["spotify"] = (r.get("external_urls") or {}).get("spotify") or f"https://open.spotify.com/{t}/{r['id']}"
+                if imgs: hit["art"] = imgs[0]["url"]
+            cache[ck] = hit
+        for f, v in cache.get(ck, {}).items():
+            it.setdefault(f, v)
+    if token: LINKS.write_text(json.dumps(dict(sorted(cache.items())), ensure_ascii=False, indent=0) + "\n")
+lookup_links(albums, "albums")
+lookup_links(songs, "songs")
+
+# Each entry of a published list points at its record in albums/songs ("i"),
+# so the list pages can show the same cover and play the same link.
+for kind, items in (("albums", albums), ("songs", songs)):
+    at = {it["_k"]: n for n, it in enumerate(items)}
+    for s in SOURCES.values():
+        if s["kind"] != kind: continue
+        for row in data["lists"][s["id"]]:
+            k = akey(row["artist"]) + "|" + norm(row["title"])
+            n = at.get(ALIASES.get(k, k))
+            if n is not None: row["i"] = n
+
 out = pathlib.Path(__file__).resolve().parent.parent / "site" / "data" / "year-2026.json"
+try:   # keep the "Updated" date when only covers and links changed
+    old = json.loads(out.read_text())
+    if old.get("lists") and [[(r["artist"], r["title"]) for r in v] for v in old["lists"].values()] == [[(r["artist"], r["title"]) for r in v] for v in data["lists"].values()]:
+        data["updated"] = old.get("updated", data["updated"])
+except Exception: pass
+for it in albums + songs: it.pop("_k", None)
 out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
 n_alb = sum(1 for s in SOURCES.values() if s["kind"] == "albums")
 print(f"{n_alb} album lists, {len(albums)} albums; {len(SOURCES)-n_alb} song lists, {len(songs)} songs")
