@@ -1100,6 +1100,27 @@ body:not(.landing) .dateline b{font-size:13px;font-family:var(--typed);font-weig
   .art img[data-u]{opacity:0;transition:opacity 220ms var(--ease)}
   .art img[data-u].in{opacity:1}
 }
+
+/* 6. 2026 in review: covers on every published list, riso prints until (or unless) one arrives,
+   and a play button that goes to the chosen service */
+.yart{border-radius:0;background:var(--ink,var(--panel2));color:var(--inkfg,var(--text));font-family:"Besley",Georgia,serif}
+.yart::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(0,0,0,.2) 1.1px,transparent 1.5px) 0 0/6px 6px;mix-blend-mode:multiply;
+  -webkit-mask:linear-gradient(160deg,#000 10%,transparent 75%);mask:linear-gradient(160deg,#000 10%,transparent 75%)}
+.yart b,.yart i{position:relative}
+.yart i{font-family:var(--typed);font-weight:400}
+.yart img{z-index:1}
+.ysrc ol{counter-reset:none}
+.ysrc li{grid-template-columns:30px 52px minmax(0,1fr) 40px;gap:12px;align-items:center;padding:8px 0;border-top:1px solid color-mix(in srgb,var(--line) 60%,transparent)}
+.ysrc li:first-child{border-top:0}
+.ysrc li>b{font:700 13px/1 var(--typed);color:var(--dim);text-align:right}
+.ysrc li .yart{padding:4px}
+.ysrc li .yart b{font-size:9px;-webkit-line-clamp:3;color:inherit;font-weight:800}
+.ysrc li .yart i{display:none}
+.ysrc li>span{display:grid;gap:1px;min-width:0}
+.ysrc li .yt{font-size:15px}
+.ysrc li .ya{font-size:14px}
+.ysrc li .ygo{width:40px;height:40px}
+@media (min-width:900px){.ysrc ol{columns:2;column-gap:40px}.ysrc li{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -1886,14 +1907,25 @@ let Y = null, yView = "albums"; const yExtra = {albums: 0, songs: 0}, yItem = {}
 const yArt = (() => { try { return JSON.parse(localStorage.getItem("wl-art26b") || "{}"); } catch { return {}; } })();
 const ySaveArt = () => { try { localStorage.setItem("wl-art26b", JSON.stringify(yArt)); } catch {} };
 const yHue = a => { let h = 0; for (const c of a.artist + a.title) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
+// A cover tile: the record's art when there is one, a riso print of the title until then (or if there is none)
+const yArtTile = (it, kind, key) => { const ink = INKS[yHue(it) % INKS.length]; return `<div class="yart" style="--ink:${ink[0]};--inkfg:${ink[1]}" data-yart="${esc(key)}" data-q="${esc(it.artist + " " + it.title)}" data-kind="${kind}"><b>${esc(it.title)}</b><i>${esc(it.artist)}</i></div>`; };
+// The play button always goes to the chosen service: Spotify plays its link (or searches), Apple Music
+// finds the record on click and plays it, Bandcamp opens a search.
+const yGo = (it, kind, key) => { const pref = SVC[store.get("wl-svc", "spotify")] ? store.get("wl-svc", "spotify") : "spotify", L = listenFor(it.artist, it.title, pref === "spotify" ? {spotify: it.spotify} : {}); return `<a class="ygo" data-yk="${esc(key)}" data-kind="${kind}" data-sp="${esc(it.spotify || "")}" href="${esc(L.primary.url)}" target="_blank" rel="noopener" aria-label="Play ${esc(it.title)} on ${esc(L.primary.label)}" title="Play on ${esc(L.primary.label)}"><i class="pi"></i></a>`; };
+const yOpen = new Set();   // which of the published lists are open, so a re-render (new service) keeps them open
 function yRow(it, kind, big) {
   const key = kind + "|" + it.artist + "|" + it.title; yItem[key] = it;
   const lists = Object.entries(it.ranks).sort((x, y) => (x[1] || 999) - (y[1] || 999)).map(([id, r]) => `${esc(Y.src[id].name)}${r ? " #" + r : ""}`).join(" · ");
-  const L = listenFor(it.artist, it.title, {spotify: it.spotify});
-  return `<div class="yit"><div class="yart" style="background:hsl(${yHue(it)} 72% 66%)" data-yart="${esc(key)}" data-q="${esc(it.artist + " " + it.title)}" data-kind="${kind}"><b>${esc(it.title)}</b><i>${esc(it.artist)}</i></div>
+  return `<div class="yit">${yArtTile(it, kind, key)}
     <div><div class="yt">${esc(it.title)}</div><div class="ya">${esc(it.artist)}</div>
     <details class="yon"><summary>On ${it.n} ${it.n === 1 ? "list" : "lists"}</summary><p>${lists}</p></details></div>
-    <a class="ygo" data-yk="${esc(key)}" data-sp="${esc(it.spotify || "")}" href="${esc(L.primary.url)}" target="_blank" rel="noopener" aria-label="Play ${esc(it.title)}"><i class="pi"></i></a></div>`;
+    ${yGo(it, kind, key)}</div>`;
+}
+// One entry of a published list: its rank, the record's cover and a play button for the chosen service
+function yLi(r, kind) {
+  const it = (r.i != null && Y[kind][r.i]) || {artist: r.artist, title: r.title, ranks: {}, n: 0};
+  const key = kind + "|" + it.artist + "|" + it.title; yItem[key] = it;
+  return `<li><b>${r.rank || "·"}</b>${yArtTile(it, kind, key)}<span><span class="yt">${esc(r.title)}</span><span class="ya">${esc(r.artist)}</span></span>${yGo(it, kind, key)}</li>`;
 }
 function renderYear() {
   const main = $("#main"); $("#stats").innerHTML = "<b>2026 in review</b>";
@@ -1916,9 +1948,9 @@ function renderYear() {
       [...by.entries()].sort((a, b) => b[0] - a[0]).map(([n, arr]) => `<section class="ygrp ${n >= 8 ? "big" : ""}"><div class="yhd"><span class="yn">${n}</span><span>of ${nLists} lists</span></div><div class="yitems">${arr.map(i => yRow(i, yView, n >= 8)).join("")}</div></section>`).join("") +
       (min > 1 ? `<button class="ymore" data-ymore>Show ${yView} on ${min - 1} ${min - 1 === 1 ? "list" : "lists"} too</button>` : `<p class="ysub">That is everything: ${items.length} ${yView} in all.</p>`);
   } else {
-    body = `<h2>Every list</h2><p class="ysub">Each source as published.</p>` + ["albums", "songs"].map(k => `<h3>${k === "albums" ? "Albums" : "Songs"}</h3>` + Y.sources.filter(x => x.kind === k).map(x => `<details class="ysrc"><summary>${esc(x.name)}<small>${x.count}${x.count < x.size ? " of " + x.size : ""}</small></summary>
+    body = `<h2>Every list</h2><p class="ysub">Each source as published. Press play to listen on ${esc(SVC[store.get("wl-svc", "spotify")] || "Spotify")}; you can change that in the menu at the top.</p>` + ["albums", "songs"].map(k => `<h3>${k === "albums" ? "Albums" : "Songs"}</h3>` + Y.sources.filter(x => x.kind === k).map(x => `<details class="ysrc" data-ysrc="${esc(x.id)}"${yOpen.has(x.id) ? " open" : ""}><summary>${esc(x.name)}<small>${x.count}${x.count < x.size ? " of " + x.size : ""}</small></summary>
         ${x.note ? `<p class="ynote">${esc(x.note)}</p>` : ""}<a class="yorig" href="${esc(x.url)}" target="_blank" rel="noopener">Open the original list ↗</a>
-        <ol>${Y.lists[x.id].map(r => `<li><b>${r.rank || "·"}</b><span>${esc(r.artist)} – ${esc(r.title)}</span></li>`).join("")}</ol></details>`).join("")).join("");
+        <ol>${Y.lists[x.id].map(r => yLi(r, k)).join("")}</ol></details>`).join("")).join("");
   }
   main.innerHTML = `<div class="y26"><h1 class="yh">2026<br>in review</h1>
     <p class="ylede">Every year-end list I could read, put together. ${top} albums are on ten or more of the ${na} album lists.</p>
@@ -1926,6 +1958,7 @@ function renderYear() {
     <div class="ypend"><b>Not in yet:</b> I couldn't find 2026 lists from The New York Times, The Quietus, Bandcamp Daily or NPR, and The Guardian's albums list was not out. The Guardian's songs list is out but I couldn't read it reliably, so it is left out. Only part of Pitchfork's songs list and the top 20 of Rolling Stone's 100 could be read, so those count for less than they should.</div>
     <div class="ytabs" role="tablist">${[["albums", "Albums"], ["songs", "Songs"], ["lists", "Every list"]].map(([v, l]) => `<button type="button" data-yv="${v}" aria-pressed="${yView === v}">${l}</button>`).join("")}</div>
     ${body}</div>`;
+  main.querySelectorAll("details[data-ysrc]").forEach(d => d.addEventListener("toggle", () => d.open ? yOpen.add(d.dataset.ysrc) : yOpen.delete(d.dataset.ysrc)));
   document.querySelectorAll(".yart[data-yart]").forEach(el => { const c = yArt[el.dataset.yart]; if (c && c.art) return yPaint(el, c.art); yIO ? yIO.observe(el) : yFetchArt(el); });
 }
 const yIO = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { yIO.unobserve(e.target); yFetchArt(e.target); } }), {rootMargin: "300px"}) : null;
@@ -1957,7 +1990,7 @@ $("#main").addEventListener("click", async e => {
   if (pref === "spotify") { if (sp) { e.preventDefault(); dockPlay(sp); mark(); } return; }   // no Spotify link: the button opens a Spotify search
   if (pref === "other") return;
   e.preventDefault();
-  const c = it && await yLookup(g.dataset.yk, it.artist + " " + it.title, g.closest(".yit").querySelector(".yart").dataset.kind);
+  const c = it && await yLookup(g.dataset.yk, it.artist + " " + it.title, g.dataset.kind);
   if (c && c.apple) { dockApple(c.apple); mark(); } else window.open(g.href, "_blank", "noopener");
 });
 let current = null;

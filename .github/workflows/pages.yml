@@ -8,7 +8,7 @@ on:
   # The data action commits with GITHUB_TOKEN, which doesn't trigger push
   # workflows, so redeploy when it finishes.
   workflow_run:
-    workflows: ["Build site data"]
+    workflows: ["Build site data", "Year-end 2026 covers"]
     types: [completed]
   workflow_dispatch:
 

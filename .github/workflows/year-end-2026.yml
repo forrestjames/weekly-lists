@@ -1,0 +1,56 @@
+name: Year-end 2026 covers
+
+# Finds a cover and a Spotify link for every record on the 2026 year-end lists
+# that doesn't have one yet, saves them in scripts/year-2026-links.json and
+# rebuilds site/data/year-2026.json. Each record is only looked up once.
+# Runs when the lists change, once a week, or by hand (Run workflow).
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/year_end_2026.py"
+  workflow_dispatch:
+  schedule:
+    - cron: "41 6 * * 1"
+
+permissions:
+  contents: write
+
+# Shares a queue with "Build site data", so the two never push at once.
+concurrency:
+  group: build-site-data
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PyYAML (build_site_data reads lists.yml)
+        run: pip install --quiet pyyaml
+
+      - name: Build year-2026.json, looking up anything new on Spotify
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+        run: python scripts/year_end_2026.py
+
+      - name: Commit if anything changed
+        run: |
+          git add site/data/year-2026.json
+          [ -f scripts/year-2026-links.json ] && git add scripts/year-2026-links.json
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Year-end 2026: covers and Spotify links"
+          git pull --rebase origin main
+          git push origin HEAD:main
