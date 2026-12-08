@@ -1019,7 +1019,36 @@ for it in songs:
 # up yet is searched on Spotify.
 # Without them the build uses the saved results only, and the page finds the
 # rest of the covers in the browser.
+# Each record also gets "g", a genre to show beside it: its artist's genres on
+# Spotify, or else Apple's genre for the record ("" when neither has one).
 LINKS = pathlib.Path(__file__).resolve().parent / "year-2026-links.json"
+def find_genre(token, sp, it, kind):
+    import time, urllib.request, urllib.parse
+    m = re.search(r"open\.spotify\.com/(album|track)/([A-Za-z0-9]+)", it.get("spotify", ""))
+    if m:
+        try:
+            rec = sp.http("GET", f"{sp.API}/{m[1]}s/{m[2]}", token, tries=2)
+            ids = [a["id"] for a in rec.get("artists", []) if a.get("id")][:2]
+            gs = []
+            for i in ids:
+                for g in sp.http("GET", f"{sp.API}/artists/{i}", token, tries=2).get("genres", []):
+                    if g not in gs: gs.append(g)
+            if gs: return ", ".join(gs[:2])
+        except Exception as e:
+            print("Spotify genre failed:", it["artist"], it["title"], e)
+    try:   # Apple asks for about 20 searches a minute at most
+        time.sleep(3)
+        q = urllib.parse.urlencode({"term": it["artist"] + " " + it["title"].split(" / ")[0], "media": "music", "entity": "album" if kind == "albums" else "song", "limit": 10})
+        with urllib.request.urlopen("https://itunes.apple.com/search?" + q, timeout=20) as r:
+            res = json.loads(r.read()).get("results", [])
+        a, t = norm(it["artist"].split(" & ")[0]), norm(it["title"].split(" / ")[0])
+        for x in res:
+            if a in norm(x.get("artistName", "")) and t[:12] in norm(x.get("collectionName", "") + x.get("trackName", "")):
+                g = x.get("primaryGenreName", "")
+                return "" if g in ("Music",) else g.lower()
+    except Exception as e:
+        print("Apple genre failed:", it["artist"], it["title"], e)
+    return ""
 def lookup_links(items, kind):
     try: cache = json.loads(LINKS.read_text())
     except Exception: cache = {}
@@ -1045,6 +1074,8 @@ def lookup_links(items, kind):
             cache[ck] = hit
         for f, v in cache.get(ck, {}).items():
             it.setdefault(f, v)
+        if token and "g" not in cache.get(ck, {}):
+            it["g"] = cache.setdefault(ck, {})["g"] = find_genre(token, sp, it, kind)
     if token: LINKS.write_text(json.dumps(dict(sorted(cache.items())), ensure_ascii=False, indent=0) + "\n")
 lookup_links(albums, "albums")
 lookup_links(songs, "songs")
