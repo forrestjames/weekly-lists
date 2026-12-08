@@ -1006,12 +1006,106 @@ body.docked{padding-bottom:110px}
 body.docked #dlgBody{padding-bottom:110px}
 dialog.page[open]:not(:modal){position:fixed;inset:0;z-index:40;overflow:auto}
 a.primary.on{opacity:.75}
+
+/* ===== Swiss / riso pass: poster masthead with a dateline, two-tier nav, print covers,
+   list marks in the caption, dated section heads, ink placeholders. ===== */
+:root{--typed:"Courier Prime","Courier New",monospace;--ease:cubic-bezier(.2,0,0,1)}
+
+/* 1. Masthead: the title is the poster, the dateline sits on the same baseline grid */
+header{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:10px 40px}
+h1{font-weight:760;letter-spacing:-.065em}
+.landing h1{font-size:clamp(64px,12.4vw,190px);line-height:.78;margin-left:-.04em;padding-bottom:.14em;white-space:nowrap}
+.mast-side{display:grid;justify-items:end;gap:10px;text-align:right;min-width:0}
+.dateline{margin:0;display:grid;justify-items:end;gap:4px;font:400 13px/1.3 var(--typed);color:var(--dim)}
+.dateline b{font:760 clamp(30px,3.6vw,56px)/.85 var(--ui);letter-spacing:-.06em;color:var(--text)}
+.landing .stats{display:block}
+.stats{font:400 12px/1.4 var(--typed);letter-spacing:0}
+.stats b{font-weight:700}
+body:not(.landing) .dateline{display:flex;align-items:baseline;gap:8px}
+body:not(.landing) .dateline b{font-size:13px;font-family:var(--typed);font-weight:700;letter-spacing:0;line-height:1.3}
+.digmode .mast-side,.learnmode .dateline,.yearmode .dateline{display:none}
+.landing .front{height:calc(100svh - 360px)}
+@media (max-width:760px){
+  header{display:block}
+  .landing h1{font-size:clamp(44px,15vw,88px);padding-bottom:.1em}
+  .mast-side{justify-items:start;text-align:left;margin-top:14px;gap:4px}
+  .dateline,body:not(.landing) .dateline{display:flex;align-items:baseline;gap:8px}
+  .dateline b,body:not(.landing) .dateline b{font:700 13px/1.3 var(--typed);letter-spacing:0}
+  .landing .stats{display:none}
+  .landing .front{height:calc(100svh - 230px)}
+  .search,#moreBtn{border-radius:0}
+}
+
+/* 2. Navigation: a heavy rule, square list swatches, music lists apart from everything else;
+   the tools below drop their boxes and line up at one height */
+.controls{border-top:3px solid var(--text)}
+#source.seg .dot{width:9px;height:9px;border-radius:0;margin-right:8px;vertical-align:0}
+#source.seg button{transition:color 80ms linear}
+#source.seg button[aria-selected="true"]{border-bottom-width:3px}
+.tabsep{flex:none;align-self:center;width:1px;height:20px;background:var(--line);margin:0 12px}
+@media (min-width:761px){
+  .controls-inner{gap:8px 28px}
+  .search{height:40px;min-height:40px;background:none;border:0;border-radius:0;box-shadow:inset 0 -1px 0 var(--line);padding:0 2px;font-size:15px}
+  .search:focus{outline:0;box-shadow:inset 0 -2px 0 var(--text)}
+  .search:focus-visible{outline:0}
+  #view.seg{background:none;padding:0;gap:0;border-radius:0}
+  #view.seg button{min-height:40px;border-radius:0;padding:0 12px;background:none;color:var(--dim);box-shadow:inset 0 -1px 0 var(--line)}
+  #view.seg button:hover{color:var(--text)}
+  #view.seg button[aria-pressed="true"]{background:none;color:var(--text);box-shadow:inset 0 -3px 0 var(--text)}
+  #more select{height:40px;min-height:40px;border:0;border-radius:0;box-shadow:inset 0 -1px 0 var(--line);background-color:transparent;background-position:right 4px center;padding:0 26px 0 2px;font-size:14px}
+  #more select:hover{box-shadow:inset 0 -1px 0 var(--text)}
+  #theme{width:40px!important;height:40px!important;min-height:40px;border-radius:0!important;background:none!important;border:1px solid var(--line)!important}
+  #theme:hover{border-color:var(--text)!important}
+  .size{font:400 12px/1 var(--typed)}
+  .chip{border-radius:0}
+}
+
+/* 3. Covers: square, printed, no stickers. The lists a record is on live in the caption. */
+.grid .art,.sk i{border-radius:0}
+.grid .art{outline-color:color-mix(in srgb,var(--text) 10%,transparent)}
+.grid .art .badges,.grid .both-flag{display:none}
+.grid .card:hover .art,.grid .card:focus-within .art{transform:translateY(-2px);filter:none}
+.grid .art{transition:transform 120ms var(--ease)}
+.grid .card:hover .meta .t{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.newtag{border-radius:0!important;font:700 11px/1 var(--typed)!important;text-transform:uppercase;letter-spacing:.04em;padding:5px 7px!important;left:0!important;bottom:0!important}
+.meta{padding-top:12px}
+.meta .t{font-size:15px;font-weight:640;letter-spacing:-.02em;line-height:1.2}
+.meta .a{font-size:14px;color:var(--text);opacity:.72;margin-top:2px}
+.meta .g{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px;opacity:1;font:400 12px/1 var(--typed);color:var(--dim);text-transform:uppercase;letter-spacing:.03em}
+.meta .g>span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.marks{display:inline-flex;align-items:center;gap:3px;flex:none}
+.mk{display:block;width:10px;height:10px;background:var(--text)}
+.marks b{font:700 11px/1 var(--typed);color:var(--text);margin-left:5px;letter-spacing:.02em}
+.mosaic .marks,.list .marks{display:none}
+
+/* 4. Dated sections: a heavy numeral on a heavy rule, the day and week set like a timetable */
+.wk{grid-template-columns:auto 1fr auto;gap:18px;border-top:3px solid var(--text);padding:12px 0 22px}
+.wk-d{font-weight:760;letter-spacing:-.075em;line-height:.76;font-size:clamp(64px,9vw,136px);margin-left:-.04em}
+.wk-m{display:grid;gap:2px;font:400 13px/1.3 var(--typed);color:var(--dim);padding-bottom:4px}
+.wk-m b{font:640 clamp(17px,1.6vw,22px)/1.1 var(--ui);letter-spacing:-.025em;color:var(--text)}
+.wk-n{font:400 13px/1.3 var(--typed);color:var(--dim);text-align:right;padding-bottom:4px}
+.wkgrp{margin-bottom:clamp(56px,6vw,88px)}
+@media (max-width:760px){.wk{gap:12px}.wk-d{font-size:64px}}
+
+/* 5. Ink placeholders: until a cover arrives (or if there is none) it's a riso print, not a gradient */
+.art .ph{background:var(--ink,var(--panel2))!important;color:var(--inkfg,var(--text));text-shadow:none;align-items:flex-end;padding:12px;
+  font:800 clamp(15px,1.6vw,22px)/1.02 "Besley",Georgia,serif;letter-spacing:-.02em;overflow:hidden}
+.art .ph::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(0,0,0,.2) 1.1px,transparent 1.5px) 0 0/7px 7px;mix-blend-mode:multiply;
+  -webkit-mask:linear-gradient(160deg,#000 10%,transparent 75%);mask:linear-gradient(160deg,#000 10%,transparent 75%)}
+.art .ph span{position:relative;padding-bottom:.1em;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.mosaic .art .ph,.list .art .ph{font-size:11px;padding:6px}
+.art.fit .ph{font-size:clamp(14px,1.4vw,19px)}
+.sk i{animation:none;background:var(--panel2) radial-gradient(circle,color-mix(in srgb,var(--text) 14%,transparent) 1.1px,transparent 1.5px) 0 0/7px 7px}
+@media (prefers-reduced-motion:no-preference){
+  .art img[data-u]{opacity:0;transition:opacity 220ms var(--ease)}
+  .art img[data-u].in{opacity:1}
+}
 </style>
 </head>
 <body>
 <header>
   <h1><a href="./" id="home" aria-label="Weekly Lists, back to start">Weekly Lists</a> <span id="subtitle"></span></h1>
-  <div class="stats" id="stats"></div>
+  <div class="mast-side"><p class="dateline" id="dateline"></p><div class="stats" id="stats"></div></div>
 </header>
 
 <div class="controls">
@@ -1486,10 +1580,14 @@ function filtered() {
 }
 
 /* ---------- rendering ---------- */
+// Riso inks for covers that haven't loaded (or don't exist): flat spot colour, halftone, the title in type.
+const INKS = [["#ff48b0","#141414"],["#ffe800","#141414"],["#00838a","#f4f2ee"],["#ff6c2f","#141414"],["#0078bf","#f4f2ee"],["#3d5588","#f4f2ee"],["#f15060","#141414"],["#00a95c","#141414"],["#914e72","#f4f2ee"]];
+const listMarks = a => a.design ? "" : `<span class="marks" aria-label="${esc(a.lists.map(l => SRC[l].name).join(", "))}">${a.lists.map(l => `<i class="mk ${l}" title="${esc(SRC[l].name)}"></i>`).join("")}${a.lists.length > 1 ? `<b>${a.lists.length} lists</b>` : ""}</span>`;
 function artHTML(a, withBadges=true) {
   const u = artOf(a), h = hue(a.key);
-  const ph = `<div class="ph" style="background:linear-gradient(135deg,hsl(${h} 45% 32%),hsl(${(h+50)%360} 55% 20%))">${esc(a.title)}</div>`;
-  const img = u ? `<img src="${esc(u.replace("600x600","400x400"))}" data-k="${esc(a.key)}" data-u="${esc(u)}" alt="" width="400" height="400" loading="lazy" decoding="async" onerror="artFailed(this)">` : "";
+  const ink = INKS[h % INKS.length];
+  const ph = `<div class="ph" style="--ink:${ink[0]};--inkfg:${ink[1]}"><span>${esc(a.title)}</span></div>`;
+  const img = u ? `<img src="${esc(u.replace("600x600","400x400"))}" data-k="${esc(a.key)}" data-u="${esc(u)}" alt="" width="400" height="400" loading="lazy" decoding="async" onload="this.classList.add('in')" onerror="artFailed(this)">` : "";
   const dots = withBadges && !a.design ? `<div class="badges">${a.lists.map(l=>`<span class="badge ${l}" title="${esc(SRC[l].name)}"></span>`).join("")}</div>${a.lists.length>1?`<span class="both-flag">${a.lists.length} LISTS</span>`:""}` : "";
   const nw = withBadges && isNew(a) ? `<span class="newtag">New</span>` : "";
   return `<div class="art${a.design ? " fit" : ""}">${ph}${img}${dots}${nw}</div>`;
@@ -1499,7 +1597,7 @@ function cardHTML(a) {
   // a real button inside a wrapper, so the heart is its own control
   return `<div class="card" role="group" data-k="${esc(a.key)}" style="position:relative">
     <button class="card-open" type="button" data-k="${esc(a.key)}" title="${esc(a.artist)} — ${esc(a.title)}" style="all:unset;cursor:pointer;display:block;width:100%">${artHTML(a)}
-    <div class="meta"><div class="t">${esc(a.title)}</div><div class="a">${esc(a.artist)}</div><div class="g">${esc(genreOf(a)||" ")}</div></div></button>${heartBtn(a)}</div>`;
+    <div class="meta"><div class="t">${esc(a.title)}</div><div class="a">${esc(a.artist)}</div><div class="g"><span>${esc(genreOf(a)||" ")}</span>${listMarks(a)}</div></div></button>${heartBtn(a)}</div>`;
 }
 /* Where a pick came from. A pick's own "source_url" (the exact article) wins.
    Otherwise each name in its "source" text that matches a publication below
@@ -1527,7 +1625,19 @@ function sourceLink(p) {
 }
 const fmtDate = d => new Date(d+"T12:00:00").toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"});
 
+function isoWeek(d) {
+  const t = new Date(d + "T12:00:00Z"); t.setUTCDate(t.getUTCDate() + 4 - (t.getUTCDay() || 7));
+  return Math.ceil(((t - Date.UTC(t.getUTCFullYear(), 0, 1)) / 864e5 + 1) / 7);
+}
+function dateline() {
+  const el = $("#dateline"); if (!el) return;
+  const last = state.albums.reduce((m, a) => a.latest > m ? a.latest : m, "");
+  if (!last) { el.textContent = ""; return; }
+  const dt = new Date(last + "T12:00:00");
+  el.innerHTML = `<b>Week ${isoWeek(last)}</b><span>${dt.toLocaleDateString("en-GB", {day: "numeric", month: "long", year: "numeric"})}</span>`;
+}
 function render() {
+  dateline();
   document.body.classList.toggle("digmode", isDig());
   document.body.classList.toggle("learnpage", state.source === "learn");
   document.body.classList.toggle("landing", state.source === "all" && !state.q && !state.genre && state.view === "grid" && !!Object.keys(DIG)[0]);
@@ -1558,7 +1668,7 @@ function render() {
     for (const a of items) { if (!cur || cur.d !== a.added) groups.push(cur = {d: a.added, list: []}); cur.list.push(a); }
     const total = new Map(); all.forEach(a => total.set(a.added, (total.get(a.added) || 0) + 1));
     html = groups.map(g => { const dt = new Date(g.d + "T00:00:00");
-      return `<section class="wkgrp"><div class="wk"><span class="wk-d">${dt.getDate()}</span><span class="wk-m">${dt.toLocaleDateString("en-GB", {month: "long"})}<br>${dt.getFullYear()}</span><span class="wk-n">${total.get(g.d)} ${isDesign() ? "picks" : "albums"}</span></div><div class="grid">${g.list.map(cardHTML).join("")}</div></section>`; }).join("");
+      return `<section class="wkgrp"><div class="wk"><span class="wk-d">${dt.getDate()}</span><span class="wk-m"><b>${dt.toLocaleDateString("en-GB", {weekday: "long"})}</b>${dt.toLocaleDateString("en-GB", {month: "long"})} ${dt.getFullYear()}</span><span class="wk-n">Week ${isoWeek(g.d)}<br>${total.get(g.d)} ${isDesign() ? "picks" : "albums"}</span></div><div class="grid">${g.list.map(cardHTML).join("")}</div></section>`; }).join("");
   }
   else if (state.view === "grid") html = `<div class="grid">${items.map(cardHTML).join("")}</div>`;
   else if (state.view === "mosaic") html = `<div class="mosaic">${items.map(a=>`<button class="card" data-k="${esc(a.key)}" title="${esc(a.artist)} — ${esc(a.title)}">${artHTML(a,false)}</button>`).join("")}</div>`;
@@ -2073,7 +2183,7 @@ function buildTabs() {
   const safe = c => /^#[0-9a-f]{3,8}$/i.test(c || "") ? c : "";
   for (const [id, e] of Object.entries(SRC)) {
     const c = safe(e.colour); if (!c || !/^[a-z0-9_-]+$/i.test(id)) continue;
-    css.push(`:root{--${id}:${c}} .badge.${id}{background:${c}} .src-tag.${id},.who.${id}{color:${c}} .pick.${id}{border-color:${c}}`);
+    css.push(`:root{--${id}:${c}} .badge.${id},.mk.${id}{background:${c}} .src-tag.${id},.who.${id}{color:${c}} .pick.${id}{border-color:${c}}`);
   }
   let st = document.getElementById("list-colours");
   if (!st) { st = document.createElement("style"); st.id = "list-colours"; document.head.appendChild(st); }
@@ -2084,6 +2194,7 @@ function buildTabs() {
     digs.map(id => tab(id, SRC[id].name, safe(SRC[id].colour) || `var(--${id})`)).join("") +
     MUSIC.map(id => tab(id, SRC[id].name, safe(SRC[id].colour) || `var(--${id})`)).join("") +
     (MUSIC.length > 1 ? tab("both", MUSIC.length > 2 ? "On 2+ lists" : "On both", "var(--both)") : "") +
+    `<span class="tabsep" aria-hidden="true"></span>` +
     (LEARN.length ? tab("learn", "Music Learning", "#2E3A8C") : "") +
     design.map(id => tab(id, SRC[id].name, safe(SRC[id].colour) || "var(--design)")).join("") +
     (saved.size ? tab("saved", `Saved (${saved.size})`, "#ff6b81") : "") +
