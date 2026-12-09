@@ -1021,21 +1021,29 @@ for it in songs:
 # rest of the covers in the browser.
 # Each record also gets "g", a genre to show beside it: its artist's genres on
 # Spotify, or else Apple's genre for the record ("" when neither has one).
+# A run stops starting new lookups after BUDGET seconds and saves what it has,
+# so a big backlog is worked through over a few runs instead of one long one.
+# If Spotify or Apple starts refusing (rate limits), that service is left alone
+# for the rest of the run.
 LINKS = pathlib.Path(__file__).resolve().parent / "year-2026-links.json"
+import time as _time
+BUDGET, T0, OFF = 12 * 60, _time.time(), set()
+def out_of_time(): return _time.time() - T0 > BUDGET
 def find_genre(token, sp, it, kind):
     import time, urllib.request, urllib.parse
-    m = re.search(r"open\.spotify\.com/(album|track)/([A-Za-z0-9]+)", it.get("spotify", ""))
+    m = None if "spotify" in OFF else re.search(r"open\.spotify\.com/(album|track)/([A-Za-z0-9]+)", it.get("spotify", ""))
     if m:
         try:
-            rec = sp.http("GET", f"{sp.API}/{m[1]}s/{m[2]}", token, tries=2)
+            rec = sp.http("GET", f"{sp.API}/{m[1]}s/{m[2]}", token, tries=1)
             ids = [a["id"] for a in rec.get("artists", []) if a.get("id")][:2]
             gs = []
             for i in ids:
-                for g in sp.http("GET", f"{sp.API}/artists/{i}", token, tries=2).get("genres", []):
+                for g in sp.http("GET", f"{sp.API}/artists/{i}", token, tries=1).get("genres", []):
                     if g not in gs: gs.append(g)
             if gs: return ", ".join(gs[:2])
         except Exception as e:
-            print("Spotify genre failed:", it["artist"], it["title"], e)
+            print("Spotify genre failed, not using Spotify for the rest of this run:", it["artist"], it["title"], e, flush=True); OFF.add("spotify")
+    if "apple" in OFF: return None
     try:   # Apple asks for about 20 searches a minute at most
         time.sleep(3)
         q = urllib.parse.urlencode({"term": it["artist"] + " " + it["title"].split(" / ")[0], "media": "music", "entity": "album" if kind == "albums" else "song", "limit": 10})
@@ -1047,7 +1055,8 @@ def find_genre(token, sp, it, kind):
                 g = x.get("primaryGenreName", "")
                 return "" if g in ("Music",) else g.lower()
     except Exception as e:
-        print("Apple genre failed:", it["artist"], it["title"], e)
+        print("Apple genre failed, not using Apple for the rest of this run:", it["artist"], it["title"], e, flush=True); OFF.add("apple")
+        return None
     return ""
 def lookup_links(items, kind):
     try: cache = json.loads(LINKS.read_text())
@@ -1074,11 +1083,17 @@ def lookup_links(items, kind):
             cache[ck] = hit
         for f, v in cache.get(ck, {}).items():
             it.setdefault(f, v)
-        if token and "g" not in cache.get(ck, {}):
-            it["g"] = cache.setdefault(ck, {})["g"] = find_genre(token, sp, it, kind)
+        if token and "g" not in cache.get(ck, {}) and not out_of_time() and len(OFF) < 2:
+            g = find_genre(token, sp, it, kind)
+            if g is not None:   # None: no answer this run, so try again next run
+                it["g"] = cache.setdefault(ck, {})["g"] = g
+                done = sum("g" in v for v in cache.values())
+                if done % 25 == 0: print(f"genres: {done} looked up, {_time.time() - T0:.0f}s", flush=True)
     if token: LINKS.write_text(json.dumps(dict(sorted(cache.items())), ensure_ascii=False, indent=0) + "\n")
 lookup_links(albums, "albums")
 lookup_links(songs, "songs")
+_left = sum(1 for k, items in (("albums", albums), ("songs", songs)) for it in items if "g" not in it and "genre" not in it)
+print(f"Genres still to look up: {_left}" + (" (stopped at the time limit; the next run carries on)" if out_of_time() else ""), flush=True)
 
 # Each entry of a published list points at its record in albums/songs ("i"),
 # so the list pages can show the same cover and play the same link.

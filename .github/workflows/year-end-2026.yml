@@ -36,10 +36,11 @@ jobs:
         run: pip install --quiet pyyaml
 
       - name: Build year-2026.json, looking up anything new on Spotify
+        timeout-minutes: 20
         env:
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
-        run: python scripts/year_end_2026.py
+        run: python -u scripts/year_end_2026.py
 
       - name: Commit if anything changed
         run: |
