@@ -1027,7 +1027,7 @@ for it in songs:
 # for the rest of the run.
 LINKS = pathlib.Path(__file__).resolve().parent / "year-2026-links.json"
 import time as _time
-BUDGET, T0, OFF = 12 * 60, _time.time(), set()
+BUDGET, T0, OFF, MISSES = 12 * 60, _time.time(), set(), {"apple": 0}
 def out_of_time(): return _time.time() - T0 > BUDGET
 def find_genre(token, sp, it, kind):
     import time, urllib.request, urllib.parse
@@ -1044,20 +1044,25 @@ def find_genre(token, sp, it, kind):
         except Exception as e:
             print("Spotify genre failed, not using Spotify for the rest of this run:", it["artist"], it["title"], e, flush=True); OFF.add("spotify")
     if "apple" in OFF: return None
-    try:   # Apple asks for about 20 searches a minute at most
-        time.sleep(3)
+    for attempt in range(2):   # Apple asks for about 20 searches a minute at most; a 5xx gets one more try
+      try:
+        time.sleep(3 if attempt == 0 else 10)
         q = urllib.parse.urlencode({"term": it["artist"] + " " + it["title"].split(" / ")[0], "media": "music", "entity": "album" if kind == "albums" else "song", "limit": 10})
         with urllib.request.urlopen("https://itunes.apple.com/search?" + q, timeout=20) as r:
             res = json.loads(r.read()).get("results", [])
+        MISSES["apple"] = 0
         a, t = norm(it["artist"].split(" & ")[0]), norm(it["title"].split(" / ")[0])
         for x in res:
             if a in norm(x.get("artistName", "")) and t[:12] in norm(x.get("collectionName", "") + x.get("trackName", "")):
                 g = x.get("primaryGenreName", "")
                 return "" if g in ("Music",) else g.lower()
-    except Exception as e:
-        print("Apple genre failed, not using Apple for the rest of this run:", it["artist"], it["title"], e, flush=True); OFF.add("apple")
-        return None
-    return ""
+        return ""
+      except Exception as e:
+        print("Apple genre failed:", it["artist"], it["title"], e, flush=True)
+    MISSES["apple"] += 1
+    if MISSES["apple"] >= 3:   # three records in a row: Apple is refusing, leave it for this run
+        print("Not using Apple for the rest of this run", flush=True); OFF.add("apple")
+    return None
 def lookup_links(items, kind):
     try: cache = json.loads(LINKS.read_text())
     except Exception: cache = {}
