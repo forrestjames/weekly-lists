@@ -138,6 +138,7 @@ lists:
   - id: dig
     name: The Weekly Dig
     type: dig
+    shops_first: true   # build from London shop stock first (see "How to dig" in scripts/lists.py)
     day: friday
     colour: "#e8b04a"
     playlist_name: The Weekly Dig — Archive
@@ -199,16 +200,17 @@ lists:
       interesting basslines, warm analogue sounds, soulful vocals and records
       that could inspire my own compositions.
     sources:
-      - "London record shops: browse new arrivals, staff recommendations, genre collections, charts and second-hand listings."
-      - "Sounds of the Universe: https://soundsoftheuniverse.com/ (African funk, rare grooves, global jazz, reggae, disco, soul and international music; associated with Soul Jazz Records)"
-      - "Honest Jon's: https://honestjons.com/ (African musical heritage, highlife, jazz, reggae, traditional music and obscure international recordings)"
-      - "Eldica Records: https://hced.co.uk/tenant/eldica/ (vintage African and Caribbean records, funk, soul, breaks and rare grooves; check its social channels and online listings where available)"
-      - "Yo-Yo Records: https://www.yoyorecordslondon.com/ and https://www.instagram.com/yoyorecordslondon/ (original pressings, African music, Brazilian funk, disco, boogie and collectable rare grooves; much of its stock is on Instagram rather than its website)"
-      - "BBE Record Store: https://bbemusic.com/bbe-store (African disco, jazz, soulful house, funk and contemporary global music)"
-      - "Peckham Soul: https://peckhamsoul.com/collections/music (obscure Afrobeat, soul, contemporary jazz, Latin music, electronica and rare funk)"
-      - "Phonica Records: https://www.phonicarecords.com/ (underground dance music, Afro-house, electronic, disco edits, DJ-friendly and experimental club music)"
-      - "Kingsland Records: https://www.kingslandrecords.com/ (African music, tropical sounds, reggae, dub, Brazilian music and original pressings)"
-      - "Independent labels: monitor new releases, forthcoming releases, back catalogues, compilations and reissues."
+      # London shops come first: the Dig is built from what is in their racks
+      # this week. The URLs below are the pages that can actually be read.
+      - "LONDON SHOP: Honest Jon's (Portobello Road W10 and Coal Drops Yard N1C). Latest arrivals, four pages: https://honestjons.com/shop/latest_100_arrivals then /2, /3 and /4 on the end. Also https://honestjons.com/shop/category/Outernational, /Soul_Funk, /Jazz, /Reggae and /Dance"
+      - "LONDON SHOP: Kingsland Records (492 Kingsland Road, Dalston E8). Shopify, so read the stock as JSON, newest first: https://www.kingslandrecords.com/collections/new-arrivals/products.json?limit=250 and https://www.kingslandrecords.com/collections/world-tropical/products.json?limit=250 (also /funk-soul, /jazz, /reggae, /electronic). Skip products whose variants are not available"
+      - "LONDON SHOP: Peckham Soul (Peckham SE15). Shopify: https://peckhamsoul.com/collections/music/products.json?limit=250 (newest products first by created_at; skip ones not available)"
+      - "LONDON SHOP: Sounds of the Universe (Broadwick Street, Soho W1F): https://soundsoftheuniverse.com/ (home page lists reggae and Soul Jazz arrivals; product pages at /product/... sometimes read when the section pages return 403)"
+      - "LONDON SHOP: Phonica Records (Poland Street, Soho W1F): https://www.phonicarecords.com/ home page only (Essentials and Pre-orders). Its genre pages are a JavaScript redirect and come back empty"
+      - "LONDON SHOP: BBE Record Store: https://bbemusic.com/bbe-store"
+      - "LONDON SHOP: Eldica (behind Dalston Junction) and Yo-Yo Records: stock is mostly on Instagram, which can't be read; try https://www.yoyorecordslondon.com/ and note the result"
+      - "Other London shops worth trying when the ones above are thin: Kristina Records (Dalston) and Love Vinyl (Hoxton). Find their stock pages by search and say in sources_checked what you found"
+      - "Labels, for branching out from what the shops stock (same label, artist, scene or catalogue) and for track details, links and players. Not a starting point."
       - "Analog Africa: https://analogafrica.bandcamp.com/"
       - "Soundway Records: https://soundwayrecords.com/ and https://soundwayrecords.bandcamp.com/"
       - "Mr Bongo: https://www.mrbongo.com/collections/classic-african and https://mrbongo.bandcamp.com/"
@@ -218,11 +220,16 @@ lists:
       - "Habibi Funk: https://habibifunkrecords.bandcamp.com/"
       - "Nyege Nyege Tapes: https://nyegenyegetapes.bandcamp.com/"
       - "Soul Jazz Records: https://soundsoftheuniverse.com/sjr/ and https://souljazzrecords.bandcamp.com/"
-      - "To supplement, verify releases and find playable versions: Bandcamp, Discogs, NTS Radio, Worldwide FM, Resident Advisor, Juno Records, Rush Hour, Boomkat, Bleep, African Music Archive. Look at DJ tracklists, specialist radio shows and mixes where track listings are available."
+      - "Only to verify releases and find playable versions: Bandcamp, Discogs, NTS Radio, Worldwide FM, Resident Advisor, Juno Records, Rush Hour, Boomkat, Bleep, African Music Archive. Look at DJ tracklists, specialist radio shows and mixes where track listings are available."
     notes: >
-      Gradually expand the sources when you find other credible independent
-      labels or record shops that fit my taste, and name any new ones in
-      "sources_checked". Never silently skip inaccessible sources.
+      London record shops drive the Dig. Start from what is in stock in their
+      racks this week, and spread the picks across at least four London shops,
+      with no more than a third of the shop-sourced picks from any one shop.
+      Branch out from there to labels, Bandcamp and radio only to follow a lead
+      a shop record gave you. Gradually expand the sources when you find other
+      credible independent London shops or labels that fit my taste, and name
+      any new ones in "sources_checked". Never silently skip inaccessible
+      sources.
     # Write your favourites and feedback here and every run takes it into
     # account. For example: "Loved the Ethiopian jazz on Vol. 002. Less
     # amapiano." Leave empty if nothing to say.
