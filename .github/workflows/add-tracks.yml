@@ -2,6 +2,8 @@ name: Add picks to Spotify
 
 on:
   push:
+    # Only main: a pull request's branch mustn't touch the Spotify playlists
+    branches: [main]
     paths:
       - "picks/**/*.json"
   workflow_dispatch:

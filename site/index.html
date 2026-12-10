@@ -1184,6 +1184,10 @@ body:not(.landing) .dateline b{font-size:13px;font-family:var(--typed);font-weig
 @keyframes landed{0%,60%{background:color-mix(in srgb,var(--side) 20%,transparent);box-shadow:inset 6px 0 0 var(--side)}100%{background:transparent;box-shadow:inset 0 0 0 transparent}}
 @media (prefers-reduced-motion:reduce){.arc a.pt .dot{transition:none}.trk.landed{animation:landed-still 4.5s steps(1,end)}}
 
+/* ===== Afro Heat (Dec 2026): the Dig's page, printed in hotter inks ===== */
+.dig[data-list="afro"]{--hib:#cc3311;--oil:#ffd23f;--palm:#2b1b5c;--paper:#fff3e6}
+.dig[data-list="afro"] .dig-photos div:nth-child(3n+2){background:#e0218a}
+
 /* Add to playlist: the dock's + button, the Dig's "Add to playlist", and the picker */
 #dock .dk button#dockAdd{font-size:20px;font-weight:700}
 #dock.apple #dockAdd{display:none}
@@ -1630,13 +1634,15 @@ function arcSvg(items, sideOf) {
 
 function renderDig() {
   const issues = DIG[state.source] || [], main = $("#main");
-  if (!issues.length) { $("#stats").innerHTML = ""; main.innerHTML = `<div class="empty">The first edition arrives on Friday.</div>`; return; }
+  // Every dig-type list shares this page; lists.yml ("site", "features") gives each its own words
+  const conf = SRC[state.source] || {}, S = conf.site || {}, FN = conf.features || {};
+  const title = Array.isArray(S.title) && S.title.length ? S.title : ["The Weekly", "Dig"];
+  if (!issues.length) { $("#stats").innerHTML = ""; main.innerHTML = `<div class="empty">${esc(S.empty || "The first edition arrives on Friday.")}</div>`; return; }
   const w = issues.find(i => i.date === dig.issue) || issues[0];
   const vol = String(w.volume || issues.length - issues.indexOf(w)).padStart(3, "0");
   const f = w.features || {}, items = w.items || [];
   const order = [...new Set(items.map(i => i.section).filter(Boolean))];
   const sideOf = name => { const k = Math.max(0, order.indexOf(name)); return { letter: SIDES[k] || "", colour: SIDE_COLOURS[k] || "#555" }; };
-  const conf = SRC[state.source] || {};
   $("#stats").innerHTML = `<b>Vol. ${vol}</b>, ${items.length} tracks`;
 
   const vols = issues.map((i, n) => `<option value="${esc(i.date)}"${i === w ? " selected" : ""}>Vol. ${String(i.volume || issues.length - n).padStart(3, "0")}, ${fmtDate(i.date)}</option>`).join("");
@@ -1657,15 +1663,15 @@ function renderDig() {
   const r = f.record_of_week, ar = f.artist_of_week, lb = f.label_spotlight;
   const rotw = r ? `<section class="dig-rotw" aria-labelledby="rotw-t">
       <div class="sleeve">${safeUrl(r.art) ? `<img src="${esc(r.art)}" alt="Cover of ${esc(r.title)}">` : `<div class="blank">${esc(r.title)}</div>`}</div>
-      <div><p class="what">Record of the Week</p><h4 id="rotw-t">${esc(r.title)}</h4>
+      <div><p class="what">${esc(FN.record_of_week || "Record of the Week")}</p><h4 id="rotw-t">${esc(r.title)}</h4>
         <p class="who">${esc([r.artist, [r.label, yearOf(r.year)].filter(Boolean).join(", ")].filter(Boolean).join(" on "))}</p>
         ${r.why ? `<p>${esc(r.why)}</p>` : ""}
         ${safeUrl(r.spotify_url) ? listenBtn(listenFor(r.artist || "", r.title || "", {spotify: r.spotify_url, other: r.bandcamp_url}), "go", `<i class="pi"></i>Listen`) + addPlBtn(r.spotify_url, r.title, r.artist, "addpl rotwadd") : safeUrl(r.link) ? `<a class="go" href="${esc(safeUrl(r.link))}" target="_blank" rel="noopener">See the record</a>` : ""}</div>
     </section>` : "";
   const pair = (ar || lb) ? `<div class="dig-pair">
-    ${ar ? `<section class="panel artist"><p class="what">Artist of the Week</p><h4>${esc(ar.name)}</h4>${ar.background ? `<p>${esc(ar.background)}</p>` : ""}
+    ${ar ? `<section class="panel artist"><p class="what">${esc(FN.artist_of_week || "Artist of the Week")}</p><h4>${esc(ar.name)}</h4>${ar.background ? `<p>${esc(ar.background)}</p>` : ""}
       ${(ar.tracks || []).length ? `<ol>${ar.tracks.map(t => `<li>${linkOrText(t.title, t.link)}</li>`).join("")}</ol>` : ""}</section>` : ""}
-    ${lb ? `<section class="panel label"><p class="what">Label Spotlight</p><h4>${linkOrText(lb.name, lb.link)}</h4>${lb.about ? `<p>${esc(lb.about)}</p>` : ""}
+    ${lb ? `<section class="panel label"><p class="what">${esc(FN.label_spotlight || "Label Spotlight")}</p><h4>${linkOrText(lb.name, lb.link)}</h4>${lb.about ? `<p>${esc(lb.about)}</p>` : ""}
       ${(lb.releases || []).length ? `<ol>${lb.releases.map(x => `<li><span>${linkOrText([x.artist, x.title].filter(Boolean).join(", "), x.link)}</span>${yearOf(x.year) ? `<small>${esc(yearOf(x.year))}</small>` : ""}</li>`).join("")}</ol>` : ""}</section>` : ""}
   </div>` : "";
 
@@ -1690,12 +1696,12 @@ function renderDig() {
         ${e ? `<div class="energy" role="img" aria-label="Energy ${e} of 5">${[1,2,3,4,5].map(k => `<i class="${k <= e ? "on" : ""}"></i>`).join("")}</div>` : ""}</div>
         <div class="rest">${t.note ? `<p class="why">${esc(t.note)}${t.based_on ? `<span class="basis" title="${t.based_on === "metadata" ? "Claude's own read from the genre, label and context" : "From what the shop, label or a reviewer wrote"}">${t.based_on === "metadata" ? "Claude's read" : "From the source"}</span>` : ""}</p>` : ""}
         ${meta.length ? `<div class="meta">${meta.map(m => `<span>${esc(m)}</span>`).join("")}</div>` : ""}
-        ${t.listen_for ? `<div class="lf"><strong>Listen for</strong>${esc(t.listen_for)}${t.sample_note ? `<div class="smp">${esc(t.sample_note)}</div>` : ""}</div>` : ""}
+        ${t.listen_for ? `<div class="lf"><strong>${esc(S.listen_for_label || "Listen for")}</strong>${esc(t.listen_for)}${t.sample_note ? `<div class="smp">${esc(t.sample_note)}</div>` : ""}</div>` : ""}
         ${links ? `<div class="lnk">${links}</div>` : ""}</div></div>
       <div class="stamp"><div class="c">${esc(country(t.country))}</div>${yearOf(t.year) ? `<div class="y">${esc(yearOf(t.year))}</div>` : ""}</div>
     </article>`; }).join("");
   const sides = `<section class="dig-run" aria-labelledby="run-t"><h3 id="run-t">The running order</h3>
-    <p>Warm and soulful first, up to the dancefloor, then somewhere unexpected to finish.</p>${filter}${rows}</section>`;
+    <p>${esc(S.running_order || "Warm and soulful first, up to the dancefloor, then somewhere unexpected to finish.")}</p>${filter}${rows}</section>`;
 
   const nb = (f.producers_notebook || []).map(x => `<div class="jcard"><div class="tape"></div><div class="in"><h4>${esc(x.idea)}</h4>${x.from ? `<div class="from">From ${esc(x.from)}</div>` : ""}<p>${esc(x.try)}</p></div></div>`).join("");
   const wl = (f.vinyl_wishlist || []).map(x => `<div class="sl"><div class="art">${sleeveArt(x)}${known(x.price) ? `<span class="price">${esc(x.price)}</span>` : ""}</div>
@@ -1703,13 +1709,13 @@ function renderDig() {
   const sc = (w.sources_checked || []).map(x => `<span class="${x.ok ? "" : "no"}" title="${esc(x.note || "")}">${esc(x.name)}</span>`).join("");
   const missed = (w.sources_checked || []).filter(x => !x.ok).length;
 
-  main.innerHTML = `<article class="dig">
+  main.innerHTML = `<article class="dig" data-list="${esc(state.source)}">
     <div class="dig-sleeve">
       <div class="dig-photos" aria-hidden="true">${covers}</div>
       <div class="dig-face">
-        <div class="dig-cat"><span>DIG ${vol}</span><span>${fmtDate(w.date)}</span></div>
-        <h2>The Weekly <span>Dig</span></h2>
-        <div><p class="under">Records from Africa and its diasporas, dug out every Friday</p><div class="dig-band"><i></i><i></i><i></i><i></i></div></div>
+        <div class="dig-cat"><span>${esc(S.short || "DIG")} ${vol}</span><span>${fmtDate(w.date)}</span></div>
+        <h2>${esc(title[0])}${title[1] ? ` <span>${esc(title[1])}</span>` : ""}</h2>
+        <div><p class="under">${esc(S.tagline || "Records from Africa and its diasporas, dug out every Friday")}</p><div class="dig-band"><i></i><i></i><i></i><i></i></div></div>
       </div>
       <div class="dig-roundel"><b>${items.length}</b>tracks</div>
     </div>
@@ -1717,16 +1723,16 @@ function renderDig() {
     ${actions ? `<div class="dig-actions">${actions}</div>` : ""}
     <section class="dig-arc arc">
       <h3>The shape of the set</h3>
-      <p>Each dot is a track, high for dancefloor energy, low for the quiet ones. Click one to jump to it.</p>
+      <p>${esc(S.graph || "Each dot is a track, high for dancefloor energy, low for the quiet ones. Click one to jump to it.")}</p>
       ${arcSvg(items, sideOf)}
       ${order.length > 1 ? `<div class="arc-key" aria-label="What the colours mean">${order.map(name => `<span style="--side:${sideOf(name).colour}">${esc(name)}</span>`).join("")}</div>` : ""}
       ${route.length ? `<div class="route" aria-label="Where the set travels">${route.map(r => `<span><a href="#trk-${r.i + 1}" data-trk="${r.i + 1}">${esc(r.c)}</a></span>`).join("")}</div>` : ""}
     </section>
     ${rotw}${pair}
     ${sides}
-    ${nb ? `<section class="dig-sec"><h3>The Producer's Notebook</h3><p>Three ideas from this week to try in Ableton.</p><div class="jcards">${nb}</div></section>` : ""}
-    ${wl ? `<section class="dig-sec"><h3>The Vinyl Wishlist</h3><p>Worth owning on wax.</p><div class="sleeves">${wl}</div></section>` : ""}
-    ${sc ? `<section class="dig-sec"><h3>Crates dug this week</h3><p>${missed ? `Crossed out: couldn't be read this week (${missed}).` : "Every source could be read this week."}</p><div class="crates">${sc}</div></section>` : ""}
+    ${nb ? `<section class="dig-sec"><h3>${esc(FN.producers_notebook || "The Producer's Notebook")}</h3><p>Three ideas from this week to try in Ableton.</p><div class="jcards">${nb}</div></section>` : ""}
+    ${wl ? `<section class="dig-sec"><h3>${esc(FN.vinyl_wishlist || "The Vinyl Wishlist")}</h3><p>Worth owning on wax.</p><div class="sleeves">${wl}</div></section>` : ""}
+    ${sc ? `<section class="dig-sec"><h3>${esc(S.sources_title || "Crates dug this week")}</h3><p>${missed ? `Crossed out: couldn't be read this week (${missed}).` : "Every source could be read this week."}</p><div class="crates">${sc}</div></section>` : ""}
   </article>`;
   digTip(main.querySelector(".dig-arc"), items, sideOf);
   const sel = $("#digIssue"); if (sel) sel.onchange = e => { dig.issue = e.target.value; dig.section = ""; render(); scrollTo({top: 0}); };
@@ -1838,7 +1844,7 @@ async function load() {
   const data = await res.json();
   const map = new Map();
   for (const [ed, e] of Object.entries(data.editions)) {
-    SRC[ed] = {name:e.name, playlist:e.playlist, colour:e.colour, sections:e.sections, type:e.type || (ed === "design" ? "design" : "music")};
+    SRC[ed] = {name:e.name, playlist:e.playlist, colour:e.colour, sections:e.sections, site:e.site || {}, features:e.features || {}, type:e.type || (ed === "design" ? "design" : "music")};
     if (SRC[ed].type === "music" && !MUSIC.includes(ed)) MUSIC.push(ed);
     if (SRC[ed].type === "design") { loadDesign(e, map, ed); continue; }
     if (SRC[ed].type === "dig") { DIG[ed] = e.weeks; continue; }   // shown as issues, not album cards

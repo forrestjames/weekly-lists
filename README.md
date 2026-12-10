@@ -35,6 +35,21 @@ Producer's Notebook and the Vinyl Wishlist. It has its own page on the site.
 - Every week's picks are kept in `picks/dig/`, including tracks that aren't
   on Spotify.
 
+## Afro Heat
+
+Contemporary Afrobeats for Jim's Monday dance class, made on Sundays. A big hit
+can stay for two weeks in a row (`hits_stay_weeks`). It is a
+`type: dig` list too, so it gets the same page, energy graph, weekly
+"Afro Heat — Vol. NNN" playlist and "Afro Heat — Archive". Its block in
+`lists.yml` sets the class shape (Warm-Up, Build, Pure Fire, Cool-Down),
+its two features (Fire of the Week, Artist to Watch) and, under `site:`,
+the words the page uses. Class feedback goes under its `feedback:`.
+
+Any dig-type list can do the same: `features:` picks from record_of_week,
+artist_of_week, label_spotlight, producers_notebook and vinyl_wishlist
+(all five if left out), and `site:` sets title, short, tagline,
+running_order, graph, empty, listen_for_label and sources_title.
+
 ## Adding or changing a list
 
 Everything about each list is in `lists.yml`: name, day, colour, playlist,
