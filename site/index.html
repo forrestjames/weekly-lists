@@ -317,41 +317,10 @@ body.learnmode{--bg:#0d0b0a;--panel:#171412;--panel2:#211d1a;--line:#2e2925;--te
 .learn-head h2{margin:0;font:800 clamp(64px,11vw,184px)/.86 "Besley",Georgia,serif;letter-spacing:-.02em;color:#f3ead6}
 .learn-head h2 span{display:block;color:#f2b100}
 .learn-head p{margin:26px 0 0;max-width:34em;font:400 clamp(18px,1.8vw,23px)/1.55 var(--serif);color:#cfc5b4}
-.lmosaic{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(220px,24vw,380px);gap:6px;padding:0 6px 6px}
-.tile{position:relative;overflow:hidden;display:block;color:#fff;text-decoration:none;background:var(--tbg,#222);grid-column:span 4}
-.tile:nth-child(1){grid-column:span 8;grid-row:span 2}
-.tile:nth-child(4),.tile:nth-child(5){grid-column:span 6}
-.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .6s ease;filter:saturate(1.05)}
-.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.78) 100%);transition:opacity .4s ease}
-.tile:hover img,.tile:focus-visible img{transform:scale(1.05)}
-.tile:focus-visible{outline:3px solid #f2b100;outline-offset:-3px}
-.tile .cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:clamp(16px,2.2vw,32px)}
-.tile .kind{font:600 13px/1 system-ui,sans-serif;letter-spacing:.02em;color:var(--tacc,#f2b100)}
-.tile h3{margin:10px 0 0;font:800 clamp(28px,3.2vw,46px)/.98 "Besley",Georgia,serif;text-wrap:balance;text-shadow:0 2px 24px rgba(0,0,0,.4)}
-.tile:nth-child(1) h3{font-size:clamp(44px,6vw,96px)}
-.tile p{margin:10px 0 0;max-width:30em;font:400 17px/1.45 var(--serif);color:#e9e2d4;max-height:0;opacity:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease}
-.tile:hover p,.tile:focus-visible p,.tile:nth-child(1) p{max-height:6em;opacity:1}
-.tile .bar{display:block;height:4px;width:44px;background:var(--tacc,#f2b100);margin-top:14px;transition:width .5s ease}
-.tile:hover .bar{width:120px}
-@media (max-width:860px){.lmosaic{grid-template-columns:minmax(0,1fr);grid-auto-rows:clamp(230px,62vw,360px)}.lmosaic .tile{grid-column:1/-1;grid-row:auto}.lmosaic .tile .kind,.lmosaic .tile h3{text-shadow:0 1px 10px rgba(0,0,0,.7)}
-  .lmosaic .tile h3,.lmosaic .tile:nth-child(1) h3{font-size:clamp(30px,8vw,44px)}.tile p{display:none}}
 @media (max-width:860px){body.learnmode #moreBtn,body.learnmode .hints{display:none}
   .learn-head{padding:28px 18px 22px}
   .learn-head h2{font-size:clamp(44px,13vw,60px);line-height:.95}
   .learn-head p{margin-top:14px;font-size:17px;line-height:1.5}}
-/* Phones: quieter tiles. The picture becomes a dim backdrop, one clean title, no underline. */
-@media (max-width:860px){
-  .lmosaic{grid-auto-rows:clamp(190px,52vw,250px);gap:8px;padding:0 12px 12px}
-  .lmosaic .tile{border-radius:14px}
-  .lmosaic .tile img{filter:none;object-position:var(--tx) var(--ty);transform-origin:var(--tx) var(--ty);transform:scale(var(--tz));transition:none}
-  .lmosaic .tile::after{display:none}
-  .lmosaic .tile .cap{padding:12px 18px 14px;background:linear-gradient(180deg,rgba(10,10,12,.0),rgba(10,10,12,.86) 38%);margin-top:auto}
-  .lmosaic .tile .kind{font:600 13px/1.2 system-ui,-apple-system,sans-serif;color:#e9e2d4;opacity:.85}
-  .lmosaic .tile h3,.lmosaic .tile:nth-child(1) h3{font:700 clamp(22px,6.4vw,28px)/1.1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.01em;margin-top:6px;text-shadow:none}
-  .lmosaic .tile:first-child{grid-row:span 2}
-  .lmosaic .tile.bare .cap{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);padding:0}
-  .lmosaic .tile.bare::after{display:none}
-  .lmosaic .tile .bar{display:none}
 }
 
 .lp{color:var(--link)}
@@ -840,10 +809,8 @@ dialog.page .close{position:fixed;top:14px;right:14px;z-index:5;border-radius:4p
 .learn-head h2{font-size:clamp(56px,10vw,160px)}
 .learn-head h2 span{color:inherit;display:inline;margin-left:.24em}
 @media (max-width:640px){.learn-head h2{font-size:clamp(40px,11.5vw,64px)}}
-.learn-head p,.lp .sum,.lp-lead p,.lp ul li,.lp .needs,.lp .plain,.lp-more a,.tile p{font-family:var(--ui);letter-spacing:-.01em}
+.learn-head p,.lp .sum,.lp-lead p,.lp ul li,.lp .needs,.lp .plain,.lp-more a{font-family:var(--ui);letter-spacing:-.01em}
 .learn-head p{font-size:clamp(18px,1.8vw,24px);line-height:1.45}
-.tile h3,.lp h3,.lp-next b,.lp ol.steps li::before{font-family:var(--ui);font-weight:650;letter-spacing:-.045em}
-.tile h3{line-height:.98}
 .lp h3{font-size:clamp(24px,2.4vw,32px);line-height:1.1;color:var(--lacc)}
 .lp .btn{border-radius:4px;font-family:var(--ui)}
 .lp .back{border-radius:4px;font-family:var(--ui)}
@@ -1232,6 +1199,43 @@ dialog#pl[open]{display:flex}
 .yadd{width:32px;height:32px;border:1px dashed var(--line);border-radius:50%;background:none;color:var(--text);font:700 18px/1 inherit;cursor:pointer;padding:0}
 .yadd:hover{border-style:solid;border-color:var(--text)}
 #pl .plmsg button{margin-top:14px;padding:12px 20px;border:0;border-radius:999px;background:#1ed760;color:#000;font:700 15px/1 inherit;cursor:pointer}
+
+/* ===== Music Learning list: spreads =====
+   One project per row, picture and words side by side and alternating. Words
+   stay off the screenshots, which are busy UIs. */
+.lv .lgrid{max-width:1560px;margin:0 auto;padding:0 clamp(18px,5vw,72px) clamp(80px,10vw,160px)}
+.lc{display:block;color:#f3ead6;text-decoration:none}
+.lc-pic{margin:0;position:relative;overflow:hidden;background:var(--tbg);aspect-ratio:16/10}
+.lc-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.lc:hover .lc-pic img,.lc:focus-visible .lc-pic img{transform:scale(1.03)}
+.lc:focus-visible{outline:3px solid var(--tacc);outline-offset:6px}
+.lc-txt{display:grid;grid-template-columns:auto 1fr;align-items:baseline;column-gap:14px}
+.lc-no{font:400 15px/1 var(--typed);color:var(--tacc)}
+.lc-kind{font:600 13px/1.2 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:#a79e8f}
+.lc h3{grid-column:1/-1;margin:14px 0 0;font:650 clamp(30px,3vw,48px)/1 var(--ui);letter-spacing:-.045em;text-wrap:balance}
+.lc p{grid-column:1/-1;margin:12px 0 0;max-width:32em;font:400 clamp(16px,1.25vw,19px)/1.5 var(--ui);letter-spacing:-.01em;color:#cfc5b4;text-wrap:pretty}
+.lc-go{grid-column:1/-1;margin-top:18px;font:600 15px/1 var(--ui);color:var(--tacc);display:inline-flex;gap:8px;align-items:center}
+.lc-go::after{content:"\2192";transition:transform .3s ease}
+.lc:hover .lc-go::after{transform:translateX(6px)}
+
+/* B: Spreads. One project at a time, picture and words side by side, alternating. */
+.lv-b .lgrid{display:flex;flex-direction:column}
+.lv-b .lc{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(32px,5vw,96px);align-items:center;padding:clamp(56px,7vw,120px) 0;border-top:1px solid #2e2925}
+.lv-b .lc:nth-child(even){grid-template-columns:minmax(0,4fr) minmax(0,7fr)}
+.lv-b .lc:nth-child(even) .lc-pic{order:2}
+.lv-b .lc-pic{border-radius:6px;box-shadow:0 30px 80px -30px rgba(0,0,0,.7)}
+.lv-b .lc-no{grid-column:1/-1;font:650 clamp(72px,9vw,150px)/.8 var(--ui);letter-spacing:-.06em;color:var(--tacc);margin-bottom:22px}
+.lv-b .lc-kind{grid-column:1/-1}
+.lv-b .lc h3{font-size:clamp(36px,4vw,64px);line-height:.95}
+
+@media (max-width:760px){
+  .lv .lgrid{padding:0 18px 72px}
+  .lc h3{font-size:clamp(28px,8vw,38px);margin-top:10px}
+  .lc p{font-size:16px}
+  .lv-b .lc,.lv-b .lc:nth-child(even){grid-template-columns:minmax(0,1fr);gap:22px;padding:44px 0}
+  .lv-b .lc:nth-child(even) .lc-pic{order:0}
+  .lv-b .lc-no{font-size:64px;margin-bottom:14px}
+}
 </style>
 </head>
 <body>
@@ -1508,12 +1512,13 @@ function renderLearning() {
   $("#stats").innerHTML = `<b>${LEARN.length}</b> projects`;
   learnTheme(p);
   if (!p) {
-    main.innerHTML = `<div class="learn">
+    main.innerHTML = `<div class="learn lv lv-b">
       <div class="learn-head"><h2>Music<span>Learning</span></h2>
         <p>Instruments, devices and experiments by Forrest James. Play them, take them apart, and use them in your own music.</p></div>
-      <div class="lmosaic">${LEARN.map(x => `<a class="tile${x.tile ? " bare" : ""}" aria-label="${esc(x.name)}" href="#learn/${esc(x.id)}" style="--tbg:${hex(x.bg) || "#222"};--tacc:${hex(x.accent) || "#f2b100"};${(() => { const c = String(x.tcrop || x.crop || "50 50 2").split(/\s+/).map(Number); return `--tx:${c[0]}%;--ty:${c[1]}%;--tz:${c[2]}`; })()}">
-        ${(x.tile || x.image) ? `<img src="${esc(x.tile || x.image)}" alt="" loading="lazy">` : ""}
-        <div class="cap"><div class="kind">${esc(x.kind || "")}</div><h3>${esc(x.name)}</h3><p>${esc(x.summary || "")}</p><i class="bar"></i></div></a>`).join("")}</div></div>`;
+      <div class="lgrid">${LEARN.map((x, n) => { const bg = hex(x.bg) || "#222", acc0 = hex(x.accent) || "#f2b100", acc = (onColour(acc0) === "#ffffff" && parseInt(acc0.slice(1, 3), 16) < 60) ? "#e9e2d4" : acc0, ink = hex(x.ink) || (onColour(bg) === "#141414" ? "#141414" : "#f3ead6");
+        return `<a class="lc" href="#learn/${esc(x.id)}" style="--tbg:${bg};--tacc:${acc};--tink:${ink}">
+        <figure class="lc-pic">${(n === 0 && x.tile) || x.image ? `<img src="${esc((n === 0 && x.tile) || x.image)}" alt="" loading="lazy">` : ""}</figure>
+        <div class="lc-txt"><span class="lc-no">${String(n + 1).padStart(2, "0")}</span><span class="lc-kind">${esc(x.kind || "")}</span><h3>${esc(x.name)}</h3><p>${esc(x.summary || "")}</p><span class="lc-go">Open project</span></div></a>`; }).join("")}</div></div>`;
     return;
   }
   const list = arr => `<ul>${arr.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
