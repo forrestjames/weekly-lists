@@ -246,43 +246,84 @@ If the check complains, fix the file and check again.
     print(dest.relative_to(ROOT))
 
 
-DIG_SHAPE = """{
-  "list": "dig",
-  "date": "%(date)s",
-  "volume": %(vol)d,
-  "email_intro": "Two or three plain lines introducing this week's edition.",
-  "sources_checked": [
-    {"name": "Sounds of the Universe", "ok": true, "note": "new arrivals page"},
-    {"name": "Yo-Yo Records", "ok": false, "note": "website has no listings; Instagram can't be read"}
-  ],
-  "items": [
-    {"section": "Fresh Finds", "artist": "...", "title": "track title", "kind": "track",
-     "album": "album or EP", "label": "...", "country": "country or scene",
-     "year": "original release year", "reissue": "reissue date or empty",
-     "genre": "...", "bpm": "number, or unknown", "energy": 3,
-     "note": "Why it was selected, one to three sentences.",
-     "based_on": "sources",
-     "listen_for": "Producer's Ear only: what to listen for and how to use the idea in Ableton.",
-     "sample_note": "Producer's Ear only, where relevant: possible sampling material (clearance may be needed).",
-     "source": "where you found it", "source_url": "https://...",
-     "link": "https://the record or release page",
-     "spotify_url": "https://open.spotify.com/track/...",
-     "bandcamp_url": "https://...", "youtube_url": "https://..."}
-  ],
-  "features": {
-    "record_of_week": {"artist": "...", "title": "album, EP or compilation", "label": "...", "year": "...",
+# The editorial features a dig-type list can carry, with an example of each
+# for the output shape. A list names the ones it wants under "features" in
+# lists.yml (key, name, about); The Weekly Dig uses all five by default.
+FEATURE_EXAMPLES = {
+    "record_of_week": {"artist": "...", "title": "album, EP, compilation or track", "label": "...", "year": "...",
                        "why": "A short paragraph.", "link": "https://...", "spotify_url": "https://..."},
     "artist_of_week": {"name": "...", "background": "A short paragraph on their musical background.",
                        "tracks": [{"title": "...", "link": "https://..."}, {"title": "..."}, {"title": "..."}]},
     "label_spotlight": {"name": "...", "about": "A short paragraph.", "link": "https://...",
                         "releases": [{"artist": "...", "title": "...", "year": "...", "link": "https://..."}]},
     "producers_notebook": [{"idea": "...", "from": "artist and track it comes from", "try": "How to try it in Ableton."}],
-    "vinyl_wishlist": [{"artist": "...", "title": "...", "label": "...", "price": "£24.99", "shop": "...", "link": "https://..."}]
-  }
-}"""
+    "vinyl_wishlist": [{"artist": "...", "title": "...", "label": "...", "price": "£24.99", "shop": "...", "link": "https://..."}],
+}
+DEFAULT_FEATURES = [
+    {"key": "record_of_week", "name": "Record of the Week",
+     "about": "one exceptional album, EP or compilation that deserves a deeper listen."},
+    {"key": "artist_of_week", "name": "Artist of the Week",
+     "about": "an artist I may not know, their musical background and three essential tracks."},
+    {"key": "label_spotlight", "name": "Label Spotlight",
+     "about": "one independent record label and three releases from its catalogue."},
+    {"key": "producers_notebook", "name": "The Producer's Notebook",
+     "about": "three interesting musical ideas from this week's selections that I could experiment with in Ableton."},
+    {"key": "vinyl_wishlist", "name": "The Vinyl Wishlist",
+     "about": "three to five records worth buying physically, with prices and purchase links when available."},
+]
+
+
+def features(item):
+    """The editorial features a dig-type list asks for, in order."""
+    out = []
+    for f in item.get("features") or DEFAULT_FEATURES:
+        if f.get("key") not in FEATURE_EXAMPLES:
+            raise SystemExit(f"lists.yml: {item['id']} asks for an unknown feature {f.get('key')!r} "
+                             f"(one of {', '.join(FEATURE_EXAMPLES)})")
+        out.append({"key": f["key"], "name": f.get("name") or f["key"], "about": " ".join(str(f.get("about", "")).split())})
+    return out
+
+
+# What the optional per-track fields are for. A list can change these under
+# "field_hints" in lists.yml, or set one to "" to leave that field out.
+FIELD_HINTS = {
+    "listen_for": "Producer's Ear only: what to listen for and how to use the idea in Ableton.",
+    "sample_note": "Producer's Ear only, where relevant: possible sampling material (clearance may be needed).",
+}
+
+
+def dig_shape(item, day, vol):
+    first = (item.get("sections") or [{"name": "..."}])[0]["name"]
+    hints = {**FIELD_HINTS, **(item.get("field_hints") or {})}
+    example = {
+        "list": item["id"], "date": day, "volume": vol,
+        "email_intro": "Two or three plain lines introducing this week's edition.",
+        "sources_checked": [
+            {"name": "A source that worked", "ok": True, "note": "what you read there"},
+            {"name": "A source that failed", "ok": False, "note": "why it couldn't be read"}],
+        "items": [{
+            "section": first, "artist": "...", "title": "track title", "kind": "track",
+            "album": "album or EP", "label": "...", "country": "country or scene",
+            "year": "original release year", "reissue": "reissue date or empty",
+            "genre": "...", "bpm": "number, or unknown", "energy": 3,
+            "note": "Why it was selected, one to three sentences.",
+            "based_on": "sources",
+            "listen_for": hints["listen_for"],
+            "sample_note": hints["sample_note"],
+            "source": "where you found it", "source_url": "https://...",
+            "link": "https://the record or release page",
+            "spotify_url": "https://open.spotify.com/track/...",
+            "bandcamp_url": "https://...", "youtube_url": "https://..."}],
+        "features": {f["key"]: FEATURE_EXAMPLES[f["key"]] for f in features(item)},
+    }
+    for k, v in hints.items():
+        if not v:
+            example["items"][0].pop(k, None)
+    return json.dumps(example, indent=2, ensure_ascii=False)
 
 
 def dig_prompt(item, day):
+    lid = item["id"]
     vol = volume(item, day)
     sources = "\n".join(f"- {s}" for s in item["sources"])
     sections = "\n".join(f"{n}. {sec['name']}: {sec['count']} tracks. {' '.join(str(sec.get('about', '')).split())}"
@@ -292,6 +333,9 @@ def dig_prompt(item, day):
     tracks, artists, labels = dig_history(item, day)
     feedback = (item.get("feedback") or "").strip()
     notes = " ".join(str(item.get("notes") or "").split())
+    running = " ".join(str(item.get("running_order") or
+                           "warm and soulful first, building to the dancefloor, ending somewhere unexpected").split())
+    feats = "\n".join(f"- {f['name']} (\"{f['key']}\"): {f['about']}" for f in features(item))
     fb_block = f"\n## My feedback and favourites\n\n{feedback}\n" if feedback else ""
     text = f"""# {item['name']}, Vol. {vol:03d}
 
@@ -315,7 +359,7 @@ Today is {day}. You are running unattended in a scheduled job, so don't ask ques
 
 {sections}
 
-Put all the tracks in one list, "items", in the running order of the whole show (warm and soulful first, building to the dancefloor, ending somewhere unexpected). Give each track its "section", one of {names}. "kind" is always "track".
+Put all the tracks in one list, "items", in the running order of the whole set ({running}). Give each track its "section", one of {names}. "kind" is always "track".
 
 For each track fill in: artist, title, album or EP, label, country or scene, original release year, reissue date where relevant, genre, BPM if reliably available, energy from 1 to 5, why it was selected, discovery source, a direct link to the record or release, and Spotify, Bandcamp and YouTube links where available.
 - Do not invent tracks, release dates, BPMs or links. Write "unknown" when something can't be verified.
@@ -325,11 +369,7 @@ For each track fill in: artist, title, album or EP, label, country or scene, ori
 
 ## Editorial features (in "features")
 
-- Record of the Week: one exceptional album, EP or compilation that deserves a deeper listen.
-- Artist of the Week: an artist I may not know, their musical background and three essential tracks.
-- Label Spotlight: one independent record label and three releases from its catalogue.
-- The Producer's Notebook: three interesting musical ideas from this week's selections that I could experiment with in Ableton.
-- The Vinyl Wishlist: three to five records worth buying physically, with prices and purchase links when available.
+{feats}
 
 ## Sources report
 
@@ -347,18 +387,18 @@ Voice: {VOICE}
 
 ## Output
 
-Write exactly one file, `out/dig.json`, as valid JSON in this shape:
+Write exactly one file, `out/{lid}.json`, as valid JSON in this shape:
 
 ```json
-{DIG_SHAPE % {"date": day, "vol": vol}}
+{dig_shape(item, day, vol)}
 ```
 
 Read web pages with WebFetch (it can read Bandcamp and Shopify pages). You can't run curl or other shell commands, so don't try. If a site says "too many requests", try once more after a minute, then move on.
 Don't edit or commit any other file; the next step does that.
-When the file is written, check it with: python3 scripts/lists.py check dig out/dig.json
+When the file is written, check it with: python3 scripts/lists.py check {lid} out/{lid}.json
 If the check complains, fix the file and check again.
 """
-    dest = ROOT / ".weekly" / f"prompt-{item['id']}.md"
+    dest = ROOT / ".weekly" / f"prompt-{lid}.md"
     dest.parent.mkdir(exist_ok=True)
     dest.write_text(text)
     print(dest.relative_to(ROOT))
@@ -386,7 +426,7 @@ def check(lid, path):
     if item["type"] == "dig":
         sections = [sec["name"] for sec in item.get("sections", [])]
         feats = data.get("features") or {}
-        for key in ("record_of_week", "artist_of_week", "label_spotlight", "producers_notebook", "vinyl_wishlist"):
+        for key in (f["key"] for f in features(item)):
             if not feats.get(key):
                 problems.append(f'features is missing "{key}"')
         if not data.get("sources_checked"):

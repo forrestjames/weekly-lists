@@ -227,3 +227,100 @@ lists:
     # account. For example: "Loved the Ethiopian jazz on Vol. 002. Less
     # amapiano." Leave empty if nothing to say.
     feedback: ""
+
+  # Afro Heat: contemporary Afrobeats for Jim's dance class. Built like the
+  # Dig (sections, energy graph, its own page), but shaped like a class:
+  # warm-up, build, peak, cool-down. Each week gets an "Afro Heat — Vol. NNN"
+  # playlist, and every track also goes into "Afro Heat — Archive".
+  - id: afro
+    name: Afro Heat
+    type: dig
+    day: wednesday
+    colour: "#ff5a1f"
+    playlist_name: Afro Heat — Archive
+    weekly_playlist: "Afro Heat — Vol. {vol:03d}"
+    max_turns: 300
+    timeout_minutes: 90
+    # How the site and the email present it
+    site:
+      short: HEAT
+      title: ["Afro", "Heat"]
+      tagline: Contemporary Afrobeats for the dance class, every Wednesday
+      running_order: Shaped like a class. Ease them in, build it up, pure fire at the peak, then bring the room down gently.
+      graph: Each dot is a track, high for peak energy, low for warm-up and cool-down. Click one to jump to it.
+      empty: The first class set arrives on Wednesday.
+      listen_for_label: In class
+      sources_title: Sources checked this week
+    running_order: warm-up first, building to the peak, then a short cool-down to finish
+    sections:
+      - name: Warm-Up
+        count: 3
+        about: Mid-tempo grooves, roughly 95 to 108 BPM, with an easy bounce that gets bodies moving without wearing anyone out.
+      - name: Build
+        count: 4
+        about: Rising energy, bigger hooks and fuller percussion. Songs people already half know are perfect here.
+      - name: Pure Fire
+        count: 7
+        about: >
+          The peak of the class. The hottest, most danceable records right
+          now: big choruses, hard percussion, log drums, chants and moments
+          the room will scream along to. Energy 4 or 5 only.
+      - name: Cool-Down
+        count: 2
+        about: Slower, warm and melodic, for stretching and catching breath, but still unmistakably Afrobeats.
+    features:
+      - key: record_of_week
+        name: Fire of the Week
+        about: >
+          the one track from this week's set to build a routine around. Say
+          why it works for a dance class (tempo, hook, percussion, a famous
+          dance that goes with it) using only what sources say.
+      - key: artist_of_week
+        name: Artist to Watch
+        about: a rising Afrobeats, Afropop or amapiano artist, their background in a short paragraph, and three tracks that move a room.
+    field_hints:
+      listen_for: "Optional, only when a source says so: a class cue such as a known dance or TikTok challenge that goes with it, a call-and-response chorus or a beat switch."
+      sample_note: ""
+    brief: >
+      Act as my Afrobeats selector for the dance class I teach. My class is
+      women who come to dance, sweat and have fun, and I want them to walk
+      in every week to the songs that are hot right now, plus a few they
+      haven't heard yet that will become their favourites. Think like the
+      DJ at the best Afrobeats party in London who also knows what a
+      class needs: a steady, danceable pulse, big singalong hooks, joyful
+      energy and no dead air.
+
+      Every track has to be pure fire for dancing. Skip slow love songs,
+      moody introspective records, interludes, rap-heavy tracks with no
+      groove, and anything where the beat drops out for long stretches.
+      Prefer records with strong female energy and records women love to
+      dance to. Keep it contemporary: most tracks from the past twelve
+      months, and at least five from the past six weeks. A classic from the
+      last few years is fine now and then if it is still filling floors.
+    taste: >
+      Contemporary Afrobeats and Afropop from Nigeria and Ghana, Afro-fusion,
+      Afro-dancehall, street-pop with a groove, amapiano and its vocal and
+      log-drum styles from South Africa, Afro-house crossovers, Afroswing
+      from the UK, and the biggest African dance records travelling
+      worldwide. BPM matters: most of the set should sit between about 100
+      and 118 BPM, with amapiano around 110 to 116.
+    sources:
+      - "UK Official Afrobeats Chart, this week and the last few: https://www.officialcharts.com/charts/afrobeats-chart/"
+      - "Billboard U.S. Afrobeats Songs chart and Billboard Africa (africa.billboard.com)"
+      - "notJustOk new songs and news: https://notjustok.com"
+      - "OkayAfrica's weekly 'top African songs you need to hear this week'"
+      - "Music In Africa's Afrobeats and amapiano lists: https://musicinafrica.net"
+      - "BellaNaija music, Pulse Nigeria, The Native, Afrocritik"
+      - "Apple Music Nigeria and South Africa Top 100, Spotify's Afro Hits and Amapiano Grooves playlists where readable"
+      - "Official Charts news on Afrobeats: https://www.officialcharts.com/news/afrobeats/"
+      - "BPM: mixgraph.io artist and track pages, songbpm.com, tunebat.com"
+    notes: >
+      Search for this week's releases first, then the charts. Give every
+      track a BPM from mixgraph.io, songbpm.com or tunebat.com when you can
+      find one; write "unknown" rather than guessing. Energy is for a dance
+      class: 5 is the loudest, most physical record in the set. Never
+      silently skip a source you couldn't read.
+    # Write favourites and feedback from class here and every run takes it
+    # into account. For example: "They went wild for IKEBE 3000. More
+    # amapiano." Leave empty if nothing to say.
+    feedback: ""

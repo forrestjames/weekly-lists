@@ -72,6 +72,9 @@ for _l in list_config.all_lists():
     if _l.get("sections"):   # The Weekly Dig's sides, with what each one is for
         EDITIONS[_l["id"]]["sections"] = [{"name": x["name"], "about": " ".join(str(x.get("about", "")).split())}
                                           for x in _l["sections"]]
+    if _l["type"] == "dig":   # how a dig-type list presents itself, and its features' names
+        EDITIONS[_l["id"]]["site"] = _l.get("site") or {}
+        EDITIONS[_l["id"]]["features"] = {f["key"]: f["name"] for f in list_config.features(_l)}
     FOLDERS[_l["id"]] = ROOT / list_config.folder(_l)
     if _l["type"] in ("music", "dig"):   # lists whose covers come from Spotify
         MUSIC.append(_l["id"])
