@@ -1136,6 +1136,52 @@ body:not(.landing) .dateline b{font-size:13px;font-family:var(--typed);font-weig
 /* 8. A genre on every 2026 entry, set like the captions on the weekly covers */
 .yg{display:block;margin-top:5px;font:400 11px/1.2 var(--typed);text-transform:uppercase;letter-spacing:.03em;color:var(--dim);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .yg:empty{display:none}
+
+/* Weekly Dig, Dec 2026: a hero that fits the screen, and a graph you can use.
+   Desktop: the sleeve sits in the page column, as tall as a square of
+   sleeves that never passes about half the screen, and the title is sized
+   from the red panel's own width so it can't run off the edge. */
+@media (min-width:761px){
+  .digmode .dig-sleeve{--sh:clamp(300px,min(34vw,52vh),500px);width:auto;margin-left:0;margin-right:0;
+    grid-template-columns:var(--sh) minmax(0,1fr);border:clamp(10px,1.2vw,16px) solid var(--oil);border-width:clamp(10px,1.2vw,16px)}
+  .digmode .dig-photos{width:var(--sh);height:var(--sh);aspect-ratio:auto}
+  .digmode .dig-face{container-type:inline-size;padding:clamp(22px,3vw,44px);gap:14px;min-width:0}
+  .digmode .dig-face h2{font-size:min(12.5cqi,calc(var(--sh) * .25),140px);line-height:.92;letter-spacing:-.03em}
+  .digmode .dig-face .under{margin-bottom:14px}
+  .digmode .dig-roundel{bottom:-44px;width:100px;height:100px}
+  .digmode .dig-roundel b{font-size:24px}
+}
+.arc a.pt{cursor:pointer;outline:none}
+.arc a.pt .dot{transition:transform .15s ease;transform-box:fill-box;transform-origin:center}
+.arc a.pt:hover .dot,.arc a.pt:focus-visible .dot{transform:scale(1.45)}
+.arc a.pt:focus-visible .dot{stroke:var(--text);stroke-width:2.5}
+.arc .route a{text-decoration:none;border-bottom:1px solid transparent}
+.arc .route a:hover,.arc .route a:focus-visible{border-bottom-color:currentColor}
+.arc-key{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:12px;font:700 14px/1.3 var(--typed);color:var(--dim)}
+.arc-key span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--side);margin-right:8px;vertical-align:-1px}
+.dig-arc{position:relative}
+.arc-tip{position:absolute;z-index:5;display:flex;gap:12px;width:300px;padding:12px;background:var(--panel,#1b1b1b);color:var(--text);
+  border:1px solid var(--line);border-top:4px solid var(--side);box-shadow:0 18px 34px -18px rgba(0,0,0,.7);pointer-events:none;
+  opacity:0;transform:translateY(4px);transition:opacity .12s ease,transform .12s ease;visibility:hidden}
+.arc-tip.on{opacity:1;transform:none;visibility:visible}
+.arc-tip::after{content:"";position:absolute;top:100%;left:calc(var(--ax,50%) - 7px);border:7px solid transparent;border-top-color:var(--line)}
+.arc-tip .cv{flex:0 0 64px;width:64px;height:64px;background:var(--panel2);overflow:hidden}
+.arc-tip .cv img,.arc-tip .cv .ph{width:100%;height:100%;object-fit:cover;display:block}
+.arc-tip .tx{min-width:0}
+.arc-tip .sc{font:700 12.5px/1.2 var(--typed);color:var(--side);margin-bottom:5px}
+.arc-tip .sc b{color:var(--text);margin-right:8px}
+.arc-tip .tt{font:800 17px/1.2 var(--sign)}
+.arc-tip .ar{font:italic 400 15px/1.35 var(--serif);color:var(--dim);margin-top:2px}
+.arc-tip .wh{font:400 12.5px/1.4 var(--typed);color:var(--dim);margin-top:6px}
+.arc-tip .en{display:flex;align-items:center;gap:3px;margin-top:7px;font:400 12px/1 var(--typed);color:var(--dim)}
+.arc-tip .en i{width:12px;height:6px;background:var(--line)}
+.arc-tip .en i.on{background:var(--side)}
+.arc-tip .en span{margin-left:6px}
+@media (prefers-reduced-motion:reduce){.arc-tip{transition:none}}
+.trk.landed{animation:landed 1.6s ease-out}
+.trk:focus{outline:none}
+@keyframes landed{0%,25%{background:color-mix(in srgb,var(--side) 22%,transparent)}100%{background:transparent}}
+@media (prefers-reduced-motion:reduce){.arc a.pt .dot{transition:none}.trk.landed{animation:none}}
 </style>
 </head>
 <body>
@@ -1293,7 +1339,44 @@ addEventListener("hashchange", () => {
 });
 
 /* ---------- The Weekly Dig ---------- */
+// Desktop: hovering (or tabbing to) a dot on the graph shows a small card for that track.
+function digTip(arc, items, sideOf) {
+  if (!arc || !matchMedia("(hover:hover) and (pointer:fine)").matches) return;
+  const tip = document.createElement("div"); tip.className = "arc-tip"; tip.setAttribute("aria-hidden", "true"); arc.append(tip);
+  const show = a => {
+    const i = Number(a.dataset.trk) - 1, t = items[i]; if (!t) return;
+    const s = sideOf(t.section), e = Number(t.energy) || 0;
+    const where = [country(t.country), yearOf(t.year), known(t.bpm) && `${t.bpm} BPM`].filter(Boolean).join(" · ");
+    tip.style.setProperty("--side", s.colour);
+    tip.innerHTML = `<div class="cv">${sleeveArt(t)}</div><div class="tx">
+      <div class="sc"><b>${i + 1}</b>${esc(t.section || "")}</div>
+      <div class="tt">${esc(t.title)}</div><div class="ar">${esc(t.artist)}</div>
+      ${where ? `<div class="wh">${esc(where)}</div>` : ""}
+      ${e ? `<div class="en">${[1,2,3,4,5].map(k => `<i class="${k <= e ? "on" : ""}"></i>`).join("")}<span>Energy ${e} of 5</span></div>` : ""}</div>`;
+    const ar = arc.getBoundingClientRect(), d = a.querySelector(".dot").getBoundingClientRect();
+    tip.classList.add("on");
+    const w = tip.offsetWidth, h = tip.offsetHeight, cx = d.left + d.width / 2 - ar.left;
+    const left = Math.max(0, Math.min(ar.width - w, cx - w / 2));
+    tip.style.left = left + "px"; tip.style.top = (d.top - ar.top - h - 14) + "px";
+    tip.style.setProperty("--ax", (cx - left) + "px");
+  };
+  const hide = () => tip.classList.remove("on");
+  arc.addEventListener("pointerover", e => { const a = e.target.closest("a.pt"); if (a) show(a); });
+  arc.addEventListener("pointerout", e => { const a = e.target.closest("a.pt"); if (a && !a.contains(e.relatedTarget)) hide(); });
+  arc.addEventListener("focusin", e => { const a = e.target.closest("a.pt"); if (a) show(a); });
+  arc.addEventListener("focusout", hide);
+}
 const dig = { issue: "", section: "" };
+// The graph's dots and the countries jump to a track. They must not touch the
+// address: the router would read "#trk-5" as a page and leave the Dig.
+function jumpToTrack(n) {
+  if (!document.getElementById("trk-" + n) && dig.section) { dig.section = ""; render(); }
+  const el = document.getElementById("trk-" + n); if (!el) return;
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  el.scrollIntoView({behavior: still ? "auto" : "smooth", block: "start"});
+  el.setAttribute("tabindex", "-1"); el.focus({preventScroll: true});
+  el.classList.remove("landed"); void el.offsetWidth; el.classList.add("landed");
+}
 const SIDES = ["A", "B", "C", "D", "E", "F"];
 const SIDE_COLOURS = ["#c98a12", "#3a64c8", "#c0392b", "#16805c", "#8e4fb8", "#b8692a"];   // the colours of old record labels; read on light and dark
 const linkOrText = (text, url) => safeUrl(url) ? `<a href="${esc(safeUrl(url))}" target="_blank" rel="noopener">${esc(text)}</a>` : esc(text);
@@ -1321,9 +1404,9 @@ function arcSvg(items, sideOf) {
     }
   });
   const dots = items.map((t, i) => { const s = sideOf(t.section);
-    return `<a class="pt" href="#trk-${i + 1}" aria-label="${esc(`${i + 1}. ${t.title}, ${t.artist}`)}"><circle cx="${pts[i][0].toFixed(1)}" cy="${pts[i][1].toFixed(1)}" r="7" fill="${s.colour}" stroke="var(--bg)" stroke-width="2"><title>${esc(`${i + 1}. ${t.title}, ${t.artist}${t.energy ? ` (energy ${t.energy} of 5)` : ""}`)}</title></circle></a>`; }).join("");
+    return `<a class="pt" href="#trk-${i + 1}" data-trk="${i + 1}" aria-label="${esc(`${i + 1}. ${t.title}, ${t.artist}`)}"><circle class="hit" cx="${pts[i][0].toFixed(1)}" cy="${pts[i][1].toFixed(1)}" r="16" fill="transparent"/><circle class="dot" cx="${pts[i][0].toFixed(1)}" cy="${pts[i][1].toFixed(1)}" r="7" fill="${s.colour}" stroke="var(--bg)" stroke-width="2"></circle></a>`; }).join("");
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Energy of each track across the set, from 1 to 5">
-    <path d="${line} L ${W - 10} ${bottom} L 10 ${bottom} Z" fill="var(--panel2)"/>
+    <path d="M 0 ${bottom} L 0 ${pts[0][1].toFixed(1)} ${line.replace(/^M/, "L")} L ${W} ${pts[n - 1][1].toFixed(1)} L ${W} ${bottom} Z" fill="var(--panel2)"/>
     <path d="${line}" fill="none" stroke="var(--text)" stroke-width="2.5" stroke-linejoin="round"/>
     ${bands}${dots}</svg>`;
 }
@@ -1351,7 +1434,7 @@ function renderDig() {
   const covers = withArt.map(t => `<div><img src="${esc(t.art)}" alt="" loading="lazy"></div>`).join("") + "<div></div>".repeat(9 - withArt.length);
   // Countries in the order the set visits them
   const route = [];
-  items.forEach(t => country(t.country).split(/\s*\/\s*/).forEach(c => { if (c && route[route.length - 1] !== c && !route.includes(c)) route.push(c); }));
+  items.forEach((t, i) => country(t.country).split(/\s*\/\s*/).forEach(c => { if (c && !route.some(r => r.c === c)) route.push({c, i}); }));
 
   const r = f.record_of_week, ar = f.artist_of_week, lb = f.label_spotlight;
   const rotw = r ? `<section class="dig-rotw" aria-labelledby="rotw-t">
@@ -1418,7 +1501,8 @@ function renderDig() {
       <h3>The shape of the set</h3>
       <p>Each dot is a track, high for dancefloor energy, low for the quiet ones. Click one to jump to it.</p>
       ${arcSvg(items, sideOf)}
-      ${route.length ? `<div class="route" aria-label="Where the set travels">${route.map(c => `<span>${esc(c)}</span>`).join("")}</div>` : ""}
+      ${order.length > 1 ? `<div class="arc-key" aria-label="What the colours mean">${order.map(name => `<span style="--side:${sideOf(name).colour}">${esc(name)}</span>`).join("")}</div>` : ""}
+      ${route.length ? `<div class="route" aria-label="Where the set travels">${route.map(r => `<span><a href="#trk-${r.i + 1}" data-trk="${r.i + 1}">${esc(r.c)}</a></span>`).join("")}</div>` : ""}
     </section>
     ${rotw}${pair}
     ${sides}
@@ -1426,6 +1510,7 @@ function renderDig() {
     ${wl ? `<section class="dig-sec"><h3>The Vinyl Wishlist</h3><p>Worth owning on wax.</p><div class="sleeves">${wl}</div></section>` : ""}
     ${sc ? `<section class="dig-sec"><h3>Crates dug this week</h3><p>${missed ? `Crossed out: couldn't be read this week (${missed}).` : "Every source could be read this week."}</p><div class="crates">${sc}</div></section>` : ""}
   </article>`;
+  digTip(main.querySelector(".dig-arc"), items, sideOf);
   const sel = $("#digIssue"); if (sel) sel.onchange = e => { dig.issue = e.target.value; dig.section = ""; render(); scrollTo({top: 0}); };
 }
 
@@ -2163,6 +2248,7 @@ $("#theme").onclick = () => {
 $("#home").onclick = e => { e.preventDefault(); history.pushState(null, "", location.pathname + location.search); applyHash(); window.scrollTo(0, 0); };
 $("#chips").onclick = e => { const b = e.target.closest(".chip"); if (!b) return; state.taste = !!b.dataset.t; try { localStorage.setItem("wl-taste", state.taste ? "1" : "0"); } catch {} state.genre = b.dataset.g || ""; refresh(false); };
 $("#main").onclick = e => {
+  const jt = e.target.closest(".dig-arc [data-trk]"); if (jt) { e.preventDefault(); return jumpToTrack(jt.dataset.trk); }
   const em = e.target.closest("a[data-embed]"); if (em) { e.preventDefault(); dockPlay(spUri(em.dataset.embed)); document.querySelectorAll("#main a.on").forEach(x => x.classList.remove("on")); em.classList.add("on"); return; }
   const pl = e.target.closest("[data-play]"); if (pl) { e.stopPropagation(); const a = state.albums.find(x => x.key === pl.dataset.play); if (a) { const u = listen(a).primary.url, id = spUri(u); if (id) dockPlay(id); else openOut(u); } return; }
   const sv = e.target.closest("[data-save]"); if (sv) { e.stopPropagation(); return toggleSave(sv.dataset.save); }
