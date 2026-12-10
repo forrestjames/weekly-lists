@@ -1183,6 +1183,48 @@ body:not(.landing) .dateline b{font-size:13px;font-family:var(--typed);font-weig
 @keyframes landed-still{0%{background:color-mix(in srgb,var(--side) 20%,transparent);box-shadow:inset 6px 0 0 var(--side)}100%{background:transparent}}
 @keyframes landed{0%,60%{background:color-mix(in srgb,var(--side) 20%,transparent);box-shadow:inset 6px 0 0 var(--side)}100%{background:transparent;box-shadow:inset 0 0 0 transparent}}
 @media (prefers-reduced-motion:reduce){.arc a.pt .dot{transition:none}.trk.landed{animation:landed-still 4.5s steps(1,end)}}
+
+/* Add to playlist: the dock's + button, the Dig's "Add to playlist", and the picker */
+#dock .dk button#dockAdd{font-size:20px;font-weight:700}
+#dock.apple #dockAdd{display:none}
+.trk .lnk button.addpl{font:inherit;color:inherit;background:none;border:2px dashed var(--side,var(--text));border-radius:999px;padding:8px 14px;cursor:pointer}
+.trk .lnk button.addpl:hover{border-style:solid}
+@media (max-width:760px){.trk .lnk button.addpl{min-height:48px;padding:0 18px;font:700 17px/1.2 var(--typed)}}
+dialog#pl{width:min(440px,calc(100vw - 24px));max-height:min(640px,calc(100dvh - 24px));display:none;flex-direction:column;overflow:hidden}
+dialog#pl[open]{display:flex}
+#pl .plh{padding:18px 20px 12px;border-bottom:1px solid var(--line)}
+#pl .plh small{display:block;font:700 11px/1 var(--typed,monospace);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-bottom:8px}
+#pl .plh b{display:block;font-size:19px;line-height:1.2}
+#pl .plh span{display:block;opacity:.7;margin-top:2px}
+#pl .plh input{margin-top:14px;width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font:inherit}
+#pl ul{list-style:none;margin:0;padding:6px;overflow:auto;flex:1}
+#pl li button{display:flex;align-items:center;gap:12px;width:100%;padding:8px 10px;border:0;border-radius:10px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+#pl li button:hover,#pl li button:focus-visible{background:var(--panel2)}
+#pl li button:disabled{opacity:.5;cursor:default}
+#pl li img,#pl li i.plni{width:44px;height:44px;border-radius:6px;object-fit:cover;flex:none;background:var(--panel2)}
+#pl li em{font-style:normal;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#pl li small{opacity:.55;font-size:12px}
+#pl li.recent small::before{content:"Recent · "}
+#pl .plf{display:flex;justify-content:space-between;gap:8px;padding:10px 14px;border-top:1px solid var(--line);font-size:13px}
+#pl .plf button{background:none;border:0;color:inherit;opacity:.7;cursor:pointer;font:inherit;text-decoration:underline}
+#pl .plmsg{padding:28px 20px;text-align:center;line-height:1.45}
+.page .listen .pgadd{flex:none;width:54px;min-height:50px;border:1px dashed var(--line);border-radius:4px;background:none;color:var(--text);font-size:24px;font-weight:600;cursor:pointer}
+.page .listen .pgadd:hover{border-style:solid}
+.dig-actions .digadd{font:700 15px/1 var(--typed);background:none;color:inherit;border:2px dashed currentColor;border-radius:2px;padding:0 18px;min-height:44px;cursor:pointer}
+.dig-rotw .rotwadd{margin-left:10px;font:700 15px/1 var(--typed);background:none;color:inherit;border:2px dashed currentColor;padding:12px 16px;border-radius:2px;cursor:pointer}
+#pl ul.songs label{display:flex;align-items:center;gap:12px;padding:10px;border-radius:10px;cursor:pointer}
+#pl ul.songs label:hover{background:var(--panel2)}
+#pl ul.songs input{width:20px;height:20px;accent-color:#1ed760;flex:none}
+#pl ul.songs b{width:20px;text-align:right;opacity:.5;font-weight:600;font-size:13px;flex:none}
+#pl ul.songs em span{display:block;font-size:13px;opacity:.6}
+#pl .plgo{padding:12px 14px 0}
+#pl .plgo button{width:100%;padding:14px;border:0;border-radius:999px;background:#1ed760;color:#000;font:700 15px/1 inherit;cursor:pointer}
+#pl .plgo button:disabled{background:var(--panel2);color:var(--dim,#888);cursor:default}
+#pl .plgo.back{padding:8px 14px 0}#pl .plgo.back button{background:none;color:inherit;text-align:left;padding:4px 2px;font-weight:600;opacity:.75}
+.ygos{display:flex;flex-direction:column;align-items:center;gap:6px}
+.yadd{width:32px;height:32px;border:1px dashed var(--line);border-radius:50%;background:none;color:var(--text);font:700 18px/1 inherit;cursor:pointer;padding:0}
+.yadd:hover{border-style:solid;border-color:var(--text)}
+#pl .plmsg button{margin-top:14px;padding:12px 20px;border:0;border-radius:999px;background:#1ed760;color:#000;font:700 15px/1 inherit;cursor:pointer}
 </style>
 </head>
 <body>
@@ -1230,7 +1272,8 @@ body:not(.landing) .dateline b{font-size:13px;font-family:var(--typed);font-weig
 <div id="toast" role="status"></div>
 <div class="hints" id="hints"><kbd>/</kbd> search · <kbd>[</kbd> <kbd>]</kbd> change list · <kbd>←</kbd> <kbd>→</kbd> browse an open album · <kbd>s</kbd> save it</div>
 
-<div id="dock" hidden><div id="dockMount"></div><div class="dk"><button type="button" id="dockSize" aria-label="Show track list">⌃</button><button type="button" id="dockX" aria-label="Close player">✕</button><a id="dockOpen" href="#" target="_blank" rel="noopener" aria-label="Open in the music app for the full track" title="Open in the app for the full track">↗</a></div></div>
+<div id="dock" hidden><div id="dockMount"></div><div class="dk"><button type="button" id="dockSize" aria-label="Show track list">⌃</button><button type="button" id="dockX" aria-label="Close player">✕</button><button type="button" id="dockAdd" aria-label="Add this song to one of your playlists" title="Add this song to a playlist" hidden>+</button><a id="dockOpen" href="#" target="_blank" rel="noopener" aria-label="Open in the music app for the full track" title="Open in the app for the full track">↗</a></div></div>
+<dialog id="pl" aria-label="Add to playlist"></dialog>
 <dialog id="dlg"><button class="close" id="dlgClose" aria-label="Close">✕</button><div id="dlgBody"></div></dialog>
 
 <script>
@@ -1260,6 +1303,176 @@ const store = {
 const saved = new Set(store.get("wl-saved", []));
 const buzz = ms => { try { if (!matchMedia("(prefers-reduced-motion: reduce)").matches) navigator.vibrate?.(ms); } catch {} };
 let toastT; function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("on"), 2200); }
+
+/* Add to playlist. You pick a song (the + in the player, or "Add to playlist" on a Dig track),
+   then pick one of your own Spotify playlists. Nothing is ever added on its own.
+   Sign-in is Spotify's Authorization Code with PKCE, all in the browser: no secret, no server.
+   The Client ID is public by design; the Spotify app must list this page's address as a Redirect URI. */
+const SP_CLIENT_ID = "fa4d6fa59df04187bc4180eb55faf71d";
+const SP_SCOPES = "playlist-read-private playlist-read-collaborative playlist-modify-private playlist-modify-public";
+const spRedirect = () => location.origin + location.pathname.replace(/index\.html$/, "");   // must match the Redirect URI in the Spotify app exactly
+const sp = {
+  get auth() { return store.get("wl-sp", null); },
+  set auth(v) { v ? store.set("wl-sp", v) : localStorage.removeItem("wl-sp"); },
+  pending: null, me: null, lists: null,
+};
+const b64url = buf => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+async function spSignIn(track) {
+  const verifier = b64url(crypto.getRandomValues(new Uint8Array(48)));
+  const challenge = b64url(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(verifier)));
+  const st = b64url(crypto.getRandomValues(new Uint8Array(16)));
+  sessionStorage.setItem("wl-sp-login", JSON.stringify({verifier, state: st, hash: location.hash, track}));
+  location.assign("https://accounts.spotify.com/authorize?" + new URLSearchParams({client_id: SP_CLIENT_ID, response_type: "code", redirect_uri: spRedirect(), code_challenge_method: "S256", code_challenge: challenge, scope: SP_SCOPES, state: st}));
+}
+async function spTokenCall(body) {
+  const r = await fetch("https://accounts.spotify.com/api/token", {method: "POST", headers: {"Content-Type": "application/x-www-form-urlencoded"}, body: new URLSearchParams({client_id: SP_CLIENT_ID, ...body})});
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw Object.assign(new Error(j.error_description || j.error || "Spotify sign-in failed"), {signin: true});
+  const old = sp.auth || {};
+  sp.auth = {access: j.access_token, refresh: j.refresh_token || old.refresh, exp: Date.now() + (j.expires_in - 60) * 1000};
+}
+async function spToken() {
+  const a = sp.auth;
+  if (!a) throw Object.assign(new Error("Not signed in"), {signin: true});
+  if (Date.now() < a.exp) return a.access;
+  await spTokenCall({grant_type: "refresh_token", refresh_token: a.refresh});
+  return sp.auth.access;
+}
+async function spApi(path, opts = {}) {
+  const go = async () => fetch("https://api.spotify.com/v1" + path, {...opts, headers: {Authorization: "Bearer " + await spToken(), ...(opts.body ? {"Content-Type": "application/json"} : {})}});
+  let r = await go();
+  if (r.status === 401) { const a = sp.auth; if (a) { a.exp = 0; sp.auth = a; } r = await go(); }
+  if (r.status === 429) { await new Promise(ok => setTimeout(ok, 1000 * Math.min(5, Number(r.headers.get("Retry-After")) || 1))); r = await go(); }
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw Object.assign(new Error((j.error && j.error.message) || "Spotify said no (" + r.status + ")"), {status: r.status, signin: r.status === 401});
+  return j;
+}
+// Coming back from Spotify's sign-in page: swap the code for tokens, put the page back where it was.
+const spReturn = (() => {
+  const q = new URLSearchParams(location.search);
+  if (!q.has("state") || !(q.has("code") || q.has("error"))) return null;
+  let saved = {}; try { saved = JSON.parse(sessionStorage.getItem("wl-sp-login") || "{}"); } catch {}
+  sessionStorage.removeItem("wl-sp-login");
+  history.replaceState(null, "", location.pathname + (saved.hash || ""));
+  if (q.get("state") !== saved.state || !q.get("code")) return Promise.resolve(q.get("error") === "access_denied" ? "denied" : "failed");
+  return spTokenCall({grant_type: "authorization_code", code: q.get("code"), redirect_uri: spRedirect(), code_verifier: saved.verifier})
+    .then(() => { if (saved.track) setTimeout(() => plOpen(saved.track), 300); return "ok"; }, () => "failed");
+})();
+if (spReturn) spReturn.then(r => r === "ok" ? toast("Signed in to Spotify") : r === "denied" ? toast("Spotify sign-in cancelled") : toast("Couldn't sign in to Spotify"));
+
+async function spMyLists() {
+  if (sp.lists) return sp.lists;
+  sp.me = sp.me || await spApi("/me");
+  const out = [];
+  for (let url = "/me/playlists?limit=50"; url; ) {
+    const j = await spApi(url);
+    out.push(...(j.items || []).filter(Boolean));
+    url = j.next ? j.next.replace("https://api.spotify.com/v1", "") : "";
+  }
+  // Only playlists you can add to: your own, and collaborative ones
+  return sp.lists = out.filter(p => (p.owner && p.owner.id === sp.me.id) || p.collaborative);
+}
+const plDlg = () => $("#pl");
+function plHead(t, bare) { return `<div class="plh"><small>Add to playlist</small><b>${esc(t.title || "This song")}</b>${t.artist ? `<span>${esc(t.artist)}</span>` : ""}${sp.lists && !bare ? `<input type="search" id="plq" placeholder="Find a playlist" aria-label="Find a playlist" autocomplete="off">` : ""}</div>`; }
+function plRender(t, q = "") {
+  const recent = store.get("wl-pl-recent", []);
+  const rank = p => { const i = recent.indexOf(p.id); return i < 0 ? 999 : i; };
+  const lists = sp.lists.filter(p => !q || (p.name || "").toLowerCase().includes(q.toLowerCase()))
+    .map((p, i) => [p, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(x => x[0]);
+  $("#plList").innerHTML = lists.length ? lists.map(p => { const img = (p.images || []).slice(-1)[0];
+    const n = (p.items || p.tracks || {}).total;
+    return `<li class="${rank(p) < 999 ? "recent" : ""}"><button type="button" data-plid="${esc(p.id)}">${img ? `<img src="${esc(img.url)}" alt="" loading="lazy">` : `<i class="plni"></i>`}<em>${esc(p.name)}</em>${n != null ? `<small>${n}</small>` : ""}</button></li>`; }).join("")
+    : `<li class="plmsg">No playlists match.</li>`;
+}
+const plFoot = () => `<div class="plf"><span>${sp.me ? esc(sp.me.display_name || sp.me.id) : ""}</span>${sp.auth ? `<button type="button" id="plOut">Sign out of Spotify</button>` : ""}</div>`;
+const mmss = ms => ms ? `${Math.floor(ms / 60000)}:${String(Math.floor(ms / 1000) % 60).padStart(2, "0")}` : "";
+// The songs on an album or playlist, so you choose which ones to add
+async function spSongs(uri) {
+  const [, kind, id] = uri.split(":"), out = [];
+  let url = kind === "album" ? `/albums/${id}/tracks?limit=50` : `/playlists/${id}/items?limit=100`;
+  while (url) {
+    const j = await spApi(url);
+    for (const x of j.items || []) { const tr = kind === "album" ? x : (x.item || x.track); if (tr && tr.uri && /^spotify:track:/.test(tr.uri)) out.push({uri: tr.uri, name: tr.name, artist: (tr.artists || []).map(a => a.name).join(", "), ms: tr.duration_ms}); }
+    url = j.next ? j.next.replace("https://api.spotify.com/v1", "") : "";
+  }
+  return out;
+}
+async function plOpen(t) {
+  if (!SP_CLIENT_ID) { toast("Adding to playlists isn't set up yet"); return; }
+  if (!t || !/^spotify:(track|album|playlist):\w+$/.test(t.uri)) { toast("Play a song first, then add it"); return; }
+  sp.pending = t; const d = plDlg();
+  if (!sp.auth) {
+    d.innerHTML = plHead(t, true) + `<div class="plmsg">Sign in with Spotify once and you can add songs to your playlists right from here.<br><button type="button" id="plIn">Sign in with Spotify</button></div>`;
+    if (!d.open) d.showModal();
+    $("#plIn").onclick = () => spSignIn(t); return;
+  }
+  const isTrack = /^spotify:track:/.test(t.uri);
+  d.innerHTML = plHead(t, true) + `<ul id="plList"><li class="plmsg">${isTrack ? "Loading your playlists…" : "Loading the songs…"}</li></ul>` + plFoot();
+  if (!d.open) d.showModal();
+  try {
+    if (isTrack) { t.uris = [t.uri]; return await plLists(t); }
+    t.songs = t.songs || await spSongs(t.uri);
+    if (!t.songs.length) { $("#plList").innerHTML = `<li class="plmsg">Spotify has no songs for this one.</li>`; return; }
+    if (t.songs.length === 1) { t.uris = [t.songs[0].uri]; return await plLists(t); }
+    plSongs(t);
+  } catch (err) {
+    if (err.signin) { sp.auth = null; return plOpen(t); }
+    $("#plList").innerHTML = `<li class="plmsg">Couldn't reach Spotify. ${esc(err.message)}</li>`;
+  }
+}
+function plSongs(t) {
+  const d = plDlg(), pick = new Set(t.uris || []);
+  d.innerHTML = plHead(t, true).replace("Add to playlist", "Choose songs to add") + `<ul id="plList" class="songs">${t.songs.map((x, i) => `<li><label><input type="checkbox" value="${esc(x.uri)}"${pick.has(x.uri) ? " checked" : ""}><b>${i + 1}</b><em>${esc(x.name)}${x.artist && x.artist !== t.artist ? `<span>${esc(x.artist)}</span>` : ""}</em><small>${mmss(x.ms)}</small></label></li>`).join("")}</ul>
+    <div class="plgo"><button type="button" id="plNext" disabled>Choose a song</button></div>` + plFoot();
+  const go = $("#plNext"), sync = () => { const n = d.querySelectorAll("#plList input:checked").length; go.disabled = !n; go.textContent = n ? `Add ${n === 1 ? "1 song" : n + " songs"} to a playlist` : "Choose a song"; };
+  d.querySelector("#plList").onchange = sync; sync();
+  go.onclick = async () => {
+    t.uris = [...d.querySelectorAll("#plList input:checked")].map(x => x.value);
+    $("#plList").outerHTML = `<ul id="plList"><li class="plmsg">Loading your playlists…</li></ul>`; go.parentNode.remove();
+    try { await plLists(t); } catch (err) { $("#plList").innerHTML = `<li class="plmsg">Couldn't load your playlists. ${esc(err.message)}</li>`; }
+  };
+}
+async function plLists(t) {
+  await spMyLists();
+  const d = plDlg(), n = t.uris.length;
+  const sub = t.songs && t.songs.length > 1 ? `${n === 1 ? (t.songs.find(x => x.uri === t.uris[0]) || {}).name : n + " songs"} from ${t.title}` : "";
+  d.innerHTML = plHead(sub ? {title: sub, artist: t.artist} : t) + `<ul id="plList"></ul>` + (t.songs && t.songs.length > 1 ? `<div class="plgo back"><button type="button" id="plBack">← Change songs</button></div>` : "") + plFoot();
+  plRender(t);
+  const qi = $("#plq"); qi.oninput = () => plRender(t, qi.value); if (!onPhone()) qi.focus();
+  const bk = $("#plBack"); if (bk) bk.onclick = () => plSongs(t);
+}
+async function plAdd(id, btn) {
+  const t = sp.pending, p = (sp.lists || []).find(x => x.id === id);
+  if (!t || !p) return;
+  btn.disabled = true;
+  try {
+    const uris = t.uris || [t.uri];
+    for (let k = 0; k < uris.length; k += 100) await spApi(`/playlists/${encodeURIComponent(id)}/items`, {method: "POST", body: JSON.stringify({uris: uris.slice(k, k + 100)})});
+    store.set("wl-pl-recent", [id, ...store.get("wl-pl-recent", []).filter(x => x !== id)].slice(0, 5));
+    const c = p.items || p.tracks; if (c && c.total != null) c.total += uris.length;
+    plDlg().close(); buzz(15); toast(uris.length > 1 ? `Added ${uris.length} songs to ${p.name}` : `Added to ${p.name}`);
+  } catch (err) {
+    btn.disabled = false;
+    toast(err.status === 403 ? `Spotify won't let you add to ${p.name}` : "Couldn't add it. " + err.message);
+  }
+}
+$("#pl").addEventListener("click", e => {
+  const d = plDlg();
+  if (e.target === d) { d.close(); return; }   // backdrop
+  const b = e.target.closest("[data-plid]"); if (b) return plAdd(b.dataset.plid, b);
+  if (e.target.id === "plOut") { sp.auth = null; sp.me = sp.lists = null; d.close(); toast("Signed out of Spotify"); }
+});
+document.addEventListener("click", e => {
+  const b = e.target.closest && e.target.closest("button.addpl"); if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  plOpen({uri: b.dataset.uri, title: b.dataset.title, artist: b.dataset.artist});
+});
+// The song the player is on right now (an album or playlist moves from song to song)
+let dockTrack = {uri: ""};
+const trackUri = url => { const u = spUri(url || ""); return /^spotify:track:/.test(u) ? u : ""; };
+// "+ Add to playlist" for anything with a Spotify link: a song goes straight to the playlist picker,
+// an album or a playlist first asks which of its songs you want.
+const addPlBtn = (url, title, artist, cls = "addpl", label = "+ Add to playlist") => { const u = SP_CLIENT_ID ? spUri(url || "") : ""; return u ? `<button type="button" class="${cls}" data-uri="${esc(u)}" data-title="${esc(title || "")}" data-artist="${esc(artist || "")}" aria-label="Add ${esc(title || "songs")} to one of your playlists" title="Add to playlist">${label}</button>` : ""; };
 const say = msg => { $("#live").textContent = ""; setTimeout(() => $("#live").textContent = msg, 50); };
 const reduceMotion = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 // Cross-fade between views where the browser supports it.
@@ -1430,6 +1643,7 @@ function renderDig() {
   const archive = w.playlist_url || conf.playlist;
   const actions = [
     safeUrl(w.weekly_playlist_url) && (store.get("wl-svc", "spotify") === "spotify" ? listenBtn({primary: {url: safeUrl(w.weekly_playlist_url)}}, "play", `Play Vol. ${vol}`) : `<a class="play" href="${esc(w.weekly_playlist_url)}" target="_blank" rel="noopener">Play Vol. ${vol} on Spotify</a>`),
+    safeUrl(w.weekly_playlist_url) && addPlBtn(w.weekly_playlist_url, `The Weekly Dig, Vol. ${vol}`, "", "addpl digadd", "+ Add songs to a playlist"),
     safeUrl(archive) && `<a class="arch" href="${esc(archive)}" target="_blank" rel="noopener">Every track so far</a>`,
     issues.length > 1 && `<select id="digIssue" aria-label="Choose an edition">${vols}</select>`].filter(Boolean).join("");
 
@@ -1446,7 +1660,7 @@ function renderDig() {
       <div><p class="what">Record of the Week</p><h4 id="rotw-t">${esc(r.title)}</h4>
         <p class="who">${esc([r.artist, [r.label, yearOf(r.year)].filter(Boolean).join(", ")].filter(Boolean).join(" on "))}</p>
         ${r.why ? `<p>${esc(r.why)}</p>` : ""}
-        ${safeUrl(r.spotify_url) ? listenBtn(listenFor(r.artist || "", r.title || "", {spotify: r.spotify_url, other: r.bandcamp_url}), "go", `<i class="pi"></i>Listen`) : safeUrl(r.link) ? `<a class="go" href="${esc(safeUrl(r.link))}" target="_blank" rel="noopener">See the record</a>` : ""}</div>
+        ${safeUrl(r.spotify_url) ? listenBtn(listenFor(r.artist || "", r.title || "", {spotify: r.spotify_url, other: r.bandcamp_url}), "go", `<i class="pi"></i>Listen`) + addPlBtn(r.spotify_url, r.title, r.artist, "addpl rotwadd") : safeUrl(r.link) ? `<a class="go" href="${esc(safeUrl(r.link))}" target="_blank" rel="noopener">See the record</a>` : ""}</div>
     </section>` : "";
   const pair = (ar || lb) ? `<div class="dig-pair">
     ${ar ? `<section class="panel artist"><p class="what">Artist of the Week</p><h4>${esc(ar.name)}</h4>${ar.background ? `<p>${esc(ar.background)}</p>` : ""}
@@ -1468,7 +1682,7 @@ function renderDig() {
     const s = sideOf(t.section), e = Number(t.energy) || 0;
     const meta = [t.album && t.album !== t.title ? t.album : "", t.label, t.genre || (t.tags || []).join(", "), known(t.bpm) && `${t.bpm} BPM`, known(t.reissue) && `Reissued ${t.reissue}`].filter(Boolean);
     const LT = listenFor(t.artist || "", t.title || "", {spotify: t.spotify_url, other: t.bandcamp_url});
-    const links = [(t.spotify_url || t.bandcamp_url) && listenBtn(LT, "lp", `<i class="pi"></i>Listen on ${esc(LT.primary.label)}`), ...LT.others.filter(o => !o.search).map(o => extLink(o.label, o.url)), extLink("YouTube", t.youtube_url), extLink("The record", t.link), extLink(t.source ? `Found at ${t.source}` : "Source", t.source_url)].filter(Boolean).join("");
+    const links = [(t.spotify_url || t.bandcamp_url) && listenBtn(LT, "lp", `<i class="pi"></i>Listen on ${esc(LT.primary.label)}`), addPlBtn(t.spotify_url, t.title, t.artist), ...LT.others.filter(o => !o.search).map(o => extLink(o.label, o.url)), extLink("YouTube", t.youtube_url), extLink("The record", t.link), extLink(t.source ? `Found at ${t.source}` : "Source", t.source_url)].filter(Boolean).join("");
     return `<article class="trk" id="trk-${i + 1}" style="--side:${s.colour}">
       <div class="num">${i + 1}</div><div class="cover">${sleeveArt(t)}</div>
       <div class="bd"><div class="hd"><span class="sec" title="${esc(about[t.section] || "")}">${esc(t.section || "")}</span>
@@ -1980,11 +2194,11 @@ function dockPlay(uri) {
   { const m = uri.match(/^spotify:(\w+):(\w+)$/); if (m && onPhone()) { openOut(`https://open.spotify.com/${m[1]}/${m[2]}`); return; } }
   if (uri === dockUri) return;
   { const m = uri.match(/^spotify:(\w+):(\w+)$/); if (m) $("#dockOpen").href = `https://open.spotify.com/${m[1]}/${m[2]}`; }
-  dockUri = uri; $("#dock").hidden = false; document.body.classList.add("docked");
+  dockUri = uri; dockTrack = {uri: /^spotify:track:/.test(uri) ? uri : ""}; $("#dock").classList.remove("apple"); $("#dockAdd").hidden = !SP_CLIENT_ID; $("#dock").hidden = false; document.body.classList.add("docked");
   { let big = false; try { big = localStorage.getItem("wl-dockbig") === "1"; } catch {} $("#dock").classList.toggle("big", big); $("#dockSize").setAttribute("aria-label", big ? "Hide track list" : "Show track list"); }
   const make = API => {
     if (dockCtl) { try { dockCtl.loadUri(uri); dockCtl.play(); } catch {} return; }
-    $("#dockMount").innerHTML = ""; const host = document.createElement("div"); $("#dockMount").appendChild(host); API.createController(host, {uri, width: "100%", height: 80}, c => { dockCtl = c; c.addListener("ready", () => { try { c.play(); } catch {} }); });
+    $("#dockMount").innerHTML = ""; const host = document.createElement("div"); $("#dockMount").appendChild(host); API.createController(host, {uri, width: "100%", height: 80}, c => { dockCtl = c; c.addListener("ready", () => { try { c.play(); } catch {} }); const seen = e => { const u = e && e.data && e.data.playingURI; if (u && /^spotify:track:/.test(u) && u !== dockTrack.uri) dockTrack = {uri: u}; }; c.addListener("playback_started", seen); c.addListener("playback_update", seen); });
   };
   if (window.__spApi) return make(window.__spApi);
   window.onSpotifyIframeApiReady = API => { window.__spApi = API; make(API); };
@@ -1995,7 +2209,7 @@ function dockApple(url) {
   try { dockCtl && dockCtl.destroy && dockCtl.destroy(); } catch {} dockCtl = null; dockUri = url; $("#dockOpen").href = url.replace("embed.music.apple.com", "music.apple.com");
   $("#dock").hidden = false; document.body.classList.add("docked");
   { let big = false; try { big = localStorage.getItem("wl-dockbig") === "1"; } catch {} $("#dock").classList.toggle("big", big); }
-  $("#dockMount").innerHTML = `<iframe allow="autoplay *; encrypted-media *" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation-by-user-activation" src="${esc(url)}" title="Apple Music player"></iframe>`;
+  $("#dock").classList.add("apple"); dockTrack = {uri: ""}; $("#dockMount").innerHTML = `<iframe allow="autoplay *; encrypted-media *" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation-by-user-activation" src="${esc(url)}" title="Apple Music player"></iframe>`;
 }
 function dockClose() {
   try { dockCtl && dockCtl.destroy && dockCtl.destroy(); } catch {}
@@ -2028,6 +2242,8 @@ const yArtTile = (it, kind, key) => { const ink = INKS[yHue(it) % INKS.length]; 
 // The play button always goes to the chosen service: Spotify plays its link (or searches), Apple Music
 // finds the record on click and plays it, Bandcamp opens a search.
 const yGo = (it, kind, key) => { const pref = SVC[store.get("wl-svc", "spotify")] ? store.get("wl-svc", "spotify") : "spotify", L = listenFor(it.artist, it.title, pref === "spotify" ? {spotify: it.spotify} : {}); return `<a class="ygo" data-yk="${esc(key)}" data-kind="${kind}" data-sp="${esc(it.spotify || "")}" href="${esc(L.primary.url)}" target="_blank" rel="noopener" aria-label="Play ${esc(it.title)} on ${esc(L.primary.label)}" title="Play on ${esc(L.primary.label)}"><i class="pi"></i></a>`; };
+// Anything with a Spotify link also gets a + under the play button, to add the song to one of your playlists
+const yGoAdd = (it, kind, key) => { const b = addPlBtn(it.spotify, it.title, it.artist, "addpl yadd", "+"); return b ? `<span class="ygos">${yGo(it, kind, key)}${b}</span>` : yGo(it, kind, key); };
 const yGenre = it => it.g || it.genre || "";
 const yGenreEl = (it, key) => `<span class="yg" data-yg="${esc(key)}">${esc(yGenre(it))}</span>`;
 const yOpen = new Set();   // which of the published lists are open, so a re-render (new service) keeps them open
@@ -2037,13 +2253,13 @@ function yRow(it, kind, big) {
   return `<div class="yit">${yArtTile(it, kind, key)}
     <div><div class="yt">${esc(it.title)}</div><div class="ya">${esc(it.artist)}</div>${yGenreEl(it, key)}
     <details class="yon"><summary>On ${it.n} ${it.n === 1 ? "list" : "lists"}</summary><p>${lists}</p></details></div>
-    ${yGo(it, kind, key)}</div>`;
+    ${yGoAdd(it, kind, key)}</div>`;
 }
 // One entry of a published list: its rank, the record's cover and a play button for the chosen service
 function yLi(r, kind) {
   const it = (r.i != null && Y[kind][r.i]) || {artist: r.artist, title: r.title, ranks: {}, n: 0};
   const key = kind + "|" + it.artist + "|" + it.title; yItem[key] = it;
-  return `<li><b>${r.rank || "·"}</b>${yArtTile(it, kind, key)}<span><span class="yt">${esc(r.title)}</span><span class="ya">${esc(r.artist)}</span>${yGenreEl(it, key)}</span>${yGo(it, kind, key)}</li>`;
+  return `<li><b>${r.rank || "·"}</b>${yArtTile(it, kind, key)}<span><span class="yt">${esc(r.title)}</span><span class="ya">${esc(r.artist)}</span>${yGenreEl(it, key)}</span>${yGoAdd(it, kind, key)}</li>`;
 }
 function renderYear() {
   const main = $("#main"); $("#stats").innerHTML = "<b>2026 in review</b>";
@@ -2162,7 +2378,7 @@ function openDetail(key, fromPop) {
   const L = listen(a);
   const srcs = [...new Map(a.picks.map(sourceLink).filter(Boolean).map(s => [s.url, s])).values()];
   const links = `<div class="links"><div class="listen">${listenBtn(L, "primary")}
-    <details class="svcmenu"><summary aria-label="Listen somewhere else">\u22EF</summary><div class="menu">${L.others.map(o => `<a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.label)}${o.search ? ' <span class="dim">search</span>' : ""}</a>`).join("")}${srcs.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">Source: ${esc(s.name)}</a>`).join("")}</div></details></div></div>`;
+    <details class="svcmenu"><summary aria-label="Listen somewhere else">\u22EF</summary><div class="menu">${L.others.map(o => `<a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.label)}${o.search ? ' <span class="dim">search</span>' : ""}</a>`).join("")}${srcs.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">Source: ${esc(s.name)}</a>`).join("")}</div></details>${addPlBtn(a.links.spotify, a.title, a.artist, "addpl pgadd", "+")}</div></div>`;
   const c0 = (/^#[0-9a-f]{3,8}$/i.test(SRC[a.lists[0]].colour || "") ? SRC[a.lists[0]].colour : "") || `var(--${a.lists[0]})`;
   $("#dlg").classList.add("page"); $("#dlg").style.setProperty("--lc", c0);
   $("#dlgBody").innerHTML = `<div class="dband"></div><div class="pn"><button type="button" data-step="-1" aria-label="Previous entry">\u2039</button><button type="button" data-step="1" aria-label="Next entry">\u203A</button></div><div class="detail"><div class="side">${artHTML(a,false)}</div><article>
@@ -2308,6 +2524,12 @@ addEventListener("offline", () => toast("You're offline. Showing what was saved 
 addEventListener("online", () => toast("Back online"));
 $("#dlgClose").onclick = () => $("#dlg").close();
 $("#dockX").onclick = dockClose;
+$("#dockAdd").onclick = async () => {
+  const t = dockTrack.uri ? {...dockTrack} : {uri: dockUri, title: "What's playing"};
+  if (/^spotify:track:/.test(t.uri) && !t.title) try { const j = await (await fetch("https://open.spotify.com/oembed?url=" + encodeURIComponent("https://open.spotify.com/track/" + t.uri.split(":")[2]))).json(); t.title = j.title; } catch {}
+  if (/^spotify:track:/.test(t.uri) && !t.artist && sp.auth) { try { const j = await spApi("/tracks/" + t.uri.split(":")[2]); t.title = j.name; t.artist = (j.artists || []).map(a => a.name).join(", "); } catch {} }
+  plOpen(t);
+};
 $("#dockSize").onclick = () => { const big = $("#dock").classList.toggle("big"); try { localStorage.setItem("wl-dockbig", big ? "1" : "0"); } catch {} $("#dockSize").setAttribute("aria-label", big ? "Hide track list" : "Show track list"); };
 $("#dlg").addEventListener("close", () => { if (history.state?.dlg) history.back(); });
 $("#dlgBody").addEventListener("click", e => {
