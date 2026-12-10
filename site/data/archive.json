@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T08:01:02Z",
+  "updated": "2026-12-10T10:09:38Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -645,7 +645,7 @@
               "title": "Love's Arp",
               "kind": "album",
               "art": "https://i.scdn.co/image/ab67616d0000b273692d5986440d61df02bde426",
-              "spotify_url": "https://open.spotify.com/album/4hXdSScuXDeJWbaeZ6KTPH"
+              "spotify_url": "https://open.spotify.com/track/7pyE5JgP8HfaqmeIpYLlzx"
             },
             {
               "artist": "Mathis Picard",
@@ -7874,6 +7874,14 @@
           "about": "Music with particularly interesting production characteristics: drum breaks and percussion, polyrhythms and unusual swing, basslines, guitar patterns, vintage synthesisers, vocal textures, unusual arrangements, analogue recording techniques, interesting sonic textures. Explain what I should listen for and how the musical ideas might inspire my own original productions in Ableton Live. Where relevant, identify potential sampling material, noting that commercial use of samples may require clearance."
         }
       ],
+      "site": {},
+      "features": {
+        "record_of_week": "Record of the Week",
+        "artist_of_week": "Artist of the Week",
+        "label_spotlight": "Label Spotlight",
+        "producers_notebook": "The Producer's Notebook",
+        "vinyl_wishlist": "The Vinyl Wishlist"
+      },
       "weeks": [
         {
           "date": "2026-12-10",
@@ -9757,6 +9765,416 @@
           ],
           "weekly_playlist_url": "https://open.spotify.com/playlist/3Giw8w6HIrNcBmlpiMEOYp",
           "playlist_url": "https://open.spotify.com/playlist/2fV4BSg0GIzsfsbrryK08Z"
+        }
+      ]
+    },
+    "afro": {
+      "name": "Afro Heat",
+      "type": "dig",
+      "colour": "#ff5a1f",
+      "playlist": "",
+      "sections": [
+        {
+          "name": "Warm-Up",
+          "about": "Mid-tempo grooves, roughly 95 to 108 BPM, with an easy bounce that gets bodies moving without wearing anyone out."
+        },
+        {
+          "name": "Build",
+          "about": "Rising energy, bigger hooks and fuller percussion. Songs people already half know are perfect here."
+        },
+        {
+          "name": "Pure Fire",
+          "about": "The peak of the class. The hottest, most danceable records right now: big choruses, hard percussion, log drums, chants and moments the room will scream along to. Energy 4 or 5 only."
+        },
+        {
+          "name": "Cool-Down",
+          "about": "Slower, warm and melodic, for stretching and catching breath, but still unmistakably Afrobeats."
+        }
+      ],
+      "site": {
+        "short": "HEAT",
+        "title": [
+          "Afro",
+          "Heat"
+        ],
+        "tagline": "Contemporary Afrobeats for Monday's dance class, fresh every Sunday",
+        "running_order": "Shaped like a class. Ease them in, build it up, pure fire at the peak, then bring the room down gently.",
+        "graph": "Each dot is a track, high for peak energy, low for warm-up and cool-down. Click one to jump to it.",
+        "empty": "The first class set arrives on Sunday.",
+        "listen_for_label": "In class",
+        "sources_title": "Sources checked this week"
+      },
+      "features": {
+        "record_of_week": "Fire of the Week",
+        "artist_of_week": "Artist to Watch"
+      },
+      "weeks": [
+        {
+          "date": "2026-12-10",
+          "items": [
+            {
+              "artist": "Mr Eazi, MOLIY",
+              "title": "Comfort",
+              "kind": "track",
+              "note": "A breezy, mid-tempo return to Mr Eazi's Banku sound, produced by Ragee, with MOLIY's brighter voice trading lines with his. An easy, smiling way to get the room moving.",
+              "source": "notJustOk",
+              "source_url": "https://notjustok.com/songs/mr-eazi-moliy-comfort/",
+              "link": "https://notjustok.com/songs/mr-eazi-moliy-comfort/",
+              "section": "Warm-Up",
+              "label": "unknown",
+              "country": "Nigeria / Ghana",
+              "year": "2026",
+              "genre": "Afro-fusion",
+              "bpm": "unknown",
+              "energy": 2,
+              "based_on": "sources",
+              "spotify_url": "https://open.spotify.com/track/3QFhAWy6waNB7igaBsLfoK",
+              "art": "https://i.scdn.co/image/ab67616d0000b273d6b9476b59d286212cdb5e06"
+            },
+            {
+              "artist": "Tyla",
+              "title": "SHE DID IT AGAIN",
+              "kind": "track",
+              "note": "Tyla at a relaxed 97 BPM, slow enough to learn steps to.",
+              "source": "mixgraph.io",
+              "source_url": "https://www.mixgraph.io/artists/tyla",
+              "section": "Warm-Up",
+              "country": "South Africa",
+              "year": "2026",
+              "genre": "Afropop, amapiano",
+              "bpm": "97",
+              "energy": 3,
+              "based_on": "metadata",
+              "spotify_url": "https://open.spotify.com/track/3jucj0h0tajme6rUEadmWN",
+              "art": "https://i.scdn.co/image/ab67616d0000b2731b3b814c3566db921e34acd4"
+            },
+            {
+              "artist": "Rema",
+              "title": "Oh No",
+              "kind": "track",
+              "note": "Eleven weeks on the UK Afrobeats chart and still top five, so plenty of the class will know it. A steady 99 BPM to finish the warm-up.",
+              "source": "UK Official Afrobeats Chart",
+              "source_url": "https://www.officialcharts.com/charts/afrobeats-chart/20261129/afrobeat/",
+              "section": "Warm-Up",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afrobeats",
+              "bpm": "99",
+              "energy": 3,
+              "based_on": "sources",
+              "spotify_url": "https://open.spotify.com/track/2aLQ89nVUJgLjn3tlmjaxN",
+              "art": "https://i.scdn.co/image/ab67616d0000b273a9ce410b4847747f5dbb1373"
+            },
+            {
+              "artist": "Rema, Wizkid",
+              "title": "Feel Alright",
+              "kind": "track",
+              "note": "Out on 20 November and straight in at No. 1 on the UK Afrobeats chart. Produced by London and AoD: warm and romantic, with an Afrobeats bounce that has plenty of drive for dancing.",
+              "source": "Artistrack",
+              "source_url": "https://artistrack.com/rema-wizkid-feel-alright-e-mortal-boy/",
+              "link": "https://artistrack.com/rema-wizkid-feel-alright-e-mortal-boy/",
+              "section": "Build",
+              "album": "E-Mortal Boy",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afrobeats, Afropop",
+              "bpm": "unknown",
+              "energy": 3,
+              "based_on": "sources",
+              "spotify_url": "https://open.spotify.com/track/1ZxXUnXPNUBXVLDXY9rypW",
+              "art": "https://i.scdn.co/image/ab67616d0000b2739ebefa6d82086e80e9dacb81"
+            },
+            {
+              "artist": "BNXN",
+              "title": "If You Like",
+              "kind": "track",
+              "note": "Eight weeks on the UK Afrobeats chart and up to No. 3. BNXN's smooth melodies keep the energy rising without rushing it.",
+              "source": "UK Official Afrobeats Chart",
+              "source_url": "https://www.officialcharts.com/charts/afrobeats-chart/20261129/afrobeat/",
+              "section": "Build",
+              "album": "Still In Charge",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afrobeats",
+              "bpm": "unknown",
+              "energy": 3,
+              "based_on": "metadata",
+              "spotify_url": "https://open.spotify.com/track/6d4YQtaZ7M4WwoYiTC2U06",
+              "art": "https://i.scdn.co/image/ab67616d0000b273c304f82b70048ac2b0d1b936"
+            },
+            {
+              "artist": "Davido, Mayorkun, FOLA",
+              "title": "B4 B4",
+              "kind": "track",
+              "note": "Three voices and a 110 BPM groove that sat in the UK Afrobeats top three this autumn. The tempo climbs here.",
+              "source": "UK Official Afrobeats Chart",
+              "source_url": "https://www.officialcharts.com/charts/afrobeats-chart/20261101/afrobeat/",
+              "section": "Build",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afrobeats",
+              "bpm": "110",
+              "energy": 4,
+              "based_on": "metadata",
+              "spotify_url": "https://open.spotify.com/track/37BTNKEaW6aUvsKH3O2UUt",
+              "art": "https://i.scdn.co/image/ab67616d0000b2730e2b0b3bdb38eeddcf7481fe"
+            },
+            {
+              "artist": "Darkoo, Asake",
+              "title": "That Girl",
+              "kind": "track",
+              "note": "Darkoo's low, laid-back cadence against Asake's high crowd-chant, which notJustOk says makes it feel like a stadium anthem. Peaked at No. 3.",
+              "source": "notJustOk",
+              "source_url": "https://notjustok.com/songs/darkoo-asake-that-girl/",
+              "link": "https://notjustok.com/songs/darkoo-asake-that-girl/",
+              "section": "Build",
+              "country": "UK / Nigeria",
+              "year": "2026",
+              "genre": "Afrobeats",
+              "bpm": "unknown",
+              "energy": 4,
+              "based_on": "sources",
+              "spotify_url": "https://open.spotify.com/track/2DgmLCX1ojv7lE6xk2PD0H",
+              "art": "https://i.scdn.co/image/ab67616d0000b273a97549613fb7f87cb4d6af66"
+            },
+            {
+              "artist": "NO11, Gabzy",
+              "title": "Coachella",
+              "kind": "track",
+              "note": "Seven weeks on the UK Afrobeats chart, peaking at No. 4. A good door into the peak.",
+              "source": "UK Official Afrobeats Chart",
+              "source_url": "https://www.officialcharts.com/charts/afrobeats-chart/20261129/afrobeat/",
+              "section": "Pure Fire",
+              "country": "Nigeria / UK",
+              "year": "2026",
+              "genre": "Afrobeats, Afroswing",
+              "bpm": "unknown",
+              "energy": 4,
+              "based_on": "metadata",
+              "spotify_url": "https://open.spotify.com/track/5L4G8DPHn5kMpCg7zrZ82f",
+              "art": "https://i.scdn.co/image/ab67616d0000b273c3f951674eb157f793101e8e"
+            },
+            {
+              "artist": "Peruzzi, Zlatan, Shoday",
+              "title": "INFERNO",
+              "kind": "track",
+              "note": "Went to No. 1 on Apple Music Nigeria within days. Peruzzi's melodies, Shoday's smooth second voice, Zlatan's high-energy rap and a choir behind them.",
+              "source": "notJustOk",
+              "source_url": "https://notjustok.com/songs/peruzzi-zlatan-shoday-inferno/",
+              "link": "https://notjustok.com/songs/peruzzi-zlatan-shoday-inferno/",
+              "section": "Pure Fire",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afrobeats, street-pop",
+              "bpm": "unknown",
+              "energy": 4,
+              "based_on": "sources",
+              "spotify_url": "https://open.spotify.com/track/3FCIOA44iYIDsjDNeXthc1",
+              "art": "https://i.scdn.co/image/ab67616d0000b273afcbaf6af8fd000ae60ecd92"
+            },
+            {
+              "artist": "Mano, Nia Pearl, Sam Deep, Boohle",
+              "title": "Shela",
+              "kind": "track",
+              "note": "Music In Africa calls it one of the most sought-after amapiano songs yet. Log drums at 114 BPM for an amapiano moment in the middle of the peak.",
+              "source": "Music In Africa",
+              "source_url": "https://musicinafrica.net/magazine/top-amapiano-songs-2026/",
+              "link": "https://www.mixgraph.io/tracks/mano-shela",
+              "section": "Pure Fire",
+              "country": "South Africa",
+              "year": "2025",
+              "genre": "amapiano",
+              "bpm": "114",
+              "energy": 4,
+              "based_on": "sources",
+              "spotify_url": "https://open.spotify.com/track/6dF5gBOcTbG3dKYtjBGEAR",
+              "art": "https://i.scdn.co/image/ab67616d0000b273ace692beb4305d1d2331b334"
+            },
+            {
+              "artist": "Burna Boy",
+              "title": "Bigger",
+              "kind": "track",
+              "note": "Burna Boy's song for the GTA VI soundtrack, No. 1 on this week's UK Afrobeats chart in only its second week.",
+              "source": "DancehallMag",
+              "source_url": "https://www.dancehallmag.com/2026/12/08/news/burna-boys-bigger-climbs-to-no-1-on-uk-official-afrobeats-chart.html",
+              "link": "https://notjustok.com/songs/burna-boy-grand-theft-auto-vi-bigger/amp/",
+              "section": "Pure Fire",
+              "album": "Grand Theft Auto VI: The Album",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afrobeats",
+              "bpm": "unknown",
+              "energy": 4,
+              "based_on": "sources",
+              "spotify_url": "https://open.spotify.com/track/0wK8ZH0T9lvGiM3AaQDoah",
+              "art": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d"
+            },
+            {
+              "artist": "Kidd Carder, Mavo",
+              "title": "Big Bum Bum",
+              "kind": "track",
+              "note": "notJustOk calls it a percussion-heavy dance record that took off on TikTok. Made for exactly this part of the class.",
+              "source": "notJustOk",
+              "source_url": "https://notjustok.com/article/the-best-afrobeats-songs-of-2026-so-far/amp/",
+              "section": "Pure Fire",
+              "album": "Before I Blow",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afrobeats",
+              "bpm": "unknown",
+              "energy": 5,
+              "based_on": "sources",
+              "listen_for": "It caught on through TikTok, so some of the class may already know a routine to it.",
+              "spotify_url": "https://open.spotify.com/track/1heVYYJgIbEmeEQ8ye0YFX",
+              "art": "https://i.scdn.co/image/ab67616d0000b273d92e64a294b0d871897eea0e"
+            },
+            {
+              "artist": "Wizkid, Asake",
+              "title": "Jogodo",
+              "kind": "track",
+              "note": "The surprise single from REAL, Vol. 1, mixing Wizkid's melodies with Asake's Fuji-influenced style. 112 BPM and built to move.",
+              "source": "notJustOk",
+              "source_url": "https://notjustok.com/article/the-best-afrobeats-songs-of-2026-so-far/amp/",
+              "section": "Pure Fire",
+              "album": "REAL, Vol. 1",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afrobeats, Fuji",
+              "bpm": "112",
+              "energy": 5,
+              "based_on": "sources",
+              "spotify_url": "https://open.spotify.com/track/2njWzPDRRhsXOUhiA42e62",
+              "art": "https://i.scdn.co/image/ab67616d0000b27306206895bb91710b0cad3a80"
+            },
+            {
+              "artist": "Blaqbonez, Asake",
+              "title": "IKEBE 3000",
+              "kind": "track",
+              "note": "Punchy percussion, lively melodies and repeated vocal phrases, and No. 1 on the UK Afrobeats chart for weeks. The top of the class.",
+              "source": "notJustOk",
+              "source_url": "https://notjustok.com/songs/blaqbonez-asake-ikebe-3000/",
+              "link": "https://notjustok.com/songs/blaqbonez-asake-ikebe-3000/",
+              "section": "Pure Fire",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afrobeats",
+              "bpm": "unknown",
+              "energy": 5,
+              "based_on": "sources",
+              "listen_for": "The repeated vocal phrases are made for the room to shout back.",
+              "spotify_url": "https://open.spotify.com/track/6MFuUHqRLqMoZ1cQf3s6bY",
+              "art": "https://i.scdn.co/image/ab67616d0000b2735b0c4d36cbfcc71816349bc3"
+            },
+            {
+              "artist": "Tems",
+              "title": "African Love Story",
+              "kind": "track",
+              "note": "Tems leads the Children of Blood and Bone soundtrack with this one, new on the UK Afrobeats chart at No. 7. Warm and slow for stretching.",
+              "source": "UK Official Afrobeats Chart",
+              "source_url": "https://www.officialcharts.com/charts/afrobeats-chart/20261129/afrobeat/",
+              "section": "Cool-Down",
+              "album": "Children of Blood and Bone (Original Soundtrack)",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afro-R&B",
+              "bpm": "unknown",
+              "energy": 2,
+              "based_on": "sources",
+              "spotify_url": "https://open.spotify.com/track/1hZZUYSBu8xpyTGxgsI8Wn",
+              "art": "https://i.scdn.co/image/ab67616d0000b2735d8190d6970a9cd947d8c35d"
+            },
+            {
+              "artist": "Asake",
+              "title": "Forgiveness",
+              "kind": "track",
+              "note": "The quiet, spiritual closing track of M$NEY. Still 112 BPM underneath, so bodies keep swaying while the room cools down.",
+              "source": "notJustOk",
+              "source_url": "https://notjustok.com/article/the-best-afrobeats-songs-of-2026-so-far/amp/",
+              "section": "Cool-Down",
+              "album": "M$NEY",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afrobeats",
+              "bpm": "112",
+              "energy": 2,
+              "based_on": "sources",
+              "spotify_url": "https://open.spotify.com/track/5u4rozuOBse9MgrAzGspQy",
+              "art": "https://i.scdn.co/image/ab67616d0000b273d9cd09fb89c473c2e6ce70b1"
+            }
+          ],
+          "volume": 1,
+          "intro": "The first Afro Heat. Sixteen tracks shaped like a class: an easy warm-up, a build, seven at the peak, then two to cool down. Most of it is on the UK Afrobeats chart right now, with Rema and Wizkid's new one and Burna Boy's GTA VI song both brand new.",
+          "features": {
+            "record_of_week": {
+              "artist": "Blaqbonez, Asake",
+              "title": "IKEBE 3000",
+              "year": "2026",
+              "why": "notJustOk calls it dance-floor-ready, with punchy percussion, lively melodies and repeated vocal phrases, and it has been No. 1 on the UK Afrobeats chart for most of its eight weeks there. Blaqbonez swaps his usual rap for a playful, melodic delivery, and Asake brings the chant. Repeated phrases make it easy to build a routine with a shout-back moment.",
+              "link": "https://notjustok.com/songs/blaqbonez-asake-ikebe-3000/",
+              "kind": "album",
+              "spotify_url": "https://open.spotify.com/track/6MFuUHqRLqMoZ1cQf3s6bY",
+              "art": "https://i.scdn.co/image/ab67616d0000b2735b0c4d36cbfcc71816349bc3"
+            },
+            "artist_of_week": {
+              "name": "FOLA",
+              "background": "A young Nigerian singer having a huge 2026. Caricature has passed 598 million Spotify streams, he was named Best African Act at the 2026 NXT Honors, and at the start of December he had two new entries on the UK Afrobeats chart: with Olamide on Jaiye and on his own with Miss U II (Nriri). His next single, $WAGGED OUT, comes out this Friday.",
+              "tracks": [
+                {
+                  "title": "Caricature"
+                },
+                {
+                  "title": "Paparazzi (with Shoday)"
+                },
+                {
+                  "title": "B4 B4 (with Davido and Mayorkun)"
+                }
+              ]
+            }
+          },
+          "sources_checked": [
+            {
+              "name": "UK Official Afrobeats Chart",
+              "ok": true,
+              "note": "charts for 1 Nov and 29 Nov 2026"
+            },
+            {
+              "name": "DancehallMag",
+              "ok": true,
+              "note": "this week's chart: Burna Boy's Bigger at No. 1"
+            },
+            {
+              "name": "notJustOk",
+              "ok": true,
+              "note": "song pages for IKEBE 3000, INFERNO, That Girl and Comfort; best of 2026 so far"
+            },
+            {
+              "name": "Artistrack",
+              "ok": true,
+              "note": "Feel Alright release details"
+            },
+            {
+              "name": "Music In Africa",
+              "ok": true,
+              "note": "top Afrobeats and top amapiano songs of 2026"
+            },
+            {
+              "name": "mixgraph.io",
+              "ok": true,
+              "note": "BPMs for Rema, Wizkid, Asake, Davido, Tyla and Shela"
+            },
+            {
+              "name": "songbpm.com",
+              "ok": true,
+              "note": "readable, but had none of this week's new tracks"
+            },
+            {
+              "name": "Guardian Nigeria",
+              "ok": false,
+              "note": "the NO11 profile wouldn't load"
+            }
+          ],
+          "weekly_playlist_url": "https://open.spotify.com/playlist/0119pfeYz7LrP1rdpzUdxo",
+          "playlist_url": "https://open.spotify.com/playlist/03VGOVHAnSk9QnOBk1yrrf"
         }
       ]
     }
