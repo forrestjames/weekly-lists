@@ -276,7 +276,7 @@ FEATURE_EXAMPLES = {
     "label_spotlight": {"name": "...", "about": "A short paragraph.", "link": "https://...",
                         "releases": [{"artist": "...", "title": "...", "year": "...", "link": "https://..."}]},
     "producers_notebook": [{"idea": "...", "from": "artist and track it comes from", "try": "How to try it in Ableton."}],
-    "vinyl_wishlist": [{"artist": "...", "title": "...", "label": "...", "price": "£24.99", "shop": "...", "link": "https://..."}],
+    "vinyl_wishlist": [{"artist": "...", "title": "...", "label": "...", "price": "£24.99 (the amount only)", "format": "2xLP, limited 7\", etc.", "shop": "...", "link": "https://..."}],
 }
 DEFAULT_FEATURES = [
     {"key": "record_of_week", "name": "Record of the Week",

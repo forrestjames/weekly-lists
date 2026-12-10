@@ -1178,6 +1178,9 @@ body:not(.landing) .dateline b{font-size:13px;font-family:var(--typed);font-weig
 .arc-tip .en i.on{background:var(--side)}
 .arc-tip .en span{margin-left:6px}
 @media (prefers-reduced-motion:reduce){.arc-tip{transition:none}}
+.sl .price{max-width:none;white-space:nowrap;font-size:16px;padding:8px 10px}
+.sl .fmt{font:400 14px/1.35 var(--typed);margin-top:6px}
+.sl .fmt + .shop{margin-top:2px;color:var(--dim)}
 .trk.landed{animation:landed 4.5s ease-in-out}
 .trk:focus{outline:none}
 @keyframes landed-still{0%{background:color-mix(in srgb,var(--side) 20%,transparent);box-shadow:inset 6px 0 0 var(--side)}100%{background:transparent}}
@@ -1557,6 +1560,15 @@ addEventListener("hashchange", () => {
 });
 
 /* ---------- The Weekly Dig ---------- */
+// The sticker holds the amount only. Editions often write the format into the
+// price ("£12.99 (limited 7" with riso print)"); that goes on its own line.
+function priceParts(x) {
+  const raw = known(x.price) ? String(x.price).trim() : "";
+  const m = raw.match(/^(.*?\d[\d.,]*)\s*[(,–-]\s*(.+?)\)?$/);
+  const amount = (m ? m[1] : raw).trim(), extra = m ? m[2].trim() : "";
+  const format = [x.format, extra].filter(Boolean).join(", ");
+  return {amount: amount.length > 12 && !m ? "" : amount, format: format ? format[0].toUpperCase() + format.slice(1) : ""};
+}
 // Desktop: hovering (or tabbing to) a dot on the graph shows a small card for that track.
 function digTip(arc, items, sideOf) {
   if (!arc || !matchMedia("(hover:hover) and (pointer:fine)").matches) return;
@@ -1704,8 +1716,9 @@ function renderDig() {
     <p>${esc(S.running_order || "Warm and soulful first, up to the dancefloor, then somewhere unexpected to finish.")}</p>${filter}${rows}</section>`;
 
   const nb = (f.producers_notebook || []).map(x => `<div class="jcard"><div class="tape"></div><div class="in"><h4>${esc(x.idea)}</h4>${x.from ? `<div class="from">From ${esc(x.from)}</div>` : ""}<p>${esc(x.try)}</p></div></div>`).join("");
-  const wl = (f.vinyl_wishlist || []).map(x => `<div class="sl"><div class="art">${sleeveArt(x)}${known(x.price) ? `<span class="price">${esc(x.price)}</span>` : ""}</div>
-      <h4>${linkOrText(x.title, x.link)}</h4><div class="by">${esc([x.artist, x.label].filter(Boolean).join(", "))}</div>${x.shop ? `<div class="shop">${esc(x.shop)}</div>` : ""}</div>`).join("");
+  const wl = (f.vinyl_wishlist || []).map(x => { const pr = priceParts(x);
+    return `<div class="sl"><div class="art">${sleeveArt(x)}${pr.amount ? `<span class="price">${esc(pr.amount)}</span>` : ""}</div>
+      <h4>${linkOrText(x.title, x.link)}</h4><div class="by">${esc([x.artist, x.label].filter(Boolean).join(", "))}</div>${pr.format ? `<div class="fmt">${esc(pr.format)}</div>` : ""}${x.shop ? `<div class="shop">${esc(x.shop)}</div>` : ""}</div>`; }).join("");
   const sc = (w.sources_checked || []).map(x => `<span class="${x.ok ? "" : "no"}" title="${esc(x.note || "")}">${esc(x.name)}</span>`).join("");
   const missed = (w.sources_checked || []).filter(x => !x.ok).length;
 
