@@ -1703,9 +1703,10 @@ function renderDig() {
   const about = Object.fromEntries((conf.sections || []).map(s => [s.name, String(s.about || "").split(". ")[0].replace(/\.$/, "")]));
   const rows = items.map((t, i) => [t, i]).filter(([t]) => !dig.section || t.section === dig.section).map(([t, i]) => {
     const s = sideOf(t.section), e = Number(t.energy) || 0;
-    const meta = [t.album && t.album !== t.title ? t.album : "", t.label, t.genre || (t.tags || []).join(", "), known(t.bpm) && `${t.bpm} BPM`, known(t.reissue) && `Reissued ${t.reissue}`].filter(Boolean);
+    const shop = t.shop ? `In stock at ${t.shop}${known(t.price) ? ` · ${t.price}` : ""}` : (t.branched_from ? `Branched from ${t.branched_from}` : "");
+    const meta = [shop, t.album && t.album !== t.title ? t.album : "", t.label, t.genre || (t.tags || []).join(", "), known(t.bpm) && `${t.bpm} BPM`, known(t.reissue) && `Reissued ${t.reissue}`].filter(Boolean);
     const LT = listenFor(t.artist || "", t.title || "", {spotify: t.spotify_url, other: t.bandcamp_url});
-    const links = [(t.spotify_url || t.bandcamp_url) && listenBtn(LT, "lp", `<i class="pi"></i>Listen on ${esc(LT.primary.label)}`), addPlBtn(t.spotify_url, t.title, t.artist), ...LT.others.filter(o => !o.search).map(o => extLink(o.label, o.url)), extLink("YouTube", t.youtube_url), extLink("The record", t.link), extLink(t.source ? `Found at ${t.source}` : "Source", t.source_url)].filter(Boolean).join("");
+    const links = [(t.spotify_url || t.bandcamp_url) && listenBtn(LT, "lp", `<i class="pi"></i>Listen on ${esc(LT.primary.label)}`), addPlBtn(t.spotify_url, t.title, t.artist), ...LT.others.filter(o => !o.search).map(o => extLink(o.label, o.url)), extLink("YouTube", t.youtube_url), extLink(t.shop ? `${t.shop}'s page` : "The record", t.shop ? (t.shop_url || t.link) : t.link), t.shop && t.shop_url && t.link ? extLink("The record", t.link) : "", extLink(t.source ? `Found at ${t.source}` : "Source", t.source_url)].filter(Boolean).join("");
     return `<article class="trk" id="trk-${i + 1}" style="--side:${s.colour}">
       <div class="num">${i + 1}</div><div class="cover">${sleeveArt(t)}</div>
       <div class="bd"><div class="hd"><span class="sec" title="${esc(about[t.section] || "")}">${esc(t.section || "")}</span>
