@@ -1160,28 +1160,29 @@ body:not(.landing) .dateline b{font-size:13px;font-family:var(--typed);font-weig
 .arc-key{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:12px;font:700 14px/1.3 var(--typed);color:var(--dim)}
 .arc-key span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--side);margin-right:8px;vertical-align:-1px}
 .dig-arc{position:relative}
-.arc-tip{position:absolute;z-index:5;display:flex;gap:12px;width:300px;padding:12px;background:var(--panel,#1b1b1b);color:var(--text);
+.arc-tip{position:absolute;z-index:5;display:flex;gap:14px;width:360px;padding:14px;background:var(--panel,#1b1b1b);color:var(--text);
   border:1px solid var(--line);border-top:4px solid var(--side);box-shadow:0 18px 34px -18px rgba(0,0,0,.7);pointer-events:none;
   opacity:0;transform:translateY(4px);transition:opacity .12s ease,transform .12s ease;visibility:hidden}
 .arc-tip.on{opacity:1;transform:none;visibility:visible}
 .arc-tip::after{content:"";position:absolute;top:100%;left:calc(var(--ax,50%) - 7px);border:7px solid transparent;border-top-color:var(--line)}
-.arc-tip .cv{flex:0 0 64px;width:64px;height:64px;background:var(--panel2);overflow:hidden}
+.arc-tip .cv{flex:0 0 80px;width:80px;height:80px;background:var(--panel2);overflow:hidden}
 .arc-tip .cv img,.arc-tip .cv .ph{width:100%;height:100%;object-fit:cover;display:block}
 .arc-tip .tx{min-width:0}
-.arc-tip .sc{font:700 12.5px/1.2 var(--typed);color:var(--side);margin-bottom:5px}
+.arc-tip .sc{font:700 14px/1.2 var(--typed);color:var(--side);margin-bottom:5px}
 .arc-tip .sc b{color:var(--text);margin-right:8px}
-.arc-tip .tt{font:800 17px/1.2 var(--sign)}
-.arc-tip .ar{font:italic 400 15px/1.35 var(--serif);color:var(--dim);margin-top:2px}
-.arc-tip .wh{font:400 12.5px/1.4 var(--typed);color:var(--dim);margin-top:6px}
-.arc-tip .en{display:flex;align-items:center;gap:3px;margin-top:7px;font:400 12px/1 var(--typed);color:var(--dim)}
-.arc-tip .en i{width:12px;height:6px;background:var(--line)}
+.arc-tip .tt{font:800 21px/1.15 var(--sign)}
+.arc-tip .ar{font:italic 400 17.5px/1.35 var(--serif);color:var(--dim);margin-top:2px}
+.arc-tip .wh{font:400 14px/1.4 var(--typed);color:var(--dim);margin-top:6px}
+.arc-tip .en{display:flex;align-items:center;gap:3px;margin-top:8px;font:400 13.5px/1 var(--typed);color:var(--dim)}
+.arc-tip .en i{width:14px;height:7px;background:var(--line)}
 .arc-tip .en i.on{background:var(--side)}
 .arc-tip .en span{margin-left:6px}
 @media (prefers-reduced-motion:reduce){.arc-tip{transition:none}}
-.trk.landed{animation:landed 1.6s ease-out}
+.trk.landed{animation:landed 4.5s ease-in-out}
 .trk:focus{outline:none}
-@keyframes landed{0%,25%{background:color-mix(in srgb,var(--side) 22%,transparent)}100%{background:transparent}}
-@media (prefers-reduced-motion:reduce){.arc a.pt .dot{transition:none}.trk.landed{animation:none}}
+@keyframes landed-still{0%{background:color-mix(in srgb,var(--side) 20%,transparent);box-shadow:inset 6px 0 0 var(--side)}100%{background:transparent}}
+@keyframes landed{0%,60%{background:color-mix(in srgb,var(--side) 20%,transparent);box-shadow:inset 6px 0 0 var(--side)}100%{background:transparent;box-shadow:inset 0 0 0 transparent}}
+@media (prefers-reduced-motion:reduce){.arc a.pt .dot{transition:none}.trk.landed{animation:landed-still 4.5s steps(1,end)}}
 </style>
 </head>
 <body>
@@ -1375,7 +1376,10 @@ function jumpToTrack(n) {
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
   el.scrollIntoView({behavior: still ? "auto" : "smooth", block: "start"});
   el.setAttribute("tabindex", "-1"); el.focus({preventScroll: true});
-  el.classList.remove("landed"); void el.offsetWidth; el.classList.add("landed");
+  // Light the entry up once the scroll has arrived, so the whole highlight is seen
+  el.classList.remove("landed");
+  let done = false; const land = () => { if (done) return; done = true; removeEventListener("scrollend", land); void el.offsetWidth; el.classList.add("landed"); };
+  if (still || !("onscrollend" in window)) setTimeout(land, still ? 0 : 700); else { addEventListener("scrollend", land); setTimeout(land, 1500); }
 }
 const SIDES = ["A", "B", "C", "D", "E", "F"];
 const SIDE_COLOURS = ["#c98a12", "#3a64c8", "#c0392b", "#16805c", "#8e4fb8", "#b8692a"];   // the colours of old record labels; read on light and dark
