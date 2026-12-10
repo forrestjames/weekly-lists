@@ -133,6 +133,25 @@ def dig_history(item, day):
     return "\n".join(tracks) or "- (nothing yet, this is the first edition)", fmt(artists), fmt(labels)
 
 
+def carry_over(item, day):
+    """Tracks from the last edition that may stay one more week, for lists
+    with "hits_stay_weeks" in lists.yml: a track can appear in at most that
+    many editions in a row."""
+    weeks = int(item.get("hits_stay_weeks") or 1)
+    files = [f for f in sorted((ROOT / folder(item)).glob("*.json")) if f.stem < day]
+    if weeks < 2 or not files:
+        return []
+    def keys(f):
+        try:
+            return {(i.get("artist", ""), i.get("title", "")) for i in json.loads(f.read_text()).get("items", [])}
+        except Exception:
+            return set()
+    sets = [keys(f) for f in files[-weeks:]]
+    last = sets[-1]
+    # a track that's already been in every one of the last N editions has used its weeks up
+    return sorted(k for k in last if not (len(sets) >= weeks and all(k in x for x in sets)))
+
+
 VOICE = ("Plain and warm, short sentences, no em dashes, no corporate framing. "
          "Honest: only describe what you actually read in a source. "
          "Don't use copywriter words like \"lands\".")
@@ -337,6 +356,11 @@ def dig_prompt(item, day):
                            "warm and soulful first, building to the dancefloor, ending somewhere unexpected").split())
     feats = "\n".join(f"- {f['name']} (\"{f['key']}\"): {f['about']}" for f in features(item))
     fb_block = f"\n## My feedback and favourites\n\n{feedback}\n" if feedback else ""
+    stay = carry_over(item, day)
+    stay_block = ("\nExcept: big hits can stay for " + str(item.get("hits_stay_weeks")) + " weeks in a row, so the class can learn them. "
+                  "You may keep up to " + str(item.get("hits_max_carry", 4)) + " of these from last week if they're still among the hottest records, "
+                  "ideally in the same part of the set. Everything else on the list above is off limits.\n"
+                  + "\n".join(f"- {a} — {t}" for a, t in stay) + "\n") if stay else ""
     text = f"""# {item['name']}, Vol. {vol:03d}
 
 Today is {day}. You are running unattended in a scheduled job, so don't ask questions. Make sensible choices and get it done.
@@ -378,7 +402,7 @@ List every source you tried in "sources_checked", with "ok" true or false and a 
 ## Never repeat a track from earlier editions
 
 {tracks}
-
+{stay_block}
 Artists featured so far (count): {artists}
 Labels featured so far (count): {labels}
 Different tracks by the same artist are fine where justified.
