@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T10:09:38Z",
+  "updated": "2026-12-12T23:35:47Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -401,244 +401,281 @@
       "type": "design",
       "colour": "#f5c542",
       "playlist": "",
-      "date": "2026-12-05",
+      "date": "2026-12-12",
       "items": [
         {
-          "title": "Seen & Unseen: Unpublished Material",
+          "title": "Black Country Type II",
+          "kind": "book",
+          "tags": [
+            "photography",
+            "lettering",
+            "signage",
+            "vernacular"
+          ],
+          "note": "Tom Hicks's second book of photos from walks and bike rides around England's Black Country. It's all words, handmade lettering, shop signs and odd objects, shot in hard sunlight with a dry sense of humour. Alfie Hicks designed it, and Robert Plant, who grew up in the area, wrote the foreword.",
+          "link": "https://the-modernist.org/products/black-country-type-ll",
+          "art": "https://cdn.shopify.com/s/files/1/0554/6829/4349/files/BCT_II_mock_up2.jpg?v=1772997328",
+          "by": "Tom Hicks, The Modernist",
+          "instagram": [
+            "@blackcountrytype",
+            "@themodernist"
+          ],
+          "shop": "The Modernist",
+          "price": "£40",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0554/6829/4349/files/BCT_II_mock_up2.jpg?v=1772997328",
+            "https://cdn.shopify.com/s/files/1/0554/6829/4349/files/Caravan.jpg?v=1772187862",
+            "https://cdn.shopify.com/s/files/1/0554/6829/4349/files/Henrys.jpg?v=1772187911",
+            "https://cdn.shopify.com/s/files/1/0554/6829/4349/files/gasline.jpg?v=1772187882",
+            "https://cdn.shopify.com/s/files/1/0554/6829/4349/files/BCT_II_mock_up3.jpg?v=1772996000"
+          ],
+          "pictures_from": [
+            "https://www.eyemagazine.com/blog/post/books-received-66"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Emigre Creative Papers: Typographic Patterns from a Pioneer of Digital Design",
+          "kind": "book",
+          "tags": [
+            "typography",
+            "patterns",
+            "emigre"
+          ],
+          "note": "Sixteen big perforated sheets of patterns Zuzana Licko made from Emigre typefaces and pattern fonts. They carry the loud colours and early computer look of the 80s and 90s. Tear them out to wrap gifts, pin them up or cut them up.",
+          "link": "https://shop.letterformarchive.org/emigre-creative-papers/",
+          "art": "https://cdn11.bigcommerce.com/s-heeyskdech/products/708/images/2986/EmigreCreativePapers_cover__15019.1792610608.386.513.jpg?c=1",
+          "by": "Zuzana Licko, Letterform Archive",
+          "instagram": [
+            "@letterformarchive",
+            "@emigrefonts"
+          ],
+          "shop": "Letterform Archive",
+          "price": "$25",
+          "images": [
+            "https://cdn11.bigcommerce.com/s-heeyskdech/images/stencil/1280x1280/products/708/2986/EmigreCreativePapers_cover__15019.1792610608.jpg?c=1",
+            "https://cdn11.bigcommerce.com/s-heeyskdech/images/stencil/1280x1280/products/708/2914/EmigreCreativePapers_002__42518.1788199489.jpg?c=1",
+            "https://cdn11.bigcommerce.com/s-heeyskdech/images/stencil/1280x1280/products/708/2911/EmigreCreativePapers_004__19448.1788199489.jpg?c=1",
+            "https://cdn11.bigcommerce.com/s-heeyskdech/images/stencil/1280x1280/products/708/2916/EmigreCreativePapers_010__31614.1792710171.jpg?c=1",
+            "https://cdn11.bigcommerce.com/s-heeyskdech/images/stencil/1280x1280/products/708/2996/Emigre_poster-bc__39868.1792710173.jpg?c=1"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "IDEA No. 416: Past Post Present, Australian Graphic Design and Japan",
+          "kind": "magazine",
+          "tags": [
+            "magazine",
+            "australia",
+            "japan",
+            "design history"
+          ],
+          "note": "Out on 10 December, this issue marks fifty years since Australia and Japan signed a friendship treaty. It follows the design links between the two in three parts, from Ken Cato and Takenobu Igarashi to Philip Brophy's graphics and today's street-level work. LABORATORIES designed it, with two bound-in inserts.",
+          "link": "https://www.idea-mag.com/en/idea_magazine/idea416/",
+          "art": "https://www.idea-mag.com/wp/wp-content/uploads/2026/12/88d27c6fd49ef9a2e6ea93ec30836d3f.webp",
+          "by": "IDEA, guest edited by Warren Taylor",
+          "shop": "IDEA",
+          "price": "¥3,500 plus tax",
+          "images": [
+            "https://www.idea-mag.com/wp/wp-content/uploads/2026/12/88d27c6fd49ef9a2e6ea93ec30836d3f.webp",
+            "https://www.idea-mag.com/wp/wp-content/uploads/2026/12/6a9c6f25eb62bf34e7956eee8e7acfb4.webp"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "100 Beste Plakate 25",
           "kind": "book",
           "tags": [
             "posters",
-            "collage",
-            "fashion"
+            "yearbook",
+            "germany",
+            "switzerland"
           ],
-          "note": "This is our poster pick. It's a big book, 320 pages at 30 x 41 cm, covering the Argentine designer's film posters, fashion campaigns and surreal collages from 1986 to 2023. It also has work that has never been published before.",
-          "link": "https://www.ideabooks.nl/9788412665475-juan-gatti-seen-unseen-unpublished-material",
-          "art": "https://www.ideabooks.nl/media/40/b4/22/1795737062/260952.gatti.9788412665475.jpg.jpg?ts=1795737062",
-          "by": "Juan Gatti, paripé books",
+          "note": "The yearbook of the 25th 100 Best Posters competition for Germany, Austria and Switzerland, with every winning poster shown large. It also has a contact list of the winning designers, clients and printers. Ira Ivanova and Lou Hillereau designed it.",
+          "link": "https://www.ideabooks.nl/9783692020037-100-beste-plakate-25",
+          "art": "https://www.ideabooks.nl/media/21/96/cf/1782259601/260393.beste.9783692020037.jpg.jpg?ts=1782259601",
+          "by": "100 Beste Plakate e. V. (ed.), Slanted Publishers",
+          "instagram": [
+            "@100besteplakate"
+          ],
           "shop": "Idea Books",
-          "price": "$128.50",
+          "price": "$49",
           "images": [
-            "https://www.ideabooks.nl/media/40/b4/22/1795737062/260952.gatti.9788412665475.jpg.jpg?ts=1795737062",
-            "https://www.ideabooks.nl/media/31/b8/95/1795737063/260952.gatti.97884126654752.jpg.jpg?ts=1795737063",
-            "https://www.ideabooks.nl/media/ae/bf/8e/1795737067/260953.9786319066562.moreno.jpg.jpg?ts=1795737067"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "ahn.sang-soo: language.was.stars",
-          "kind": "book",
-          "tags": [
-            "typography",
-            "korea",
-            "hangul"
-          ],
-          "note": "This book follows how the Korean typographer ahn.sang-soo has used language as an art material, from his early work to now. It sets his work next to the artists who shaped him. The text is in Korean and English, and it isn't out yet.",
-          "link": "https://www.ideabooks.nl/9791168231573-ahn-sang-soo-language-was-stars",
-          "art": "https://www.ideabooks.nl/media/a5/22/4d/1793837659/9791168231573.ahn.jpg.jpg?ts=1793837659",
-          "by": "Gu Nayeon, Ahn Graphics",
-          "shop": "Idea Books",
-          "price": "$106.50",
-          "images": [
-            "https://www.ideabooks.nl/media/a5/22/4d/1793837659/9791168231573.ahn.jpg.jpg?ts=1793837659",
-            "https://www.ideabooks.nl/media/21/2d/fe/1793837660/9791168231573.ahn2.jpg.jpg?ts=1793837660",
-            "https://www.ideabooks.nl/media/b2/be/f0/1792025682/260708.seoul.9791168231443.jpg.jpg?ts=1792025682",
-            "https://www.ideabooks.nl/media/60/57/e6/1792025693/260722.9791168231252.project.jpg.jpg?ts=1792025693",
-            "https://www.ideabooks.nl/media/1f/84/f9/1791851688/260721.seoul.9791168231290.jpg.jpg?ts=1791851688"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "A Snake Playing A Saxophone: A Design Critique Handbook for Students, Teachers & Designers",
-          "kind": "book",
-          "tags": [
-            "critique",
-            "education",
-            "japan"
-          ],
-          "note": "A bilingual English and Japanese guide to running a critique in a design or art class. It covers design principles, critique methods and semiotics in plain, non-academic language, with contributions from Mr. Keedy, Chris Ro, Michael Worthington and others. Set Margins' lists the release date as 7 December.",
-          "link": "https://www.setmargins.press/books/a-snake-playing-a-saxophone/",
-          "art": "https://www.ideabooks.nl/media/01/e5/07/1793319754/9789083605210.snake.jpg.jpg?ts=1793319754",
-          "by": "Ian Lynam",
-          "shop": "Set Margins'",
-          "price": "€22",
-          "images": [
-            "https://www.ideabooks.nl/media/01/e5/07/1793319754/9789083605210.snake.jpg.jpg?ts=1793319754",
-            "https://www.ideabooks.nl/media/4c/76/bb/1793319755/9789083605210.snake2.jpg.jpg?ts=1793319755",
-            "https://www.setmargins.press/wp-content/uploads/2026/08/978-90-836052-1-0.jpg",
-            "https://www.setmargins.press/wp-content/uploads/2026/08/A-Snake-cover-mock-2500x0-c-default.jpg",
-            "https://www.setmargins.press/wp-content/uploads/2026/08/A-Snake-guts-mock001-2500x0-c-default.jpg"
+            "https://www.ideabooks.nl/media/21/96/cf/1782259601/260393.beste.9783692020037.jpg.jpg?ts=1782259601",
+            "https://www.ideabooks.nl/media/9d/fa/ec/1782517936/260393.beste.97836920200372.jpg.jpg?ts=1782517936",
+            "https://www.ideabooks.nl/media/97/4a/50/1794528333/260779.graphic.2.9783692020174.jpg.jpg?ts=1794528333",
+            "https://www.ideabooks.nl/media/96/d4/15/1787360078/9783692020167.yearbook.jpg.jpg?ts=1787360078",
+            "https://www.ideabooks.nl/media/bc/32/a1/1794012635/260781.plop.9783692020181.jpg.jpg?ts=1794012635"
           ],
           "pictures_from": [
-            "https://www.ideabooks.nl/9789083605210-a-snake-playing-a-saxophone-a-design-critique-handbook-for-students-teachers-designers"
+            "https://fontsinuse.com/uses/78231/100-beste-plakate-25"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "Place Stamp Here",
+          "title": "On the Edges of Graphic Design from A to Z",
           "kind": "book",
           "tags": [
-            "ephemera",
-            "postcards",
-            "vernacular"
+            "graphic design",
+            "index",
+            "berlin"
           ],
-          "note": "A small book about the box on the back of a postcard that tells you where the stamp goes. Over the last century it has been filled with logos and little drawings, or simply left blank. Vieceli picked 160 of the best from his own collection and from others.",
-          "link": "https://www.ideabooks.nl/9783907384268-alberto-vieceli-place-stamp-here",
-          "art": "https://www.ideabooks.nl/media/ab/5f/56/1795564133/260950.place.9783907384268.jpg.jpg?ts=1795564133",
-          "by": "Alberto Vieceli, Everyedition",
-          "shop": "Idea Books",
-          "price": "$27.50",
+          "note": "A thick little index of alternative graphic design, built around A to Z Presents, an experimental design space in Berlin. Part one logs over 100 of its events and activities. Part two asks 32 designers, including April Greiman, Richard Niessen and Loraine Furter, where the field is heading.",
+          "link": "https://www.artbook.com/9789083579511.html",
+          "art": "https://s.turbifycdn.com/aah/artbook/on-the-edges-of-graphic-design-from-a-z-40.png",
+          "by": "Anja Lutz (ed.), Set Margins'",
+          "instagram": [
+            "@setmargins"
+          ],
+          "shop": "Artbook / D.A.P.",
+          "price": "$39.95",
           "images": [
-            "https://www.ideabooks.nl/media/ab/5f/56/1795564133/260950.place.9783907384268.jpg.jpg?ts=1795564133",
-            "https://www.ideabooks.nl/media/7f/ea/01/1795564134/260950.place.97839073842682.jpg.jpg?ts=1795564134"
+            "https://s.turbifycdn.com/aah/artbook/on-the-edges-of-graphic-design-from-a-z-40.png",
+            "https://s.turbifycdn.com/aah/artbook/on-the-edges-of-graphic-design-from-a-z-23.png",
+            "https://s.turbifycdn.com/aah/artbook/on-the-edges-of-graphic-design-from-a-z-24.png",
+            "https://s.turbifycdn.com/aah/artbook/robert-adams-the-plains-remembered-again-25.png"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "Hit Parade",
-          "kind": "book",
+          "title": "Johnson / Kingston",
+          "kind": "designer",
           "tags": [
-            "found type",
-            "music",
-            "photography"
+            "posters",
+            "identity",
+            "swiss"
           ],
-          "note": "For decades the Paris-based photographer Justin Westover has photographed band names he spots in the street and in everyday places. This book puts 200 of them in order as a Top 200. Putting them side by side makes unexpected links across eras and genres.",
-          "link": "https://www.ideabooks.nl/9783907384244-justin-westover-hit-parade",
-          "art": "https://www.ideabooks.nl/media/f5/bd/f0/1794440204/260799.westover.9783907384244.jpg.jpg?ts=1794440204",
-          "by": "Justin Westover, Everyedition",
-          "shop": "Idea Books",
-          "price": "$51.50",
+          "note": "Ivan Weiss and Michael Kryenbühl started the studio in 2012 and work where design meets technology. Their recent exhibition campaigns for HEK in Basel give each show its own poster look, tied together by a changing header. At this year's Poster Festival in Warsaw they talked about pushing image models until they break.",
+          "link": "https://johnsonkingston.ch",
+          "art": "https://johnsonkingston.ch/img.php?src=images%2Fhek-campaigns%2FJohnsonKingston-HEK-ToolsForChange-2000x2861.jpg&w=1600",
+          "by": "Studio, Bern and Lucerne",
           "images": [
-            "https://www.ideabooks.nl/media/f5/bd/f0/1794440204/260799.westover.9783907384244.jpg.jpg?ts=1794440204",
-            "https://www.ideabooks.nl/media/41/01/80/1794440205/260799.westover.97839073842442.jpg.jpg?ts=1794440205"
+            "https://johnsonkingston.ch/img.php?src=images%2Fhek-campaigns%2FJohnsonKingston-HEK-ToolsForChange-2000x2861.jpg&w=1600",
+            "https://johnsonkingston.ch/assets/portraits-small/johnsonkingston27.jpg",
+            "https://johnsonkingston.ch/assets/portraits-small/johnsonkingston28.jpg",
+            "https://johnsonkingston.ch/assets/portraits-small/johnsonkingston30.jpg",
+            "https://m.itsnicethat.com/original_images/listt.png?class=w1440"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "pictures_from": [
+            "https://www.itsnicethat.com/features/the-poster-festival-warsaw-round-up-graphic-design-spotlight-020726",
+            "https://www.itsnicethat.com/articles/johnson-kingston"
+          ],
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "How We Learn. School Notebooks 1773-1990",
-          "kind": "book",
+          "title": "Estefan Richter",
+          "kind": "designer",
           "tags": [
-            "design history",
-            "education",
+            "graphic design",
+            "geometric",
             "ephemera"
           ],
-          "note": "74 school notebooks from twenty countries and three centuries. Through them the book shows how politics, teaching methods and publishing shaped what children saw on the page. It was made for the Museum of Children's Notebooks in Milan.",
-          "link": "https://www.ideabooks.nl/9788894759112-how-we-learn-how-we-learn-school-notebooks-1773-1990",
-          "art": "https://www.ideabooks.nl/media/d4/da/06/1792801617/260777.9788894759112.how.jpg.jpg?ts=1792801617",
-          "by": "J. Bradburne, T. Pololi and J. Meda, Shibboleth",
-          "shop": "Idea Books",
-          "price": "$65",
+          "note": "A Brazilian designer in Amsterdam who turns ordinary things like clocks, street signs, tickets and building shapes into bold, playful geometric graphics. He has redrawn retired transport cards like the MetroCard and made a zine for his cat Carlos while he was away for 20 days.",
+          "link": "https://estrichter.com/",
+          "art": "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_Metro_Cards.png?class=w1080",
+          "by": "Designer, Amsterdam",
           "images": [
-            "https://www.ideabooks.nl/media/d4/da/06/1792801617/260777.9788894759112.how.jpg.jpg?ts=1792801617",
-            "https://www.ideabooks.nl/media/54/d3/4c/1792801618/260777.9788894759112.how2.jpg.jpg?ts=1792801618",
-            "https://www.ideabooks.nl/media/8a/fe/b6/1795477607/260942.homographs.9788894759167.jpg.jpg?ts=1795477607",
-            "https://www.ideabooks.nl/media/f8/b1/f7/1795477683/260941.finch.9781527218451.jpg.jpg?ts=1795477683",
-            "https://www.ideabooks.nl/media/69/4a/d0/1794105216/9788894759105.aut.jpg.jpg?ts=1794105216"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "Pixel Rugs",
-          "kind": "book",
-          "tags": [
-            "pixels",
-            "generative",
-            "printing"
-          ],
-          "note": "The first full monograph on Smalley's rugs, which he builds from thousands of coloured pixels drawing on early pixel art, glitch and woven carpets. It's printed with four fluorescent inks, so the pages react under UV light. There are essays by Casey Reas and Anika Meier, plus sketches and bits of code.",
-          "link": "https://www.slanted.de/product/pixel-rugs/",
-          "art": "https://www.slanted.de/wp-content/uploads/2026/06/pixelrugs-1.jpg",
-          "by": "Travess Smalley, Vetro Editions",
-          "shop": "Slanted",
-          "price": "€55",
-          "images": [
-            "https://www.slanted.de/wp-content/uploads/2026/06/pixelrugs-1.jpg",
-            "https://www.slanted.de/wp-content/uploads/2026/06/PXR-Pixel-Rugs04.webp",
-            "https://www.slanted.de/wp-content/uploads/2026/06/PXR-Pixel-Rugs03.webp",
-            "https://www.slanted.de/wp-content/uploads/2026/06/PXR-Pixel-Rugs05.webp"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "A Designer's Guide to Rogue Ethnography",
-          "kind": "book",
-          "tags": [
-            "research",
-            "methods",
-            "theory"
-          ],
-          "note": "Ten experimental methods for designers who want to study the world by stepping into it instead of watching from a distance. It borrows from anthropology, performance, surrealism and artistic research. Wibke Bramesfeld designed it as a slim paperback.",
-          "link": "https://www.slanted.de/product/a-designers-guide-to-rogue-ethnography/",
-          "art": "https://www.slanted.de/wp-content/uploads/2026/12/978-94-93246-65-2_A-Designers-Guide-to-Rogue-Ethnoraphy_Valiz_Cover-copy.jpg",
-          "by": "Michael Kaethler, Valiz",
-          "shop": "Slanted",
-          "price": "€24.50",
-          "images": [
-            "https://www.slanted.de/wp-content/uploads/2026/12/978-94-93246-65-2_A-Designers-Guide-to-Rogue-Ethnoraphy_Valiz_Cover-copy.jpg",
-            "https://www.slanted.de/wp-content/uploads/2026/12/978949324652_A-Designeres-Guide-to-Rogue-Ethnography_Spread1_72dpi-.jpg",
-            "https://www.slanted.de/wp-content/uploads/2026/12/978949324652_A-Designeres-Guide-to-Rogue-Ethnography_Spread3_72dpi-.jpg",
-            "https://www.slanted.de/wp-content/uploads/2026/12/978949324652_A-Designeres-Guide-to-Rogue-Ethnography_Spread5_72dpi-.jpg"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "Studio Vacarme",
-          "kind": "designer",
-          "tags": [
-            "editorial",
-            "lettering",
-            "identity"
-          ],
-          "note": "Camille Roulant, Margaux Giron and Valentin Jabaud started the studio in 2020. They also make their own magazine, Nombril, which pairs poems and short stories with custom type and a risograph cover. Their lettering is delicate and their colours are a little odd, in a good way.",
-          "link": "https://studiovacarme.com",
-          "art": "https://m.itsnicethat.com/original_images/studio-vacarme-graphic-design-itsnicethat-1.jpg?class=w1080",
-          "by": "Studio, Paris",
-          "images": [
-            "https://m.itsnicethat.com/original_images/studio-vacarme-graphic-design-itsnicethat-1.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/studio-vacarme-graphic-design-itsnicethat-2.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/studio-vacarme-graphic-design-itsnicethat-4.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/studio-vacarme-graphic-design-itsnicethat-5.jpg?class=w1080",
-            "https://studiovacarme.com/cdn/shop/files/studiovacarme.jpg?v=1765822557"
+            "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_Metro_Cards.png?class=w1080",
+            "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_NL_Post_Stamps.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_The_City_Object_Compendium_1.png?class=w1080",
+            "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_20DaysWithoutCarlos_Cover.png?class=w1080",
+            "https://freight.cargo.site/i/848a11a3d06ebd24d63e7a40f49869a470aa67b310e3a528c2d1bfb46ea39bb7/ER_thumb.png"
           ],
           "pictures_from": [
-            "https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226",
-            "https://www.behance.net/studiovacarme"
+            "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "Callum Abbott",
-          "kind": "designer",
+          "title": "Global Traffic Pictograms",
+          "kind": "book",
           "tags": [
-            "editorial",
-            "typography",
-            "magazines"
+            "pictograms",
+            "signage",
+            "preorder"
           ],
-          "note": "An independent designer who worked in-house at Dazed, Pitchfork and Pioneer Works before going solo. He designs publications that lean on type more than pictures, like Mutt Art Review and the 2027 edition of The Other Almanac, which uses 40 typefaces, many of them free.",
-          "link": "https://callumabbott.info",
-          "art": "https://m.itsnicethat.com/original_images/Mutt-Issue5-COVER.jpg?class=w1080",
-          "by": "Designer, from Glasgow",
+          "note": "1,074 road sign pictograms from around the world, with every country in at least once, sorted by motif: camels, rickshaws, tunnels, speed cameras. It grew out of Steffen's graduation project on a universal sign system. Johannes Bergerhausen's essay runs from the first warning triangle in 1906 to the international conventions. It's a preorder and ships in February.",
+          "link": "https://www.slanted.de/product/global-traffic-pictograms/",
+          "by": "Henry Steffen, Slanted Publishers",
+          "shop": "Slanted",
+          "price": "€28",
+          "pictures_from": [
+            "https://downloads.slanted.de/Slanted_Publishers/Slanted-Publishers-Catalog_26-2_Fall.pdf"
+          ],
+          "art": "https://www.slanted.de/wp-content/uploads/2026/12/Global-Traffic-Pictograms_Cover-2560px-scaled.jpg",
+          "art_checked": true,
           "images": [
-            "https://m.itsnicethat.com/original_images/Mutt-Issue5-COVER.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/Mutt-Issue5-INTERIOR_copy4.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/Mutt-Issue3-Cover.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/2000x1500px-SCANS_0019_Curves_1_copy_13.jpg?class=w1080",
-            "https://callumabbott.info/assets/images/02.jpg"
+            "https://www.slanted.de/wp-content/uploads/2026/12/Global-Traffic-Pictograms_Cover-2560px-scaled.jpg",
+            "https://www.slanted.de/wp-content/uploads/2026/12/Slanted-Global-Traffic-Pictogramms_Mockupsindd-600x400.jpg"
+          ],
+          "images_checked": true
+        },
+        {
+          "title": "Ninety-Nine Graphic Design Workshops: The Way We Attend to Things",
+          "kind": "book",
+          "tags": [
+            "education",
+            "workshops",
+            "graphic design"
+          ],
+          "note": "Ninety-nine design workshops that need no special kit or know-how, from baking cookies to running a debate society. The point is to pay closer attention to everyday life. Contributors include designers, painters, philosophers, dancers, poets and filmmakers, and each workshop ends with further reading.",
+          "link": "https://www.artbook.com/9789083499314.html",
+          "art": "https://s.turbifycdn.com/aah/artbook/ninety-nine-graphic-design-workshops-39.png",
+          "by": "James Dyer and Nick Deakin (eds.), Set Margins'",
+          "instagram": [
+            "@setmargins"
+          ],
+          "shop": "Artbook / D.A.P.",
+          "price": "$30",
+          "images": [
+            "https://s.turbifycdn.com/aah/artbook/ninety-nine-graphic-design-workshops-39.png",
+            "https://s.turbifycdn.com/aah/artbook/ninety-nine-graphic-design-workshops-40.png",
+            "https://s.turbifycdn.com/aah/artbook/robert-adams-the-plains-remembered-again-25.png",
+            "https://www.setmargins.press/wp-content/uploads/2024/11/SetMargins_NinetyNine.jpeg",
+            "https://www.setmargins.press/wp-content/uploads/2024/09/ABE_SetMargins_Designerlywaysofknowing06-kopie-1000x0-c-default.jpg"
           ],
           "pictures_from": [
-            "https://www.itsnicethat.com/articles/callum-abbott-other-almanac-mutt-art-review-graphic-design-publication-project-181126",
-            "https://fontsinuse.com/designers/23381/callum-abbott"
+            "https://www.setmargins.press/books/ninety-nine-graphic-design-workshops/"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Having a Wonderful Time: Postcards that Tell a Story",
+          "kind": "book",
+          "tags": [
+            "postcards",
+            "ephemera",
+            "visual culture"
+          ],
+          "note": "Thirty-six writers, from Geoff Dyer to Sarah Waters, each wrote a short story inspired by an old postcard. Some are funny and some quietly creepy, and there are eleven postcard texts by J. G. Ballard. Rothenstein has run Redstone Press since 1986, and his eye for printed ephemera shows.",
+          "link": "https://thenewpress.org/books/having-a-wonderful-time/",
+          "art": "https://thenewpress.org/wp-content/uploads/2026/10/9798893850819.jpg",
+          "by": "Julian Rothenstein (ed.), Redstone Press",
+          "instagram": [
+            "@redstonepressbooks"
+          ],
+          "shop": "The New Press",
+          "price": "$24.99",
+          "images": [
+            "https://thenewpress.org/wp-content/uploads/2026/10/9798893850819.jpg",
+            "https://www.eyemagazine.com/assets/uploads/Blog/2026/Books-received-66/EyeBlog_BR66_Postcards_02.JPG",
+            "https://www.eyemagazine.com/assets/uploads/Blog/2026/Books-received-66/EyeBlog_BR66_Postcards_04.JPG",
+            "https://www.eyemagazine.com/assets/uploads/Blog/2026/Books-received-66/BooksReceived66_Header_v2.jpg",
+            "https://www.eyemagazine.com/assets/uploads/Blog/2026/Books-received-66/EyeBlog_BR66_BlackCountryType_01.JPG"
+          ],
+          "pictures_from": [
+            "https://www.eyemagazine.com/blog/post/books-received-66"
+          ],
+          "art_checked": true,
+          "images_checked": true
         }
       ]
     },
@@ -1383,8 +1420,7 @@
             "shop": "Mr Bongo",
             "link": "https://www.mrbongo.com/collections/classic-african/products/muluken-mellesse-with-the-dahlak-band-muluken-melesse-with-the-dahlak-band-vinyl-lp",
             "kind": "album",
-            "spotify_url": "https://open.spotify.com/album/1OGLKL3GaPBygOFfCw3HOo",
-            "art": "https://i.scdn.co/image/ab67616d0000b2739df11af5161acc27c1df5a2e"
+            "art": "https://www.mrbongo.com/cdn/shop/files/Muluken-square_grande.jpg?v=1765463041"
           }
         ]
       },
@@ -2258,8 +2294,8 @@
           "why": "notJustOk calls it dance-floor-ready, with punchy percussion, lively melodies and repeated vocal phrases, and it has been No. 1 on the UK Afrobeats chart for most of its eight weeks there. Blaqbonez swaps his usual rap for a playful, melodic delivery, and Asake brings the chant. Repeated phrases make it easy to build a routine with a shout-back moment.",
           "link": "https://notjustok.com/songs/blaqbonez-asake-ikebe-3000/",
           "kind": "album",
-          "spotify_url": "https://open.spotify.com/track/6MFuUHqRLqMoZ1cQf3s6bY",
-          "art": "https://i.scdn.co/image/ab67616d0000b2735b0c4d36cbfcc71816349bc3"
+          "art": "https://i.scdn.co/image/ab67616d0000b2735b0c4d36cbfcc71816349bc3",
+          "spotify_url": "https://open.spotify.com/track/6MFuUHqRLqMoZ1cQf3s6bY"
         },
         "artist_of_week": {
           "name": "FOLA",
@@ -2295,8 +2331,8 @@
           "bpm": "unknown",
           "energy": 2,
           "based_on": "sources",
-          "spotify_url": "https://open.spotify.com/track/3QFhAWy6waNB7igaBsLfoK",
-          "art": "https://i.scdn.co/image/ab67616d0000b273d6b9476b59d286212cdb5e06"
+          "art": "https://i.scdn.co/image/ab67616d0000b273d6b9476b59d286212cdb5e06",
+          "spotify_url": "https://open.spotify.com/track/3QFhAWy6waNB7igaBsLfoK"
         },
         {
           "artist": "Tyla",
@@ -2312,8 +2348,8 @@
           "bpm": "97",
           "energy": 3,
           "based_on": "metadata",
-          "spotify_url": "https://open.spotify.com/track/3jucj0h0tajme6rUEadmWN",
-          "art": "https://i.scdn.co/image/ab67616d0000b2731b3b814c3566db921e34acd4"
+          "art": "https://i.scdn.co/image/ab67616d0000b2731b3b814c3566db921e34acd4",
+          "spotify_url": "https://open.spotify.com/track/3jucj0h0tajme6rUEadmWN"
         },
         {
           "artist": "Rema",
@@ -2329,8 +2365,8 @@
           "bpm": "99",
           "energy": 3,
           "based_on": "sources",
-          "spotify_url": "https://open.spotify.com/track/2aLQ89nVUJgLjn3tlmjaxN",
-          "art": "https://i.scdn.co/image/ab67616d0000b273a9ce410b4847747f5dbb1373"
+          "art": "https://i.scdn.co/image/ab67616d0000b273a9ce410b4847747f5dbb1373",
+          "spotify_url": "https://open.spotify.com/track/2aLQ89nVUJgLjn3tlmjaxN"
         },
         {
           "artist": "Rema, Wizkid",
@@ -2348,8 +2384,8 @@
           "bpm": "unknown",
           "energy": 3,
           "based_on": "sources",
-          "spotify_url": "https://open.spotify.com/track/1ZxXUnXPNUBXVLDXY9rypW",
-          "art": "https://i.scdn.co/image/ab67616d0000b2739ebefa6d82086e80e9dacb81"
+          "art": "https://i.scdn.co/image/ab67616d0000b2739ebefa6d82086e80e9dacb81",
+          "spotify_url": "https://open.spotify.com/track/1ZxXUnXPNUBXVLDXY9rypW"
         },
         {
           "artist": "BNXN",
@@ -2366,8 +2402,8 @@
           "bpm": "unknown",
           "energy": 3,
           "based_on": "metadata",
-          "spotify_url": "https://open.spotify.com/track/6d4YQtaZ7M4WwoYiTC2U06",
-          "art": "https://i.scdn.co/image/ab67616d0000b273c304f82b70048ac2b0d1b936"
+          "art": "https://i.scdn.co/image/ab67616d0000b273c304f82b70048ac2b0d1b936",
+          "spotify_url": "https://open.spotify.com/track/6d4YQtaZ7M4WwoYiTC2U06"
         },
         {
           "artist": "Davido, Mayorkun, FOLA",
@@ -2383,8 +2419,8 @@
           "bpm": "110",
           "energy": 4,
           "based_on": "metadata",
-          "spotify_url": "https://open.spotify.com/track/37BTNKEaW6aUvsKH3O2UUt",
-          "art": "https://i.scdn.co/image/ab67616d0000b2730e2b0b3bdb38eeddcf7481fe"
+          "art": "https://i.scdn.co/image/ab67616d0000b2730e2b0b3bdb38eeddcf7481fe",
+          "spotify_url": "https://open.spotify.com/track/37BTNKEaW6aUvsKH3O2UUt"
         },
         {
           "artist": "Darkoo, Asake",
@@ -2401,8 +2437,8 @@
           "bpm": "unknown",
           "energy": 4,
           "based_on": "sources",
-          "spotify_url": "https://open.spotify.com/track/2DgmLCX1ojv7lE6xk2PD0H",
-          "art": "https://i.scdn.co/image/ab67616d0000b273a97549613fb7f87cb4d6af66"
+          "art": "https://i.scdn.co/image/ab67616d0000b273a97549613fb7f87cb4d6af66",
+          "spotify_url": "https://open.spotify.com/track/2DgmLCX1ojv7lE6xk2PD0H"
         },
         {
           "artist": "NO11, Gabzy",
@@ -2418,8 +2454,8 @@
           "bpm": "unknown",
           "energy": 4,
           "based_on": "metadata",
-          "spotify_url": "https://open.spotify.com/track/5L4G8DPHn5kMpCg7zrZ82f",
-          "art": "https://i.scdn.co/image/ab67616d0000b273c3f951674eb157f793101e8e"
+          "art": "https://i.scdn.co/image/ab67616d0000b273c3f951674eb157f793101e8e",
+          "spotify_url": "https://open.spotify.com/track/5L4G8DPHn5kMpCg7zrZ82f"
         },
         {
           "artist": "Peruzzi, Zlatan, Shoday",
@@ -2436,8 +2472,8 @@
           "bpm": "unknown",
           "energy": 4,
           "based_on": "sources",
-          "spotify_url": "https://open.spotify.com/track/3FCIOA44iYIDsjDNeXthc1",
-          "art": "https://i.scdn.co/image/ab67616d0000b273afcbaf6af8fd000ae60ecd92"
+          "art": "https://i.scdn.co/image/ab67616d0000b273afcbaf6af8fd000ae60ecd92",
+          "spotify_url": "https://open.spotify.com/track/3FCIOA44iYIDsjDNeXthc1"
         },
         {
           "artist": "Mano, Nia Pearl, Sam Deep, Boohle",
@@ -2454,8 +2490,8 @@
           "bpm": "114",
           "energy": 4,
           "based_on": "sources",
-          "spotify_url": "https://open.spotify.com/track/6dF5gBOcTbG3dKYtjBGEAR",
-          "art": "https://i.scdn.co/image/ab67616d0000b273ace692beb4305d1d2331b334"
+          "art": "https://i.scdn.co/image/ab67616d0000b273ace692beb4305d1d2331b334",
+          "spotify_url": "https://open.spotify.com/track/6dF5gBOcTbG3dKYtjBGEAR"
         },
         {
           "artist": "Burna Boy",
@@ -2473,8 +2509,8 @@
           "bpm": "unknown",
           "energy": 4,
           "based_on": "sources",
-          "spotify_url": "https://open.spotify.com/track/0wK8ZH0T9lvGiM3AaQDoah",
-          "art": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d"
+          "art": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
+          "spotify_url": "https://open.spotify.com/track/0wK8ZH0T9lvGiM3AaQDoah"
         },
         {
           "artist": "Kidd Carder, Mavo",
@@ -2492,8 +2528,8 @@
           "energy": 5,
           "based_on": "sources",
           "listen_for": "It caught on through TikTok, so some of the class may already know a routine to it.",
-          "spotify_url": "https://open.spotify.com/track/1heVYYJgIbEmeEQ8ye0YFX",
-          "art": "https://i.scdn.co/image/ab67616d0000b273d92e64a294b0d871897eea0e"
+          "art": "https://i.scdn.co/image/ab67616d0000b273d92e64a294b0d871897eea0e",
+          "spotify_url": "https://open.spotify.com/track/1heVYYJgIbEmeEQ8ye0YFX"
         },
         {
           "artist": "Wizkid, Asake",
@@ -2510,8 +2546,8 @@
           "bpm": "112",
           "energy": 5,
           "based_on": "sources",
-          "spotify_url": "https://open.spotify.com/track/2njWzPDRRhsXOUhiA42e62",
-          "art": "https://i.scdn.co/image/ab67616d0000b27306206895bb91710b0cad3a80"
+          "art": "https://i.scdn.co/image/ab67616d0000b27306206895bb91710b0cad3a80",
+          "spotify_url": "https://open.spotify.com/track/2njWzPDRRhsXOUhiA42e62"
         },
         {
           "artist": "Blaqbonez, Asake",
@@ -2529,8 +2565,8 @@
           "energy": 5,
           "based_on": "sources",
           "listen_for": "The repeated vocal phrases are made for the room to shout back.",
-          "spotify_url": "https://open.spotify.com/track/6MFuUHqRLqMoZ1cQf3s6bY",
-          "art": "https://i.scdn.co/image/ab67616d0000b2735b0c4d36cbfcc71816349bc3"
+          "art": "https://i.scdn.co/image/ab67616d0000b2735b0c4d36cbfcc71816349bc3",
+          "spotify_url": "https://open.spotify.com/track/6MFuUHqRLqMoZ1cQf3s6bY"
         },
         {
           "artist": "Tems",
@@ -2547,8 +2583,8 @@
           "bpm": "unknown",
           "energy": 2,
           "based_on": "sources",
-          "spotify_url": "https://open.spotify.com/track/1hZZUYSBu8xpyTGxgsI8Wn",
-          "art": "https://i.scdn.co/image/ab67616d0000b2735d8190d6970a9cd947d8c35d"
+          "art": "https://i.scdn.co/image/ab67616d0000b2735d8190d6970a9cd947d8c35d",
+          "spotify_url": "https://open.spotify.com/track/1hZZUYSBu8xpyTGxgsI8Wn"
         },
         {
           "artist": "Asake",
@@ -2565,8 +2601,8 @@
           "bpm": "112",
           "energy": 2,
           "based_on": "sources",
-          "spotify_url": "https://open.spotify.com/track/5u4rozuOBse9MgrAzGspQy",
-          "art": "https://i.scdn.co/image/ab67616d0000b273d9cd09fb89c473c2e6ce70b1"
+          "art": "https://i.scdn.co/image/ab67616d0000b273d9cd09fb89c473c2e6ce70b1",
+          "spotify_url": "https://open.spotify.com/track/5u4rozuOBse9MgrAzGspQy"
         }
       ],
       "volume": 1,
