@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T23:35:47Z",
+  "updated": "2026-12-13T21:57:55Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -432,8 +432,8 @@
           "pictures_from": [
             "https://www.eyemagazine.com/blog/post/books-received-66"
           ],
-          "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "art_checked": true
         },
         {
           "title": "Emigre Creative Papers: Typographic Patterns from a Pioneer of Digital Design",
@@ -460,8 +460,8 @@
             "https://cdn11.bigcommerce.com/s-heeyskdech/images/stencil/1280x1280/products/708/2916/EmigreCreativePapers_010__31614.1792710171.jpg?c=1",
             "https://cdn11.bigcommerce.com/s-heeyskdech/images/stencil/1280x1280/products/708/2996/Emigre_poster-bc__39868.1792710173.jpg?c=1"
           ],
-          "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "art_checked": true
         },
         {
           "title": "IDEA No. 416: Past Post Present, Australian Graphic Design and Japan",
@@ -482,8 +482,8 @@
             "https://www.idea-mag.com/wp/wp-content/uploads/2026/12/88d27c6fd49ef9a2e6ea93ec30836d3f.webp",
             "https://www.idea-mag.com/wp/wp-content/uploads/2026/12/6a9c6f25eb62bf34e7956eee8e7acfb4.webp"
           ],
-          "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "art_checked": true
         },
         {
           "title": "100 Beste Plakate 25",
@@ -513,8 +513,8 @@
           "pictures_from": [
             "https://fontsinuse.com/uses/78231/100-beste-plakate-25"
           ],
-          "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "art_checked": true
         },
         {
           "title": "On the Edges of Graphic Design from A to Z",
@@ -539,8 +539,8 @@
             "https://s.turbifycdn.com/aah/artbook/on-the-edges-of-graphic-design-from-a-z-24.png",
             "https://s.turbifycdn.com/aah/artbook/robert-adams-the-plains-remembered-again-25.png"
           ],
-          "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "art_checked": true
         },
         {
           "title": "Johnson / Kingston",
@@ -565,8 +565,8 @@
             "https://www.itsnicethat.com/features/the-poster-festival-warsaw-round-up-graphic-design-spotlight-020726",
             "https://www.itsnicethat.com/articles/johnson-kingston"
           ],
-          "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "art_checked": true
         },
         {
           "title": "Estefan Richter",
@@ -590,8 +590,8 @@
           "pictures_from": [
             "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226"
           ],
-          "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "art_checked": true
         },
         {
           "title": "Global Traffic Pictograms",
@@ -609,13 +609,13 @@
           "pictures_from": [
             "https://downloads.slanted.de/Slanted_Publishers/Slanted-Publishers-Catalog_26-2_Fall.pdf"
           ],
-          "art": "https://www.slanted.de/wp-content/uploads/2026/12/Global-Traffic-Pictograms_Cover-2560px-scaled.jpg",
-          "art_checked": true,
+          "images_checked": true,
           "images": [
             "https://www.slanted.de/wp-content/uploads/2026/12/Global-Traffic-Pictograms_Cover-2560px-scaled.jpg",
             "https://www.slanted.de/wp-content/uploads/2026/12/Slanted-Global-Traffic-Pictogramms_Mockupsindd-600x400.jpg"
           ],
-          "images_checked": true
+          "art_checked": true,
+          "art": "https://www.slanted.de/wp-content/uploads/2026/12/Global-Traffic-Pictograms_Cover-2560px-scaled.jpg"
         },
         {
           "title": "Ninety-Nine Graphic Design Workshops: The Way We Attend to Things",
@@ -644,8 +644,8 @@
           "pictures_from": [
             "https://www.setmargins.press/books/ninety-nine-graphic-design-workshops/"
           ],
-          "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "art_checked": true
         },
         {
           "title": "Having a Wonderful Time: Postcards that Tell a Story",
@@ -674,8 +674,8 @@
           "pictures_from": [
             "https://www.eyemagazine.com/blog/post/books-received-66"
           ],
-          "art_checked": true,
-          "images_checked": true
+          "images_checked": true,
+          "art_checked": true
         }
       ]
     },
@@ -1400,7 +1400,8 @@
             "shop": "Analog Africa Bandcamp (also at Rush Hour)",
             "link": "https://analogafrica.bandcamp.com/album/sound-city-joburg-south-africas-township-soul-1969-1981-analog-africa-nr-47",
             "kind": "album",
-            "art": "https://f4.bcbits.com/img/a3279719779_5.jpg"
+            "spotify_url": "https://open.spotify.com/album/6whlgMgtM7h8x82Yb9WSuc",
+            "art": "https://i.scdn.co/image/ab67616d0000b273c86e7e6168219ae2bd0d23bb"
           },
           {
             "artist": "Kucwiny Theatre Industry",
