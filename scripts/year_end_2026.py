@@ -705,7 +705,7 @@ src("snapes", "The Guardian (Laura Snapes)", "https://www.yearendlists.com/2026/
 8|heavensouls|Westside Trapped
 9|Grace Ives|Girlfriend
 10|Hekt|Forever
-""", note="One critic's personal list. The Guardian's staff albums list was not out yet.")
+""", note="One critic's personal list.")
 
 src("slate", "Slate (Carl Wilson)", "https://www.yearendlists.com/2026/carl-wilson-the-20-best-albums-of-2026", "albums", 20, """
 |Phoebe Bridgers|Lost Weekend
@@ -746,6 +746,1098 @@ src("ap", "The Associated Press", "https://www.wftv.com/entertainment/aps-top-al
 |Nirosta Steel|My Skyscraper
 |Vince Staples|Cry Baby
 """, note="Unranked.")
+
+src("guardian", "The Guardian", "https://www.aol.co.uk/articles/50-best-albums-2026-50-140028000.html", "albums", 50, """
+6|Madonna|Confessions II
+7|Gilla Band|Pugnello
+8|Wendy Eisenberg|Wendy Eisenberg
+9|Phoebe Bridgers|Lost Weekend
+10|Grace Ives|Girlfriend
+11|underscores|U
+12|Slayyyter|WOR$T GIRL IN AMERICA
+13|Kelela|New Avatar
+14|My New Band Believe|My New Band Believe
+15|Mitski|Nothing's About to Happen to Me
+16|Aldous Harding|Train on the Island
+17|Troye Sivan|She's the Best
+18|Kacey Musgraves|Middle of Nowhere
+19|Jill Scott|To Whom This May Concern
+20|Mandy, Indiana|URGH
+21|Nirosta Steel|My Skyscraper
+22|Sophia Stel|The Greatest Album of All Time
+23|@|Autosmile
+24|Tara Clerkin Trio|Somewhere Good
+25|Michael Kiwanuka|Fudge
+26|The Tubs|Hard Life
+27|Boards of Canada|Inferno
+28|Vince Staples|Cry Baby
+29|L'Rain|Fata Morgana
+30|Momoko Gill|Momoko
+31|Fine|Jazz Dreams
+32|Dry Cleaning|Secret Love
+33|Olof Dreijer|Loud Bloom
+34|Shygirl|Swallow!
+35|Kim Petras|Detour
+36|Thundercat|Distracted
+37|Erykah Badu & The Alchemist|Before the World Blows
+38|Nia Archives|Emotional Junglist
+39|Westside Cowboy|It Goes On
+40|Hekt|Forever
+41|Avalon Emerson & the Charm|Written Into Changes
+42|Kibo|Kwengletaria: Ragamyff
+43|Kurt Vile|Philadelphia's Been Good to Me
+44|Lambchop|Punching the Clown
+45|Chanel Beads|Your Day Will Come
+46|Arlo Parks|Ambiguous Desire
+47|Nick Hakim|I Can See
+48|Fcukers|Ö
+49|Genesis Owusu|Redstar Wu & the Worldwide Scourge
+50|Kelsey Lu|So Help Me God
+""", note='Numbers 6 to 50. The top five had not been revealed when this was read.')
+
+src("zoladz", "The New York Times (Lindsay Zoladz)", "https://www.albumoftheyear.org/list/2741-the-new-york-times-lindsay-zoladzs-best-albums-of-2026/", "albums", 10, """
+1|Phoebe Bridgers|Lost Weekend
+2|Nirosta Steel|My Skyscraper
+3|Madonna|Confessions II
+4|Tinashe|Popstar
+5|Greg Freeman|All Set the Bone
+6|Cameron Winter|Live at Carnegie Hall
+7|The Womack Sisters|The Womack Sisters
+8|Grace Ives|Girlfriend
+9|Charli XCX|Music, Fashion, Film
+9|Charli XCX|Wuthering Heights
+10|Star Moles|Highway to Hell
+""")
+
+src("caramanica", "The New York Times (Jon Caramanica)", "https://www.albumoftheyear.org/list/2740-the-new-york-times-jon-caramanicas-best-albums-of-2026/", "albums", 10, """
+1|Tiffany Day|HALO
+2|Zach Bryan|With Heaven on Top
+3|Drake|ICEMAN
+3|Drake|MAID OF HONOUR
+3|Drake|HABIBTI
+4|Abraham Vazquez|No Me Despedí
+5|Emma Ogier|Fly 1111
+6|PISS|you made me / skin on linen
+7|Pz'|No Turning Back
+8|Ella Langley|Dandelion
+9|Olivia Rodrigo|You Seem Pretty Sad for a Girl So in Love
+10|underscores|U
+""")
+
+src("quietus", "The Quietus", "https://www.yearendlists.com/2026/quietus-albums-of-the-year-2026", "albums", 100, """
+1|MPTL Microplastics|Sod In Heaven
+2|Kelela|New Avatar
+3|Gilla Band|Pugnello
+4|Shovel Dance Collective|Everything in Readiness
+5|Curbside Lambsear|Put Rings on All My Fingers to Weigh Down My Hands
+6|France|Good Thoughts, Bad Thoughts
+7|Factory Floor|One Trip
+8|Nuhara|Rama
+9|Leo Chadburn, Phaedra Ensemble|English Dancing Master
+10|Guttersnipe|Extinction Burst!
+11|Squarepusher|Kammerkonzert
+12|Charli XCX|Music, Fashion, Film
+13|Wendy Eisenberg|Wendy Eisenberg
+14|Quiet Light|Blue Angel Sparkling Silver 2
+15|La Tène|Melnetta / Tardive
+16|underscores|U
+17|Trá Pháidín|Cloch 's Claí
+18|Richard Skelton & Lawrence English|Noon
+19|One Leg One Eye|Crone
+20|Tinashe|Popstar
+21|Sunn O)))|Sunn O)))
+22|Finn Loxbo|Lummernikt
+23|L'Rain|Fata Morgana
+24|Bethlehem بيت لحم|Bethlehem بيت لحم
+25|Blackhaine|Saints in the Wethouse
+26|Tara Clerkin Trio|Somewhere Good
+27|Boards of Canada|Inferno
+28|Dialect|Full Serpent
+29|Joshua Chuquimia Crampton|Anata
+30|My New Band Believe|My New Band Believe
+31|PISS|You Made Me / Skin on Linen
+32|Build Buildings x Molly Gochman|Continuum
+33|Juni Habel|Evergreen In Your Mind
+34|Anthony Child|Beginning of the Shadow
+35|Sourdure|Outredore
+36|@|Autosmile
+37|B0YG1RL|B0YG1RL
+38|Cocanha|Flame Folclòre
+39|Kristen Gallerneaux|Life Day
+40|Radie Peat|No Human Tongue Can Tell
+41|Another Country $$$$|Cursed Frame
+42|Sideshow|Tigray Funk
+43|Bergrún Snæbjörnsdóttir|Skinweeper
+44|Neurosis|An Undying Love for a Burning World
+45|Kemialliset Ystävät|Joskussaaret
+46|10LEC6|Ako Akas
+47|TOMO|Wheel of Life
+48|Godflesh|Decay
+49|Relentless Youth Club|Dźivo Droma
+50|Dry Cleaning|Secret Love
+51|Gnod|Chronicles of Gnowt (Vol 2)
+52|Saint Abdullah & Eomac|When the Sandbox Has No Edge
+53|Kim Gordon|Play Me
+54|Foetus|Halt
+55|Caterina Barbieri & Bendik Giske|At Source
+56|Storefront Church|Blue Movie
+57|Faucheuse|Comme un Poignard
+58|Hakushi Hasegawa|Honest Feeling Album
+59|The Heads|yourprettyplaceisgoingtohell
+60|Marina Herlop|Dja Dja
+61|Xaviersobased|Xavier
+62|Armand Hammer|Snakes & Ladders
+63|Lea Bertucci|The Days Pass Quickly Immersed in the Shadow of Eternity
+64|Tiiva|This Could Be a Start
+65|Hey Colossus|Heaven Was Wild
+66|K.O. QUEEN|GIRLS! GIRLS! GIRLS!
+67|Bill Orcutt & Mabe Fratti|Almost Waking
+68|Phillip Golub|Partisan Ship
+69|Deafkids|Cicatrizes do Futuro
+70|Warning|Rituals of Shame
+71|Pat Thomas & XT|Strata, Act (Joy Contemporary)
+72|James Ellis Ford|Lost in Another World
+73|More Eaze|Sentence Structure in the Country
+74|Nick Granata|My Heart Is Running Backwards! A Martial Artist! With a Closed Fist! Woof!
+75|gyyuck|GYYUCK
+76|Aja Ireland|Moult Mouth
+77|Melvins, Napalm Death|Savage Imperial Death March
+78|Elizabeth Vogler|Le Carnaval Perdu
+79|Reigns|The Antigeist
+80|Fake Dust|Decrepitizing Din of the Cerebral Psyopticon
+81|Kirara|Recovering
+82|Oren Ambarchi|Cooked
+83|Panopticon|Det hjemsøkte hjertet
+84|Lord Jah-Monte Ogbon|As of Now
+85|Jaeychino|If You Knew
+86|megiapa|Intentions
+87|Prairie Princess|Jewish American Prairie Princess
+88|Legs on Wheels|Gobble
+89|FRANTX|IDUTYDU
+90|Marisa Anderson|The Anthology of UnAmerican Folk Music, Vol. 1
+91|Fine|Jazz Dreams
+92|Bad Mothers Union|Sore Losers
+93|Hedgehog|Mmm… Cafe Oto
+94|Genesis Owusu|Redstar Wu & the Worldwide Scourge
+95|Galaxians|Feel in Motion
+96|Converge|Love Is Not Enough
+97|Sly & The Family Drone|With Love
+98|Klara Lewis|Opening
+99|The Odyssey Cult|Vol. 3
+100|The Shits|Diet of Worms
+""")
+
+src("crack", "Crack", "https://www.yearendlists.com/2026/crack-magazine-the-top-50-albums-of-2026", "albums", 50, """
+1|Tinashe|Popstar
+2|Fine|Jazz Dreams
+3|amil raja|ephemera
+4|Picture|Uuuuuuuu
+5|300SkullsAndCounting & Jenny Sparks|This Is Spa Town!
+6|underscores|U
+7|GB|Herzsprung
+8|Anthony Calonico|Spacious Heart
+9|Alewya|Zero
+10|Simo Cell & Abdullah Miniawy|Dying Is the Internet
+11|DNGDNGDNG|Vestigio
+12|Dawuna|African Family Laptop Musick
+13|Kelela|New Avatar
+14|@|Autosmile
+15|Fontaines D.C.|Dopamine Chamber
+16|Sideshow|Tigray Funk
+17|Nirosta Steel|My Skyscraper
+18|Jaeychino|If You Knew
+19|K Wata|Give U Space
+20|Phoebe Bridgers|Lost Weekend
+21|Loidis|From the Toolkit of Lovers
+22|Hekt|Forever
+23|Feeble Little Horse|Bitknot
+24|Bill Orcutt & Mabe Fratti|Almost Waking
+25|Maxime Denuc|Club Imperiale
+26|Basma & Temir Alcy|NAD (ناض)
+27|Kibo|Kwengletaria: Ragamyff
+28|Father Dionysios Tabakis|Paradise Metal
+29|This Is Lorelei|The Singer in My Band
+30|Topdown Dialectic|False LP A
+31|Wendy Eisenberg|Wendy Eisenberg
+32|Olof Dreijer|Loud Bloom
+33|Kurt Vile|Philadelphia's Been Good to Me
+34|Vince Staples|Cry Baby
+35|Gilla Band|Pugnello
+36|Tony Bontana|My Name
+37|The Crying Nudes|DJ
+38|Aldous Harding|Train on the Island
+39|RIP Magic|1,2,3
+40|Beatrice M.|Sinking
+41|Heavensouls|Westside Trapped
+42|DJ Plead|Please
+43|Holy Tongue|Basilikum
+44|DJ Ramon Sucesso|Sexta dos Crias 2.0
+45|Thoom|Everyday, Everything Is at Stake
+46|Kim Gordon|Play Me
+47|Shackleton|Euphoria Bound
+48|Cate Kennan|Shadows
+49|YHWH Nailgun|Magazine
+50|Madonna|Confessions II
+""")
+
+src("roughtrade", "Rough Trade", "https://www.yearendlists.com/2026/rough-trade-albums-of-the-year-2026", "albums", 100, """
+1|Phoebe Bridgers|Lost Weekend
+2|Kneecap|Fenian
+3|Fcukers|Ö
+4|Overpass|Elsewhere, Always
+5|Gorillaz|The Mountain
+6|Mary in the Junkyard|Role Model Hermit
+7|Jalen Ngonda|Doctrine of Love
+8|Fat Dog|Cancel Me (I'm Tired)
+9|Mandy, Indiana|URGH
+10|Vanishing Twin|Archives
+11|Westside Cowboy|It Goes On
+12|Interpol|This Mirror Weighs a Ton
+13|My New Band Believe|My New Band Believe
+14|Pigeon|Outtanational
+15|Vince Staples|Cry Baby
+16|Jack White|Frozen Charlotte
+17|Tyler Ballgame|For the First Time, Again
+18|The Durutti Column|Renascent
+19|Kristin Hersh|Sugar on Blackstone
+20|The Molotovs|Wasted on Youth
+21|Ratboys|Singin' to an Empty Chair
+22|Man/Woman/Chainsaw|Cannonball
+23|Getdown Services|Massive Champion
+24|Friko|Something Worth Waiting For
+25|This Is Lorelei|The Singer in My Band
+26|Shygirl|Swallow!
+27|Boards of Canada|Inferno
+28|Basement|Wired
+29|Slayyyter|WOR$T GIRL IN AMERICA
+30|Memorials|All Clouds Bring Not Rain
+31|James Blake|Trying Times
+32|Ezra Collective|Here Because of Hope
+33|Haylie Davis|Wandering Star
+34|Twisted Teens|The Holy Cross Tigers
+35|Aldous Harding|Train on the Island
+36|Angine de Poitrine|Vol. II
+37|Broken Social Scene|Remember the Humans
+38|Joshua Idehen|I Know You're Hurting, Everyone Is Hurting, Everyone Is Trying, You Have Got to Try
+39|ear|Rumspringa
+40|Snocaps|Snocaps
+41|Blondshell|Violins
+42|The Avalanches|No Bad Memories
+43|Fontaines D.C.|Dopamine Chamber
+44|underscores|U
+45|Lily Allen|West End Girl
+46|Julia Jacklin|The Gem
+47|Charli XCX|Music, Fashion, Film
+48|Peaches|No Lube So Rude
+49|Orville Peck|Mule
+50|A$AP Rocky|Don't Be Dumb
+51|Lambchop|Punching the Clown
+52|Sleaford Mods|The Demise of Planet X
+53|Overmono|Pure Devotion
+54|Jungle|Sunshine
+55|Queens of the Stone Age|Perfecth
+56|Mike D|Thank You
+57|Mitski|Nothing's About to Happen to Me
+58|Deary|Birding
+59|Ceremony|Tell Me Your Dream
+60|DIIV|ZIRP!
+61|Greg Mendez|Beauty Land
+62|Radie Peat|No Human Tongue Can Tell
+63|Muna|Dancing on the Wall
+64|Beck|Ride Lonesome
+65|Joyeria|Decay Decay Decay
+66|Digitalism|Optimism
+67|Max Richter|While the Flood Rages
+68|Beabadoobee|Pylon
+69|Lime Garden|Maybe Not Tonight
+70|Cameron Winter|Live at Carnegie Hall
+71|The Bevis Frond|Horrorful Heights
+72|Tommy Lefroy|The Precariat
+73|Angel Du$t|Cold 2 the Touch
+74|The Cribs|Selling a Vibe
+75|Iceage|For Love of Grace & the Hereafter
+76|De La Soul|Cabin in the Sky
+77|Cardinals|Masquerade
+78|The Delines|The Set Up
+79|RAYE|This Music May Contain Hope
+80|Hemlocke Springs|The Apple Tree Under the Sea
+81|Brigitte Calls Me Baby|Irreversible
+82|PVA|No More Like This
+83|Courtney Barnett|Creature of Habit
+84|Dry Cleaning|Secret Love
+85|Joe Pernice|Sunny, I Was Wrong
+86|Dagmar Zuniga|in filth your mystery is kingdom / far smile peasant in yellow music
+87|The Itch|It's the Hope That Kills You
+88|The Reds, Pinks & Purples|Acknowledge Kindness
+89|Victoryland|My Heart Is a Room With No Cameras in It
+90|Robyn|Sexistential
+91|Arlo Parks|Ambiguous Desire
+92|Alela Diane|Who's Keeping Time?
+93|Dove Ellis|Blizzard
+94|The Bobby Lees|New Self
+95|Modern Woman|Johnny's Dreamworld
+96|Feeble Little Horse|Bitknot
+97|MT Jones|Joy
+98|Julianna Barwick and Mary Lattimore|Tragic Magic
+99|Dexys Midnight Runners|Love
+100|The Early Years|Modern Moonlight
+""")
+
+src("paste", "Paste", "https://www.yearendlists.com/2026/paste-the-50-best-albums-of-2026", "albums", 50, """
+1|Heavensouls|Westside Trapped
+2|Grace Ives|Girlfriend
+3|SML|Spontaneous Music Live
+4|Ratboys|Singin' to an Empty Chair
+5|Tinashe|Popstar
+6|Star Moles|Highway to Hell
+7|Armand Hammer|Snakes & Ladders
+8|PISS|You Made Me / Skin on Linen
+9|L'Rain|Fata Morgana
+10|Teller Bank$|NOAH
+11|Josh Johnson|Animative
+12|Twisted Teens|Blame the Clown
+13|Slayyyter|WOR$T GIRL IN AMERICA
+14|Cameron Winter|Live at Carnegie Hall
+15|Nirosta Steel|My Skyscraper
+16|Sideshow|Tigray Funk
+17|@|Autosmile
+18|Kelela|New Avatar
+19|Tomeka Reid Quartet|Dance! Skip! Hop!
+20|Kim Petras|Detour
+21|Fine|Jazz Dreams
+22|Elucid & Sebb Bash|I Guess U Had to Be There
+23|Westside Cowboy|It Goes On
+24|Gregory Uhlmann|Extra Stars
+25|Wendy Eisenberg|Wendy Eisenberg
+26|underscores|U
+27|Aldous Harding|Train on the Island
+28|zayALLCAPS|My Uncle Told Me Some Real Ass Sh*t on the Phone Yesterday
+29|Olivia Rodrigo|You Seem Pretty Sad for a Girl So in Love
+30|Greg Freeman|All Set the Bone
+31|Kelsey Lu|So Help Me God
+32|Phoebe Bridgers|Lost Weekend
+33|Nashpaints|Everyone Good Is Called Molly
+34|Jess Williamson|A Mile South of Heaven
+35|Charli XCX|Music, Fashion, Film
+36|Lex Walton|Ultimate Love Forever
+37|Ibrahim Alfa Jnr|Infinite Black Inside
+38|My New Band Believe|My New Band Believe
+39|Ana Roxanne|Poem 1
+40|Gilla Band|Pugnello
+41|Lily Seabird|Lightspheres on Their Way
+42|Immanuel Wilkins|Immanuel Wilkins Quartet: Live at the Village Vanguard Vol. 1
+43|Asher White|Love Aggregates
+44|Mandy, Indiana|URGH
+45|Lambchop|Punching the Clown
+46|Madonna|Confessions II
+47|Neurosis|An Undying Love for a Burning World
+48|Fatboi Sharif & Child Actor|Crayola Circles
+49|Jill Scott|To Whom This May Concern
+50|Greg Mendez|Beauty Land
+""")
+
+src("consequence", "Consequence", "https://www.yearendlists.com/2026/consequence-the-50-best-albums-of-2026", "albums", 50, """
+1|Phoebe Bridgers|Lost Weekend
+2|Neurosis|An Undying Love for a Burning World
+3|Charli XCX|Music, Fashion, Film
+4|Boards of Canada|Inferno
+5|Iceage|For Love of Grace & the Hereafter
+6|Ratboys|Singin' to an Empty Chair
+7|The Scythe|Strictly 4 the Scythe
+8|Tinashe|Popstar
+9|Wild Pink|Still Coming Down
+10|PISS|You Made Me / Skin on Linen
+11|Westside Cowboy|It Goes On
+12|Olivia Rodrigo|You Seem Pretty Sad for a Girl So in Love
+13|Mastodon|Marrow Deep
+14|Zach Bryan|With Heaven on Top
+15|My New Band Believe|My New Band Believe
+16|Isaiah Rashad|IT'S BEEN AWFUL
+17|Jill Scott|To Whom This May Concern
+18|Vince Staples|Cry Baby
+19|Converge|Love Is Not Enough
+20|Cain Culto|CULTO
+21|Genesis Owusu|Redstar Wu & the Worldwide Scourge
+22|Kacey Musgraves|Middle of Nowhere
+23|Mandy, Indiana|URGH
+24|Open Mike Eagle & Kenny Segal|Doomed!
+25|Dua Saleh|Of Earth & Wires
+26|Fontaines D.C.|Dopamine Chamber
+27|Lip Critic|Theft World
+28|RAYE|This Music May Contain Hope
+29|Mitski|Nothing's About to Happen to Me
+30|Hudson Freeman|Doom Country
+31|Fred Again.. & Latin Mafia|9 Months & 50 Hours
+32|Puscifer|Normal Isn't
+33|Kelela|New Avatar
+34|Standing on the Corner|Standing on the Corner II
+35|Johnny Blue Skies & the Dark Clouds|Mutiny After Midnight
+36|Remi Wolf|Mud
+37|Chat Pile|Who Loves the Sun
+38|Robyn|Sexistential
+39|Mon Rovîa|Bloodline
+40|Trueno|Turrazo
+41|Troye Sivan|She's the Best
+42|Truck Violence|The weathervane is my body
+43|Fcukers|Ö
+44|The Strokes|Reality Awaits
+45|Protomartyr|Hotel Usona
+46|Wishy|Nature's Pill
+47|Karol G|No Me Arrepiento de Sentir Tanto
+48|Ministry|Hate to Go – Take Out or Delivery
+49|zayALLCAPS|My Uncle Told Me Some Real Ass Sh*t on the Phone Yesterday
+50|Jack White|Frozen Charlotte
+""")
+
+src("uncut", "Uncut", "https://www.yearendlists.com/2026/uncut-80-best-albums-of-2026", "albums", 80, """
+1|Phoebe Bridgers|Lost Weekend
+2|Aldous Harding|Train on the Island
+3|Boards of Canada|Inferno
+4|Lambchop|Punching the Clown
+5|Neil Young and the Chrome Hearts|Second Song
+6|Bill Callahan|My Days of 58
+7|Paul McCartney|The Boys of Dungeon Lane
+8|Johnny Blue Skies & the Dark Clouds|Mutiny After Midnight
+9|The Rolling Stones|Foreign Tongues
+10|Dry Cleaning|Secret Love
+11|The Durutti Column|Renascent
+12|Angine de Poitrine|Vol. II
+13|Beck|Ride Lonesome
+14|Tara Clerkin Trio|Somewhere Good
+15|Kacey Musgraves|Middle of Nowhere
+16|The Tubs|Hard Life
+17|Lee "Scratch" Perry and Mouse on Mars|Spatial, No Problem.
+18|Jack White|Frozen Charlotte
+19|Jeff Parker ETA IVtet|Happy Today
+20|Kim Gordon|Play Me
+21|The Lemon Twigs|Look for Your Mind!
+22|The Womack Sisters|The Womack Sisters
+23|Sunn O)))|Sunn O)))
+24|Kevin Morby|Little Wide Open
+25|Richard Thompson|Hippies, Thugs and Heroes
+26|Lucinda Williams|World's Gone Wrong
+27|Billy Strings|So Much for Goodbyes
+28|Kurt Vile|Philadelphia's Been Good to Me
+29|Radie Peat|No Human Tongue Can Tell
+30|Marisa Anderson|The Anthology of UnAmerican Folk Music, Vol. 1
+31|Echo & the Bunnymen|Apples for Isaac
+32|Flea|Honora
+33|Panda Bear and Sonic Boom|A ? of When
+34|Westside Cowboy|It Goes On
+35|Alabama Shakes|I Must Be Dreaming
+36|Horse Lords|Demand to Be Taken to Heaven Alive!
+37|Charlotte Cornfield|Hurts Like Hell
+38|SML|Spontaneous Music Live
+39|Greazy Alice|As Time Goes By
+40|Courtney Barnett|Creature of Habit
+41|The Sleeves|The Sleeves
+42|Thomas Dollbaum|Birds of Paradise
+43|Dinosaur Jr.|There Near
+44|Julia Jacklin|The Gem
+45|Gorillaz|The Mountain
+46|Julia Holter|Materia
+47|Mildred|Fenceline
+48|Teenage Fanclub|Do Not Dare to Dream
+49|L'Rain|Fata Morgana
+50|Brown Horse|Total Dive
+51|Seefeel|Sol.Hz
+52|Olivia Rodrigo|You Seem Pretty Sad for a Girl So in Love
+53|Wendy Eisenberg|Wendy Eisenberg
+54|Ratboys|Singin' to an Empty Chair
+55|Jake Xerxes Fussell|The Old Beloved Path
+56|Shearwater|The New World
+57|Bonnie "Prince" Billy|We Are Together Again
+58|Buck Meek|The Mirror
+59|Way Dynamic|Massive Shoe
+60|Tinariwen|Hoggar
+61|Memorials|All Clouds Bring Not Rain
+62|Mitski|Nothing's About to Happen to Me
+63|Brian Fallon|Not Bad for New Jersey
+64|Margo Cilker|Little White Cross
+65|Beth Orton|The Ground Above
+66|Jalen Ngonda|Doctrine of Love
+67|Julianna Barwick and Mary Lattimore|Tragic Magic
+68|Setting|Setting
+69|Ty Segall|Chrome
+70|Zoh Amba|Eyes Full
+71|Ellie O'Neill|Time of Fallow
+72|This Is Lorelei|The Singer in My Band
+73|Protomartyr|Hotel Usona
+74|The Coral|388
+75|Trashcan Sinatras|Ever the Optimist
+76|Aja Monet|The Color of Rain
+77|Liam Hayes|Dancing Backwards
+78|Queens of the Stone Age|Perfecth
+79|Sarah Davachi|The Will of Tongues
+80|Ezra Collective|Here Because of Hope
+""")
+
+src("npr", "NPR Music", "https://www.albumoftheyear.org/list/2709-npr-musics-26-best-albums-of-2026/", "albums", 26, """
+|Neurosis|An Undying Love for a Burning World
+|Erik Hall, Metropolis Ensemble & Sandbox Percussion|Canto Ostinato
+|Fontaines D.C.|Dopamine Chamber
+|Balming Tiger|Gongbu
+|Westside Cowboy|It Goes On
+|Vince Staples|Cry Baby
+|Jason Moran|Jason Moran Plays Duke Ellington
+|Mandy, Indiana|URGH
+|Lawrence Matthews|Why Not You, Brother?
+|Beth Taylor & Hamish Brown|The Deeps Have Music
+|Willi Carlisle|The Universal Bubba
+|Fabiano do Nascimento & Vittor Santos E Orquestra|Vila
+|Criolo, Amaro Freitas & Dino d'Santiago|CRIOLO, AMARO E DINO
+|Tinashe|Popstar
+|Armand Hammer|Snakes & Ladders
+|Aldous Harding|Train on the Island
+|Rincon Sapiência|Um Corpo Preto
+|Cécile McLorin Salvant, Metropole Orkest & Jules Buckley|With Every Breath I Take
+|Tiffany Day|HALO
+|Olivia Rodrigo|You Seem Pretty Sad for a Girl So in Love
+|L'Rain|Fata Morgana
+|underscores|U
+|GENA|The Pleasure Is Yours
+|Josh Johnson|Animative
+|Isaiah Rashad|IT'S BEEN AWFUL
+|Phoebe Bridgers|Lost Weekend
+""", note="Unranked. Read from Album of the Year's copy of the list.")
+
+src("bandcamp", "Bandcamp Daily", "https://daily.bandcamp.com/best-of-2026/the-best-albums-of-2026", "albums", 20, """
+|Erykah Badu & The Alchemist|Before the World Blows
+|Boards of Canada|Inferno
+|Dawuna|Love's Arp
+|Dummy|Do You Love the Color of the Sky?
+|Feeble Little Horse|Bitknot
+|Hermanos Gutiérrez|Los Ojos Del Cóndor
+|Helado Tropical|Helado Tropical
+|The Hobknobs|Helmets Off
+|Haruomi Hosono|Yours Sincerely
+|L'Rain|Fata Morgana
+|Mass of the Fermenting Dregs|Iwaou
+|Memorials|All Clouds Bring Not Rain
+|Neurosis|An Undying Love for a Burning World
+|Genesis Owusu|Redstar Wu & the Worldwide Scourge
+|Papangu|Celestial
+|Arlo Parks|Ambiguous Desire
+|Frankie Rose|HILA
+|Ana Roxanne|Poem 1
+|Weird Nightmare|Hoopla
+|White Fence|Orange
+""", note='Unranked.')
+
+src("ra", "Resident Advisor", "https://www.albumoftheyear.org/list/2684-resident-advisors-best-records-of-2026/", "albums", 25, """
+1|Various Artists|The Collected Works of Dek Bass
+2|Picture|Uuuuuuuu
+3|Zoë Mc Pherson & Jay Mitta|3OK
+4|Devon Rexi & John T. Gast|Breathstep
+5|underscores|U
+6|Priori|9
+7|Kelela|New Avatar
+8|Various Artists|Mzansi Bass
+9|xavisphone|Balança e Paixão
+10|Four Tet|Wingdings
+11|zakè, Ossa & ASC|Microliths and Momentary Drifts
+12|PT Musik|Consumação
+13|B0YG1RL|B0YG1RL
+14|K Wata|Give U Space
+15|Debit|Potpourri
+16|DJ Plead|Please
+17|Liz Harris|Music for Two Films About Water
+18|Beatrice M.|Sinking
+19|Azzi On The Beat|Mara Gram
+20|Various Artists|American Dub Electronics
+21|upsammy & Valentina Magaletti|Seismo
+22|Brendon Moeller|Nothing Remains Hidden
+23|Loidis|From the Toolkit of Lovers
+24|YHWH Nailgun|Magazine
+25|Carmen Villain|Memoria
+""")
+
+src("fader", "The Fader", "https://www.yearendlists.com/2026/the-fader-the-50-best-albums-of-2026", "albums", 50, """
+1|Tinashe|Popstar
+2|Chxrry|U, Me & My Ego
+3|underscores|U
+4|Kelela|New Avatar
+5|B0YG1RL|B0YG1RL
+6|Kim Petras|Detour
+7|Fred Again.. & Latin Mafia|9 Months & 50 Hours
+8|Chanel Beads|Your Day Will Come
+9|ST6 JodyBoof|Strike Club
+10|Cruel Santino|K.O.T.B - The Bomberman Chronicles
+11|Navy Blue|Sir Render
+12|The Femcels|I Have to Get Hotter
+13|Charli XCX|Music, Fashion, Film
+14|Samba Jean-Baptiste|+3
+15|Robi|sorry si soy GRRRIS
+16|@|Autosmile
+17|Emma Ogier|Fly 1111
+18|Ayra Starr|Starrgirl
+19|Olivia Rodrigo|You Seem Pretty Sad for a Girl So in Love
+20|Lilen|play
+21|Skaiwater|wonderful
+22|Jackzebra|Zhuang Zhuang Mixtape
+23|Lone|Hyperphantasia
+24|Lucy Bedroque|C
+25|Alchemical Sisters|Alchemical Sisters
+26|Manuel Turizo|Apambichao
+27|Mike Shabb|Sewaside IV
+28|Fatboi Sharif & Child Actor|Crayola Circles
+29|Boards of Canada|Inferno
+30|Cletus Strap|Rappers Suck.
+31|Shygirl|Swallow!
+32|Kuru|Backstage Hologram
+33|Syd|Beard
+34|Fine|Jazz Dreams
+35|Ravyn Lenae|Blue Island
+36|Kelsey Lu|So Help Me God
+37|James Ivy|The Seams
+38|Naomi Scott|F.I.G.
+39|Phoebe Bridgers|Lost Weekend
+40|Helen|Linda's Head
+41|Poison Girl Friend|Reprises
+42|Cute Door|Impossible Moose
+43|Santos Bravos|Dual
+44|Tiffany Day|HALO
+45|Ana Roxanne|Poem 1
+46|Jae Stephens|Audacity
+47|iKeda|Bangs N Braces
+48|Destin Conrad|Roadrunner
+49|Tommy Fleece|Ultrasonic
+50|Nia Archives|Emotional Junglist
+""")
+
+src("exclaim", "Exclaim!", "https://www.albumoftheyear.org/list/2674-exclaims-50-best-albums-of-2026/", "albums", 50, """
+1|PISS|you made me / skin on linen
+2|Phoebe Bridgers|Lost Weekend
+3|Angine de Poitrine|Vol. II
+4|underscores|U
+5|Olivia Rodrigo|You Seem Pretty Sad for a Girl So in Love
+6|Slayyyter|WOR$T GIRL IN AMERICA
+7|Neurosis|An Undying Love for a Burning World
+8|Kiwi Jr.|Blowin' Up
+9|Boards of Canada|Inferno
+10|Tinashe|Popstar
+11|Fontaines D.C.|Dopamine Chamber
+12|Aldous Harding|Train on the Island
+13|Kelela|New Avatar
+14|Charli XCX|Music, Fashion, Film
+15|KNEECAP|Fenian
+16|Aquakultre|1783
+17|Dry Cleaning|Secret Love
+18|Converge|Hum of Hurt
+18|Converge|Love Is Not Enough
+19|Mandy, Indiana|URGH
+20|@|Autosmile
+21|Bibi Club|Amaro
+22|Chat Pile|Who Loves the Sun
+23|Charlotte Cornfield|Hurts Like Hell
+24|Cameron Winter|Live at Carnegie Hall
+25|Sophia Stel|The Greatest Album of All Time
+26|Genesis Owusu|Redstar Wu & the Worldwide Scourge
+27|Loukeman|Sd-3
+28|Joyce Manor|I Used to Go to This Bar
+29|Madonna|Confessions II
+30|Julia Jacklin|The Gem
+31|Westside Cowboy|It Goes On
+32|Ratboys|Singin' to an Empty Chair
+33|Nixon Boyd|Every Time We Turn a Corner
+34|My New Band Believe|My New Band Believe
+35|Carly Rae Jepsen|Day and Night
+36|Grace Ives|Girlfriend
+37|Isaiah Rashad|IT'S BEEN AWFUL
+38|Worldpeace DMT|Stick Around for Tea
+39|Shiv and The Carvers|Always Watching
+40|Mitski|Nothing's About to Happen to Me
+41|Arca|XXXXX
+42|Arielle Soucy|Passages
+43|Charli XCX|Wuthering Heights
+44|Les Louanges|Alouette!
+45|Cola|Cost of Living Adjustment
+46|Cadence Weapon & Junia-T|Forager
+47|Protomartyr|Hotel Usona
+48|Fine|Jazz Dreams
+49|Le Ren|Don't Be Funny Without Me
+50|Fcukers|Ö
+""")
+
+src("treble", "Treble", "https://yearendlists.com/2026/treble-the-50-best-albums-of-2026", "albums", 53, """
+1|Tinashe|Popstar
+2|Chat Pile|Who Loves the Sun
+3|Poison Ruïn|Hymns from the Hills
+4|Emma Ruth Rundle|These Killing Times
+5|Fontaines D.C.|Dopamine Chamber
+6|Boards of Canada|Inferno
+7|Converge|Love Is Not Enough
+8|Converge|Hum of Hurt
+9|Cinder Well|A Blooming Body
+10|Armand Hammer|Snakes & Ladders
+11|Carly Rae Jepsen|Day and Night
+12|Mandy, Indiana|URGH
+13|Big Brave|In Grief or in Hope
+14|Neurosis|An Undying Love for a Burning World
+15|Ratboys|Singin' to an Empty Chair
+16|Protomartyr|Hotel Usona
+17|Horse Lords|Demand to Be Taken to Heaven Alive!
+18|Elucid & Sebb Bash|I Guess U Had to Be There
+19|Gilla Band|Pugnello
+20|Station Model Violence|Station Model Violence
+21|Nine Inch Nails & Boys Noize|Nine Inch Noize
+22|Olivia Rodrigo|You Seem Pretty Sad for a Girl So in Love
+23|Yard Act|You're Gonna Need a Little Music
+24|Mastodon|Marrow Deep
+25|Mitski|Nothing's About to Happen to Me
+26|Slayyyter|WOR$T GIRL IN AMERICA
+27|Water Damage|Repair
+28|Sarah Davachi|The Will of Tongues
+29|Denzel Curry & Kenneth Blume|II
+30|Dummy|Do You Love the Color of the Sky?
+31|The Twilight Sad|It's the Long Goodbye
+32|Portrayal of Guilt|…Beginning of the End
+33|Loraine James|Detached from the Rest of You
+34|Fucked Up|Grass Can Move Stones Part 1: Year of the Goat
+35|Fucked Up|Grass Can Move Stones Part 2: Year of the Monkey
+36|Fucked Up|Grass Can Move Stones Part 3: Year of the Rooster
+37|underscores|U
+38|Phoebe Bridgers|Lost Weekend
+39|Loidis|From the Toolkit of Lovers
+40|Sunn O)))|Sunn O)))
+41|More Eaze|Valley and Structure
+42|SML|Spontaneous Music Live
+43|Open Mike Eagle & Kenny Segal|Doomed!
+44|Ora Cogan|Hard Hearted Woman
+45|GENA|The Pleasure Is Yours
+46|The Messthetics and James Brandon Lewis|Deface the Currency
+47|Factory Floor|One Trip
+48|By Storm|My Ghosts Go Ghost
+49|Jeremiah Chiu|Edge Conditions
+50|Hammok|When Does This Place Become Our Scene
+51|Nirosta Steel|My Skyscraper
+52|Lily Seabird|Lightspheres on Their Way
+53|Heavensouls|Cantu of the Sower
+""")
+
+src("flood", "FLOOD", "https://www.yearendlists.com/2026/flood-the-best-albums-of-2026", "albums", 50, """
+1|Phoebe Bridgers|Lost Weekend
+2|Olivia Rodrigo|You Seem Pretty Sad for a Girl So in Love
+3|Gorillaz|The Mountain
+4|Fontaines D.C.|Dopamine Chamber
+5|Slayyyter|WOR$T GIRL IN AMERICA
+6|Westside Cowboy|It Goes On
+7|Kacey Musgraves|Middle of Nowhere
+8|Tinashe|Popstar
+9|Vince Staples|Cry Baby
+10|Erykah Badu & The Alchemist|Before the World Blows
+11|Chat Pile|Who Loves the Sun
+12|underscores|U
+13|The Womack Sisters|The Womack Sisters
+14|Boards of Canada|Inferno
+15|Mandy, Indiana|URGH
+16|Cameron Winter|Live at Carnegie Hall
+17|This Is Lorelei|The Singer in My Band
+18|Charli XCX|Music, Fashion, Film
+19|Star Moles|Highway to Hell
+20|Kelela|New Avatar
+21|Julia Jacklin|The Gem
+22|Mitski|Nothing's About to Happen to Me
+23|PISS|You Made Me / Skin on Linen
+24|Ratboys|Singin' to an Empty Chair
+25|Chanel Beads|Your Day Will Come
+26|Earl Sweatshirt, MIKE & Surf Gang|Pompeii // Utility
+27|@|Autosmile
+28|Armand Hammer|Snakes & Ladders
+29|Bill Callahan|My Days of 58
+30|Katie Dey|Universal Will
+31|Aldous Harding|Train on the Island
+32|The Avalanches|No Bad Memories
+33|Interpol|This Mirror Weighs a Ton
+34|Isaiah Rashad|IT'S BEEN AWFUL
+35|Kelsey Lu|So Help Me God
+36|By Storm|My Ghosts Go Ghost
+37|Emma Ogier|Fly 1111
+38|Robyn|Sexistential
+39|Julia Cumming|Julia
+40|Michael Kiwanuka|Fudge
+41|Jack White|Frozen Charlotte
+42|Angine de Poitrine|Vol. II
+43|Courtney Barnett|Creature of Habit
+44|June McDoom|Follow the Light
+45|Tyler Ballgame|For the First Time, Again
+46|Hemlocke Springs|The Apple Tree Under the Sea
+47|Tomora|Come Closer
+48|Death Cab for Cutie|I Built You a Tower
+49|Sylvan Esso|Ow ∞
+50|April + Vista|Traditional Noise
+""")
+
+src("loudquiet", "Loud and Quiet", "https://www.albumoftheyear.org/list/2672-loud-and-quiet-albums-of-the-year-2026/", "albums", 39, """
+1|Charlotte Cornfield|Hurts Like Hell
+2|Tara Clerkin Trio|Somewhere Good
+3|Modern Woman|Johnny's Dreamworld
+4|Graham Reynolds|The Portcullis
+5|Protomartyr|Hotel Usona
+6|Charli XCX|Music, Fashion, Film
+7|Octo Octa|Sigils For Survival
+8|Wendy Eisenberg|Wendy Eisenberg
+9|Maria BC|Marathon
+10|Lambchop|Punching the Clown
+11|Radie Peat|No Human Tongue Can Tell
+12|Mary in the Junkyard|Role Model Hermit
+13|Iceage|For Love of Grace & the Hereafter
+14|Colin Stetson & Brìghde Chaimbeul|All the Light in the World
+15|Ivy Knight|Iron Mountain
+16|Kevin Morby|Little Wide Open
+17|Nina Winder-Lind|Wild Love
+18|Gilla Band|Pugnello
+19|Nirosta Steel|My Skyscraper
+20|@|Autosmile
+21|Mandy, Indiana|URGH
+22|Kelsey Lu|So Help Me God
+23|Bill Orcutt & Mabe Fratti|Almost Waking
+24|Aldous Harding|Train on the Island
+25|Phoebe Bridgers|Lost Weekend
+26|My New Band Believe|My New Band Believe
+27|PISS|you made me / skin on linen
+28|Actress|Radical Frame
+29|MPTL Microplastics|Sod In Heaven
+30|Gold Panda|Ton Up
+31|waterbaby|Memory Be a Blade
+32|Fire-Toolz|Lavender Networks
+33|Fine|Jazz Dreams
+34|For Breakfast|Longer Than Spring
+35|Spike|Spike
+36|Fontaines D.C.|Dopamine Chamber
+37|Greg Mendez|Beauty Land
+38|Kelela|New Avatar
+39|Factory Floor|One Trip
+""")
+
+src("kcrw", "KCRW", "https://www.yearendlists.com/2026/kcrw-the-26-best-albums-of-2026", "albums", 26, """
+|Panda Bear and Sonic Boom|A ? of When
+|Michael Kiwanuka|Fudge
+|Joy Oladokun|Hope Is a Heavy Thing
+|Jungle|Sunshine
+|Gorillaz|The Mountain
+|Fcukers|Ö
+|Harmony Index|Lights On
+|Arlo Parks|Ambiguous Desire
+|Sparklmami|in this body
+|Leon Bridges|Happiness Anytime
+|Beck|Ride Lonesome
+|Ed O'Brien|Blue Morpho
+|James Blake|Trying Times
+|Fontaines D.C.|Dopamine Chamber
+|Tricky|Different When It's Silent
+|Boards of Canada|Inferno
+|Meshell Ndegeocello|Synonym
+|Love Spells|Love Is the Law
+|King Gizzard & The Lizard Wizard|Alien Metal
+|Tyler Ballgame|For the First Time, Again
+|Vince Staples|Cry Baby
+|Aja Monet|The Color of Rain
+|Spacemoth|Inward Eye
+|untitled (halo)|untitled (halo)
+|Hannah Lew|Hannah Lew
+|Sophia Stel|The Greatest Album of All Time
+""", note='Counted as unranked.')
+
+src("albumism", "Albumism", "https://www.yearendlists.com/2026/albumism-the-50-best-albums-of-2026", "albums", 50, """
+1|Olivia Rodrigo|You Seem Pretty Sad for a Girl So in Love
+2|Interpol|This Mirror Weighs a Ton
+3|Tori Amos|In Times of Dragons
+4|Jessie Ware|Superbloom
+5|Madonna|Confessions II
+6|Jill Scott|To Whom This May Concern
+7|Boards of Canada|Inferno
+8|Kacey Musgraves|Middle of Nowhere
+9|Meshell Ndegeocello|Synonym
+10|Harry Styles|Kiss All the Time. Disco, Occasionally.
+11|Robyn|Sexistential
+12|Phoebe Bridgers|Lost Weekend
+13|Beck|Ride Lonesome
+14|Carly Rae Jepsen|Day and Night
+15|Zo! & Tall Black Guy|Expansions
+16|Kim Gordon|Play Me
+17|Kevin Morby|Little Wide Open
+18|Lalah Hathaway|Made in Chicago
+19|Noah Kahan|The Great Divide
+20|Cleo Sol|Gentlewoman
+21|Yebba|Jean
+22|Rapsody|God Gotta Afro & Gold Hoops
+23|Tom Misch|Full Circle
+24|Yumi Zouma|No Love Lost to Kindness
+25|Ego Ella May|Good Intentions
+26|Iceage|For Love of Grace & the Hereafter
+27|Erykah Badu & The Alchemist|Before the World Blows
+28|Caroline Rose|Gentling the Horse at the Walt Whitman Mall
+29|Emma Ogier|Fly 1111
+30|RAYE|This Music May Contain Hope
+31|Thundercat|Distracted
+32|Jack White|Frozen Charlotte
+33|Anderson .Paak & Cordae|Heavy Is the Crown
+34|Pete Yorn|All the Beauty
+35|The Avalanches|No Bad Memories
+36|Hieroglyphics|All Said and Done
+37|Ella Langley|Dandelion
+38|Kings of Leon|O My Beloved
+39|Ezra Collective|Here Because of Hope
+40|Little Big Town|It's a Dying Art
+41|Naomi Scott|F.I.G.
+42|Gracie Abrams|Daughter from Hell
+43|Michael Kiwanuka|Fudge
+44|Foo Fighters|Your Favorite Toy
+45|Arlo Parks|Ambiguous Desire
+46|Shania Twain|Little Miss Twain
+47|Natalie Imbruglia|Algorithm
+48|The Strokes|Reality Awaits
+49|Melanie C|Sweat
+50|Zach Bryan|With Heaven on Top
+""")
+
+src("bbc6", "BBC Radio 6 Music", "https://www.yearendlists.com/2026/bbc-radio-6-music-albums-of-the-year-2026", "albums", 25, """
+|Angine de Poitrine|Vol. II
+|Blackhaine|Saints in the Wethouse
+|Esa Williams|Dala What We Must
+|Fat Dog|Cancel Me (I'm Tired)
+|Floating Points & San Francisco Ballet Orchestra|Mere Mortals
+|Jesca Hoop|Long Wave Home
+|Jill Scott|To Whom This May Concern
+|Lip Critic|Theft World
+|Mike D|Thank You
+|Momoko Gill|Momoko
+|Moses Boyd|Songs for Sinners
+|Pan Amsterdam|Panarama
+|Pet Shop Boys|A Man from the Future
+|Pina Palau|You Better Get Used to It
+|PISS|You Made Me / Skin on Linen
+|Shearwater|The New World
+|Shy One|Mali
+|Sparklmami|in this body
+|Tara Clerkin Trio|Somewhere Good
+|The Leaf Library|After The Rain, Strange Seeds
+|The Yummy Fur|Everybody Talks About the Weather
+|This Is Lorelei|The Singer in My Band
+|Tomora|Come Closer
+|Trá Pháidín|Cloch 's Claí
+|Westside Cowboy|It Goes On
+""", note='Unranked.')
+
+src("gvb", "Gorilla vs. Bear", "https://www.albumoftheyear.org/list/2680-gorilla-vs-bears-albums-of-2026/", "albums", 50, """
+1|Star Moles|Highway to Hell
+2|The Crying Nudes|DJ
+3|Jump Source|Fold
+4|Fine|Jazz Dreams
+5|Jana Horn|Jana Horn
+6|Hekt|Forever
+7|Nashpaints|Everyone Good Is Called Molly
+8|Gun Outfit|Process and Reality
+9|helllhound|Here In the Valley
+10|Harmony Index|Lights On
+11|Jam City|My World
+12|Abbey Blackwell|Dream a Day
+13|Armand Hammer|Snakes & Ladders
+14|Helen|Linda's Head
+15|Hana Stretton|tiarn
+16|Paycheque|Paycheque
+17|Jess Williamson|A Mile South of Heaven
+18|Panda Bear and Sonic Boom|A ? of When
+19|Boyhood|I'll Dream InStead
+20|Ivy Knight|Iron Mountain
+21|June McDoom|Follow the Light
+22|Sophia Stel|The Greatest Album of All Time
+23|Tinashe|Popstar
+24|Lancer|Giving Up
+25|Buzzy Lee|Shoulder to Shoulder
+26|BFTT|Loving (Pullman Close)
+27|underscores|U
+28|Marci|Mask Lady and Late Night Girl
+29|Loukeman|Sd-3
+30|Avalon Emerson & the Charm|Written Into Changes
+31|Andy Stott|Late Loop
+32|Nirosta Steel|My Skyscraper
+33|Born At Midnite|Eternal BAM Nation
+34|Widowspeak|Roses
+35|Georgia Gets By|Heavy Meadow
+36|Thoom|Everyday, Everything Is at Stake
+37|Ms Ray|Melt
+38|Shabazz Palaces|It's A Style Sport
+39|Cate Kennan|Shadows
+40|Aldous Harding|Train on the Island
+41|Slayyyter|WOR$T GIRL IN AMERICA
+42|Loidis|From the Toolkit of Lovers
+43|Carla dal Forno|Confession
+44|Ela Minus & Nick León|qué les pasó a mis amigos?
+45|Fight Bite|Party!
+46|Weird Baile|Collected rips 2004-2024
+47|Andy Boay|Doomed
+48|Alewya|Zero
+49|J.tripp|HEART OF THE TOTAL ECLIPSE
+50|Various Artists|you were so close
+""")
+
+src("djmag", "DJ Mag", "https://www.albumoftheyear.org/list/2721-dj-mags-top-albums-of-2026/", "albums", 50, """
+|Ahadadream|P ★ K I
+|Alchemical Sisters|Alchemical Sisters
+|Arca|XXXXX
+|Avalon Emerson & the Charm|Written Into Changes
+|Beatrice M.|Sinking
+|BexBlu & Paul Stephan|ALWAYS MOVING
+|Black Rave Culture|Black Rave Culture Vol 4
+|Boards of Canada|Inferno
+|Cap1talA, Awaiting Kvng & CLARK|GRACE 4 DA HUNGRY
+|Catch|The Elephant In The Room
+|Dave Angel|A Time And Place
+|Debit|Potpourri
+|DJ Plead|Please
+|DJ_Dave|Hardcore Software
+|Ekkel|Me & The Ghost
+|Ezra Collective|Here Because of Hope
+|GENA|The Pleasure Is Yours
+|Gorgon City|Aether
+|gyrofield|Great Jobs
+|IZCO|POWERSCROFT
+|Jay Mitta|Kazi Kwanza
+|JAZZWRLD|Secrets of the WRLD
+|Joe James|The Ends, Never Ends
+|OR (John Talabot)|Music for Empty Stadiums
+|Kelela|New Avatar
+|Kibo|Kwengletaria: Ragamyff
+|Kid Drama|Machines and Other Things
+|KMRU|Kin
+|Baalti & Lapgan|Threads
+|Loidis|From the Toolkit of Lovers
+|Marina Herlop|Dja Dja
+|Martyn|Music for Existing
+|Overmono|Pure Devotion
+|S.O.N.S|Time Echoes
+|Safety Trance|sacrificio
+|Scorcher|ADMD (All Dorks Must Die)
+|Shy One|Mali
+|Shygirl|Swallow!
+|Simo Cell & Abdullah Miniawy|Dying Is the Internet
+|Space Afrika|Quiet Storm
+|Steffi|Half An Owl and A Full Moon Rising
+|TeeZandos|STILL ODD
+|Tinashe|Popstar
+|underscores|U
+|UNIIQU3|Mass Appeal
+|V.I.V.E.K|The Escape To Nowhere
+|Voices from the Lake|II
+|W1ZZY|Voice of The 6
+|Xylitol|Blumenfantasie
+|Yu Su|Foundry
+""", note='Unranked.')
+
+src("atlantic", "The Atlantic (Spencer Kornhaber)", "https://www.yearendlists.com/2026/spencer-kornhaber-the-10-best-albums-of-2026", "albums", 10, """
+1|Neurosis|An Undying Love for a Burning World
+2|2Charm|Star Scum City
+3|Olivia Rodrigo|You Seem Pretty Sad for a Girl So in Love
+4|Tinashe|Popstar
+5|Nine Inch Nails & Boys Noize|Nine Inch Noize
+6|Emma Ogier|Fly 1111
+7|Armand Hammer|Snakes & Ladders
+8|Marina Herlop|Dja Dja
+9|God of War|molly picture
+10|Neil Young and the Chrome Hearts|Second Song
+""")
 
 # ---- songs --------------------------------------------------------------
 src("stereogum-s", "Stereogum", "https://stereogum.com/2523504/the-50-best-songs-of-2026/lists/year-in-review/2026-in-review/", "songs", 50, """
@@ -861,14 +1953,108 @@ src("ap-s", "The Associated Press", "https://www.wftv.com/entertainment/aps-top-
 |Adéla|Nicole Kidman
 """, note="Unranked.")
 
-src("pitchfork-s", "Pitchfork", "https://pitchfork.com/story/best-songs-2026/", "songs", 100, """
+src("pitchfork-s", "Pitchfork", "https://ondarock.com/news/top-100-best-songs-2026-pitchfork/", "songs", 100, """
 1|@|Autosmile
+2|Cameron Winter|Emperor XIII in Shades
+3|Tinashe|Melatonin
+4|underscores|The Peace
+5|300SkullsAndCounting & Jenny Sparks|The Ballad of St. Nick's Park
+6|My New Band Believe|Love Story
+7|Aldous Harding|One Stop
+8|Madonna|Danceteria
+9|Los Thuthanaka|Quta (capo-kullawada)
+10|Miimii KDS|6 O'Clock
+11|Kim Petras|Brutalist
+12|Grace Ives|Stupid Bitches
+13|Xaviersobased, Skrillex & Dylan Brady|Party at My Place
+14|Charli XCX|Wink Wink
+15|Nirosta Steel|Boss Trix (Benny's Song)
+16|Olivia Rodrigo|The Cure
+17|Tara Clerkin Trio|Lazy Daisy
+18|Fine|Everything in the Shade
+19|Wendy Eisenberg|Old Myth Dying
 20|Star Moles|Born Again
+21|kllhhr|Skin
+22|Haruomi Hosono|Sincerely
+23|Slayyyter|Dance…
+24|Lex Walton|USA = Fag Nation
+25|Lana Del Rey|White Feather Hawk Tail Deer Hunter
+26|Kelela|Idea 1
+27|Yung Miami|Spend Dat
+28|ear|Ne Plus Ultra
+29|Rylo Rodriguez|Low Top Vanz
+30|Phoebe Bridgers|Lost Boys
+31|The Femcels|Indiest Girl at School
+32|Marina Herlop|Vas volant
 33|The War on Drugs|Who's That
+34|Ricardo Villalobos & goat (JP)|Orin (Ricardo Villalobos Variation)
 35|Kurt Vile|Chance to Bleed
+36|fakemink|Blow the Speaker
+37|fka boursin|From Space Between
+38|This Is Lorelei|Billy Came Back
+39|Quiet Light|Berlin
+40|Debit|Assimilate
+41|Zara Larsson & PinkPantheress|Midnight Sun (Girls Trip)
+42|Hana Stretton|As It Was Before This
+43|Bill Orcutt & Mabe Fratti|Forced & Forced & Forced
+44|K Wata|Give You Space
+45|Beth Orton|Celestial Light
+46|Gelli Haha|Klouds Will Carry Me to Sleep
+47|Worldpeace DMT|Stratocaster
+48|B0YG1RL & Novagang|Little Haiti
+49|Westside Cowboy|Kick Stones (The Boys)
+50|Bill Callahan|Why Do Men Sing
+51|Twisted Teens|Is It Real?
+52|Drake|Janice STFU
+53|Robyn|Talk to Me
+54|Visible Cloaks|Shapes
+55|Horse Lords|Demand to Be Taken to Heaven Alive!
+56|DJ Plead|pa700
+57|deBasement|Cut the Line
+58|Naomi Scott|Hellbent
+59|Erika de Casier|Whispers
+60|Pz'|Havana
+61|Kacey Musgraves|Dry Spell
+62|Beverly Glenn-Copeland|Light of the Heavens
+63|Zsela|Kinda Guy
+64|Jess Williamson|The Gem and Mineral Show
+65|GB|Adrenaline
+66|Carré|Hibiscus
+67|Ruth Garbus|I Think I'm Ready Now
+68|Dry Cleaning|Joy
+69|ksuuvi|Shake n Bake
+70|Harmony Index|Keep on Calling
+71|Sophia Stel|Bitches Talk Shit
+72|Jump Source|Shattered
+73|Don Toliver|E85
+74|Massive Attack & Tom Waits|Boots on the Ground
+75|amil raja|Ill Be There for U
+76|Cancer House|Flowers Over There
+77|Heavee|Mainframe
+78|Liim|R.I.P Peace
+79|Chxrry|U, Me & My Ego
+80|American Football|Bad Moons
+81|Brat Star|Margot Tenenbaum
+82|Tomeka Reid Quartet|Dance! Skip! Hop!
+83|Belly Gang Kushington & 21 Savage|WTF Goin
+84|Greg Freeman|Indu
+85|Eliana Glass|On the Way Down (E at Home Version)
+86|Avalon Emerson|God Damn (Finito)
+87|730turk|Fish Grease
+88|No.006|ai4.ing2q.ang4r.en2r.ang4s.i1sh.i3l.i4zh
+89|Earl Sweatshirt, MIKE & Surf Gang|Leadbelly
 90|Dinosaur Jr.|No Friends
-100|Adéla|Nicole Kidman
-""", note="Only six entries of Pitchfork's 100 were readable (Pitchfork blocks automated reading).")
+91|The Durutti Column|Liars
+92|Portraits of Tracy|Caught in a Jam
+93|Bladee|Eyelash
+94|Dewa Alit & Gamelan Salukat|Sukat Tacala
+95|Iceage|Star
+96|Kim Gordon|Not Today
+97|Lightris|Up Down
+98|Kevin Morby|Javelin
+99|Lily Konigsberg|Free Byrd
+100|ADÉLA|Nicole Kidman
+""", note="Read from Onda Rock's report of the list.")
 
 # ---- genres for the site's "For your taste" filter ---------------------------
 # Words match the taste filter on the site (electronic, experimental, ambient, jazz, soul, world,
@@ -887,11 +2073,13 @@ ALBUM_GENRES = {
  "The Tubs":"guitar","SML":"jazz","RAYE":"soul pop","Fcukers":"electronic","Star Moles":"indie","Marina Herlop":"experimental",
  "Erykah Badu & The Alchemist":"soul hip-hop","ear":"experimental","Kim Gordon":"experimental noise guitar","Kacey Musgraves":"country",
  "Ecco2k":"electronic","Bill Orcutt & Mabe Fratti":"experimental guitar","Quiet Light":"experimental","Jill Scott":"soul","Xaviersobased":"hip-hop",
+ 'Genesis Owusu':'hip-hop soul','Loidis':'electronic ambient','Dry Cleaning':'guitar rock','Emma Ogier':'electronic pop','Isaiah Rashad':'hip-hop','Jack White':'guitar rock','Arlo Parks':'soul pop','Kim Petras':'electronic pop','Tiffany Day':'electronic pop','Chanel Beads':'experimental pop','Radie Peat':'world experimental','Tyler Ballgame':'guitar pop','Michael Kiwanuka':'soul guitar','Ezra Collective':'jazz beats','The Avalanches':'electronic beats','Julia Jacklin':'guitar','Protomartyr':'guitar rock','Kelsey Lu':'experimental soul','Kneecap':'hip-hop electronic','Sideshow':'electronic beats','Mary in the Junkyard':'guitar rock','Picture':'electronic experimental','The Womack Sisters':'soul','Charlotte Cornfield':'guitar country','Sunn O)))':'experimental metal ambient','Panda Bear & Sonic Boom':'electronic pop','Iceage':'guitar rock','Converge':'metal','Greg Freeman':'guitar rock','heavensouls':'electronic beats','Horse Lords':'experimental guitar','Troye Sivan':'pop','Shygirl':'electronic pop','Dummy':'guitar experimental','Jalen Ngonda':'soul','Hekt':'electronic','Kurt Vile':'guitar rock','Courtney Barnett':'guitar rock','Kibo':'electronic experimental','Avalon Emerson & the Charm':'electronic pop','June McDoom':'soul guitar','Harry Styles':'pop','The Durutti Column':'guitar ambient','Drake':'hip-hop','Bill Callahan':'guitar country','Interpol':'guitar rock','Jessie Ware':'pop soul','B0YG1RL':'electronic pop','Tomeka Reid Quartet':'jazz','Neil Young and the Chrome Hearts':'guitar rock','Tori Amos':'pop','Carly Rae Jepsen':'pop','Jungle':'soul electronic','Karol G':'pop world','The Rolling Stones':'rock','Blackhaine':'electronic experimental','Billy Strings':'country','Zach Bryan':'country','Overmono':'electronic','Shy One':'electronic beats','Sarah Davachi':'experimental ambient classical','Memorials':'experimental guitar','Alabama Shakes':'soul rock','Mastodon':'metal','By Storm':'hip-hop experimental','The Messthetics & James Brandon Lewis':'jazz guitar','Olof Dreijer':'electronic','Mike D':'hip-hop','Alewya':'electronic world','GENA':'soul beats','The Femcels':'pop electronic','Fire-Toolz':'experimental electronic','Helen':'guitar','Factory Floor':'electronic','DJ Plead':'electronic beats','Lip Critic':'electronic rock','Beatrice M.':'electronic','Tomora':'electronic','Arca':'electronic experimental','Worldpeace DMT':'experimental electronic','Beth Orton':'guitar electronic','Queens of the Stone Age':'rock','Ella Langley':'country','Thoom':'experimental electronic','Lex Walton':'pop rock','Naomi Scott':'pop','Greg Mendez':'guitar','Victoryland':'guitar electronic','The Strokes':'guitar rock','YHWH Nailgun':'experimental rock',
 }
 SONG_GENRES = {
  "Tinashe":"soul electronic","Yung Miami":"hip-hop","Adéla":"electronic","Slayyyter":"pop","@":"experimental","Karol G":"pop",
  "Ella Langley":"country","Olivia Rodrigo":"pop","Belly Gang Kushington & 21 Savage":"hip-hop","Madonna":"pop","Drake":"hip-hop",
  "The War On Drugs":"guitar","Lana Del Rey":"pop","Kurt Vile":"guitar",
+ 'underscores':'electronic pop','Kelela':'electronic soul','Charli XCX':'electronic pop','ear':'electronic experimental','Jump Source':'electronic','Robyn':'electronic pop','Kacey Musgraves':'country','Iceage':'guitar rock',
 }
 
 
@@ -943,6 +2131,8 @@ def akey(a):
 
 ALIASES = {  # alternate spellings seen across lists -> one key
     "drake|habibtifomo": "drake|habibti",
+    "jeffparkerandetaivtet|happytoday": "jeffparkeretaivtet|happytoday",
+    "denzelcurryandkennethblume|ii": "denzelcurryandkennybeats|ii",
     # Twisted Teens put out three records together; lists name different ones, so count them as one pick
     "twistedteens|blametheclown": "twistedteens|trilogy",
     "twistedteens|floridawaterblues": "twistedteens|trilogy",
@@ -1006,9 +2196,9 @@ for it in albums:
 for it in songs:
     g = {akey(k): v for k, v in SONG_GENRES.items()}.get(akey(it["artist"]))
     if g and it["n"] >= 2: it["genre"] = g
-for it in albums:
-    d = {akey(k): v for k, v in SPOTIFY_ALBUMS.items()}.get(akey(it["artist"]))
-    if d and it["n"] >= 3: it.update(d)   # n>=3 so a second album by the same artist is not mislabelled
+_sp = {akey(k): v for k, v in SPOTIFY_ALBUMS.items()}
+for it in albums:   # sorted by list count, so only the artist's most listed album takes the id
+    if it["n"] >= 3 and akey(it["artist"]) in _sp: it.update(_sp.pop(akey(it["artist"])))
 for it in songs:
     d = {akey(k): v for k, v in SPOTIFY_SONGS.items()}.get(akey(it["artist"]))
     if d: it.update(d)

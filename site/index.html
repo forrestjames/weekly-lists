@@ -2313,7 +2313,7 @@ function renderYear() {
   main.innerHTML = `<div class="y26"><h1 class="yh">2026<br>in review</h1>
     <p class="ylede">Every year-end list I could read, put together. ${top} albums are on ten or more of the ${na} album lists.</p>
     <p class="ymeta">${na} album lists and ${ns} song lists. Updated ${dt}.</p>
-    <div class="ypend"><b>Not in yet:</b> I couldn't find 2026 lists from The New York Times, The Quietus, Bandcamp Daily or NPR, and The Guardian's albums list was not out. The Guardian's songs list is out but I couldn't read it reliably, so it is left out. Only part of Pitchfork's songs list and the top 20 of Rolling Stone's 100 could be read, so those count for less than they should.</div>
+    <div class="ypend"><b>Not in yet:</b> The top five of The Guardian's albums list, its songs list (I couldn't read it reliably), Jon Pareles at The New York Times, NPR's songs, and year-end lists from NME and Billboard. Only the top 20 of Rolling Stone's 100 could be read, so it counts for less than it should.</div>
     <div class="ytabs" role="tablist">${[["albums", "Albums"], ["songs", "Songs"], ["lists", "Every list"]].map(([v, l]) => `<button type="button" data-yv="${v}" aria-pressed="${yView === v}">${l}</button>`).join("")}</div>
     ${body}</div>`;
   main.querySelectorAll("details[data-ysrc]").forEach(d => d.addEventListener("toggle", () => d.open ? yOpen.add(d.dataset.ysrc) : yOpen.delete(d.dataset.ysrc)));
