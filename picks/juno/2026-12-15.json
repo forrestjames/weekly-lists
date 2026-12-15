@@ -1,0 +1,144 @@
+{
+  "list": "juno",
+  "date": "2026-12-15",
+  "items": [
+    {
+      "artist": "Nils Frahm",
+      "title": "Room for the Elephant",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/2aFfwsHVfxarIUdaNfVkKZ",
+      "tags": [
+        "ambient",
+        "piano",
+        "experimental"
+      ],
+      "note": "His first new solo music since Day and Night. It's a seven-track double album, about 85 minutes, recorded over winter nights at his Funkhaus studio in Berlin, with Nina Frahm on glass harmonica and plenty of Juno-60 and pump organ. Frahm calls it psycho-active rather than ambient.",
+      "source": "Juno Ambient / Drone / Experimental (found via Resident Advisor news)",
+      "source_url": "https://ra.co/news/86551"
+    },
+    {
+      "artist": "ermhoi",
+      "title": "IN-BETWEEN",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/4m9kI9xz6KJrqY3EC57rgo",
+      "tags": [
+        "electroacoustic",
+        "ambient",
+        "experimental"
+      ],
+      "note": "A Japanese producer's score for a video piece at the 2025 Venice Biennale Japan Pavilion, reworked into a nine-track album. Glitchy electronics sit with a small string ensemble, marimba and spoken voices.",
+      "source": "Juno Ambient / Drone / Experimental (found via Resident Advisor, This week's new music)",
+      "source_url": "https://ra.co/news/86577"
+    },
+    {
+      "artist": "Konduku",
+      "title": "Epe",
+      "kind": "track",
+      "spotify_url": "https://open.spotify.com/track/3UzzPFqRhkRYkuOGLlHnrd",
+      "tags": [
+        "techno",
+        "electronic"
+      ],
+      "note": "The A-side of a two-track 12\" on Rotterdam's Nous'klaer Audio. RA calls the pair supple, rhythm-first techno, and that's a good fit for this one.",
+      "source": "Juno Techno (found via Resident Advisor, This week's new music)",
+      "source_url": "https://ra.co/news/86446"
+    },
+    {
+      "artist": "ANNĒ",
+      "title": "The Memory That Never Existed",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/2MaNOGN1OXu6flgtyO26O2",
+      "tags": [
+        "techno",
+        "hypnotic",
+        "breakbeat"
+      ],
+      "note": "A debut album and Mutual Rytm's 50th release. It's 17 tracks of hypnotic techno with ambient pads and a strong pull from Detroit and late 90s sounds, built around themes of memory and distance.",
+      "source": "Juno Techno (found via Mutual Rytm on Bandcamp)",
+      "source_url": "https://mutual-rytm.bandcamp.com/album/the-memory-that-never-existed"
+    },
+    {
+      "artist": "Hybrid Man",
+      "title": "Praying Mantis",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/2H5COmXmEhoUFYoXgPCUGT",
+      "tags": [
+        "downtempo",
+        "dub",
+        "electronic"
+      ],
+      "note": "Debut album from a Melbourne duo on Butter Sessions. It's seven long tracks of warm, 90s-leaning downtempo and dubby rhythm that drift towards the dancefloor now and then.",
+      "source": "Juno Balearic / Downtempo (found via Butter Sessions on Bandcamp)",
+      "source_url": "https://hybridman.bandcamp.com/album/praying-mantis"
+    },
+    {
+      "artist": "Louie Vega & The Elements Of Life",
+      "title": "Love From The Sun (Louie Vega's We Out Here Edit)",
+      "kind": "track",
+      "link": "https://brownswoodremixeditions.bandcamp.com/album/brownswood-remix-editions-011-louie-vega-the-elements-of-life",
+      "tags": [
+        "house",
+        "soul",
+        "broken beat"
+      ],
+      "note": "Part of Brownswood's Remix Editions 011. Vega gives his Elements Of Life band an eight-minute dancefloor edit, with Rahsaan Patterson and Cindy Mizelle singing. The flip has Dee Dee Bridgewater on People Make The World Go Round.",
+      "source": "Juno Deep House (found via Brownswood Recordings on Bandcamp)",
+      "source_url": "https://brownswoodremixeditions.bandcamp.com/album/brownswood-remix-editions-011-louie-vega-the-elements-of-life"
+    },
+    {
+      "artist": "Oklou & ROB",
+      "title": "In Waves (Original Soundtrack)",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/2GIrthQ8FcBeNKLrXpwayO",
+      "tags": [
+        "soundtrack",
+        "electronic",
+        "ambient"
+      ],
+      "note": "A 22-track score by Oklou and the French composer ROB for the animated film In Waves, which opened Cannes Critics' Week. It isn't Oklou's next solo album, but it comes after the 2025 debut Choke Enough.",
+      "source": "Juno Balearic / Downtempo (found via Clash)",
+      "source_url": "https://www.clashmusic.com/news/oklou-shares-in-waves-soundtrack-in-full/"
+    },
+    {
+      "artist": "Justice",
+      "title": "Grand Theft Auto VI: Original Score",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF",
+      "tags": [
+        "electronic",
+        "synth",
+        "soundtrack"
+      ],
+      "note": "Bandcamp Daily picked the game score as Album of the Day and heard Jan Hammer's Miami Vice sound brought up to date. It moves from Moroder-ish synth layers to big guitar riffs, and Michael McDonald sings on Starting From Zero.",
+      "source": "Juno Leftfield (found via Bandcamp Daily, Album of the Day)",
+      "source_url": "https://daily.bandcamp.com/album-of-the-day/justice-grand-theft-auto-vi-original-score-review"
+    },
+    {
+      "artist": "PAURRO",
+      "title": "Baby Star",
+      "kind": "track",
+      "spotify_url": "https://open.spotify.com/track/1IvyAtTZuXraLqiuAoFEJX",
+      "tags": [
+        "house",
+        "club",
+        "bass"
+      ],
+      "note": "The title track from a three-track Fast At Work EP that RA describes as high energy house, bass and club heaters. BADSISTA remixes on the same release.",
+      "source": "Juno Deep House (found via Resident Advisor, This week's new music)",
+      "source_url": "https://ra.co/news/86577"
+    },
+    {
+      "artist": "xaviersobased",
+      "title": "Mo Control aka Moken Trol",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/2Rk8vPHZ8CR33F5CeRMd22",
+      "tags": [
+        "experimental rap",
+        "beats"
+      ],
+      "note": "A seven-track EP from the young avant-garde rapper on Surf Gang and Atlantic. RA calls it gnarled, blown-out and adventurous, so it's the wild card this week.",
+      "source": "Juno Leftfield (found via Resident Advisor, This week's new music)",
+      "source_url": "https://ra.co/news/86577"
+    }
+  ]
+}

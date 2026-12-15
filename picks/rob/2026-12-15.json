@@ -1,0 +1,142 @@
+{
+  "list": "rob",
+  "date": "2026-12-15",
+  "items": [
+    {
+      "artist": "Patricia",
+      "title": "Songs for Josephine",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/0Ffw34Pam9KdlPv9B125f4",
+      "tags": [
+        "ambient",
+        "synth",
+        "minimal"
+      ],
+      "note": "Max Ravitz's first record for Balmat and his most stripped-back one yet. Eight pieces, mostly built on single synth patches, made for his wife Josephine, who asked for an album with no drums.",
+      "source": "Balmat",
+      "source_url": "https://patriciaaa.bandcamp.com/album/songs-for-josephine"
+    },
+    {
+      "artist": "Margaux Gazur",
+      "title": "Over There",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/0U9fKXiUuR1fvkrfjo8Fno",
+      "tags": [
+        "field recordings",
+        "ambient",
+        "musique concrète"
+      ],
+      "note": "A Berlin-based French-Vietnamese artist on Music From Memory, working with acoustic instruments, field recordings and soft electronics. It's about living far from family, and one track is built from recordings of her younger sisters playing at Christmas.",
+      "source": "Boomkat",
+      "source_url": "https://boomkat.com/artists/margaux-gazur/releases/f6gwhbd8/over-there"
+    },
+    {
+      "artist": "Gato Loco",
+      "title": "De Bajo",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/3qgemUKEXkz8WCHgUo6orn",
+      "tags": [
+        "jazz",
+        "latin",
+        "low end"
+      ],
+      "note": "A quieter offshoot of Stefan Zeniuk's ten-piece psycho-mambo band, led by bass sax and tuba over guitar, bass and two percussionists. The band calls it warm and cinematic, and Cultural Attaché compares it to an Almodóvar soundtrack.",
+      "source": "Cultural Attaché",
+      "source_url": "https://culturalattache.co/2026/12/11/new-in-music-december-11-2026/"
+    },
+    {
+      "artist": "ermhoi",
+      "title": "IN-BETWEEN",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/4m9kI9xz6KJrqY3EC57rgo",
+      "tags": [
+        "electroacoustic",
+        "strings",
+        "glitch"
+      ],
+      "note": "Glitchy electronics set against a string quintet and marimba. It grew out of her score for a video piece at the Japan Pavilion of the 2025 Venice Biennale, reworked into a full album.",
+      "source": "Bandcamp",
+      "source_url": "https://ermhoi.bandcamp.com/album/in-between-2"
+    },
+    {
+      "artist": "11:68PM",
+      "title": "The Memory",
+      "kind": "track",
+      "spotify_url": "https://open.spotify.com/track/4qs4C52RkylLC3mmO98wLQ",
+      "tags": [
+        "deep house",
+        "club"
+      ],
+      "note": "The lead track from the third Craft Services EP. Inverted Audio hears tough, dubby deep house with delicate melodic touches, and a two-note motif in the breakdown.",
+      "source": "Inverted Audio",
+      "source_url": "https://inverted-audio.com/premiere-1168pm-the-memory/"
+    },
+    {
+      "artist": "Robbie Bennett",
+      "title": "Circulation",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/6EBwEDxeOpPd6Y32F7mADK",
+      "tags": [
+        "ambient",
+        "synth",
+        "piano"
+      ],
+      "note": "A double album of instrumental ambient pieces made in a basement studio, with old Yamaha synths, Rhodes, piano and a homemade microtonal instrument. The sounds of the house were left in the recordings.",
+      "source": "American Dreams",
+      "source_url": "https://robbiebennett.bandcamp.com/album/circulation"
+    },
+    {
+      "artist": "Concurrence",
+      "title": "Memory Is Resistance",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/08Emx03mtphUT3VE7aWDGC",
+      "tags": [
+        "jazz",
+        "spoken word"
+      ],
+      "note": "The Nashville group led by Greg Bryant and Paul Horton, back on La Reserve. Cultural Attaché says it mixes jazz and spoken word to take on civil rights and social justice.",
+      "source": "Cultural Attaché",
+      "source_url": "https://culturalattache.co/2026/12/11/new-in-music-december-11-2026/"
+    },
+    {
+      "artist": "FaltyDL",
+      "title": "VEGA",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/59IoOtgmAKN5AEX6XSz1sK",
+      "tags": [
+        "electronic",
+        "beats"
+      ],
+      "note": "Written in 2025, between a motorcycle crash and the birth of his daughter Vega, who gives it its name. It's out on Drowned By Locals, and Clash calls it enormously revealing.",
+      "source": "Clash",
+      "source_url": "https://www.clashmusic.com/news/faltydls-new-album-vega-is-enormously-revealing/"
+    },
+    {
+      "artist": "Hour of the Owl",
+      "title": "As Though the Sky Had Silently Kissed the Earth",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/1clZADgxr087Ldc7kGMdg5",
+      "tags": [
+        "jazz",
+        "piano trio"
+      ],
+      "note": "An Austrian piano trio on the Intersections label. Eight tracks and about an hour of music, inspired by forests and a poem by Joseph von Eichendorff.",
+      "source": "Cultural Attaché",
+      "source_url": "https://culturalattache.co/2026/12/11/new-in-music-december-11-2026/"
+    },
+    {
+      "artist": "Hammock",
+      "title": "A Moonrise Was the Second Coming",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/493GAbCMlfLW0avUJKMGcA",
+      "tags": [
+        "ambient",
+        "post-rock",
+        "guitar"
+      ],
+      "note": "Out on the band's own Hammock Music label, a companion to May's The Second Coming Was a Moonrise. Post-rock-leaning ambient, and a gentle way to end the list.",
+      "source": "Already Heard",
+      "source_url": "https://alreadyheard.com/newmusicfriday-december-11th-2026/"
+    }
+  ]
+}

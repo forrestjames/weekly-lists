@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T22:06:33Z",
+  "updated": "2026-12-15T01:51:42Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -7,6 +7,157 @@
       "colour": "#ff8a3d",
       "playlist": "https://open.spotify.com/playlist/6YpWmU0EK7fFa62dpR8Ip7",
       "weeks": [
+        {
+          "date": "2026-12-15",
+          "items": [
+            {
+              "artist": "Patricia",
+              "title": "Songs for Josephine",
+              "kind": "album",
+              "tags": [
+                "ambient",
+                "synth",
+                "minimal"
+              ],
+              "note": "Max Ravitz's first record for Balmat and his most stripped-back one yet. Eight pieces, mostly built on single synth patches, made for his wife Josephine, who asked for an album with no drums.",
+              "source": "Balmat",
+              "source_url": "https://patriciaaa.bandcamp.com/album/songs-for-josephine",
+              "spotify_url": "https://open.spotify.com/album/0Ffw34Pam9KdlPv9B125f4",
+              "art": "https://i.scdn.co/image/ab67616d0000b27325c4aabca08f7825192401d2"
+            },
+            {
+              "artist": "Margaux Gazur",
+              "title": "Over There",
+              "kind": "album",
+              "tags": [
+                "field recordings",
+                "ambient",
+                "musique concrète"
+              ],
+              "note": "A Berlin-based French-Vietnamese artist on Music From Memory, working with acoustic instruments, field recordings and soft electronics. It's about living far from family, and one track is built from recordings of her younger sisters playing at Christmas.",
+              "source": "Boomkat",
+              "source_url": "https://boomkat.com/artists/margaux-gazur/releases/f6gwhbd8/over-there",
+              "spotify_url": "https://open.spotify.com/album/0U9fKXiUuR1fvkrfjo8Fno",
+              "art": "https://i.scdn.co/image/ab67616d0000b273997de35a46f83b9a2b3674a6"
+            },
+            {
+              "artist": "Gato Loco",
+              "title": "De Bajo",
+              "kind": "album",
+              "tags": [
+                "jazz",
+                "latin",
+                "low end"
+              ],
+              "note": "A quieter offshoot of Stefan Zeniuk's ten-piece psycho-mambo band, led by bass sax and tuba over guitar, bass and two percussionists. The band calls it warm and cinematic, and Cultural Attaché compares it to an Almodóvar soundtrack.",
+              "source": "Cultural Attaché",
+              "source_url": "https://culturalattache.co/2026/12/11/new-in-music-december-11-2026/",
+              "spotify_url": "https://open.spotify.com/album/3qgemUKEXkz8WCHgUo6orn",
+              "art": "https://i.scdn.co/image/ab67616d0000b273c757ad5d00bc9d4f22149bcb"
+            },
+            {
+              "artist": "ermhoi",
+              "title": "IN-BETWEEN",
+              "kind": "album",
+              "tags": [
+                "electroacoustic",
+                "strings",
+                "glitch"
+              ],
+              "note": "Glitchy electronics set against a string quintet and marimba. It grew out of her score for a video piece at the Japan Pavilion of the 2025 Venice Biennale, reworked into a full album.",
+              "source": "Bandcamp",
+              "source_url": "https://ermhoi.bandcamp.com/album/in-between-2",
+              "spotify_url": "https://open.spotify.com/album/4m9kI9xz6KJrqY3EC57rgo",
+              "art": "https://i.scdn.co/image/ab67616d0000b2735296a0f74249aad10a004d33"
+            },
+            {
+              "artist": "11:68PM",
+              "title": "The Memory",
+              "kind": "track",
+              "tags": [
+                "deep house",
+                "club"
+              ],
+              "note": "The lead track from the third Craft Services EP. Inverted Audio hears tough, dubby deep house with delicate melodic touches, and a two-note motif in the breakdown.",
+              "source": "Inverted Audio",
+              "source_url": "https://inverted-audio.com/premiere-1168pm-the-memory/",
+              "spotify_url": "https://open.spotify.com/track/4qs4C52RkylLC3mmO98wLQ",
+              "art": "https://i.scdn.co/image/ab67616d0000b273ee652113be951aa02207c3dd"
+            },
+            {
+              "artist": "Robbie Bennett",
+              "title": "Circulation",
+              "kind": "album",
+              "tags": [
+                "ambient",
+                "synth",
+                "piano"
+              ],
+              "note": "A double album of instrumental ambient pieces made in a basement studio, with old Yamaha synths, Rhodes, piano and a homemade microtonal instrument. The sounds of the house were left in the recordings.",
+              "source": "American Dreams",
+              "source_url": "https://robbiebennett.bandcamp.com/album/circulation",
+              "spotify_url": "https://open.spotify.com/album/6EBwEDxeOpPd6Y32F7mADK",
+              "art": "https://i.scdn.co/image/ab67616d0000b273649385ae45d207947c3148c3"
+            },
+            {
+              "artist": "Concurrence",
+              "title": "Memory Is Resistance",
+              "kind": "album",
+              "tags": [
+                "jazz",
+                "spoken word"
+              ],
+              "note": "The Nashville group led by Greg Bryant and Paul Horton, back on La Reserve. Cultural Attaché says it mixes jazz and spoken word to take on civil rights and social justice.",
+              "source": "Cultural Attaché",
+              "source_url": "https://culturalattache.co/2026/12/11/new-in-music-december-11-2026/",
+              "spotify_url": "https://open.spotify.com/album/08Emx03mtphUT3VE7aWDGC",
+              "art": "https://i.scdn.co/image/ab67616d0000b2731d08d145995a2769104397f9"
+            },
+            {
+              "artist": "FaltyDL",
+              "title": "VEGA",
+              "kind": "album",
+              "tags": [
+                "electronic",
+                "beats"
+              ],
+              "note": "Written in 2025, between a motorcycle crash and the birth of his daughter Vega, who gives it its name. It's out on Drowned By Locals, and Clash calls it enormously revealing.",
+              "source": "Clash",
+              "source_url": "https://www.clashmusic.com/news/faltydls-new-album-vega-is-enormously-revealing/",
+              "spotify_url": "https://open.spotify.com/album/59IoOtgmAKN5AEX6XSz1sK",
+              "art": "https://i.scdn.co/image/ab67616d0000b273415e5a4745978f623d95b123"
+            },
+            {
+              "artist": "Hour of the Owl",
+              "title": "As Though the Sky Had Silently Kissed the Earth",
+              "kind": "album",
+              "tags": [
+                "jazz",
+                "piano trio"
+              ],
+              "note": "An Austrian piano trio on the Intersections label. Eight tracks and about an hour of music, inspired by forests and a poem by Joseph von Eichendorff.",
+              "source": "Cultural Attaché",
+              "source_url": "https://culturalattache.co/2026/12/11/new-in-music-december-11-2026/",
+              "spotify_url": "https://open.spotify.com/album/1clZADgxr087Ldc7kGMdg5",
+              "art": "https://i.scdn.co/image/ab67616d0000b273a376521804c0b34e948b1619"
+            },
+            {
+              "artist": "Hammock",
+              "title": "A Moonrise Was the Second Coming",
+              "kind": "album",
+              "tags": [
+                "ambient",
+                "post-rock",
+                "guitar"
+              ],
+              "note": "Out on the band's own Hammock Music label, a companion to May's The Second Coming Was a Moonrise. Post-rock-leaning ambient, and a gentle way to end the list.",
+              "source": "Already Heard",
+              "source_url": "https://alreadyheard.com/newmusicfriday-december-11th-2026/",
+              "spotify_url": "https://open.spotify.com/album/493GAbCMlfLW0avUJKMGcA",
+              "art": "https://i.scdn.co/image/ab67616d0000b2730df82b9b4005a4bd9e6c9e47"
+            }
+          ]
+        },
         {
           "date": "2026-12-07",
           "items": [
@@ -1173,6 +1324,159 @@
       "colour": "#4fd1c5",
       "playlist": "",
       "weeks": [
+        {
+          "date": "2026-12-15",
+          "items": [
+            {
+              "artist": "Nils Frahm",
+              "title": "Room for the Elephant",
+              "kind": "album",
+              "tags": [
+                "ambient",
+                "piano",
+                "experimental"
+              ],
+              "note": "His first new solo music since Day and Night. It's a seven-track double album, about 85 minutes, recorded over winter nights at his Funkhaus studio in Berlin, with Nina Frahm on glass harmonica and plenty of Juno-60 and pump organ. Frahm calls it psycho-active rather than ambient.",
+              "source": "Juno Ambient / Drone / Experimental (found via Resident Advisor news)",
+              "source_url": "https://ra.co/news/86551",
+              "spotify_url": "https://open.spotify.com/album/2aFfwsHVfxarIUdaNfVkKZ",
+              "art": "https://i.scdn.co/image/ab67616d0000b2734e7a2f42ade37aa95bfd59bc"
+            },
+            {
+              "artist": "ermhoi",
+              "title": "IN-BETWEEN",
+              "kind": "album",
+              "tags": [
+                "electroacoustic",
+                "ambient",
+                "experimental"
+              ],
+              "note": "A Japanese producer's score for a video piece at the 2025 Venice Biennale Japan Pavilion, reworked into a nine-track album. Glitchy electronics sit with a small string ensemble, marimba and spoken voices.",
+              "source": "Juno Ambient / Drone / Experimental (found via Resident Advisor, This week's new music)",
+              "source_url": "https://ra.co/news/86577",
+              "spotify_url": "https://open.spotify.com/album/4m9kI9xz6KJrqY3EC57rgo",
+              "art": "https://i.scdn.co/image/ab67616d0000b2735296a0f74249aad10a004d33"
+            },
+            {
+              "artist": "Konduku",
+              "title": "Epe",
+              "kind": "track",
+              "tags": [
+                "techno",
+                "electronic"
+              ],
+              "note": "The A-side of a two-track 12\" on Rotterdam's Nous'klaer Audio. RA calls the pair supple, rhythm-first techno, and that's a good fit for this one.",
+              "source": "Juno Techno (found via Resident Advisor, This week's new music)",
+              "source_url": "https://ra.co/news/86446",
+              "spotify_url": "https://open.spotify.com/track/3UzzPFqRhkRYkuOGLlHnrd",
+              "art": "https://i.scdn.co/image/ab67616d0000b273db2899c60058f923e00686ff"
+            },
+            {
+              "artist": "ANNĒ",
+              "title": "The Memory That Never Existed",
+              "kind": "album",
+              "tags": [
+                "techno",
+                "hypnotic",
+                "breakbeat"
+              ],
+              "note": "A debut album and Mutual Rytm's 50th release. It's 17 tracks of hypnotic techno with ambient pads and a strong pull from Detroit and late 90s sounds, built around themes of memory and distance.",
+              "source": "Juno Techno (found via Mutual Rytm on Bandcamp)",
+              "source_url": "https://mutual-rytm.bandcamp.com/album/the-memory-that-never-existed",
+              "spotify_url": "https://open.spotify.com/album/2MaNOGN1OXu6flgtyO26O2",
+              "art": "https://i.scdn.co/image/ab67616d0000b273b72e98b72eb84939b33fabe0"
+            },
+            {
+              "artist": "Hybrid Man",
+              "title": "Praying Mantis",
+              "kind": "album",
+              "tags": [
+                "downtempo",
+                "dub",
+                "electronic"
+              ],
+              "note": "Debut album from a Melbourne duo on Butter Sessions. It's seven long tracks of warm, 90s-leaning downtempo and dubby rhythm that drift towards the dancefloor now and then.",
+              "source": "Juno Balearic / Downtempo (found via Butter Sessions on Bandcamp)",
+              "source_url": "https://hybridman.bandcamp.com/album/praying-mantis",
+              "spotify_url": "https://open.spotify.com/album/2H5COmXmEhoUFYoXgPCUGT",
+              "art": "https://i.scdn.co/image/ab67616d0000b273919d27cf2074aa4e46fabc7e"
+            },
+            {
+              "artist": "Louie Vega & The Elements Of Life",
+              "title": "Love From The Sun (Louie Vega's We Out Here Edit)",
+              "kind": "track",
+              "tags": [
+                "house",
+                "soul",
+                "broken beat"
+              ],
+              "note": "Part of Brownswood's Remix Editions 011. Vega gives his Elements Of Life band an eight-minute dancefloor edit, with Rahsaan Patterson and Cindy Mizelle singing. The flip has Dee Dee Bridgewater on People Make The World Go Round.",
+              "source": "Juno Deep House (found via Brownswood Recordings on Bandcamp)",
+              "source_url": "https://brownswoodremixeditions.bandcamp.com/album/brownswood-remix-editions-011-louie-vega-the-elements-of-life",
+              "link": "https://brownswoodremixeditions.bandcamp.com/album/brownswood-remix-editions-011-louie-vega-the-elements-of-life",
+              "art": "https://f4.bcbits.com/img/a1040871638_5.jpg"
+            },
+            {
+              "artist": "Oklou & ROB",
+              "title": "In Waves (Original Soundtrack)",
+              "kind": "album",
+              "tags": [
+                "soundtrack",
+                "electronic",
+                "ambient"
+              ],
+              "note": "A 22-track score by Oklou and the French composer ROB for the animated film In Waves, which opened Cannes Critics' Week. It isn't Oklou's next solo album, but it comes after the 2025 debut Choke Enough.",
+              "source": "Juno Balearic / Downtempo (found via Clash)",
+              "source_url": "https://www.clashmusic.com/news/oklou-shares-in-waves-soundtrack-in-full/",
+              "spotify_url": "https://open.spotify.com/album/2GIrthQ8FcBeNKLrXpwayO",
+              "art": "https://i.scdn.co/image/ab67616d0000b2733038452d43b44e0386746208"
+            },
+            {
+              "artist": "Justice",
+              "title": "Grand Theft Auto VI: Original Score",
+              "kind": "album",
+              "tags": [
+                "electronic",
+                "synth",
+                "soundtrack"
+              ],
+              "note": "Bandcamp Daily picked the game score as Album of the Day and heard Jan Hammer's Miami Vice sound brought up to date. It moves from Moroder-ish synth layers to big guitar riffs, and Michael McDonald sings on Starting From Zero.",
+              "source": "Juno Leftfield (found via Bandcamp Daily, Album of the Day)",
+              "source_url": "https://daily.bandcamp.com/album-of-the-day/justice-grand-theft-auto-vi-original-score-review",
+              "spotify_url": "https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF",
+              "art": "https://i.scdn.co/image/ab67616d0000b273f5c39659ecbfe9caadcd00b5"
+            },
+            {
+              "artist": "PAURRO",
+              "title": "Baby Star",
+              "kind": "track",
+              "tags": [
+                "house",
+                "club",
+                "bass"
+              ],
+              "note": "The title track from a three-track Fast At Work EP that RA describes as high energy house, bass and club heaters. BADSISTA remixes on the same release.",
+              "source": "Juno Deep House (found via Resident Advisor, This week's new music)",
+              "source_url": "https://ra.co/news/86577",
+              "spotify_url": "https://open.spotify.com/track/1IvyAtTZuXraLqiuAoFEJX",
+              "art": "https://i.scdn.co/image/ab67616d0000b273a596cfcf75b6cf45b834f548"
+            },
+            {
+              "artist": "xaviersobased",
+              "title": "Mo Control aka Moken Trol",
+              "kind": "album",
+              "tags": [
+                "experimental rap",
+                "beats"
+              ],
+              "note": "A seven-track EP from the young avant-garde rapper on Surf Gang and Atlantic. RA calls it gnarled, blown-out and adventurous, so it's the wild card this week.",
+              "source": "Juno Leftfield (found via Resident Advisor, This week's new music)",
+              "source_url": "https://ra.co/news/86577",
+              "spotify_url": "https://open.spotify.com/album/2Rk8vPHZ8CR33F5CeRMd22",
+              "art": "https://i.scdn.co/image/ab67616d0000b2733eb02e9e78c0eabdbd58b608"
+            }
+          ]
+        },
         {
           "date": "2026-12-07",
           "items": [
@@ -2439,6 +2743,159 @@
       "colour": "#ff4f70",
       "playlist": "https://open.spotify.com/playlist/3dpMdHl7DgSw0ORy7GumJo",
       "weeks": [
+        {
+          "date": "2026-12-15",
+          "items": [
+            {
+              "artist": "Panda Bear",
+              "title": "pb band live 25 at power station",
+              "kind": "album",
+              "tags": [
+                "psychedelic pop",
+                "live",
+                "experimental"
+              ],
+              "note": "Pitchfork 8.1. Noah Lennox's first live record has 17 songs, cut with a full band at New York's Power Station studio, and they pull from Person Pitch through Buoys. Pitchfork says it \"doubles as a dazzling career retrospective.\" Out December 11 on Domino.",
+              "source": "Pitchfork (via Metacritic)",
+              "source_url": "https://www.metacritic.com/publication/pitchfork/",
+              "spotify_url": "https://open.spotify.com/album/4PwokOsRHZWHQxzDFU1zL8",
+              "art": "https://i.scdn.co/image/ab67616d0000b2736ba06b4602cedcc20be3aa27"
+            },
+            {
+              "artist": "Silkworm",
+              "title": "Firewater (30th Anniversary Edition)",
+              "kind": "album",
+              "tags": [
+                "indie rock",
+                "reissue",
+                "guitar"
+              ],
+              "note": "Pitchfork 8.5, the best new score of the week. It's the 1996 Matador album, remastered with nearly 20 minutes of bonus tracks. Out December 4 on Comedy Minus One.",
+              "source": "Pitchfork (via B-Side Guys)",
+              "source_url": "https://bsideguys.com/releases/silkworm-firewater/",
+              "spotify_url": "https://open.spotify.com/album/74Qi1DJASAbNRBhCha0L6f",
+              "art": "https://i.scdn.co/image/ab67616d0000b27340241f6c649e4f9cbd63c719"
+            },
+            {
+              "artist": "Lotti Tauber",
+              "title": "Concern and Simplicity Volume 1: Original Recordings, 1981-1986",
+              "kind": "album",
+              "tags": [
+                "minimalism",
+                "piano",
+                "archival"
+              ],
+              "note": "Pitchfork 8.3. The Swiss pianist made eight private-press albums in the 1980s, and this set gathers minimalist pieces built on repeating arpeggios. The label compares them to Arvo Pärt and Philip Glass. Out November 13 on Freedom To Spend.",
+              "source": "Pitchfork (via B-Side Guys)",
+              "source_url": "https://bsideguys.com/releases/concern-and-simplicity-volume-1-original-recordings-1981-1986/",
+              "spotify_url": "https://open.spotify.com/album/1me4bn61atL2y1lrQA07xN",
+              "art": "https://i.scdn.co/image/ab67616d0000b273231cf2ce2ef27aa4840fc30b"
+            },
+            {
+              "artist": "Rockie Rode",
+              "title": "Babylon",
+              "kind": "album",
+              "tags": [
+                "indie rock"
+              ],
+              "note": "Pitchfork 8.0. A nine-track indie rock album that I don't know much about beyond the score, so it's a gamble worth trying. Out December 3 on Mutual Records.",
+              "source": "Pitchfork (via B-Side Guys)",
+              "source_url": "https://bsideguys.com/releases/rockie-rode-babylon/",
+              "spotify_url": "https://open.spotify.com/album/4L3rNOGiNwXAVy7q1drV8s",
+              "art": "https://i.scdn.co/image/ab67616d0000b2739fbf0ac08c2d7850fc0061d1"
+            },
+            {
+              "artist": "Éliane Radigue",
+              "title": "Occam XIII, Occam River XI, Occam V",
+              "kind": "album",
+              "tags": [
+                "drone",
+                "experimental",
+                "modern classical"
+              ],
+              "note": "Pitchfork 7.7. These are slow pieces from Radigue's Occam series, played by Dafne Vicente-Sandoval on bassoon and Charles Curtis on cello, solo and as a duo. Out November 6 on Blank Forms.",
+              "source": "Pitchfork (via B-Side Guys)",
+              "source_url": "https://bsideguys.com/releases/occam-xiii-occam-river-xi-occam-v/",
+              "spotify_url": "https://open.spotify.com/album/5sL7k1hBlY6ATkqnIHhxpq",
+              "art": "https://i.scdn.co/image/ab67616d0000b273a9b0c7440ce14508b2a7e973"
+            },
+            {
+              "artist": "YEИDRY",
+              "title": "Como agua",
+              "kind": "album",
+              "tags": [
+                "latin",
+                "bolero",
+                "electronic pop"
+              ],
+              "note": "Pitchfork 7.6. The Dominican-Italian singer's debut runs merengue, bolero and reggae through computerized pop, and the songs follow her own move from the Dominican Republic to Italy and beyond. Out September 18.",
+              "source": "Pitchfork (via B-Side Guys)",
+              "source_url": "https://bsideguys.com/releases/yendry-como-agua/",
+              "spotify_url": "https://open.spotify.com/album/5Ez4CgkoPdaPgmwgruraUG",
+              "art": "https://i.scdn.co/image/ab67616d0000b2737725d44643b28d5f43fa60bd"
+            },
+            {
+              "artist": "Ninajirachi",
+              "title": "I Love My Computer, All My Friends Are Inside It",
+              "kind": "album",
+              "tags": [
+                "electronic",
+                "remix",
+                "club"
+              ],
+              "note": "Pitchfork 7.6. Here 20 remixes rework her 2025 debut, with Wet Leg, Genesis Owusu, Mallrat and Nikki Nair among the guests. Surprise-released November 25 on NLV.",
+              "source": "Pitchfork (via B-Side Guys)",
+              "source_url": "https://bsideguys.com/releases/i-love-my-computer-all-my-friends-are-inside-it/",
+              "spotify_url": "https://open.spotify.com/album/1RF4uWLsRDErOvBNwXTn87",
+              "art": "https://i.scdn.co/image/ab67616d0000b2735627491f58da1415e3d01f08"
+            },
+            {
+              "artist": "Team Dresch",
+              "title": "Furthermore",
+              "kind": "album",
+              "tags": [
+                "punk",
+                "queercore",
+                "guitar"
+              ],
+              "note": "Pitchfork 7.7. It's the queercore band's first new record in about thirty years, and Pitchfork calls the songs \"buoyant, melodic punk.\" Out September 18.",
+              "source": "Pitchfork (via B-Side Guys)",
+              "source_url": "https://bsideguys.com/releases/team-dresch-furthermore/",
+              "spotify_url": "https://open.spotify.com/album/51vdY0Yud8HlMqeNG7BEud",
+              "art": "https://i.scdn.co/image/ab67616d0000b273535537316fd5049194edb95c"
+            },
+            {
+              "artist": "Flora Hibberd",
+              "title": "Mammoth",
+              "kind": "album",
+              "tags": [
+                "synth-pop",
+                "art pop",
+                "folk"
+              ],
+              "note": "Pitchfork 7.4. She trades her earlier folk-pop for a bigger, synth-driven sound, and Pitchfork praises her for \"exploring the outer limits of her own creativity.\" Out October 16.",
+              "source": "Pitchfork (via Metacritic)",
+              "source_url": "https://www.metacritic.com/publication/pitchfork/",
+              "spotify_url": "https://open.spotify.com/album/784HBwoMCDRkUGt43BCeeV",
+              "art": "https://i.scdn.co/image/ab67616d0000b273750eaccb1b554cedb02310fa"
+            },
+            {
+              "artist": "LUCY (Cooper B. Handy)",
+              "title": "CITIZEN'S ARREST",
+              "kind": "album",
+              "tags": [
+                "folk",
+                "outsider",
+                "lo-fi"
+              ],
+              "note": "Pitchfork 7.3. His 12th album is self-released, and he calls it a \"folk art album\". It has no drums and was made in his windowless Massachusetts studio. Out October 9.",
+              "source": "Pitchfork (via B-Side Guys)",
+              "source_url": "https://bsideguys.com/releases/lucy-cooper-b-handy-citizens-arrest/",
+              "spotify_url": "https://open.spotify.com/album/6X8fv6u0sNuubwuev2M1eg",
+              "art": "https://i.scdn.co/image/ab67616d0000b273dc7612a3e062d9c396d5890d"
+            }
+          ]
+        },
         {
           "date": "2026-12-07",
           "items": [
@@ -5931,6 +6388,619 @@
       "playlist": "",
       "weeks": [
         {
+          "date": "2026-12-15",
+          "items": [
+            {
+              "title": "Linen Blend Denim Waist Overall, Indigo",
+              "kind": "piece",
+              "tags": [
+                "trousers",
+                "denim",
+                "relaxed",
+                "made in japan"
+              ],
+              "note": "A relaxed, straight-leg work trouser in a light 70% cotton, 30% linen denim. Bartack stitching instead of metal rivets, a small tool pocket on the left leg, a button fly and a cinch back. Made in Japan.",
+              "link": "https://clutch-cafe.com/products/bsc-uniforms-linen-blend-denim-waist-overall-indigo",
+              "art": "https://cdn.shopify.com/s/files/1/2549/6314/files/1202_y2_clinch_prd_exp167A7373.jpg?v=1796653865",
+              "by": "BSC Uniforms by Brass Tokyo",
+              "instagram": [
+                "@brasstokyo",
+                "@clutchcafelondon"
+              ],
+              "shop": "Clutch Cafe",
+              "price": "£295",
+              "images": [
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/1202_y2_clinch_prd_exp167A7373.jpg?v=1796653865",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/1202_y2_clinch_prd_exp167A7372.jpg?v=1796653865",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/1202_y2_clinch_prd_exp167A7378.jpg?v=1796653865",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/1202_y2_clinch_prd_exp167A7386.jpg?v=1796653865",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/1202_y2_clinch_prd_exp167A7379.jpg?v=1796653865"
+              ],
+              "pictures_from": [
+                "https://clutch-cafe.com/collections/new-arrivals"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "5POCKET Easy Pants, Ecru OW",
+              "kind": "piece",
+              "tags": [
+                "trousers",
+                "easy pants",
+                "relaxed",
+                "made in japan"
+              ],
+              "note": "A relaxed cotton five-pocket trouser with an elastic waist, new in at Rendez-Vous. The ecru makes a nice change from the darker winter colours. Made in Japan.",
+              "link": "https://rendez-vous-store.com/shop/men-selection-discover-our-selection-rendez-vous-store/trousers-shorts-rendez-vous-store/yoko-sakamoto-5pocket-easy-pants-ecru-ow-l-rendez-vous-store/",
+              "art": "https://rendez-vous-store.com/app/uploads/2026/12/DSCF9689_11zon-1-scaled.webp",
+              "by": "Yoko Sakamoto",
+              "instagram": [
+                "@rendezvoustore_official"
+              ],
+              "shop": "Rendez-Vous Store",
+              "price": "345,00 €",
+              "images": [
+                "https://rendez-vous-store.com/app/uploads/2026/12/DSCF9689_11zon-1-scaled.webp",
+                "https://rendez-vous-store.com/app/uploads/2026/12/DSCF9664_11zon-1-scaled.webp",
+                "https://rendez-vous-store.com/app/uploads/2026/12/32.webp",
+                "https://rendez-vous-store.com/app/uploads/2026/12/33.webp",
+                "https://rendez-vous-store.com/app/uploads/2026/12/35.webp"
+              ],
+              "pictures_from": [
+                "https://rendez-vous-store.com/category/men-selection-discover-our-selection-rendez-vous-store/new-men-rendez-vous-store/"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "THIN Cotton Layered T-Shirt E03-05021, Black",
+              "kind": "piece",
+              "tags": [
+                "long sleeve",
+                "layering",
+                "made in japan"
+              ],
+              "note": "A light cotton long sleeve from Comoli, cut relaxed and made to look layered. Easy under a cardigan or overshirt. Made in Japan.",
+              "link": "https://rendez-vous-store.com/shop/men-selection-discover-our-selection-rendez-vous-store/t-shirts-discover-our-selection-rendez-vous-store/comoli-thin-cotton-layered-t-shirt-e03-05021-black/",
+              "art": "https://rendez-vous-store.com/app/uploads/2026/10/DSCF6616_11zon-scaled.webp",
+              "by": "Comoli",
+              "instagram": [
+                "@comoli.official",
+                "@rendezvoustore_official"
+              ],
+              "shop": "Rendez-Vous Store",
+              "price": "245,00 €",
+              "images": [
+                "https://rendez-vous-store.com/app/uploads/2026/10/DSCF6616_11zon-scaled.webp",
+                "https://rendez-vous-store.com/app/uploads/2026/10/rdv_comoli_08-scaled.webp",
+                "https://rendez-vous-store.com/app/uploads/2026/10/rdv_comoli_07-scaled.webp",
+                "https://rendez-vous-store.com/app/uploads/2026/06/rdv_batoner_25-scaled.webp",
+                "https://rendez-vous-store.com/app/uploads/2026/06/IMG_8762.webp"
+              ],
+              "pictures_from": [
+                "https://rendez-vous-store.com/category/men-selection-discover-our-selection-rendez-vous-store/t-shirts-discover-our-selection-rendez-vous-store/"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Duck Canvas Ranchclad Jacket, Brown",
+              "kind": "piece",
+              "tags": [
+                "jacket",
+                "canvas",
+                "workwear",
+                "made in japan"
+              ],
+              "note": "A Type II style work jacket in sulphur dyed cotton duck canvas, with knife pleats, felled seams and side cinches. The shop says the canvas softens and fades as you wear it. Made in Japan.",
+              "link": "https://rivetandhide.com/gbp/stevenson-overall-duck-canvas-ranchclad-jacket-brown",
+              "by": "Stevenson Overall Co.",
+              "instagram": [
+                "@stevensonoveralls",
+                "@rivetandhide"
+              ],
+              "shop": "Rivet & Hide",
+              "price": "£295.00",
+              "pictures_from": [
+                "https://rivetandhide.com/gbp/just-in.html"
+              ],
+              "art": "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/2/0/20261030-20261030-s27_9990-2.jpg",
+              "art_checked": true,
+              "images": [
+                "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/2/0/20261030-20261030-s27_9990-2.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09644.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09650.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09652.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09655.jpg"
+              ]
+            },
+            {
+              "title": "CM43 HBT Field Jacket, Olive",
+              "kind": "piece",
+              "tags": [
+                "jacket",
+                "military",
+                "herringbone"
+              ],
+              "note": "Based on a 1943 US Army field jacket, in sulphur dyed cotton herringbone twill. It has two deep gusseted chest pockets and laurel wreath buttons. Made in Japan.",
+              "link": "https://clutch-cafe.com/products/jelado-cm43-hbt-field-jacket-olive",
+              "art": "https://cdn.shopify.com/s/files/1/2549/6314/files/Jelado-CM43-HBT-Field-Jacket-Olive-Clutch-Cafe-London.jpg?v=1733926640",
+              "by": "Jelado",
+              "instagram": [
+                "@jelado_official",
+                "@clutchcafelondon"
+              ],
+              "shop": "Clutch Cafe",
+              "price": "£245",
+              "images": [
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/Jelado-CM43-HBT-Field-Jacket-Olive-Clutch-Cafe-London.jpg?v=1733926640",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/Jelado-CM43-HBT-Field-Jacket-Olive-Clutch-Cafe-London-2.jpg?v=1733926644",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/Jelado-CM43-HBT-Field-Jacket-Olive-Clutch-Cafe-London-3.jpg?v=1733926649",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/Jelado-CM43-HBT-Field-Jacket-Olive-Clutch-Cafe-London-4.jpg?v=1733926655",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/Jelado-CM43-HBT-Field-Jacket-Olive-Clutch-Cafe-London-5.jpg?v=1733926660"
+              ],
+              "pictures_from": [
+                "https://clutch-cafe.com/collections/new-arrivals"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Standard Easy Wide Pants, Greige",
+              "kind": "piece",
+              "tags": [
+                "trousers",
+                "wide",
+                "outdoor"
+              ],
+              "note": "A wide, relaxed trouser in light stretch nylon with a water-repellent finish and an elastic waist with a drawcord. Made for travel, light rain and everyday wear. A lot of trouser for £90.",
+              "link": "https://goodhoodstore.com/products/snow-peak-standard-easy-wide-pants-greige",
+              "art": "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/snow_peak_standard_easy_wide_pants_-_greige.jpg?v=1797240866",
+              "by": "Snow Peak",
+              "instagram": [
+                "@snowpeak_apparel",
+                "@goodhoodstore"
+              ],
+              "shop": "Goodhood",
+              "price": "£90",
+              "images": [
+                "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/snow_peak_standard_easy_wide_pants_-_greige.jpg?v=1797240866",
+                "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/snow_peak_standard_easy_wide_pants_-_greige_1.jpg?v=1797240866",
+                "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/snow_peak_standard_easy_wide_pants_-_greige_2.jpg?v=1797240866",
+                "https://goodhoodstore.com/cdn/shop/files/snow_peak_standard_easy_wide_pants_-_greige.jpg?v=1797240866",
+                "https://goodhoodstore.com/cdn/shop/files/yoko-leopard-1_2000x.jpg?v=1795613095"
+              ],
+              "pictures_from": [
+                "https://goodhoodstore.com/collections/mens-latest"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "New Puca Purcara Sweatshirt, Navy",
+              "kind": "piece",
+              "tags": [
+                "sweatshirt",
+                "heavyweight",
+                "made in japan"
+              ],
+              "note": "A heavy crewneck in Desi cotton blended with organic Ugandan cotton. The shop says it feels thick and textured, almost like wool. Made in Japan.",
+              "link": "https://rivetandhide.com/gbp/ues-new-puca-purcara-sweatshirt-navy",
+              "by": "UES",
+              "instagram": [
+                "@uesdenimjapan",
+                "@rivetandhide"
+              ],
+              "shop": "Rivet & Hide",
+              "price": "£195.00",
+              "pictures_from": [
+                "https://rivetandhide.com/gbp/just-in.html",
+                "https://rivetandhide.com/ues/"
+              ],
+              "art": "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/2/0/20241210-jdo07683-2.jpg",
+              "art_checked": true,
+              "images": [
+                "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/2/0/20241210-jdo07683-2.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09644.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09650.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09652.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09655.jpg"
+              ]
+            },
+            {
+              "title": "'GoGo' 55 Denim Jean, Indigo",
+              "kind": "piece",
+              "tags": [
+                "denim",
+                "selvedge",
+                "made in japan"
+              ],
+              "note": "A high-rise, straight-leg five pocket jean modelled on 1950s denim, with a hand-stamped paper patch and button fly. It comes in non-wash or one-wash. Made in Japan.",
+              "link": "https://clutch-cafe.com/products/allevol-gogo-55-denim-jean-indigo",
+              "art": "https://cdn.shopify.com/s/files/1/2549/6314/files/1023_allevol_prdct_167A4551.jpg?v=1795002982",
+              "by": "Allevol",
+              "instagram": [
+                "@clutchcafelondon"
+              ],
+              "shop": "Clutch Cafe",
+              "price": "£248",
+              "images": [
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/1023_allevol_prdct_167A4551.jpg?v=1795002982",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/1023_allevol_prdct_167A4562.jpg?v=1795002982",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/1023_allevol_prdct_167A4552.jpg?v=1795002982",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/1023_allevol_prdct_167A4563.jpg?v=1795002983",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/1023_allevol_prdct_167A4564.jpg?v=1795002982"
+              ],
+              "pictures_from": [
+                "https://clutch-cafe.com/collections/new-arrivals"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "KASURI Ripstop Pants, Black",
+              "kind": "piece",
+              "tags": [
+                "trousers",
+                "kasuri",
+                "outdoor"
+              ],
+              "note": "The ripstop grid here is inspired by kasuri weaving, with reinforcing threads that resist the dye and show up lighter. Nylon blend, lots of pockets and a drawstring hem.",
+              "link": "https://goodhoodstore.com/products/snow-peak-kasuri-ripstop-pants-black",
+              "art": "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Snow_Peak_KASURI_Ripstop_Pants_-_Black.jpg?v=1797246975",
+              "by": "Snow Peak",
+              "instagram": [
+                "@snowpeak_apparel",
+                "@goodhoodstore"
+              ],
+              "shop": "Goodhood",
+              "price": "£145",
+              "pictures_from": [
+                "https://goodhoodstore.com/collections/mens-latest"
+              ],
+              "art_checked": true,
+              "images_checked": true,
+              "images": [
+                "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Snow_Peak_KASURI_Ripstop_Pants_-_Black.jpg?v=1797246975",
+                "https://goodhoodstore.com/cdn/shop/files/Snow_Peak_KASURI_Ripstop_Pants_-_Black.jpg?v=1797246975",
+                "https://goodhoodstore.com/cdn/shop/files/yoko-leopard-1_2000x.jpg?v=1795613095",
+                "https://goodhoodstore.com/cdn/shop/files/yoko-leopard-2_2000x.jpg?v=1795613095",
+                "https://goodhoodstore.com/cdn/shop/files/yoko-zebra-1_2000x.jpg?v=1795613095"
+              ]
+            },
+            {
+              "title": "Knit Big Watch Cap, Navy",
+              "kind": "piece",
+              "tags": [
+                "hat",
+                "wool",
+                "made in japan"
+              ],
+              "note": "A roomy watch cap in dense but soft wool, with a slouchy shape. One size. Made in Japan.",
+              "link": "https://rendez-vous-store.com/shop/men-selection-discover-our-selection-rendez-vous-store/accessories-men-rendez-vous-store/yoko-sakamoto-knit-big-watch-cap-navy-rendez-vous-store/",
+              "art": "https://rendez-vous-store.com/app/uploads/2025/12/371.webp",
+              "by": "Yoko Sakamoto",
+              "instagram": [
+                "@rendezvoustore_official"
+              ],
+              "shop": "Rendez-Vous Store",
+              "price": "150,00 €",
+              "pictures_from": [
+                "https://rendez-vous-store.com/category/men-selection-discover-our-selection-rendez-vous-store/accessories-men-rendez-vous-store/"
+              ],
+              "art_checked": true,
+              "images_checked": true,
+              "images": [
+                "https://rendez-vous-store.com/app/uploads/2025/12/371.webp",
+                "https://rendez-vous-store.com/app/uploads/2026/08/DSCF1005_11zon-scaled.webp",
+                "https://rendez-vous-store.com/app/uploads/2026/08/rdv_arpenteur_31-scaled.webp",
+                "https://rendez-vous-store.com/app/uploads/2025/09/IMG_9064-min-scaled.webp"
+              ]
+            },
+            {
+              "title": "Cody Denim Shirt, Faded Indigo",
+              "kind": "piece",
+              "tags": [
+                "shirt",
+                "denim",
+                "western"
+              ],
+              "note": "A western shirt in 6.5oz selvedge denim from shuttle looms, lightly stone washed so it looks worn in already. This version has more room in the body and shoulders than before. Made in Japan.",
+              "link": "https://rivetandhide.com/gbp/stevenson-overall-cody-denim-shirt-faded-indigo",
+              "by": "Stevenson Overall Co.",
+              "instagram": [
+                "@stevensonoveralls",
+                "@rivetandhide"
+              ],
+              "shop": "Rivet & Hide",
+              "price": "£225.00",
+              "pictures_from": [
+                "https://rivetandhide.com/gbp/just-in.html"
+              ],
+              "art": "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/2/0/20241122-jdo04813-2.jpg",
+              "art_checked": true,
+              "images": [
+                "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/2/0/20241122-jdo04813-2.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09644.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09650.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09652.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09655.jpg"
+              ]
+            },
+            {
+              "title": "Wool Nylon Ripple L/S Pullover, Black",
+              "kind": "piece",
+              "tags": [
+                "knit",
+                "merino",
+                "boxy"
+              ],
+              "note": "A light ripple-textured knit in extra-fine merino mixed with polyester, so it dries quickly. Relaxed and boxy, good alone or as a base layer.",
+              "link": "https://goodhoodstore.com/products/snow-peak-wool-nylon-ripple-l-s-pullover-black",
+              "art": "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Snow_Peak_Wool_Nylon_Ripple_L-S_Pullover_-_Black.jpg?v=1797246975",
+              "by": "Snow Peak",
+              "instagram": [
+                "@snowpeak_apparel",
+                "@goodhoodstore"
+              ],
+              "shop": "Goodhood",
+              "price": "£100",
+              "pictures_from": [
+                "https://goodhoodstore.com/collections/mens-latest"
+              ],
+              "art_checked": true,
+              "images_checked": true,
+              "images": [
+                "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Snow_Peak_Wool_Nylon_Ripple_L-S_Pullover_-_Black.jpg?v=1797246975",
+                "https://goodhoodstore.com/cdn/shop/files/Snow_Peak_Wool_Nylon_Ripple_L-S_Pullover_-_Black.jpg?v=1797246975",
+                "https://goodhoodstore.com/cdn/shop/files/yoko-leopard-1_2000x.jpg?v=1795613095",
+                "https://goodhoodstore.com/cdn/shop/files/yoko-leopard-2_2000x.jpg?v=1795613095",
+                "https://goodhoodstore.com/cdn/shop/files/yoko-zebra-1_2000x.jpg?v=1795613095"
+              ]
+            },
+            {
+              "title": "Brushed Herringbone Check Western Shirt, D. Green",
+              "kind": "piece",
+              "tags": [
+                "shirt",
+                "western",
+                "check"
+              ],
+              "note": "A western shirt in a soft, weighty herringbone check, with slanted ranch pockets and pearl snaps throughout. Made in Japan.",
+              "link": "https://clutch-cafe.com/products/sugar-cane-brushed-herringbone-check-western-shirt-d-green",
+              "art": "https://cdn.shopify.com/s/files/1/2549/6314/files/261102_135_ok.jpg?v=1794408955",
+              "by": "Sugar Cane",
+              "instagram": [
+                "@clutchcafelondon"
+              ],
+              "shop": "Clutch Cafe",
+              "price": "£195",
+              "images": [
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/261102_135_ok.jpg?v=1794408955",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/261102_136_ok.jpg?v=1794408956",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/261102_138_ok.jpg?v=1794408955",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/261102_139_ok.jpg?v=1794408956",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/261102_142_ok.jpg?v=1794408955"
+              ],
+              "pictures_from": [
+                "https://clutch-cafe.com/collections/new-arrivals"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Japanese Cotton Slub Yarn T Shirt, Dark Kuri",
+              "kind": "piece",
+              "tags": [
+                "t-shirt",
+                "slub",
+                "made in japan"
+              ],
+              "note": "A slubby cotton tee in a dark chestnut colour. The cotton is grown in Hyogo, knitted in Wakayama, then sewn and dyed in Kyoto. Flat seams and a triple-stitched collar.",
+              "link": "https://rivetandhide.com/gbp/samurai-japanese-cotton-slub-yarn-t-shirt-dark-kuri",
+              "by": "Samurai Jeans",
+              "instagram": [
+                "@rivetandhide"
+              ],
+              "shop": "Rivet & Hide",
+              "price": "£120.00",
+              "pictures_from": [
+                "https://rivetandhide.com/gbp/just-in.html"
+              ],
+              "art": "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/DSC00965__21197.jpg",
+              "art_checked": true,
+              "images": [
+                "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/DSC00965__21197.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09644.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09650.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09652.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09655.jpg"
+              ]
+            },
+            {
+              "title": "Washable Standard Knit No.301355, Brown",
+              "kind": "piece",
+              "tags": [
+                "hat",
+                "beanie",
+                "wool"
+              ],
+              "note": "A plain wool beanie from the Japanese hat label, with a washable finish. One size. A simple way to wear some brown this winter.",
+              "link": "https://rendez-vous-store.com/shop/men-selection-discover-our-selection-rendez-vous-store/hats-scarves-discover-our-selection-rendez-vous-store/comesandgoes-washable-standard-knit-no-301355-brown-rendez-vous-store/",
+              "art": "https://rendez-vous-store.com/app/uploads/2026/09/IMG_0570.webp",
+              "by": "COMESANDGOES",
+              "instagram": [
+                "@comesandgoes_com",
+                "@rendezvoustore_official"
+              ],
+              "shop": "Rendez-Vous Store",
+              "price": "120,00 €",
+              "images": [
+                "https://rendez-vous-store.com/app/uploads/2026/09/IMG_0570.webp",
+                "https://rendez-vous-store.com/app/uploads/2026/09/IMG_0558.webp",
+                "https://rendez-vous-store.com/app/uploads/2026/09/rdv_comesandgoes_20-scaled.webp",
+                "https://rendez-vous-store.com/app/uploads/2026/08/rdv_arpenteur_28-scaled.webp",
+                "https://rendez-vous-store.com/app/uploads/2026/08/DSCF1056_11zon-scaled.webp"
+              ],
+              "pictures_from": [
+                "https://rendez-vous-store.com/category/men-selection-discover-our-selection-rendez-vous-store/hats-scarves-discover-our-selection-rendez-vous-store/"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Mile Vertical Shoulder Bag, Black",
+              "kind": "piece",
+              "tags": [
+                "bag",
+                "shoulder bag",
+                "made in japan"
+              ],
+              "note": "A small upright shoulder bag in washed nylon-cotton twill, based on 1940s and 50s American utility bags. About 20 by 16 cm, with a front zip pocket and a detachable strap. Made in Japan.",
+              "link": "https://clutch-cafe.com/products/porter-yoshida-co-mile-vertical-shoulder-bag-black",
+              "art": "https://cdn.shopify.com/s/files/1/2549/6314/files/1207_porter_prdct_167A7486.jpg?v=1796664541",
+              "by": "Porter Yoshida & Co",
+              "instagram": [
+                "@porter_yoshida_co.official",
+                "@clutchcafelondon"
+              ],
+              "shop": "Clutch Cafe",
+              "price": "£289",
+              "images": [
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/1207_porter_prdct_167A7486.jpg?v=1796664541",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/1207_porter_prdct_167A7487.jpg?v=1796664542",
+                "https://clutch-cafe.com/cdn/shop/files/1207_porter_prdct_167A7486.jpg?crop=center&height=1200&v=1796664541&width=1200",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/Bottoms-Size-Guide.jpg?v=1555517596",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/Jacket-Size-Guide.jpg?v=1556212928"
+              ],
+              "pictures_from": [
+                "https://clutch-cafe.com/collections/new-arrivals"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Everyday Use Backpack, Dark Brown",
+              "kind": "piece",
+              "tags": [
+                "bag",
+                "backpack",
+                "outdoor"
+              ],
+              "note": "A 20 litre nylon daypack with a water-repellent finish, a laptop sleeve and elastic side pockets. The new version has lighter hardware. The dark brown is quieter than the usual black.",
+              "link": "https://goodhoodstore.com/products/snow-peak-everyday-use-backpack-dark-brown",
+              "art": "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Snow_Peak_Everyday_Use_Backpack_-_Dark_Brown.jpg?v=1797246974",
+              "by": "Snow Peak",
+              "instagram": [
+                "@snowpeak_apparel",
+                "@goodhoodstore"
+              ],
+              "shop": "Goodhood",
+              "price": "£95",
+              "pictures_from": [
+                "https://goodhoodstore.com/collections/mens-latest"
+              ],
+              "art_checked": true,
+              "images_checked": true,
+              "images": [
+                "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Snow_Peak_Everyday_Use_Backpack_-_Dark_Brown.jpg?v=1797246974",
+                "https://goodhoodstore.com/cdn/shop/files/Snow_Peak_Everyday_Use_Backpack_-_Dark_Brown.jpg?v=1797246974",
+                "https://goodhoodstore.com/cdn/shop/files/yoko-leopard-1_2000x.jpg?v=1795613095",
+                "https://goodhoodstore.com/cdn/shop/files/yoko-leopard-2_2000x.jpg?v=1795613095",
+                "https://goodhoodstore.com/cdn/shop/files/yoko-zebra-1_2000x.jpg?v=1795613095"
+              ]
+            },
+            {
+              "title": "Over The Calf Athletic Socks, Oatmeal",
+              "kind": "piece",
+              "tags": [
+                "socks",
+                "made in japan"
+              ],
+              "note": "A longer take on the brand's athletic sock, in a cotton blend made for them, with some extra stretch. Long enough for work boots. Made in Japan.",
+              "link": "https://rivetandhide.com/gbp/stevenson-overall-over-the-calf-athletic-socks-oatmeal",
+              "by": "Stevenson Overall Co.",
+              "instagram": [
+                "@stevensonoveralls",
+                "@rivetandhide"
+              ],
+              "shop": "Rivet & Hide",
+              "price": "£25.00",
+              "pictures_from": [
+                "https://rivetandhide.com/gbp/just-in.html"
+              ],
+              "art": "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/2/0/20241115-jdo04619-2.jpg",
+              "art_checked": true,
+              "images": [
+                "https://rivetandhide.com/media/catalog/product/cache/a9b74b859b62ec55565cf45c8b71f833/2/0/20241115-jdo04619-2.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09644.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09650.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09652.jpg",
+                "https://rivetandhide.com/media/.renditions/wysiwyg/DSC09655.jpg"
+              ]
+            },
+            {
+              "title": "UES",
+              "kind": "brand",
+              "tags": [
+                "denim",
+                "workwear",
+                "osaka"
+              ],
+              "note": "An Osaka denim and workwear label that started in 1967 making baby clothes. Everything is made in Japan on old looms and vintage machines, they offer repairs, and they say they have never held a sale. Rivet & Hide has new heavy sweatshirts in now.",
+              "link": "https://japaneseselvagejeans.com/en/pages/about-ues",
+              "art": "https://cdn.shopify.com/s/files/1/0654/7721/4406/files/img-1.jpg?v=1754463866",
+              "by": "UES",
+              "instagram": [
+                "@uesdenimjapan"
+              ],
+              "images": [
+                "https://cdn.shopify.com/s/files/1/0654/7721/4406/files/img-1.jpg?v=1754463866",
+                "https://cdn.shopify.com/s/files/1/0654/7721/4406/files/img-2.jpg?v=1754463994",
+                "https://cdn.shopify.com/s/files/1/0654/7721/4406/files/img-3.jpg?v=1754464178",
+                "https://japaneseselvagejeans.com/cdn/shop/files/UES_f571e992-a68d-4568-8784-013fc1d9c1f4.png?crop=center&height=1200&v=1742263382&width=1200",
+                "https://rivetandhide.com/media/catalog/category/JOD09377_2.jpg"
+              ],
+              "pictures_from": [
+                "https://rivetandhide.com/ues/",
+                "https://rivetandhide.com/gbp/just-in.html"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Brass Shoe Co. (Clinch and BSC Uniforms)",
+              "kind": "brand",
+              "tags": [
+                "boots",
+                "workwear",
+                "tokyo"
+              ],
+              "note": "Minoru Matsuura opened Brass in Tokyo in 2007 as a shoe repair shop, then started making his own Clinch boots by hand in small workshops in Setagaya. They also make clothing under BSC Uniforms, like the linen denim overall above.",
+              "link": "https://www.stitchdown.com/brands/clinch/clinch-boots-brass-tokyo-brand-profile/",
+              "art": "https://stitchdown.wpenginepowered.com/wp-content/uploads/2019/09/Clinch_boots_shop5-759x500.jpg",
+              "by": "Brass Shoe Co.",
+              "instagram": [
+                "@brasstokyo"
+              ],
+              "images": [
+                "https://stitchdown.wpenginepowered.com/wp-content/uploads/2019/09/Clinch_boots_shop5-759x500.jpg",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/1202_y2_clinch_prd_exp167A7390.jpg?v=1796653790",
+                "https://www.stitchdown.com/wp-content/uploads/2019/09/Clinch_boots_shop5-1024x580.jpg",
+                "https://clutch-cafe.com/cdn/shop/files/1202_y2_clinch_prd_exp167A7373.jpg?crop=center&height=1200&v=1796653865&width=1200",
+                "https://cdn.shopify.com/s/files/1/2549/6314/files/Bottoms-Size-Guide.jpg?v=1555517596"
+              ],
+              "pictures_from": [
+                "https://clutch-cafe.com/products/bsc-uniforms-linen-blend-denim-waist-overall-indigo",
+                "https://shoegazing.com/2025/04/01/report-brass-clinch-boots"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            }
+          ]
+        },
+        {
           "date": "2026-12-07",
           "items": [
             {
@@ -8946,7 +10016,8 @@
                 "shop": "Mr Bongo",
                 "link": "https://www.mrbongo.com/collections/classic-african/products/muluken-mellesse-with-the-dahlak-band-muluken-melesse-with-the-dahlak-band-vinyl-lp",
                 "kind": "album",
-                "art": "https://www.mrbongo.com/cdn/shop/files/Muluken-square_grande.jpg?v=1765463041"
+                "spotify_url": "https://open.spotify.com/album/1OGLKL3GaPBygOFfCw3HOo",
+                "art": "https://i.scdn.co/image/ab67616d0000b2739df11af5161acc27c1df5a2e"
               }
             ]
           },
