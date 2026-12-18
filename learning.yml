@@ -11,6 +11,43 @@
 
 projects:
 
+  - id: composition-office
+    crop: "82 20 2.1"   # focus x%, focus y%, zoom for the phone hero
+    tile: learning/composition-office-tile.jpg   # logo, waveform and two timed notes
+    name: The Composition Office
+    kind: GCSE composition feedback
+    image: learning/composition-office.jpg
+    accent: "#0e0e0e"
+    bg: "#ffe45c"
+    ink: "#0e0e0e"
+    gallery:
+      - {image: learning/composition-office-1.jpg, caption: "An example report: every section mapped, with notes pinned to the moments in the piece"}
+    summary: Feedback on your GCSE music composition in about a minute, written the way I give it to my own students.
+    about:
+      - "The Composition Office is my GCSE music composition feedback tool. Upload your piece and your brief, pick your exam board (Eduqas, AQA, Edexcel or OCR), and get a tutor-style report in about a minute."
+      - "It gives feedback only. It never writes notes, chords or melodies for you, and it never gives marks or grades. The music stays yours. If you want a person to read it too, you can ask me to check it."
+    how:
+      - "Two ways to listen: one part measures what is played (length, tempo, key, where the sections change). The other listens like a person would."
+      - "The report maps every section of your piece and pins each note to a moment, so you can tap it and hear exactly what it means."
+      - "Notes come in three kinds: what's working, what to work on, and one good question to think about."
+      - "The feedback follows my tutoring approach and your exam board's assessment criteria. It is written by AI, and it comes with an acknowledgement sheet for your teacher."
+    learn:
+      - How to hear your own piece the way an examiner will
+      - Structure, contrast and development, pinned to real moments in your music
+      - What each exam board's composition criteria actually ask for
+      - How to use AI in coursework honestly, as feedback and never as the writer
+    install:
+      - Nothing to install. It runs in your browser. Your first report is free.
+    links:
+      - {label: Get feedback on your GCSE composition, url: "https://compositionoffice.com/", main: true}
+      - {label: "See an example feedback report", url: "https://compositionoffice.com/example"}
+      - {label: "How the GCSE composition feedback works", url: "https://compositionoffice.com/how-it-works"}
+      - {label: "GCSE music composition guides", url: "https://compositionoffice.com/guides"}
+      - {label: "What examiners look for in a GCSE composition", url: "https://compositionoffice.com/guides/what-examiners-look-for"}
+      - {label: "How to structure a composition", url: "https://compositionoffice.com/guides/how-to-structure-a-composition"}
+      - {label: "For music teachers", url: "https://compositionoffice.com/teachers"}
+      - {label: "For parents and carers", url: "https://compositionoffice.com/parents"}
+
   - id: three-cities
     crop: \"50 38 1.9\"   # focus x%, focus y%, zoom for the phone hero
     tile: learning/three-cities-tile.jpg   # logo, title and the three city rings
