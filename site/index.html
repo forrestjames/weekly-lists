@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Weekly Lists</title>
+<meta name="description" content="Weekly Lists by Jim Forrest: new music picks every week, a 2026 year in review, and Music Learning projects, from web instruments to The Composition Office, feedback on GCSE music compositions.">
 <link rel="alternate" type="application/rss+xml" title="Weekly Lists: new picks" href="feed.xml">
 <meta name="theme-color" content="#0e0e11">
 <style>
@@ -1236,6 +1237,14 @@ dialog#pl[open]{display:flex}
   .lv-b .lc:nth-child(even) .lc-pic{order:0}
   .lv-b .lc-no{font-size:64px;margin-bottom:14px}
 }
+/* Site footer: a plain, crawlable link to The Composition Office. Everything
+   else on the page is drawn by script, so this is the one link search engines
+   always see. */
+.sitefoot{max-width:1560px;margin:0 auto;padding:28px 20px calc(96px + env(safe-area-inset-bottom));border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline;font:400 14px/1.5 var(--ui,inherit);color:var(--dim)}
+.sitefoot b{font-weight:600;color:var(--text)}
+.sitefoot a{color:var(--text);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.sitefoot a:hover{text-decoration-thickness:2px}
+.learnmode .sitefoot{padding-left:clamp(20px,4vw,64px);padding-right:clamp(20px,4vw,64px)}
 </style>
 </head>
 <body>
@@ -1279,6 +1288,7 @@ dialog#pl[open]{display:flex}
 </div>
 
 <main id="main" tabindex="-1"><div class="sk" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></main>
+<footer class="sitefoot"><span><b>Weekly Lists</b> by Jim Forrest (Forrest James), songwriter, producer and GCSE music tutor in North London.</span><span>Also by Jim: <a href="https://compositionoffice.com/">The Composition Office, feedback on your GCSE music composition</a></span></footer>
 <div id="live" class="sr" aria-live="polite" role="status"></div>
 <div id="toast" role="status"></div>
 <div class="hints" id="hints"><kbd>/</kbd> search · <kbd>[</kbd> <kbd>]</kbd> change list · <kbd>←</kbd> <kbd>→</kbd> browse an open album · <kbd>s</kbd> save it</div>
