@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:23:21Z",
+  "updated": "2026-12-19T13:50:45Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -475,281 +475,285 @@
       "type": "design",
       "colour": "#f5c542",
       "playlist": "",
-      "date": "2026-12-12",
+      "date": "2026-12-19",
       "items": [
         {
-          "title": "Black Country Type II",
+          "title": "Subscription to Mischief: Graffiti Zines of the 1990s",
           "kind": "book",
           "tags": [
-            "photography",
+            "zines",
+            "graffiti",
             "lettering",
-            "signage",
-            "vernacular"
+            "archive"
           ],
-          "note": "Tom Hicks's second book of photos from walks and bike rides around England's Black Country. It's all words, handmade lettering, shop signs and odd objects, shot in hard sunlight with a dry sense of humour. Alfie Hicks designed it, and Robert Plant, who grew up in the area, wrote the foreword.",
-          "link": "https://the-modernist.org/products/black-country-type-ll",
-          "art": "https://cdn.shopify.com/s/files/1/0554/6829/4349/files/BCT_II_mock_up2.jpg?v=1772997328",
-          "by": "Tom Hicks, The Modernist",
+          "note": "When the trains were cleaned, graffiti writers kept the work alive in print, trading photos and making their own zines. This book reproduces hundreds of pages from more than three dozen of them, plus ephemera and letters from Greg Lamarche's own archive. David Villorente adds a primer on writing styles and Sacha Jenkins writes the foreword.",
+          "link": "https://letterformarchive.org/shop/subscription-to-mischief-graffiti-zines-of-the-1990s/",
+          "art": "https://letterformarchive.org/wp-content/uploads/2026/09/LFA_SubscriptionToMischief_cover-bc__10539.1792614382.1280.1280.jpg",
+          "by": "Greg Lamarche, Letterform Archive",
           "instagram": [
-            "@blackcountrytype",
-            "@themodernist"
+            "@letterformarchive"
           ],
-          "shop": "The Modernist",
-          "price": "£40",
+          "shop": "Letterform Archive",
+          "price": "$45",
           "images": [
-            "https://cdn.shopify.com/s/files/1/0554/6829/4349/files/BCT_II_mock_up2.jpg?v=1772997328",
-            "https://cdn.shopify.com/s/files/1/0554/6829/4349/files/Caravan.jpg?v=1772187862",
-            "https://cdn.shopify.com/s/files/1/0554/6829/4349/files/Henrys.jpg?v=1772187911",
-            "https://cdn.shopify.com/s/files/1/0554/6829/4349/files/gasline.jpg?v=1772187882",
-            "https://cdn.shopify.com/s/files/1/0554/6829/4349/files/BCT_II_mock_up3.jpg?v=1772996000"
+            "https://letterformarchive.org/wp-content/uploads/2026/09/LFA_SubscriptionToMischief_cover-bc__10539.1792614382.1280.1280.jpg",
+            "https://letterformarchive.org/wp-content/uploads/2026/09/LfA_SubscriptionToMischief_InteriorSelects8-bc__43621.1792183761.1280.1280.jpg",
+            "https://letterformarchive.org/wp-content/uploads/2026/09/LfA_SubscriptionToMischief_InteriorSelects10-bc__72233.1792183761.1280.1280.jpg",
+            "https://letterformarchive.org/wp-content/uploads/2026/09/S2M_2up_5.jpg",
+            "https://letterformarchive.org/wp-content/uploads/2026/10/S2M_2up_3.jpg"
           ],
-          "pictures_from": [
-            "https://www.eyemagazine.com/blog/post/books-received-66"
-          ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "Emigre Creative Papers: Typographic Patterns from a Pioneer of Digital Design",
+          "title": "The History of Iranian Graphic Design: A Visual Encyclopedia, 1871 to 2021",
+          "kind": "book",
+          "tags": [
+            "design history",
+            "iran",
+            "posters",
+            "typography"
+          ],
+          "note": "An 804-page bilingual survey in English and Persian with more than 4,000 images, six years in the making. It goes well past the famous names to take in magazines, stamps, banknotes, signage and film posters. Abbasi edited the magazine Neshan until it closed in 2020.",
+          "link": "https://chshmh.com/gilgameshpub/book/93594",
+          "art": "https://m.itsnicethat.com/original_images/Book_IHofGD_Cover_E_FINAL.jpg?class=w1080",
+          "by": "Majid Abbasi (ed.)",
+          "instagram": [
+            "@studioabbasiofficial"
+          ],
+          "shop": "Cheshmeh Publishing",
+          "images": [
+            "https://m.itsnicethat.com/original_images/Book_IHofGD_Cover_E_FINAL.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/Book_IHofGD_Cover_F_FINAL.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/Morteza_Momayez_Cover_Ketab-e_Hafteh_No._82_1963.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/Morteza_Momayez_Poster_First_Asian_Graphic_Design_Biennale_1978_.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/Ghobad_Shiva_Poster_800th_Anniversary_of_the_birth_of_Sadi_1984_.jpg?class=w1080"
+          ],
+          "pictures_from": [
+            "https://www.itsnicethat.com/features/majid-abbasi-the-history-of-iranian-graphic-design-publication-spotlight-301126",
+            "https://www.printmag.com/daily-heller/the-daily-heller-150-years-of-iranian-graphic-design/"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Japanese Music Poster Scrap: Rock",
+          "kind": "book",
+          "tags": [
+            "posters",
+            "music",
+            "japan",
+            "flyers"
+          ],
+          "note": "442 posters and flyers that DJ and producer Yasushi Ide collected over two decades, covering Japanese rock, punk, folk, soul and blues from the 1960s to around 1986. It is also the catalogue for the exhibition of his collection. Jun Takahashi of Undercover writes the afterword.",
+          "link": "https://shop.posterhouse.org/japanese-music-poster-scrap-rock.html",
+          "art": "https://cdn.shoplightspeed.com/shops/623560/files/76917904/image.jpg",
+          "by": "Yasushi Ide and Chika Minami (eds.), Grand Gallery",
+          "instagram": [
+            "@grandgallery_store"
+          ],
+          "shop": "Poster House",
+          "price": "$60",
+          "images": [
+            "https://cdn.shoplightspeed.com/shops/623560/files/76917904/image.jpg",
+            "https://cdn.shoplightspeed.com/shops/623560/files/76917905/image.jpg",
+            "https://cdn.shoplightspeed.com/shops/623560/files/76917906/image.jpg",
+            "https://cdn.shoplightspeed.com/shops/623560/files/76917907/image.jpg",
+            "https://cdn.shoplightspeed.com/shops/623560/files/76917908/image.jpg"
+          ],
+          "pictures_from": [
+            "https://www.ideabooks.nl/9784991160530-japanese-music-poster-scrap-rock"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Fem Pub: Cold Type, Hot Politics 1960 to 1990",
+          "kind": "book",
+          "tags": [
+            "editorial design",
+            "feminism",
+            "magazines",
+            "print history"
+          ],
+          "note": "About 60 feminist periodicals from around the world, each shown in full colour with notes on its editorial vision, how it was made and who made it. There is a directory of feminist magazines at the back. A big 24 by 32 cm paperback from a small feminist design publisher in Porto.",
+          "link": "https://www.ideabooks.nl/9789893585948-fem-pub-cold-type-hot-politics-1960-1990",
+          "art": "https://www.ideabooks.nl/media/40/1f/5c/1793836262/260838.fempub.9789893585948.jpg.jpg?ts=1793836262",
+          "by": "Clara Meliande and Nina Paim (eds.), Bikini Books",
+          "instagram": [
+            "@bikini.books",
+            "@paimnina"
+          ],
+          "shop": "Idea Books",
+          "price": "$65",
+          "images": [
+            "https://www.ideabooks.nl/media/40/1f/5c/1793836262/260838.fempub.9789893585948.jpg.jpg?ts=1793836262",
+            "https://www.ideabooks.nl/media/44/af/ed/1793836263/260838.fempub.97898935859482.jpg.jpg?ts=1793836263",
+            "https://www.ideabooks.nl/media/33/a9/3a/1777763394/260236.9789893585962.alphabettes.jpg.jpg?ts=1777763394",
+            "https://www.ideabooks.nl/media/f4/74/da/1743644128/250228.made.9789893585924.jpg.jpg?ts=1777298954"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Dictionary of the Illegible",
           "kind": "book",
           "tags": [
             "typography",
-            "patterns",
-            "emigre"
+            "illegibility",
+            "research"
           ],
-          "note": "Sixteen big perforated sheets of patterns Zuzana Licko made from Emigre typefaces and pattern fonts. They carry the loud colours and early computer look of the 80s and 90s. Tear them out to wrap gifts, pin them up or cut them up.",
-          "link": "https://shop.letterformarchive.org/emigre-creative-papers/",
-          "art": "https://cdn11.bigcommerce.com/s-heeyskdech/products/708/images/2986/EmigreCreativePapers_cover__15019.1792610608.386.513.jpg?c=1",
-          "by": "Zuzana Licko, Letterform Archive",
+          "note": "Ten years of research into writing you can't read: metal band logos, comic book grawlixes, occult sigils, coded messages and much more. Brunner arranged it alphabetically so unrelated things end up side by side. A small 480-page hardcover in white faux leather with blue foil.",
+          "link": "https://shop.posterhouse.org/dictionary-of-the-illegible.html",
+          "art": "https://cdn.shoplightspeed.com/shops/623560/files/77314810/image.jpg",
+          "by": "Laurenz Brunner, Source Type",
           "instagram": [
-            "@letterformarchive",
-            "@emigrefonts"
+            "@sourcetype",
+            "@laurenzbrunner"
           ],
-          "shop": "Letterform Archive",
-          "price": "$25",
+          "shop": "Poster House",
+          "price": "$40",
           "images": [
-            "https://cdn11.bigcommerce.com/s-heeyskdech/images/stencil/1280x1280/products/708/2986/EmigreCreativePapers_cover__15019.1792610608.jpg?c=1",
-            "https://cdn11.bigcommerce.com/s-heeyskdech/images/stencil/1280x1280/products/708/2914/EmigreCreativePapers_002__42518.1788199489.jpg?c=1",
-            "https://cdn11.bigcommerce.com/s-heeyskdech/images/stencil/1280x1280/products/708/2911/EmigreCreativePapers_004__19448.1788199489.jpg?c=1",
-            "https://cdn11.bigcommerce.com/s-heeyskdech/images/stencil/1280x1280/products/708/2916/EmigreCreativePapers_010__31614.1792710171.jpg?c=1",
-            "https://cdn11.bigcommerce.com/s-heeyskdech/images/stencil/1280x1280/products/708/2996/Emigre_poster-bc__39868.1792710173.jpg?c=1"
+            "https://cdn.shoplightspeed.com/shops/623560/files/77314810/image.jpg",
+            "https://cdn.shoplightspeed.com/shops/623560/files/77314804/image.jpg",
+            "https://cdn.shoplightspeed.com/shops/623560/files/77314805/image.jpg",
+            "https://m.itsnicethat.com/original_images/Diagram_Laurenz_Brunner.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/7_Illegible_Glyphs.jpg?class=w1080"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "pictures_from": [
+            "https://itsnicethat.com/features/sourcetype-laurenz-brunner-dictionary-of-the-illegible-graphic-design-publication-spotlight-191026"
+          ],
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "IDEA No. 416: Past Post Present, Australian Graphic Design and Japan",
+          "title": "Calendar 2027 / Every day is a new day",
+          "kind": "book",
+          "tags": [
+            "calendar",
+            "monoprints",
+            "letterpress"
+          ],
+          "note": "A tear-off calendar with 365 different compositions, one for each day of 2027. Martens made them with his letterpress monoprint method, printing found metal forms, and they were then digitised. A nice thing to have on the desk.",
+          "link": "https://www.ideabooks.nl/9789464461060-karel-martens-calendar-2027-every-day-is-a-new-day",
+          "art": "https://www.ideabooks.nl/media/10/46/b1/1784247834/260182.calendar.2.9789464461060.jpg.jpg?ts=1784247834",
+          "by": "Karel Martens, Roma Publications",
+          "shop": "Idea Books",
+          "price": "$39.50",
+          "images": [
+            "https://www.ideabooks.nl/media/10/46/b1/1784247834/260182.calendar.2.9789464461060.jpg.jpg?ts=1784247834",
+            "https://www.ideabooks.nl/media/b9/65/84/1784247835/260182.calendar.2.97894644610602.jpg.jpg?ts=1784247835",
+            "https://www.ideabooks.nl/media/c4/e6/68/1797551200/261048.humblet.9789464461206.jpg.jpg?ts=1797551200",
+            "https://www.ideabooks.nl/media/a1/bf/4f/1795218578/260930.2.hinterland.9789464461183.jpg.jpg?ts=1795218578",
+            "https://www.ideabooks.nl/media/b5/ef/f0/1794010570/260869.marcopoulos.9789464461190.jpg.jpg?ts=1794010570"
+          ],
+          "pictures_from": [
+            "https://www.romapublications.org"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Architecture Record Covers",
+          "kind": "book",
+          "tags": [
+            "album covers",
+            "architecture",
+            "music"
+          ],
+          "note": "A collection of record sleeves that use buildings to picture the music. It runs from Dvořák and Pink Floyd to covers that borrow from Gaudí and Niemeyer. A compact 256-page paperback.",
+          "link": "https://www.ideabooks.nl/9789462089303-architecture-record-covers",
+          "art": "https://www.ideabooks.nl/media/6d/3d/d9/1796686498/261011.architecture.9789462089303.jpg.jpg?ts=1796686498",
+          "by": "Paul Groenendijk, nai010 Publishers",
+          "shop": "Idea Books",
+          "price": "$48",
+          "images": [
+            "https://www.ideabooks.nl/media/6d/3d/d9/1796686498/261011.architecture.9789462089303.jpg.jpg?ts=1796686498",
+            "https://www.ideabooks.nl/media/3a/28/dc/1796686499/261011.architecture.97894620893032.jpg.jpg?ts=1796686499"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Eye 110",
           "kind": "magazine",
           "tags": [
             "magazine",
-            "australia",
-            "japan",
-            "design history"
+            "criticism",
+            "lettering",
+            "posters"
           ],
-          "note": "Out on 10 December, this issue marks fifty years since Australia and Japan signed a friendship treaty. It follows the design links between the two in three parts, from Ken Cato and Takenobu Igarashi to Philip Brophy's graphics and today's street-level work. LABORATORIES designed it, with two bound-in inserts.",
-          "link": "https://www.idea-mag.com/en/idea_magazine/idea416/",
-          "art": "https://www.idea-mag.com/wp/wp-content/uploads/2026/12/88d27c6fd49ef9a2e6ea93ec30836d3f.webp",
-          "by": "IDEA, guest edited by Warren Taylor",
-          "shop": "IDEA",
-          "price": "¥3,500 plus tax",
+          "note": "The latest Eye has a Reputations interview with Samar Maakaroun, a piece on the lettering of London pubs and a look at the Berlin show of Tadanori Yokoo's posters. Rick Poynor writes about The Modernist in Manchester, and there are tributes to Andy Altmann. The reviews cover zines, Italian modernist alphabets and Margaret Calvert.",
+          "link": "https://www.eyemagazine.com/magazine/issue-110",
+          "art": "https://www.eyemagazine.com/assets/uploads/magazine/EYE-101-110/Eye-110/110-COVER/Eye110_1000px.jpg",
+          "by": "Eye magazine",
           "images": [
-            "https://www.idea-mag.com/wp/wp-content/uploads/2026/12/88d27c6fd49ef9a2e6ea93ec30836d3f.webp",
-            "https://www.idea-mag.com/wp/wp-content/uploads/2026/12/6a9c6f25eb62bf34e7956eee8e7acfb4.webp"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "100 Beste Plakate 25",
-          "kind": "book",
-          "tags": [
-            "posters",
-            "yearbook",
-            "germany",
-            "switzerland"
-          ],
-          "note": "The yearbook of the 25th 100 Best Posters competition for Germany, Austria and Switzerland, with every winning poster shown large. It also has a contact list of the winning designers, clients and printers. Ira Ivanova and Lou Hillereau designed it.",
-          "link": "https://www.ideabooks.nl/9783692020037-100-beste-plakate-25",
-          "art": "https://www.ideabooks.nl/media/21/96/cf/1782259601/260393.beste.9783692020037.jpg.jpg?ts=1782259601",
-          "by": "100 Beste Plakate e. V. (ed.), Slanted Publishers",
-          "instagram": [
-            "@100besteplakate"
-          ],
-          "shop": "Idea Books",
-          "price": "$49",
-          "images": [
-            "https://www.ideabooks.nl/media/21/96/cf/1782259601/260393.beste.9783692020037.jpg.jpg?ts=1782259601",
-            "https://www.ideabooks.nl/media/9d/fa/ec/1782517936/260393.beste.97836920200372.jpg.jpg?ts=1782517936",
-            "https://www.ideabooks.nl/media/97/4a/50/1794528333/260779.graphic.2.9783692020174.jpg.jpg?ts=1794528333",
-            "https://www.ideabooks.nl/media/96/d4/15/1787360078/9783692020167.yearbook.jpg.jpg?ts=1787360078",
-            "https://www.ideabooks.nl/media/bc/32/a1/1794012635/260781.plop.9783692020181.jpg.jpg?ts=1794012635"
+            "https://www.eyemagazine.com/assets/uploads/magazine/EYE-101-110/Eye-110/110-COVER/Eye110_1000px.jpg",
+            "https://www.eyemagazine.com/assets/uploads/magazine/EYE-101-110/Eye-110/110-FEATURES/110-TADANORI-YOKOO/WEB110_FEATURES_THUMB_TADANORI-YOKOO_02.jpg",
+            "https://www.eyemagazine.com/assets/uploads/magazine/EYE-101-110/Eye-110/110-FEATURES/110-TRUMAN%E2%80%99S-SHOW/WEB110_THUMB_12.jpg",
+            "https://www.eyemagazine.com/assets/uploads/magazine/EYE-101-110/Eye-110/110-FEATURES/110-GORDON-HOUSE/WEB110_THUMB_01.jpg",
+            "https://www.eyemagazine.com/assets/uploads/magazine/EYE-101-110/Eye-110/110-FRONT-MATTER/110-EDITORIAL/COVER-CROP.jpg"
           ],
           "pictures_from": [
-            "https://fontsinuse.com/uses/78231/100-beste-plakate-25"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "On the Edges of Graphic Design from A to Z",
-          "kind": "book",
-          "tags": [
-            "graphic design",
-            "index",
-            "berlin"
-          ],
-          "note": "A thick little index of alternative graphic design, built around A to Z Presents, an experimental design space in Berlin. Part one logs over 100 of its events and activities. Part two asks 32 designers, including April Greiman, Richard Niessen and Loraine Furter, where the field is heading.",
-          "link": "https://www.artbook.com/9789083579511.html",
-          "art": "https://s.turbifycdn.com/aah/artbook/on-the-edges-of-graphic-design-from-a-z-40.png",
-          "by": "Anja Lutz (ed.), Set Margins'",
-          "instagram": [
-            "@setmargins"
-          ],
-          "shop": "Artbook / D.A.P.",
-          "price": "$39.95",
-          "images": [
-            "https://s.turbifycdn.com/aah/artbook/on-the-edges-of-graphic-design-from-a-z-40.png",
-            "https://s.turbifycdn.com/aah/artbook/on-the-edges-of-graphic-design-from-a-z-23.png",
-            "https://s.turbifycdn.com/aah/artbook/on-the-edges-of-graphic-design-from-a-z-24.png",
-            "https://s.turbifycdn.com/aah/artbook/robert-adams-the-plains-remembered-again-25.png"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "Johnson / Kingston",
-          "kind": "designer",
-          "tags": [
-            "posters",
-            "identity",
-            "swiss"
-          ],
-          "note": "Ivan Weiss and Michael Kryenbühl started the studio in 2012 and work where design meets technology. Their recent exhibition campaigns for HEK in Basel give each show its own poster look, tied together by a changing header. At this year's Poster Festival in Warsaw they talked about pushing image models until they break.",
-          "link": "https://johnsonkingston.ch",
-          "art": "https://johnsonkingston.ch/img.php?src=images%2Fhek-campaigns%2FJohnsonKingston-HEK-ToolsForChange-2000x2861.jpg&w=1600",
-          "by": "Studio, Bern and Lucerne",
-          "images": [
-            "https://johnsonkingston.ch/img.php?src=images%2Fhek-campaigns%2FJohnsonKingston-HEK-ToolsForChange-2000x2861.jpg&w=1600",
-            "https://johnsonkingston.ch/assets/portraits-small/johnsonkingston27.jpg",
-            "https://johnsonkingston.ch/assets/portraits-small/johnsonkingston28.jpg",
-            "https://johnsonkingston.ch/assets/portraits-small/johnsonkingston30.jpg",
-            "https://m.itsnicethat.com/original_images/listt.png?class=w1440"
-          ],
-          "pictures_from": [
-            "https://www.itsnicethat.com/features/the-poster-festival-warsaw-round-up-graphic-design-spotlight-020726",
-            "https://www.itsnicethat.com/articles/johnson-kingston"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "Estefan Richter",
-          "kind": "designer",
-          "tags": [
-            "graphic design",
-            "geometric",
-            "ephemera"
-          ],
-          "note": "A Brazilian designer in Amsterdam who turns ordinary things like clocks, street signs, tickets and building shapes into bold, playful geometric graphics. He has redrawn retired transport cards like the MetroCard and made a zine for his cat Carlos while he was away for 20 days.",
-          "link": "https://estrichter.com/",
-          "art": "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_Metro_Cards.png?class=w1080",
-          "by": "Designer, Amsterdam",
-          "images": [
-            "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_Metro_Cards.png?class=w1080",
-            "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_NL_Post_Stamps.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_The_City_Object_Compendium_1.png?class=w1080",
-            "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_20DaysWithoutCarlos_Cover.png?class=w1080",
-            "https://freight.cargo.site/i/848a11a3d06ebd24d63e7a40f49869a470aa67b310e3a528c2d1bfb46ea39bb7/ER_thumb.png"
-          ],
-          "pictures_from": [
-            "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "Global Traffic Pictograms",
-          "kind": "book",
-          "tags": [
-            "pictograms",
-            "signage",
-            "preorder"
-          ],
-          "note": "1,074 road sign pictograms from around the world, with every country in at least once, sorted by motif: camels, rickshaws, tunnels, speed cameras. It grew out of Steffen's graduation project on a universal sign system. Johannes Bergerhausen's essay runs from the first warning triangle in 1906 to the international conventions. It's a preorder and ships in February.",
-          "link": "https://www.slanted.de/product/global-traffic-pictograms/",
-          "by": "Henry Steffen, Slanted Publishers",
-          "shop": "Slanted",
-          "price": "€28",
-          "pictures_from": [
-            "https://downloads.slanted.de/Slanted_Publishers/Slanted-Publishers-Catalog_26-2_Fall.pdf"
-          ],
-          "images_checked": true,
-          "images": [
-            "https://www.slanted.de/wp-content/uploads/2026/12/Global-Traffic-Pictograms_Cover-2560px-scaled.jpg",
-            "https://www.slanted.de/wp-content/uploads/2026/12/Slanted-Global-Traffic-Pictogramms_Mockupsindd-600x400.jpg"
+            "https://eyemagazine.escosubs.co.uk/current-issue.htm"
           ],
           "art_checked": true,
-          "art": "https://www.slanted.de/wp-content/uploads/2026/12/Global-Traffic-Pictograms_Cover-2560px-scaled.jpg"
+          "images_checked": true
         },
         {
-          "title": "Ninety-Nine Graphic Design Workshops: The Way We Attend to Things",
-          "kind": "book",
+          "title": "No Ideas",
+          "kind": "designer",
           "tags": [
-            "education",
-            "workshops",
-            "graphic design"
+            "studio",
+            "book design",
+            "identity"
           ],
-          "note": "Ninety-nine design workshops that need no special kit or know-how, from baking cookies to running a debate society. The point is to pay closer attention to everyday life. Contributors include designers, painters, philosophers, dancers, poets and filmmakers, and each workshop ends with further reading.",
-          "link": "https://www.artbook.com/9789083499314.html",
-          "art": "https://s.turbifycdn.com/aah/artbook/ninety-nine-graphic-design-workshops-39.png",
-          "by": "James Dyer and Nick Deakin (eds.), Set Margins'",
-          "instagram": [
-            "@setmargins"
-          ],
-          "shop": "Artbook / D.A.P.",
-          "price": "$30",
+          "note": "Devin Washburn and Phil DiBello started No Ideas in 2018 and do identities, websites and lots of book work. In 2025 they began their own imprint, Book Ideas, paid for with profits from bigger jobs, starting with Erik Carter's Design Harder. They also designed covers for Paul McCartney's Wings and Will Hermes' Lou Reed book.",
+          "link": "https://www.noideas.website/",
+          "art": "https://cdn.sanity.io/images/mx8iiffl/production/ccc97052963cb0a885b9a5e7ed830b76868d19d7-1180x1605.webp",
+          "by": "Studio, Brooklyn",
           "images": [
-            "https://s.turbifycdn.com/aah/artbook/ninety-nine-graphic-design-workshops-39.png",
-            "https://s.turbifycdn.com/aah/artbook/ninety-nine-graphic-design-workshops-40.png",
-            "https://s.turbifycdn.com/aah/artbook/robert-adams-the-plains-remembered-again-25.png",
-            "https://www.setmargins.press/wp-content/uploads/2024/11/SetMargins_NinetyNine.jpeg",
-            "https://www.setmargins.press/wp-content/uploads/2024/09/ABE_SetMargins_Designerlywaysofknowing06-kopie-1000x0-c-default.jpg"
+            "https://cdn.sanity.io/images/mx8iiffl/production/ccc97052963cb0a885b9a5e7ed830b76868d19d7-1180x1605.webp",
+            "https://m.itsnicethat.com/original_images/no_ideas-Design_Harder-0.png?class=w1080",
+            "https://m.itsnicethat.com/original_images/no_ideas-Design_Harder-3.png?class=w1080",
+            "https://m.itsnicethat.com/original_images/no_ideas-Figma_Config-0.png?class=w1080",
+            "https://m.itsnicethat.com/original_images/No_Ideas-Wings-0.png?class=w1080"
           ],
           "pictures_from": [
-            "https://www.setmargins.press/books/ninety-nine-graphic-design-workshops/"
+            "https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226",
+            "https://www.bookideas.website/"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "Having a Wonderful Time: Postcards that Tell a Story",
-          "kind": "book",
+          "title": "Ian Teeple",
+          "kind": "designer",
           "tags": [
-            "postcards",
-            "ephemera",
-            "visual culture"
+            "gig posters",
+            "flyers",
+            "punk",
+            "collage"
           ],
-          "note": "Thirty-six writers, from Geoff Dyer to Sarah Waters, each wrote a short story inspired by an old postcard. Some are funny and some quietly creepy, and there are eleven postcard texts by J. G. Ballard. Rothenstein has run Redstone Press since 1986, and his eye for printed ephemera shows.",
-          "link": "https://thenewpress.org/books/having-a-wonderful-time/",
-          "art": "https://thenewpress.org/wp-content/uploads/2026/10/9798893850819.jpg",
-          "by": "Julian Rothenstein (ed.), Redstone Press",
+          "note": "Ian Teeple grew up in the Midwest punk scene and now makes gig posters and flyers in Australia. He draws in ink, oil pastel, crayon and airbrush, then photocopies and collages the results until they look properly worn. Clients include Dry Cleaning, Bikini Kill and his own band Silicone Prairie.",
+          "link": "https://www.itsnicethat.com/articles/ian-teeple-illustration-graphic-design-discover-170826",
+          "art": "https://m.itsnicethat.com/original_images/ian-teeple-illustration-itsnicethat-Bikini_Kill_Snooper_Poster.jpg?class=w1080",
+          "by": "Designer, based in Australia",
           "instagram": [
-            "@redstonepressbooks"
+            "@silicone_prairie"
           ],
-          "shop": "The New Press",
-          "price": "$24.99",
           "images": [
-            "https://thenewpress.org/wp-content/uploads/2026/10/9798893850819.jpg",
-            "https://www.eyemagazine.com/assets/uploads/Blog/2026/Books-received-66/EyeBlog_BR66_Postcards_02.JPG",
-            "https://www.eyemagazine.com/assets/uploads/Blog/2026/Books-received-66/EyeBlog_BR66_Postcards_04.JPG",
-            "https://www.eyemagazine.com/assets/uploads/Blog/2026/Books-received-66/BooksReceived66_Header_v2.jpg",
-            "https://www.eyemagazine.com/assets/uploads/Blog/2026/Books-received-66/EyeBlog_BR66_BlackCountryType_01.JPG"
+            "https://m.itsnicethat.com/original_images/ian-teeple-illustration-itsnicethat-Bikini_Kill_Snooper_Poster.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/ian-teeple-illustration-itsnicethat-Dry_Cleaning.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/ian-teeple-illustration-itsnicethat-MAZE_Show_Flyer.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/ian-teeple-illustration-itsnicethat-Station_Model_Violence_Album_Cover.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/ian-teeple-illustration-itsnicethat-Self_Portrait.jpg?class=w1440"
           ],
           "pictures_from": [
-            "https://www.eyemagazine.com/blog/post/books-received-66"
+            "https://www.instagram.com/silicone_prairie/"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         }
       ]
     },
