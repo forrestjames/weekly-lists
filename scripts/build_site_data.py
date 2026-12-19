@@ -83,7 +83,7 @@ FIELDS = ["artist", "title", "kind", "tags", "note", "source", "source_url", "sp
           "by", "instagram", "shop", "price", "images", "pictures_from",
           # The Weekly Dig's extra details
           "section", "album", "label", "country", "year", "reissue", "genre", "bpm", "energy",
-          "based_on", "listen_for", "sample_note", "bandcamp_url", "youtube_url"]
+          "based_on", "listen_for", "sample_note", "bandcamp_url", "youtube_url", "shop_url", "branched_from"]
 # Issue-level details a list can carry (The Weekly Dig's editorial features)
 WEEK_FIELDS = ["volume", "intro", "features", "sources_checked", "weekly_playlist_url", "playlist_url"]
 MAX_IMAGES = 5

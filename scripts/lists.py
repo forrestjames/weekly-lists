@@ -329,6 +329,9 @@ def dig_shape(item, day, vol):
             "based_on": "sources",
             "listen_for": hints["listen_for"],
             "sample_note": hints["sample_note"],
+            "shop": "the London shop that has it in stock, e.g. Honest Jon's, or empty for a branch pick",
+            "shop_url": "https://the shop's page for the record", "price": "£25.00 LP",
+            "branched_from": "branch picks only: the shop record that led here, e.g. Honest Jon's: Matsuli, Prelude to the Sun",
             "source": "where you found it", "source_url": "https://...",
             "link": "https://the record or release page",
             "spotify_url": "https://open.spotify.com/track/...",
@@ -338,7 +341,27 @@ def dig_shape(item, day, vol):
     for k, v in hints.items():
         if not v:
             example["items"][0].pop(k, None)
+    if not item.get("shops_first"):
+        for k in ("shop", "shop_url", "price", "branched_from"):
+            example["items"][0].pop(k, None)
     return json.dumps(example, indent=2, ensure_ascii=False)
+
+
+def shop_target(total):
+    """How many tracks of a shops-first dig must come from London shop stock, and from how many shops."""
+    return (total + 1) // 2, 4
+
+
+SHOPS_FIRST = """## How to dig: London shops first
+
+This is a London record shop dig, not a Bandcamp round-up.
+1. Start in the London shops (the sources marked LONDON SHOP). Read their new arrivals and genre racks first, before any label or Bandcamp page, and make a shortlist of records that are in stock now and fit my taste.
+2. Build the list from that shortlist. At least {need} of the {total} tracks must come from a record a London shop has in stock this week: set "shop" to the shop's name, "shop_url" to its page for the record and "price" to its price and format. Spread them across at least {shops} different London shops, with no more than a third of them from any one shop.
+3. Then branch out. The other tracks may come from labels, Bandcamp, radio or reviews, but only by following a lead from a shop record: the same label, artist, producer, scene or compilation. Leave "shop" empty and set "branched_from" to the shop record that led you there. Bandcamp and label pages are also where you get track titles, links and players for the shop records.
+4. The Vinyl Wishlist and the Record of the Week must be records you saw in stock at a London shop, with that shop's price and link.
+5. If a shop's page can't be read, say so in "sources_checked" and lean on the other shops. Don't fill the gap from Bandcamp.
+
+"""
 
 
 def dig_prompt(item, day):
@@ -356,6 +379,8 @@ def dig_prompt(item, day):
                            "warm and soulful first, building to the dancefloor, ending somewhere unexpected").split())
     feats = "\n".join(f"- {f['name']} (\"{f['key']}\"): {f['about']}" for f in features(item))
     fb_block = f"\n## My feedback and favourites\n\n{feedback}\n" if feedback else ""
+    need, min_shops = shop_target(total)
+    shops_block = SHOPS_FIRST.format(need=need, total=total, shops=min_shops) if item.get("shops_first") else ""
     stay = carry_over(item, day)
     stay_block = ("\nExcept: big hits can stay for " + str(item.get("hits_stay_weeks")) + " weeks in a row, so the class can learn them. "
                   "You may keep up to " + str(item.get("hits_max_carry", 4)) + " of these from last week if they're still among the hottest records, "
@@ -379,7 +404,7 @@ Today is {day}. You are running unattended in a scheduled job, so don't ask ques
 
 {notes}
 
-## This week: about {total} tracks in these sections
+{shops_block}## This week: about {total} tracks in these sections
 
 {sections}
 
@@ -455,6 +480,14 @@ def check(lid, path):
                 problems.append(f'features is missing "{key}"')
         if not data.get("sources_checked"):
             problems.append('"sources_checked" should list every source you tried')
+        if item.get("shops_first"):
+            shop_items = [it for it in items if str(it.get("shop") or "").strip()]
+            need, min_shops = shop_target(len(items))
+            names = {str(it["shop"]).strip().lower() for it in shop_items}
+            if len(shop_items) < need:
+                problems.append(f'only {len(shop_items)} tracks have a London "shop"; at least {need} should come from London shop stock')
+            if len(names) < min_shops:
+                problems.append(f"shop picks come from {len(names)} London shop(s); spread them across at least {min_shops}")
         for n, it in enumerate(items, 1):
             if it.get("section") not in sections:
                 problems.append(f"item {n}: section should be one of {', '.join(sections)}")
