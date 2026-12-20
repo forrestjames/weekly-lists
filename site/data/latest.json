@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:50:45Z",
+  "updated": "2026-12-20T12:48:56Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -2364,67 +2364,107 @@
       },
       "features": {
         "record_of_week": {
-          "artist": "Mejja, Fik Fameica",
-          "title": "Siaka",
+          "artist": "Teni, Timaya",
+          "title": "Whine Am",
           "label": "unknown",
           "year": "2026",
-          "why": "The routine is already there. OkayAfrica reports that the #SiakaChallenge began with Kenyan women on TikTok: you look straight at the camera and pop your chest on the hook. Mejja liked it so much he put the dancers in the official video. The writer calls the opening beat infectious, and says the challenge became a show of body confidence for many women. It spread as far as Colombia. Teach the chest pop as the chorus move and build the verses around it.",
-          "link": "https://www.okayafrica.com/the-siaka-siaka-girls-made-the-song-move-and-want-the-moment-to-last/1439488",
-          "spotify_url": "https://open.spotify.com/track/0aJb7gWWz2HbI0GB3kq6vP",
+          "why": "It does what the title says. OkayAfrica says Whine Am was made for sweating on the dance floor. It is built on the Diwali Riddim, one of the best-known dancehall riddims of the early 2000s, and OkayAfrica says the track fits its percussive sound. BellaNaija hears a playful, high-spirited delivery and an instant party pulse. Teni leads it, and Timaya is known for bringing dancehall into Nigerian pop. No source names a dance for it yet, so the steady riddim is yours to build on.",
+          "link": "https://www.okayafrica.com/the-african-songs-you-need-to-hear-this-week/1442915",
+          "spotify_url": "https://open.spotify.com/track/5lwndk3Nh38L9Ake3QdyPh",
           "kind": "album",
-          "art": "https://i.scdn.co/image/ab67616d0000b273cc4a76fbc457801c85de96a5"
+          "art": "https://i.scdn.co/image/ab67616d0000b2735e1ca93143d30b6d34a336a2"
         },
         "artist_of_week": {
-          "name": "Odeal",
-          "background": "Odeal is a British-Nigerian singer and songwriter based in London. He was born in Germany and grew up between Nigeria, Spain and the UK, and his Afro-fusion mixes Afrobeat and R&B. He first put music out on his own through his OVMBR collective. Soh-Soh took off through a TikTok dance challenge. He was Billboard's African Rookie of the Year in September 2025 and played Afro Nation in 2025 and 2026. After The Club is at No. 13 on this week's UK Afrobeats chart, and Trying Things was in the top 20 last week.",
+          "name": "Mavo",
+          "background": "Mavo is Oseremen Marvin Ukanigbe, a singer and songwriter born in 2003 in Ekpoma, Edo State, who grew up partly in Warri. He calls his mix of Afrobeats, street-pop and rap \"Burbur\" music, and names Wande Coal and Duncan Mighty as influences. Escaladizzy went viral in 2025 and got a remix with Zlatan, Shallipopi and Ayra Starr. Body (Danz) with CKay was his first No. 1 in Nigeria. Pulse named him one of the breakout stars of 2025, and Billboard made him African Rookie of the Month that November. In 2026 he released the mixtape Business, and Wikipedia says Find My Babe was his sixth Apple Music Nigeria No. 1 of the year, tying Asake's record. This week he is on Headie One's Make Money.",
           "tracks": [
             {
-              "title": "Soh-Soh",
-              "link": "https://open.spotify.com/track/30nn36X7wfesAGAkvGero4"
+              "title": "Escaladizzy (with WAVE$TAR), 118 BPM",
+              "link": "https://open.spotify.com/track/78lEwmE6xpWtwHhS8D9Fw2"
             },
             {
-              "title": "After The Club",
-              "link": "https://open.spotify.com/track/5sy9yiJcr7XzxBMRdYeAcv"
+              "title": "BODY (danz) (CKay, Mavo)",
+              "link": "https://open.spotify.com/track/51WcemyU0PlssXhhsspBYh"
             },
             {
-              "title": "Trying Things",
-              "link": "https://open.spotify.com/track/5kR2eJal3foVQ48L1Dp4hh"
+              "title": "Make Money (Headie One, Mavo)",
+              "link": "https://open.spotify.com/track/7b3n5N8uzxRyEafzVCBoXk"
             }
           ]
         }
       },
-      "date": "2026-12-13",
+      "date": "2026-12-20",
       "items": [
         {
-          "artist": "Odeal",
-          "title": "Trying Things",
+          "artist": "Flavour",
+          "title": "Igwe",
           "kind": "track",
-          "note": "Five weeks in the UK Afrobeats top 20 up to last week, and a gentle 101 BPM. An easy sway to start the class.",
-          "source": "UK Official Afrobeats Chart, mixgraph.io",
-          "source_url": "https://www.officialcharts.com/charts/afrobeats-chart/20261206/",
-          "spotify_url": "https://open.spotify.com/track/5kR2eJal3foVQ48L1Dp4hh",
-          "link": "https://www.mixgraph.io/artists/odeal",
+          "note": "Out 11 December. BellaNaija hears Igbo highlife and Afrobeats with horn lines and rolling percussion, and calls it regal, celebratory and made for moving early. Good for the first steps of the class.",
+          "source": "BellaNaija",
+          "source_url": "https://www.bellanaija.com/2026/12/new-african-songs-teni-kwesi-arthur-major-league-djz/",
+          "spotify_url": "https://open.spotify.com/track/5tKu3S9M3Uw0cJG5MWKuvh",
+          "link": "https://notjustok.com/songs/ep/flavour-mmuo-spirituality-over-physicality/",
           "section": "Warm-Up",
-          "album": "unknown",
+          "album": "MMỤỌ (Spirituality Over Physicality)",
           "label": "unknown",
-          "country": "UK / Nigeria",
+          "country": "Nigeria",
           "year": "2026",
-          "genre": "Afro-fusion, R&B",
-          "bpm": "101",
+          "genre": "Highlife, Afrobeats",
+          "bpm": "unknown",
           "energy": 2,
-          "based_on": "metadata",
-          "art": "https://i.scdn.co/image/ab67616d0000b27314f4a3e90e0779e661558b36"
+          "based_on": "sources",
+          "art": "https://i.scdn.co/image/ab67616d0000b273e66f7a39189e20095ddfc60d"
+        },
+        {
+          "artist": "Mr Eazi",
+          "title": "Sugar Daddy",
+          "kind": "track",
+          "note": "Out 11 December. notJustOk says it samples Curura, a Colombian bullerengue song, and pairs West African melodies with Latin percussion. BellaNaija calls the percussion breezy.",
+          "source": "notJustOk, BellaNaija, OkayAfrica",
+          "source_url": "https://notjustok.com/songs/mr-eazi-sugar-daddy/",
+          "spotify_url": "https://open.spotify.com/track/6vikwtSo8Jz8yBfMVjXr69",
+          "link": "https://notjustok.com/songs/mr-eazi-sugar-daddy/",
+          "section": "Warm-Up",
+          "album": "Sugar Daddy (two-track single)",
+          "label": "Choplife Company, emPawa Africa",
+          "country": "Nigeria / Ghana",
+          "year": "2026",
+          "genre": "Afrobeats, dancehall, Latin fusion",
+          "bpm": "unknown",
+          "energy": 3,
+          "based_on": "sources",
+          "art": "https://i.scdn.co/image/ab67616d0000b2737e3f48e4e36aff112ae647b8"
+        },
+        {
+          "artist": "Mr P, Jux, Stonebwoy",
+          "title": "No Case",
+          "kind": "track",
+          "note": "Out 20 November, with a new video on 17 December. BellaNaija calls it an upbeat, breezy, feel-good anthem: Mr P sets a relaxed pace and Stonebwoy's patois bounce lifts the energy.",
+          "source": "BellaNaija",
+          "source_url": "https://www.bellanaija.com/2026/12/mr-p-no-case-juma-jux-stonebwoy/",
+          "spotify_url": "https://open.spotify.com/track/63T38IhLP4iseM4GVy2LiF",
+          "link": "https://www.bellanaija.com/2026/12/mr-p-no-case-juma-jux-stonebwoy/",
+          "section": "Warm-Up",
+          "album": "OG Forever",
+          "label": "unknown",
+          "country": "Nigeria / Tanzania / Ghana",
+          "year": "2026",
+          "genre": "Afrobeats, Afro-dancehall",
+          "bpm": "unknown",
+          "energy": 3,
+          "based_on": "sources",
+          "art": "https://i.scdn.co/image/ab67616d0000b273b896ece868f97be10a373104"
         },
         {
           "artist": "Ayra Starr, kwn",
           "title": "Amazing",
           "kind": "track",
-          "note": "Ten weeks on the UK Afrobeats chart, and notJustOk reports Ayra Starr has just topped the Afrobeats Power Ranking. Strong female voice at 104 BPM.",
-          "source": "UK Official Afrobeats Chart, notJustOk",
+          "note": "Kept from last week, one step later in the set. Still on the UK Afrobeats chart at No. 20 after ten weeks, and a strong female voice to start the build.",
+          "source": "UK Official Afrobeats Chart, songbpm.com",
           "source_url": "https://www.officialcharts.com/charts/afrobeats-chart/",
           "spotify_url": "https://open.spotify.com/track/5gW1KbtGBs7GTKYk95FXIJ",
           "link": "https://notjustok.com/news/ayra-starr-becomes-the-fourth-female-artist-to-top-the-afrobeats-power-ranking/",
-          "section": "Warm-Up",
+          "section": "Build",
           "album": "unknown",
           "label": "unknown",
           "country": "Nigeria / UK",
@@ -2436,51 +2476,11 @@
           "art": "https://i.scdn.co/image/ab67616d0000b2734457e5b19771c406c6edad32"
         },
         {
-          "artist": "Davido",
-          "title": "Already Falling",
-          "kind": "track",
-          "note": "Thirteen weeks in the UK Afrobeats top 20 up to last week, so the room will know it. 105 BPM nudges the tempo up before the build.",
-          "source": "UK Official Afrobeats Chart, songbpm.com",
-          "source_url": "https://www.officialcharts.com/charts/afrobeats-chart/20261206/",
-          "spotify_url": "https://open.spotify.com/track/3ozNRKWMwoVDoFSsamwJ5e",
-          "link": "https://songbpm.com/@davido",
-          "section": "Warm-Up",
-          "album": "unknown",
-          "label": "unknown",
-          "country": "Nigeria",
-          "year": "2026",
-          "genre": "Afrobeats",
-          "bpm": "105",
-          "energy": 3,
-          "based_on": "metadata",
-          "art": "https://i.scdn.co/image/ab67616d0000b2730e2b0b3bdb38eeddcf7481fe"
-        },
-        {
-          "artist": "Karole Kasita, Sheebah",
-          "title": "Bukutu",
-          "kind": "track",
-          "note": "OkayAfrica's best African songs of 2026 calls it a deliciously danceable record by two commanding women, and it went to No. 1. New to most UK rooms and a likely favourite.",
-          "source": "OkayAfrica",
-          "source_url": "https://www.okayafrica.com/the-best-african-songs-of-2026/1442527",
-          "spotify_url": "https://open.spotify.com/track/4VaKGSxUvs7niDDpAE3pHP",
-          "link": "https://www.okayafrica.com/the-best-african-songs-of-2026/1442527",
-          "section": "Build",
-          "album": "unknown",
-          "label": "unknown",
-          "country": "Uganda",
-          "year": "2026",
-          "genre": "Ugandan dancehall, Afropop",
-          "bpm": "100",
-          "energy": 3,
-          "based_on": "sources",
-          "art": "https://i.scdn.co/image/ab67616d0000b2739482a50056033fbf1aaf4aea"
-        },
-        {
           "artist": "Kidd Carder, BNXN",
           "title": "Oh My",
           "kind": "track",
-          "note": "notJustOk calls it a smooth, flirtatious Afrobeats song with catchy verses. Out 18 November and No. 8 on the UK Afrobeats chart for two weeks running.",
-          "source": "notJustOk",
+          "note": "Kept from last week, same section. Still No. 8 on the UK Afrobeats chart, and notJustOk called it smooth and flirtatious with catchy verses.",
+          "source": "UK Official Afrobeats Chart, notJustOk",
           "source_url": "https://notjustok.com/lyrics/oh-my-lyrics-by-kidd-carder-ft-bnxn/",
           "spotify_url": "https://open.spotify.com/track/4rF6m94AncOXU0XzEcRtvB",
           "link": "https://notjustok.com/lyrics/oh-my-lyrics-by-kidd-carder-ft-bnxn/",
@@ -2496,31 +2496,31 @@
           "art": "https://i.scdn.co/image/ab67616d0000b2735cad9ff8d94e5376d7a07589"
         },
         {
-          "artist": "BNXN",
-          "title": "If You Like",
+          "artist": "Mayorkun",
+          "title": "Home Training",
           "kind": "track",
-          "note": "Kept from last week, same spot in the set. Up to No. 2 on the UK Afrobeats chart after ten weeks, so the class can polish last week's steps.",
-          "source": "UK Official Afrobeats Chart",
-          "source_url": "https://www.officialcharts.com/charts/afrobeats-chart/",
-          "spotify_url": "https://open.spotify.com/track/6d4YQtaZ7M4WwoYiTC2U06",
-          "link": "https://www.officialcharts.com/charts/afrobeats-chart/",
+          "note": "Out 30 October. StyleRave calls it an upbeat, catchy Afrobeats track, with a title taken from a Nigerian saying about upbringing.",
+          "source": "StyleRave",
+          "source_url": "https://www.stylerave.com/tiwa-savage-african-baddie/",
+          "spotify_url": "https://open.spotify.com/track/2tL2WjiyLdH3aOLYweLaKC",
+          "link": "https://www.stylerave.com/tiwa-savage-african-baddie/",
           "section": "Build",
-          "album": "Still In Charge",
+          "album": "unknown",
           "label": "unknown",
           "country": "Nigeria",
           "year": "2026",
           "genre": "Afrobeats",
           "bpm": "unknown",
           "energy": 3,
-          "based_on": "metadata",
-          "art": "https://i.scdn.co/image/ab67616d0000b273c304f82b70048ac2b0d1b936"
+          "based_on": "sources",
+          "art": "https://i.scdn.co/image/ab67616d0000b2736327b9f01525f166208d8725"
         },
         {
           "artist": "Jux, Tiwa Savage, Shoday",
           "title": "TENSION",
           "kind": "track",
-          "note": "Out 27 November and new on the UK Afrobeats chart at No. 16. notJustOk calls it an upbeat Afrobeats and Bongo Flava collaboration, sung in English, Swahili, Pidgin and Yoruba, with Tiwa Savage in the middle of it.",
-          "source": "notJustOk",
+          "note": "Kept from last week, same section. New on the UK Afrobeats chart at No. 16. notJustOk calls it upbeat, sung in English, Swahili, Pidgin and Yoruba.",
+          "source": "notJustOk, UK Official Afrobeats Chart",
           "source_url": "https://notjustok.com/lyrics/tension-lyrics-by-jux-ft-tiwa-savage-shoday/",
           "spotify_url": "https://open.spotify.com/track/58TQadykSdC17KJjHAYE5u",
           "link": "https://notjustok.com/lyrics/tension-lyrics-by-jux-ft-tiwa-savage-shoday/",
@@ -2536,11 +2536,52 @@
           "art": "https://i.scdn.co/image/ab67616d0000b2739af9895bf8448009d439a704"
         },
         {
+          "artist": "FOLA, Olamide",
+          "title": "swagged out",
+          "kind": "track",
+          "note": "Out 10 December and picked by notJustOk, OkayAfrica and BellaNaija. OkayAfrica hears a deep, dark bassline that switches into an amapiano beat, and pitches it as a Detty December party track.",
+          "source": "OkayAfrica",
+          "source_url": "https://www.okayafrica.com/the-african-songs-you-need-to-hear-this-week/1443156",
+          "spotify_url": "https://open.spotify.com/track/1p3Soc1xfFdEr90DAloqEX",
+          "link": "https://notjustok.com/songs/fola-olamide-swagged-out/",
+          "section": "Pure Fire",
+          "album": "unknown",
+          "label": "unknown",
+          "country": "Nigeria",
+          "year": "2026",
+          "genre": "Street-pop, amapiano",
+          "bpm": "unknown",
+          "energy": 4,
+          "based_on": "sources",
+          "listen_for": "The switch into the amapiano beat, which OkayAfrica points out.",
+          "art": "https://i.scdn.co/image/ab67616d0000b273e23de916f180ad685426f888"
+        },
+        {
+          "artist": "Rema, BNYX",
+          "title": "TANZANIA",
+          "kind": "track",
+          "note": "Out 20 November and new on the UK Afrobeats chart at No. 4. notJustOk calls it a hypnotic, bass-heavy blend of Afrorave and trap, with hard-hitting production from BNYX.",
+          "source": "UK Official Afrobeats Chart, notJustOk",
+          "source_url": "https://www.officialcharts.com/charts/afrobeats-chart/",
+          "spotify_url": "https://open.spotify.com/track/2iz77djY2EC2swPRvRbFco",
+          "link": "https://notjustok.com/lyrics/tanzania-lyrics-by-rema-bnyx/",
+          "section": "Pure Fire",
+          "album": "E-Mortal Boy",
+          "label": "unknown",
+          "country": "Nigeria",
+          "year": "2026",
+          "genre": "Afrorave, trap",
+          "bpm": "unknown",
+          "energy": 4,
+          "based_on": "sources",
+          "art": "https://i.scdn.co/image/ab67616d0000b273782a7a03d4e6ee8f27bf76fb"
+        },
+        {
           "artist": "Olamide, FOLA",
           "title": "Jaiye",
           "kind": "track",
-          "note": "notJustOk calls it an infectious, feel-good anthem about enjoying life, with Olamide's street wordplay against FOLA's melodies. Out 16 November and now No. 6 on the UK Afrobeats chart.",
-          "source": "notJustOk",
+          "note": "Kept from last week in the peak. Holding at No. 6 on the UK Afrobeats chart, and notJustOk calls it an infectious, feel-good anthem about enjoying life.",
+          "source": "notJustOk, UK Official Afrobeats Chart",
           "source_url": "https://notjustok.com/lyrics/jaiye-lyrics-by-olamide-ft-fola/",
           "spotify_url": "https://open.spotify.com/track/44ymppaLcjHZmRDqlojZbL",
           "link": "https://notjustok.com/lyrics/jaiye-lyrics-by-olamide-ft-fola/",
@@ -2556,243 +2597,222 @@
           "art": "https://i.scdn.co/image/ab67616d0000b273f004fdb499658fce0045bbeb"
         },
         {
-          "artist": "Tyla",
-          "title": "CHANEL",
+          "artist": "Headie One, Mavo",
+          "title": "Make Money",
           "kind": "track",
-          "note": "The No. 1 song of Billboard's 2026 year-end U.S. Afrobeats chart, with 24 weeks at the top. Stereogum describes a popping, skittering beat and a hypnotic hook, at 115 BPM.",
-          "source": "Billboard year-end coverage via search, Stereogum, mixgraph.io",
-          "source_url": "https://allafrica.com/stories/202612020064.html",
-          "spotify_url": "https://open.spotify.com/track/4VxTzYm00mg82MuoT35Ja7",
-          "link": "https://en.wikipedia.org/wiki/Chanel_(Tyla_song)",
+          "note": "Out 18 December. OkayAfrica hears amapiano mixed with techno and calls it distinct and addictive, with a relentless drive. notJustOk pairs Headie One's UK rap with Mavo's melodies.",
+          "source": "OkayAfrica, notJustOk",
+          "source_url": "https://www.okayafrica.com/the-african-songs-you-need-to-hear-this-week/1443156",
+          "spotify_url": "https://open.spotify.com/track/7b3n5N8uzxRyEafzVCBoXk",
+          "link": "https://notjustok.com/songs/headie-one-mavo-make-money/",
           "section": "Pure Fire",
           "album": "unknown",
           "label": "unknown",
-          "country": "South Africa",
-          "year": "2025",
-          "genre": "Afropop, amapiano-pop",
-          "bpm": "115",
-          "energy": 4,
-          "based_on": "sources",
-          "art": "https://i.scdn.co/image/ab67616d0000b273c67cc9596a3252490933e2f9"
-        },
-        {
-          "artist": "Njelic, Sam Deep, De Mthuda",
-          "title": "Confidence",
-          "kind": "track",
-          "note": "OkayAfrica calls it part wedding jam, part pre-party track, and the strongest case for self-love in amapiano this year. Log-drum territory at 113 BPM.",
-          "source": "OkayAfrica",
-          "source_url": "https://www.okayafrica.com/the-best-amapiano-songs-right-now/1441160",
-          "spotify_url": "https://open.spotify.com/track/6XVqNnSoXJXoelXfbniybg",
-          "link": "https://songbpm.com/@njelic",
-          "section": "Pure Fire",
-          "album": "unknown",
-          "label": "unknown",
-          "country": "South Africa",
-          "year": "2026",
-          "genre": "amapiano",
-          "bpm": "113",
-          "energy": 4,
-          "based_on": "sources",
-          "art": "https://i.scdn.co/image/ab67616d0000b273f48ecea16f45468ec5810682"
-        },
-        {
-          "artist": "Mejja, Fik Fameica",
-          "title": "Siaka",
-          "kind": "track",
-          "note": "OkayAfrica says the #SiakaChallenge, a chest-led dance started by a group of Kenyan women, spread well beyond East Africa. The official video had close to 12 million YouTube views within about four months.",
-          "source": "OkayAfrica",
-          "source_url": "https://www.okayafrica.com/the-siaka-siaka-girls-made-the-song-move-and-want-the-moment-to-last/1439488",
-          "spotify_url": "https://open.spotify.com/track/0aJb7gWWz2HbI0GB3kq6vP",
-          "link": "https://www.okayafrica.com/the-siaka-siaka-girls-made-the-song-move-and-want-the-moment-to-last/1439488",
-          "section": "Pure Fire",
-          "album": "Mtoto Wa Khadija",
-          "label": "unknown",
-          "country": "Kenya / Uganda",
-          "year": "2026",
-          "genre": "Kenyan pop, East African dance",
-          "bpm": "unknown",
-          "energy": 5,
-          "based_on": "sources",
-          "listen_for": "The #SiakaChallenge: look straight ahead and pop the chest on the hook. OkayAfrica says many women took it as a show of body confidence.",
-          "art": "https://i.scdn.co/image/ab67616d0000b273cc4a76fbc457801c85de96a5"
-        },
-        {
-          "artist": "Peruzzi, Zlatan, Shoday",
-          "title": "INFERNO",
-          "kind": "track",
-          "note": "Kept from last week in the peak. Still No. 5 on the UK Afrobeats chart, with Zlatan's high-energy rap and a choir behind the hook.",
-          "source": "notJustOk, UK Official Afrobeats Chart",
-          "source_url": "https://notjustok.com/songs/peruzzi-zlatan-shoday-inferno/",
-          "spotify_url": "https://open.spotify.com/track/3FCIOA44iYIDsjDNeXthc1",
-          "link": "https://notjustok.com/songs/peruzzi-zlatan-shoday-inferno/",
-          "section": "Pure Fire",
-          "album": "unknown",
-          "label": "unknown",
-          "country": "Nigeria",
-          "year": "2026",
-          "genre": "Afrobeats, street-pop",
-          "bpm": "unknown",
-          "energy": 5,
-          "based_on": "sources",
-          "art": "https://i.scdn.co/image/ab67616d0000b273afcbaf6af8fd000ae60ecd92"
-        },
-        {
-          "artist": "Burna Boy",
-          "title": "Bigger",
-          "kind": "track",
-          "note": "Kept from last week. Burna Boy's GTA VI song was No. 1 last week and sits at No. 3 now, three weeks in.",
-          "source": "UK Official Afrobeats Chart",
-          "source_url": "https://www.officialcharts.com/charts/afrobeats-chart/",
-          "spotify_url": "https://open.spotify.com/track/0wK8ZH0T9lvGiM3AaQDoah",
-          "link": "https://notjustok.com/songs/burna-boy-grand-theft-auto-vi-bigger/",
-          "section": "Pure Fire",
-          "album": "Grand Theft Auto VI: The Album",
-          "label": "unknown",
-          "country": "Nigeria",
-          "year": "2026",
-          "genre": "Afrobeats",
-          "bpm": "unknown",
-          "energy": 4,
-          "based_on": "metadata",
-          "art": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d"
-        },
-        {
-          "artist": "Blaqbonez, Asake",
-          "title": "IKEBE 3000",
-          "kind": "track",
-          "note": "Back at No. 1 on the UK Afrobeats chart after ten weeks, so it stays at the top of the class. Punchy percussion and repeated vocal phrases the room can shout back.",
-          "source": "notJustOk, UK Official Afrobeats Chart",
-          "source_url": "https://notjustok.com/songs/blaqbonez-asake-ikebe-3000/",
-          "spotify_url": "https://open.spotify.com/track/6MFuUHqRLqMoZ1cQf3s6bY",
-          "link": "https://notjustok.com/songs/blaqbonez-asake-ikebe-3000/",
-          "section": "Pure Fire",
-          "album": "NOMADINHO: 4TH PRIME",
-          "label": "unknown",
-          "country": "Nigeria",
-          "year": "2026",
-          "genre": "Afrobeats",
-          "bpm": "unknown",
-          "energy": 5,
-          "based_on": "sources",
-          "listen_for": "The repeated vocal phrases are made for the room to shout back.",
-          "art": "https://i.scdn.co/image/ab67616d0000b2735b0c4d36cbfcc71816349bc3"
-        },
-        {
-          "artist": "Darkoo, FOLA",
-          "title": "Whiskey",
-          "kind": "track",
-          "note": "Out 26 November and straight in at No. 9 last week. Artistrack calls it a smooth late-night single that stays away from a club tempo, which suits stretching.",
-          "source": "Artistrack",
-          "source_url": "https://artistrack.com/darkoo-fola-whiskey/",
-          "spotify_url": "https://open.spotify.com/track/02738G92Zhe8W7iCVxyVgY",
-          "link": "https://notjustok.com/songs/darkoo-fola-whiskey/",
-          "section": "Cool-Down",
-          "album": "unknown",
-          "label": "Ditto Label Services (distribution)",
           "country": "UK / Nigeria",
           "year": "2026",
-          "genre": "Afrobeats, R&B",
+          "genre": "Afroswing, amapiano, techno",
           "bpm": "unknown",
-          "energy": 2,
+          "energy": 4,
           "based_on": "sources",
-          "art": "https://i.scdn.co/image/ab67616d0000b2732829c03f5a7953aff11f28b2"
+          "art": "https://i.scdn.co/image/ab67616d0000b273b8ec9f300cad1bf1e464f18a"
         },
         {
-          "artist": "Tempoe, Omah Lay, Victony",
-          "title": "LISTEN TO MY VOICE",
+          "artist": "Teni, Timaya",
+          "title": "Whine Am",
           "kind": "track",
-          "note": "Brand new on 11 December. notJustOk calls it reflective but infectious, with soulful melodies from Omah Lay and Victony. A warm way to close.",
-          "source": "notJustOk",
-          "source_url": "https://notjustok.com/songs/tempoe-omah-lay-victony-listen-to-my-voice/",
-          "spotify_url": "https://open.spotify.com/track/6oPxzXNPMY7VjNbYLVkMLZ",
-          "link": "https://notjustok.com/songs/tempoe-omah-lay-victony-listen-to-my-voice/",
+          "note": "Out 11 December on the Diwali Riddim. OkayAfrica says it was made for sweating on the dance floor, and BellaNaija hears an instant party pulse. A woman leads it, with Timaya along for the ride.",
+          "source": "OkayAfrica, BellaNaija",
+          "source_url": "https://www.okayafrica.com/the-african-songs-you-need-to-hear-this-week/1442915",
+          "spotify_url": "https://open.spotify.com/track/5lwndk3Nh38L9Ake3QdyPh",
+          "link": "https://www.okayafrica.com/the-african-songs-you-need-to-hear-this-week/1442915",
+          "section": "Pure Fire",
+          "album": "Party Pack",
+          "label": "unknown",
+          "country": "Nigeria",
+          "year": "2026",
+          "genre": "Afro-dancehall",
+          "bpm": "unknown",
+          "energy": 5,
+          "based_on": "sources",
+          "listen_for": "The Diwali Riddim, the early-2000s dancehall beat it is built on.",
+          "art": "https://i.scdn.co/image/ab67616d0000b2735e1ca93143d30b6d34a336a2"
+        },
+        {
+          "artist": "Uncle Waffles, Skillibeng, Ice Beats Slide",
+          "title": "BADDIE",
+          "kind": "track",
+          "note": "Out 18 December. OkayAfrica says the gqom production lets you know what time it is from the first second, and calls it a mighty, all-conquering anthem. Uncle Waffles, the Eswatini-born DJ, co-produced it with Ice Beats Slide.",
+          "source": "OkayAfrica",
+          "source_url": "https://www.okayafrica.com/the-african-songs-you-need-to-hear-this-week/1443156",
+          "spotify_url": "https://open.spotify.com/track/28d0MATLzjwtSStTzNyQs5",
+          "link": "https://www.okayafrica.com/the-african-songs-you-need-to-hear-this-week/1443156",
+          "section": "Pure Fire",
+          "album": "unknown",
+          "label": "unknown",
+          "country": "Eswatini / South Africa / Jamaica",
+          "year": "2026",
+          "genre": "Gqom, Afro-dancehall",
+          "bpm": "unknown",
+          "energy": 5,
+          "based_on": "sources",
+          "art": "https://i.scdn.co/image/ab67616d0000b2738484017cb0b8ff206d2af220"
+        },
+        {
+          "artist": "Major League DJz, MAPS, Lesgo 966",
+          "title": "Zonke Bonke",
+          "kind": "track",
+          "note": "Out 11 December. BellaNaija calls it the highest-energy song on its weekly list, with driving percussion and hypnotic grooves made for dance floors. A big finish before the cool-down.",
+          "source": "BellaNaija",
+          "source_url": "https://www.bellanaija.com/2026/12/new-african-songs-teni-kwesi-arthur-major-league-djz/",
+          "spotify_url": "https://open.spotify.com/track/1Ru6apHsuxv5VJM6JgeGrB",
+          "link": "https://www.bellanaija.com/2026/12/new-african-songs-teni-kwesi-arthur-major-league-djz/",
+          "section": "Pure Fire",
+          "album": "unknown",
+          "label": "unknown",
+          "country": "South Africa",
+          "year": "2026",
+          "genre": "Afro-house",
+          "bpm": "unknown",
+          "energy": 5,
+          "based_on": "sources",
+          "art": "https://i.scdn.co/image/ab67616d0000b273aea03ad54be69d87ec7137f1"
+        },
+        {
+          "artist": "Tiwa Savage",
+          "title": "African Baddie",
+          "kind": "track",
+          "note": "Out 30 October, with a new video on 16 December. StyleRave says it is softer than the title suggests, with a gradual build behind Tiwa's voice. BellaNaija calls it a celebration of confidence and owning your space.",
+          "source": "StyleRave, BellaNaija",
+          "source_url": "https://www.bellanaija.com/2026/12/tiwa-savage-african-baddie-music-video/",
+          "spotify_url": "https://open.spotify.com/track/6j6BUfZgqVTq7edXZuq4mG",
+          "link": "https://www.bellanaija.com/2026/12/tiwa-savage-african-baddie-music-video/",
           "section": "Cool-Down",
           "album": "unknown",
           "label": "unknown",
           "country": "Nigeria",
           "year": "2026",
-          "genre": "Afrobeats, Afro-fusion",
+          "genre": "Afropop",
           "bpm": "unknown",
           "energy": 2,
           "based_on": "sources",
-          "art": "https://i.scdn.co/image/ab67616d0000b27303c8c1f6789a28b3316c50e2"
+          "art": "https://i.scdn.co/image/ab67616d0000b273ac43baf11170d25a6cb9e26b"
+        },
+        {
+          "artist": "Simi, Olamide",
+          "title": "Together",
+          "kind": "track",
+          "note": "Out 27 November. BellaNaija calls it a slower, warm, affectionate duet with honeyed vocals, low-tempo and easygoing. Good for the final stretch.",
+          "source": "BellaNaija",
+          "source_url": "https://www.bellanaija.com/2026/12/new-african-songs-teni-kwesi-arthur-major-league-djz/",
+          "spotify_url": "https://open.spotify.com/track/6WvGvQv1wh2S1N4nABtsvL",
+          "link": "https://www.bellanaija.com/2026/12/new-african-songs-teni-kwesi-arthur-major-league-djz/",
+          "section": "Cool-Down",
+          "album": "unknown",
+          "label": "unknown",
+          "country": "Nigeria",
+          "year": "2026",
+          "genre": "Afropop",
+          "bpm": "unknown",
+          "energy": 1,
+          "based_on": "sources",
+          "art": "https://i.scdn.co/image/ab67616d0000b2737ed7317f64135bf1f1171f5e"
         }
       ],
-      "volume": 2,
-      "intro": "Afro Heat, week two. Four of last week's big ones stay so the class can lock in the steps, and the rest is new: Olamide and FOLA's Jaiye, Jux and Tiwa Savage's Tension, and a Sam Deep amapiano moment. Our routine record is Siaka, the Kenyan song a group of women turned into a body-confidence dance challenge.",
+      "volume": 3,
+      "intro": "Afro Heat, week three, and Detty December is here. Four songs stay from last week so the class can keep the steps, and the rest are new: Teni and Timaya's Whine Am, Uncle Waffles' BADDIE, and a hard Afro-house closer from Major League DJz. Mavo is our Artist to Watch.",
       "sources_checked": [
         {
           "name": "UK Official Afrobeats Chart",
           "ok": true,
-          "note": "this week's chart (13 to 19 Dec) and last week's (6 to 12 Dec), top 20 each"
+          "note": "Both the main page and the 20 December URL still show the 13 to 19 December chart, so this week's chart wasn't up yet. Used that top 20: Rema's TANZANIA new at No. 4, Jaiye at No. 6, Oh My at No. 8, TENSION at No. 16, Amazing at No. 20."
         },
         {
           "name": "notJustOk",
           "ok": true,
-          "note": "homepage new music for the week of 13 Dec, plus song and lyric pages for Jaiye, Oh My, Tension, Hello, Sugar Daddy, swagged out and Listen To My Voice"
+          "note": "Best New Music for the week of 20 December, plus pages for swagged out, Make Money, Sugar Daddy, Hello, December, the MOTION I EP and TANZANIA."
         },
         {
           "name": "OkayAfrica",
           "ok": true,
-          "note": "The Best African Songs of 2026 (2 Dec), The Best Amapiano Songs Right Now (28 Oct), the Siaka challenge feature (7 Sep). The newest weekly 'songs you need to hear' I could find was from 16 Oct, so nothing from it made the set"
+          "note": "Weekly 'African Songs You Need to Hear This Week' columns from 18 December and 11 December, and the amapiano list from 28 October."
         },
         {
-          "name": "Billboard U.S. Afrobeats Songs",
-          "ok": false,
-          "note": "chart page returned 402 Payment Required; I used search-result coverage of the 2026 year-end chart instead"
-        },
-        {
-          "name": "Billboard Africa",
-          "ok": false,
-          "note": "not reached this week, ran out of time after the main charts"
+          "name": "BellaNaija music",
+          "ok": true,
+          "note": "'10 New African Songs to Play This Week' (15 December), the Mr P No Case video post (17 December) and the Tiwa Savage African Baddie video post."
         },
         {
           "name": "Music In Africa",
           "ok": true,
-          "note": "Top amapiano songs of 2026, but it reads as an early-2026 list and none of its picks were new enough"
+          "note": "December news: Mas Musiq and Scotts Maphuma's Staan & Kyk EP, Vigro Deep's EP, Mr Eazi's new single. No song lists this month. Staan & Kyk is described as slow and atmospheric with tracks over six minutes, so it didn't suit the class."
+        },
+        {
+          "name": "The Native",
+          "ok": true,
+          "note": "Homepage readable but mostly undated. No NATIVE Selects for December showing. Best New Music listed Tiwa Savage and Skepta's On The Low, which I didn't follow up."
+        },
+        {
+          "name": "StyleRave",
+          "ok": true,
+          "note": "30 October roundup describing Tiwa Savage's African Baddie as softer, with a gradual build, and Mayorkun's Home Training as upbeat and catchy."
+        },
+        {
+          "name": "Billboard Africa",
+          "ok": false,
+          "note": "africa.billboard.com redirects to billboard.com. Didn't follow it this week."
+        },
+        {
+          "name": "Billboard U.S. Afrobeats Songs",
+          "ok": false,
+          "note": "Not checked directly. The chart page returned 402 last week and only truncated old chart pages came up in search."
+        },
+        {
+          "name": "Pulse Nigeria",
+          "ok": true,
+          "note": "Seen only through search: background on Mavo's 2025 breakout. No December music lists read."
+        },
+        {
+          "name": "Afrocritik",
+          "ok": false,
+          "note": "Not checked this week."
         },
         {
           "name": "Official Charts Afrobeats news",
-          "ok": true,
-          "note": "readable, but the page only shows older articles with no dates"
-        },
-        {
-          "name": "Artistrack",
-          "ok": true,
-          "note": "release details for Darkoo and FOLA's Whiskey"
-        },
-        {
-          "name": "Revolt",
-          "ok": true,
-          "note": "profile of Odeal for Artist to Watch"
-        },
-        {
-          "name": "BellaNaija, Pulse Nigeria, The Native, Afrocritik",
           "ok": false,
-          "note": "not checked directly this week; only seen in passing in search results"
+          "note": "Not checked this week."
         },
         {
           "name": "Apple Music Nigeria and South Africa Top 100, Spotify Afro Hits and Amapiano Grooves",
           "ok": false,
-          "note": "not checked this week"
+          "note": "Not checked this week."
+        },
+        {
+          "name": "Wikipedia",
+          "ok": true,
+          "note": "Mavo's biography for Artist to Watch."
+        },
+        {
+          "name": "Artistrack, Afromixx, NaijaSabi (via search)",
+          "ok": true,
+          "note": "Reviews of Seyi Vibez's Back 2 U. Afromixx calls it a slow, vocal-led R&B song, so I left it out."
         },
         {
           "name": "mixgraph.io",
           "ok": true,
-          "note": "BPMs for Tyla's CHANEL and Odeal's Trying Things; no page for FOLA's new songs, Kidd Carder, Darkoo or NO11"
+          "note": "Artist pages for Rema, FOLA, Tiwa Savage, Uncle Waffles, Mr Eazi, Teni and Mavo. None list this week's new songs. Gave 118 BPM for Mavo's Escaladizzy."
         },
         {
           "name": "songbpm.com",
           "ok": true,
-          "note": "artist pages gave BPMs for Confidence, Bukutu, Amazing, Already Falling and attention!; direct track URLs return 404"
+          "note": "Artist pages for Rema, Seyi Vibez, Kidd Carder, Mayorkun and Major League DJz. None of this week's tracks are listed yet. Amazing's 104 BPM comes from last week's check."
         },
         {
           "name": "tunebat.com",
-          "ok": true,
-          "note": "searched through results only; no entries for this week's new tracks"
+          "ok": false,
+          "note": "Not checked this week. The other two BPM sites had nothing for December releases."
         }
       ],
-      "weekly_playlist_url": "https://open.spotify.com/playlist/4akVGWH8occeucI4xnGIkG",
+      "weekly_playlist_url": "https://open.spotify.com/playlist/5Zva5kt3VuEiv6XOJRotQu",
       "playlist_url": "https://open.spotify.com/playlist/03VGOVHAnSk9QnOBk1yrrf"
     }
   }
