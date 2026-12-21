@@ -1245,9 +1245,24 @@ dialog#pl[open]{display:flex}
 .sitefoot a{color:var(--text);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .sitefoot a:hover{text-decoration-thickness:2px}
 .learnmode .sitefoot{padding-left:clamp(20px,4vw,64px);padding-right:clamp(20px,4vw,64px)}
+/* Embed view (?embed): just the Music Learning content, for use inside another site */
+html.embed header, html.embed .controls, html.embed footer.sitefoot{display:none!important}
+html.embed body{padding-top:0}
 </style>
 </head>
 <body>
+<script>
+/* Embed view: ?embed shows only Music Learning, tells the parent page its height, and opens outside links in the full window. */
+(function(){
+  if (!/[?&]embed\b/.test(location.search)) return;
+  document.documentElement.classList.add("embed");
+  if (!location.hash.startsWith("#learn")) history.replaceState(null, "", location.pathname + location.search + "#learn");
+  const send = () => parent.postMessage({wlEmbedHeight: document.documentElement.scrollHeight}, "*");
+  addEventListener("load", send); addEventListener("resize", send);
+  new ResizeObserver(send).observe(document.documentElement);
+  document.addEventListener("click", e => { const a = e.target.closest("a[href]"); if (a && a.target !== "_blank" && /^https?:/.test(a.href) && new URL(a.href).origin !== location.origin) a.target = "_blank"; }, true);
+})();
+</script>
 <header>
   <h1><a href="./" id="home" aria-label="Weekly Lists, back to start">Weekly Lists</a> <span id="subtitle"></span></h1>
   <div class="mast-side"><p class="dateline" id="dateline"></p><div class="stats" id="stats"></div></div>
