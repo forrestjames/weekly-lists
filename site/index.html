@@ -1538,7 +1538,7 @@ function renderLearning() {
   learnTheme(p);
   if (!p) {
     main.innerHTML = `<div class="learn lv lv-b">
-      <div class="learn-head"><h2>${document.documentElement.classList.contains("embed") ? "Ed<span>Tech</span>" : "Music<span>Learning</span>"}</h2>
+      <div class="learn-head"><h2>${document.documentElement.classList.contains("embed") ? "Music<span>Tech</span>" : "Music<span>Learning</span>"}</h2>
         <p>${document.documentElement.classList.contains("embed") ? "Playable web instruments, Max for Live devices and tools for learning music, all made by Forrest James. Try them, take them apart, and use them in your own music. Start with The Composition Office, quick feedback on GCSE music compositions." : "Instruments, devices and experiments by Forrest James. Play them, take them apart, and use them in your own music."}</p></div>
       <div class="lgrid">${LEARN.map((x, n) => { const bg = hex(x.bg) || "#222", acc0 = hex(x.accent) || "#f2b100", acc = (onColour(acc0) === "#ffffff" && parseInt(acc0.slice(1, 3), 16) < 60) ? "#e9e2d4" : acc0, ink = hex(x.ink) || (onColour(bg) === "#141414" ? "#141414" : "#f3ead6");
         return `<a class="lc" href="#learn/${esc(x.id)}" style="--tbg:${bg};--tacc:${acc};--tink:${ink}">
