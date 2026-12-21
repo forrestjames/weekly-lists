@@ -1,0 +1,88 @@
+{
+  "list": "pitchfork",
+  "date": "2026-12-21",
+  "items": [
+    {
+      "artist": "nowhere else to be",
+      "title": "nowhere else to be",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/0i6eir1WVbcTXYq5TfbpPy",
+      "tags": [
+        "indie rock",
+        "guitar"
+      ],
+      "note": "Pitchfork 7.9, the top new score of the week. It's the debut from an enigmatic Canadian duo, and Ian Cohen calls it ambitious and meticulously crafted, with echoes of two decades of indie rock classics. Out December 4.",
+      "source": "Pitchfork (via B-Side Guys)",
+      "source_url": "https://bsideguys.com/releases/nowhere-else-to-be-nowhere-else-to-be/"
+    },
+    {
+      "artist": "Oklou & ROB",
+      "title": "In Waves (Original Soundtrack)",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/2GIrthQ8FcBeNKLrXpwayO",
+      "tags": [
+        "soundtrack",
+        "electronic",
+        "ambient"
+      ],
+      "note": "Pitchfork 7.6. This is Oklou's first film score, written with the French composer ROB for the animated surf film In Waves. It has 22 tracks and came out December 11, the day the film hit Netflix.",
+      "source": "Pitchfork (via B-Side Guys)",
+      "source_url": "https://bsideguys.com/releases/oklou-in-waves/"
+    },
+    {
+      "artist": "Vanishing Twin",
+      "title": "Archives",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/4Ljv5I3EQtAZtSw0wZxkob",
+      "tags": [
+        "psych-pop",
+        "experimental"
+      ],
+      "note": "Pitchfork 7.6. Their fifth album was made remotely, with the members now split between France and England. Pitchfork says the leisurely tinkering \"yields sprawling, enchanting psych-pop songs.\" Out October 2.",
+      "source": "Pitchfork (via B-Side Guys)",
+      "source_url": "https://bsideguys.com/releases/vanishing-twin-archives/"
+    },
+    {
+      "artist": "Cameron Winter & Dave Harrington",
+      "title": "Heavy Metal Redux (Harrington Dub)",
+      "kind": "album",
+      "link": "https://maximumoverdub.bandcamp.com/album/heavy-metal-redux-harrington-dub",
+      "tags": [
+        "dub",
+        "remix",
+        "experimental"
+      ],
+      "note": "Pitchfork 7.5. Darkside's Dave Harrington rebuilt the Geese singer's solo album Heavy Metal from its stems and soaked it in space echo. He calls it \"half prank, half gesture of honor.\" It's Bandcamp only, out December 2.",
+      "source": "Pitchfork (via B-Side Guys)",
+      "source_url": "https://bsideguys.com/releases/cameron-winter-dave-harrington-heavy-metal-redux/"
+    },
+    {
+      "artist": "Yuma Koda",
+      "title": "Amid Kinos",
+      "kind": "album",
+      "link": "https://yumakoda.bandcamp.com/album/amid-kinos",
+      "tags": [
+        "jazz",
+        "ambient",
+        "neo-classical"
+      ],
+      "note": "Pitchfork 7.4. This debut by a Japanese film composer mixes jazz, ambient, downtempo and musique concrète, inspired by growing up in his father's independent cinema. Mei Semones, Yuma Abe and Shun Ishiwaka all play on it. Out October 2.",
+      "source": "Pitchfork (via B-Side Guys)",
+      "source_url": "https://bsideguys.com/releases/yuma-koda-amid-kinos/"
+    },
+    {
+      "artist": "Tyondai Braxton",
+      "title": "Splayed Werks",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/3gralcjkI8QCnIgCmlJ6RP",
+      "tags": [
+        "electronic",
+        "electroacoustic",
+        "experimental"
+      ],
+      "note": "Pitchfork 6.9, so it's a mixed review. His fifth solo album runs over 70 minutes of electronic pieces he worked on from 2018 to 2025, and Pitchfork says it still feels tied to rock and classical music. Out August 21 on Erased Tapes.",
+      "source": "Pitchfork (via Metacritic)",
+      "source_url": "https://www.metacritic.com/publication/pitchfork/"
+    }
+  ]
+}
