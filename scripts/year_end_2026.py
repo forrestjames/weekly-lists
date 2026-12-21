@@ -1839,6 +1839,140 @@ src("atlantic", "The Atlantic (Spencer Kornhaber)", "https://www.yearendlists.co
 10|Neil Young and the Chrome Hearts|Second Song
 """)
 
+src("nme", "NME", "https://www.nme.com/lists/end-of-year/best-albums-2026-3979017", "albums", 50, """
+|Snail Mail|Ricochet
+|chalk|crystalpunk
+|Silica Gel|Ballad of You
+|xaviersobased|xavier
+|Vince Staples|Cry Baby
+|Dry Cleaning|Secret Love
+|Aldous Harding|Train on the Island
+|Gorillaz|The Mountain
+|The Strokes|Reality Awaits
+|Static Dress|Injury Episode
+|Six Sex|Ultra
+|Liim|A Sunflower Garden in Harlem Is Hard to Find
+|My New Band Believe|My New Band Believe
+|Swim Deep|Hum
+|Yard Act|You're Gonna Need a Little Music
+|Gurriers|Nobody's Coming to Save You
+|BTS|Arirang
+|Chxrry|U Me & My Ego
+|Ravyn Lenae|Blue Island
+|Chanel Beads|Your Day Will Come
+|Man/Woman/Chainsaw|Cannonball
+|Gilla Band|Pugnello
+|Grace Ives|Girlfriend
+|Rachel Chinouriri|I Think I Spoke Too Soon
+|Adult DVD|Adult DVD
+|Lime Garden|Maybe Not Tonight
+|Fcukers|Ö
+|Elmiene|Sounds For Someone
+|Haute & Freddy|Big Disgrace
+|RAYE|This Music May Contain Hope
+|300SkullsAndCounting & Jenny Sparks|This Is Spa Town!
+|@|Autosmile
+|Westside Cowboy|It Goes On
+|Ceebo|Bloccstar
+|Mandy, Indiana|URGH
+|Kelela|New Avatar
+|Robyn|Sexistential
+|Ayra Starr|Starrgirl
+|Cameron Winter|Live at Carnegie Hall
+|PISS|you made me / skin on linen
+|Slayyyter|WOR$T GIRL IN AMERICA
+|Nia Archives|Emotional Junglist
+|Charli XCX|Music, Fashion, Film
+|This Is Lorelei|The Singer in My Band
+|Fontaines D.C.|Dopamine Chamber
+|Madonna|Confessions II
+|Phoebe Bridgers|Lost Weekend
+|underscores|U
+|Olivia Rodrigo|You Seem Pretty Sad for a Girl So in Love
+|Tinashe|Popstar
+""", note="The page shows no rank numbers, so entries are unranked. The page lists the artist for My New Band Believe oddly; entered under the band's own name.")
+
+src("clash", "Clash", "https://www.clashmusic.com/features/albums-of-the-year-2026/", "albums", 60, """
+60|HAAi|DIGITiSE
+59|Amelie Lens|AURA
+58|Keo|Put A Smile On For Me
+57|Jessie Ware|Superbloom
+56|Ayra Starr|Starrgirl
+55|Nia Archives|Emotional Junglist
+54|Finn Wolfhard|Fire From The Hip
+53|Sideshow|Tigray Funk
+52|Lime Garden|Maybe Not Tonight
+51|Moses Boyd|Songs For Sinners
+50|Erykah Badu & The Alchemist|Before The World Blows
+49|Sophia Stel|the greatest album of all time
+48|Bleachers|everyone for ten minutes
+47|Thundercat|Distracted
+46|fakemink|Terrified
+45|Paul McCartney|The Boys Of Dungeon Lane
+44|Skepta|The Fork & The Knife
+43|Knats|A Great Day In Newcastle
+42|Angine de Poitrine|Vol.II
+41|Iceage|For Love of Grace & the Hereafter
+40|Converge|Love Is Not Enough
+39|Beatrice M|Sinking
+38|The Avalanches|No Bad Memories
+37|ADÉLA|PRIMA
+36|Joe James|The Ends, Never Ends
+35|Aldous Harding|Train on the Island
+34|Beth Orton|The Ground Above
+33|300SkullsAndCounting & Jenny Sparks|This Is Spa Town!
+32|Actress|Radical Frame
+31|Westside Cowboy|It Goes On
+30|L'Rain|Fata Morgana
+29|This Is Lorelei|The Singer in My Band
+28|K Wata|Give You Space
+27|Ryan Beatty|Sweet Fortune
+26|Fcukers|Ö
+25|Troye Sivan|She's the Best
+24|Dry Cleaning|Secret Love
+23|My New Band Believe|My New Band Believe
+22|Grace Ives|Girlfriend
+21|PISS|you made me / skin on linen
+20|Madonna|Confessions II
+19|Slayyyter|WOR$T GIRL IN AMERICA
+18|Dawuna|Love's Arp
+17|Phoebe Bridgers|Lost Weekend
+16|Radie Peat|No Human Tongue Can Tell
+15|Tara Clerkin Trio|Somewhere Good
+14|Boards of Canada|Inferno
+13|Genesis Owusu|Redstar Wu & The Worldwide Scourge
+12|Fontaines D.C.|Dopamine Chamber
+11|Tinashe|Popstar
+10|Charli XCX|Music, Fashion, Film
+9|Olivia Rodrigo|You Seem Pretty Sad for a Girl So in Love
+8|@|Autosmile
+7|Space Afrika|Quiet Storm
+6|Alewya|Zero
+5|Vince Staples|Cry Baby
+4|GENA|The Pleasure Is Yours
+3|Shy One|Mali
+2|Kelela|New Avatar
+1|underscores|U
+""", note="Entry 10 is a pair of Charli XCX releases; only Music, Fashion, Film is entered.")
+
+src("ringer", "The Ringer", "https://www.theringer.com/2026/12/09/music/best-albums-2026-top-10-charli-xcx-phoebe-bridgers-tinashe", "albums", 15, """
+1|Charli XCX|Music, Fashion, Film
+2|Phoebe Bridgers|Lost Weekend
+3|Slayyyter|WOR$T GIRL IN AMERICA
+4|Tinashe|Popstar
+5|Jess Williamson|A Mile South of Heaven
+6|Ratboys|Singin' to an Empty Chair
+7|underscores|U
+8|Vince Staples|Cry Baby
+9|The Avalanches|No Bad Memories
+10|Nia Archives|Emotional Junglist
+|Lex Walton|Ultimate Love Forever
+|Kelela|New Avatar
+|Olivia Rodrigo|You Seem Pretty Sad for a Girl So in Love
+|Oso Oso|An Exchange of Information
+|Feeble Little Horse|Bitknot
+""", note="Top 10 ranked, plus five unranked honorable mentions.")
+
 # ---- songs --------------------------------------------------------------
 src("stereogum-s", "Stereogum", "https://stereogum.com/2523504/the-50-best-songs-of-2026/lists/year-in-review/2026-in-review/", "songs", 50, """
 1|L'Rain|soulless cycle
@@ -2056,11 +2190,222 @@ src("pitchfork-s", "Pitchfork", "https://ondarock.com/news/top-100-best-songs-20
 100|ADÉLA|Nicole Kidman
 """, note="Read from Onda Rock's report of the list.")
 
+src("npr-s", "NPR Music", "https://www.wamc.org/2026-12-08/npr-musics-50-best-songs-of-2026", "songs", 50, """
+1|Mon Laferte|No Le Regales Tu Corazón
+2|Gia Margaret|Everyone Around Me Dancing
+3|Colin Stetson & Brìghde Chaimbeul|Dirt Dance
+4|Sophia Stel|Now I've Got a Lot You Know
+5|Andrew Sa|Your Whisper
+6|Noah Kahan|The Great Divide
+7|PISS|blocking a scene you can't remember
+8|Kacey Musgraves|Dry Spell
+9|Olivia Rodrigo|Expectations
+10|Yebba|Yellow Eyes
+11|MUNA|So What
+12|Sluice|Beadie
+13|Lily Seabird|Election Day
+14|Earl Sweatshirt|Leadbelly
+15|mary in the junkyard|Blood
+16|Tomeka Reid Quartet|dance! skip! hop!
+17|Baby Rose|Friends Again
+18|Robyn|Talk to Me
+19|Stevie Wonder|I'm Into Livin'
+20|Tierra Whack|WAX PAPER
+21|Portraits of Tracy|Caught in a Jam
+22|Mastodon|Your Ghost Again
+23|Friko|Seven Degrees
+24|Johnny Blue Skies|Don't Let Go
+25|Remi Wolf|Bottle
+26|Fred again.. and Jamie T|Lights Burn Dimmer
+27|Bricknasty|bobinov
+28|RAYE|Click Clack Symphony.
+29|Third Coast Percussion and Jlin|Grannie's Cherry Pie
+30|Silvia Perez Cruz|Gelando
+31|X Alfonso|Unicornio
+32|feeble little horse|DMT
+33|Jakub Jósef Orliński|Non t'amo per il ciel
+34|Jack White|G.O.D. And The Broken Ribs
+35|Horse Lords|Brain of the Firm
+36|Dawuna|Be Careful II
+37|Danielle Ponder|SKN
+38|Liim|R.I.P Peace
+39|Jess Williamson|Goodbye to All That
+40|Gilla Band|Crisp Pop
+41|Jim Legxacy|idk idk
+42|Don Toliver|E85
+43|Medium Build|In My Gut
+44|Joyce Wrice|Wish I Knew
+45|Helado Tropical|Sensación
+46|Lana Del Rey|White Feather Hawk Tail Deer Hunter
+47|Daniil Trifonov|Levante
+48|AZ Chike|Negative
+49|Emma Ogier|Baby Don't Hurt Me
+50|Isaia Huron|Maggie
+""", note="Featured guests left off the artist name.")
+
+src("fader-s", "The Fader", "https://thefader.com/2026/12/07/the-50-best-songs-2026", "songs", 50, """
+1|Worldpeace DMT|Stratocaster
+2|Tinashe|Melatonin
+3|daine|PQC
+4|underscores|Do it
+5|Baby Osamaa|UPTOWN BROAD
+6|Rylo Rodriguez|Low Top Vanz
+7|Slayyyter|brand new chanel$
+8|Andry Kiddos|por como me cuidas
+9|xaviersobased|Party At My Place
+10|Tiffany Day|EVERYTHING I'VE EVER WANTED
+11|Trim|Coconut Water
+12|Kim Petras|Brutalist
+13|Rachel Chinouriri|One song away from crying
+14|Frost Children|Satellites
+15|The Femcels|Is Loser An Emotion You Feel Too?
+16|Feid|PARADIXE
+17|Ravyn Lenae|Potential
+18|kuru|Pray for...
+19|Robyn|Sexistential
+20|CYN NARCO|PROLLY
+21|Nino Paid|Cup Full of Pain
+22|Olivia Rodrigo|begged
+23|Solana, Killertunes|Okunkun
+24|luracks|JUMP IN THE CROWD
+25|LATIN MAFIA|Departamento
+26|Earl Sweatshirt|Chali 2na
+27|Felicity J Lord|Nilo
+28|Liim|1980
+29|Lucy Liyou|Crisis (Identity)
+30|Angine de Poitrine|Sarniezz
+31|Cavalier|Dead Birds
+32|Chxrry|U, Me & My Ego
+33|Luca Olivotto|The Equalizer (Original Mix)
+34|Emyl Rusev, Juan Duque, Juliana|Así de Rico (Va uno a ver y ve Remizzz)
+35|heavensouls|model housing
+36|@|Autosmile
+37|A2O LITE|NEON
+38|Beth Orton|Love You Right
+39|Charli xcx|SS26
+40|Death Cab for Cutie|Pep Talk
+41|Fox BD|I'm Adapted
+42|Ninajirachi, Porter Robinson|WannaCry
+43|Portraits of Tracy|This Song May Or May Not Be About An Alt-Right Influencer
+44|Quiet Light|Berlin
+45|Tierra Whack|TOTEM
+46|WOODZ|Human Extinction
+47|ADÉLA|Ain't In LA
+48|VICTONY|Slick
+49|Say Now|Met my match
+50|diamond*|FØURS
+""", note="Featured guests left off the artist name.")
+
+src("nylon-s", "Nylon", "https://www.nylon.com/entertainment/soundcheck-100-best-songs-2026", "songs", 100, """
+100|Dua Saleh|I Do, I Do
+99|Romy Mars|The Rage
+98|Lambrini Girls|Cult of Celebrity
+97|Rockie Rode|Forever
+96|Angine de Poitrine|Fabienk
+95|Danny L Harle|Two Hearts
+94|Blondshell|Stone Fruit
+93|iKeda|Go!
+92|Cara Delevingne|Out Of My Head
+91|Cameron Winter|$0 - Live At Carnegie Hall
+90|Erika de Casier|Whispers
+89|Bad Gyal|Un Coro y Ya :)
+88|Girlsweetvoiced|Tonight
+87|JT|Numb
+86|Wet|Are You Willing
+85|Guitarricadelafuente|La Nieve
+84|Frost Children|Satellites
+83|Tiffany Day|Everything I've Ever Wanted
+82|Troye Sivan|Party
+81|Don Toliver|E85
+80|Baby Nova|Hot Honey
+79|Kacey Musgraves|Mexico Honey
+78|Girl Scout|Simple Life
+77|Kid Sistr|Maniac
+76|Tommy Lefroy|Slush Puppy
+75|Mackeeper|Holy Moses
+74|Nettspend|Paris Hilton
+73|@|Autosmile
+72|Medium Build|It's Not Easy (Falling In Love)
+71|EsDeeKid|RockWave
+70|Feeble Little Horse|Dior
+69|The Strokes|Going Shopping
+68|JT Foley|Pindrop
+67|Bb trickz|a la mala
+66|Niko Rubio|Tokyo
+65|Fakemink|Tell Me What You're Missing .
+64|Spill Tab|Suckerrr
+63|Slow Pulp|Better Man
+62|campthehills|bray fool
+61|ear|Ne Plus Ultra
+60|Justine Skye|Heart Attack
+59|Natanya|DON'T ASK!
+58|Suki Waterhouse|Jukebox
+57|Me As A Girl|I Don't Know Why I Said That
+56|Snail Mail|Dead End
+55|Cobrah|Dog
+54|Lizzy McAlpine|A car wash and a new pair of pants
+53|The Avalanches|Can't Get Over Losing You
+52|Quiet Light|Self Tape
+51|Porch Light|Shut Out
+50|Shygirl|Mantra
+49|INJI|Bright Ideas
+48|Florence Road|Hanging Out To Dry
+47|Ryan Beatty|Secret Language
+46|Judeline|La Falda
+45|beabadoobee|Write Me A Letter
+44|Chxrry|Call Security
+43|Adéla|Nicole Kidman
+42|Gracie Abrams|Here You Come, There You Go
+41|Angèle|Love Triangle
+40|untitled (halo)|how to make your love (stay)
+39|MUNA|It Gets So Hot
+38|Fine|Sometimes I Rush
+37|Emma Ogier|Rocksteady/HeavyMetal
+36|The Linda Lindas|Closer
+35|Say Now|Hot & talking
+34|Tyla|She Did It Again
+33|Fontaines D.C.|Where Is Gone?
+32|Holly Humberstone|To Love Somebody
+31|Rose Gray|Club To Your Arms
+30|Bassvictim|Sometimes I believe in God (Sometimes I believe in Me)
+29|Daine|PQC
+28|Kelela|Idea 1
+27|Ravyn Lenae|Bobby
+26|Fcukers|L.U.C.K.Y
+25|This Is Lorelei|Billy Came Back
+24|Jae Stephens|Expensive & Difficult
+23|Harry Styles|Season 2 Weight Loss
+22|Mitski|Fireproof
+21|Turnstile|Birds: Slayyyter Version
+20|Julien Baker|Hound
+19|2hollis|Hurt
+18|Chanel Beads|Song For The Messenger
+17|Grace Ives|Stupid B*tches
+16|Naomi Scott|Gracie
+15|Karol G|BbY WOW
+14|Remi Wolf|Champagne
+13|Steve Lacy|oh yeah?
+12|Madonna|Danceteria
+11|Robyn|Talk To Me
+10|Lana Del Rey|White Feather Hawk Tail Deer Hunter
+9|GENER8ION|STORM II
+8|Underscores|The Peace
+7|Phoebe Bridgers|The Governor's Waltz
+6|Charli xcx|House
+5|Sophia Stel|Molly In The Club
+4|Kim Petras|Jeep
+3|Tinashe|Melatonin
+2|Slayyyter|brand new chanel$
+1|Olivia Rodrigo|The Cure
+""", note="Featured guests left off the artist name.")
+
 # ---- genres for the site's "For your taste" filter ---------------------------
 # Words match the taste filter on the site (electronic, experimental, ambient, jazz, soul, world,
 # guitar, beats...). Only albums on 3+ lists and songs on 2+ lists are tagged; anything else is
 # shown under "Everything" unless it is on The Wire.
 ALBUM_GENRES = {
+ "300SkullsAndCounting & Jenny Sparks":"electronic experimental","Ayra Starr":"world pop","Jess Williamson":"country","BTS":"pop",
+ "Lime Garden":"guitar rock","Thundercat":"jazz soul","Liim":"experimental",
  "Tinashe":"soul electronic","Olivia Rodrigo":"pop rock","Charli XCX":"electronic pop","Phoebe Bridgers":"guitar indie",
  "underscores":"electronic","Kelela":"electronic r&b","Aldous Harding":"guitar folk","Boards of Canada":"electronic ambient",
  "Slayyyter":"pop","Wendy Eisenberg":"experimental guitar jazz","Madonna":"pop","PISS":"experimental","Fontaines D.C.":"post-punk guitar",
@@ -2076,6 +2421,8 @@ ALBUM_GENRES = {
  'Genesis Owusu':'hip-hop soul','Loidis':'electronic ambient','Dry Cleaning':'guitar rock','Emma Ogier':'electronic pop','Isaiah Rashad':'hip-hop','Jack White':'guitar rock','Arlo Parks':'soul pop','Kim Petras':'electronic pop','Tiffany Day':'electronic pop','Chanel Beads':'experimental pop','Radie Peat':'world experimental','Tyler Ballgame':'guitar pop','Michael Kiwanuka':'soul guitar','Ezra Collective':'jazz beats','The Avalanches':'electronic beats','Julia Jacklin':'guitar','Protomartyr':'guitar rock','Kelsey Lu':'experimental soul','Kneecap':'hip-hop electronic','Sideshow':'electronic beats','Mary in the Junkyard':'guitar rock','Picture':'electronic experimental','The Womack Sisters':'soul','Charlotte Cornfield':'guitar country','Sunn O)))':'experimental metal ambient','Panda Bear & Sonic Boom':'electronic pop','Iceage':'guitar rock','Converge':'metal','Greg Freeman':'guitar rock','heavensouls':'electronic beats','Horse Lords':'experimental guitar','Troye Sivan':'pop','Shygirl':'electronic pop','Dummy':'guitar experimental','Jalen Ngonda':'soul','Hekt':'electronic','Kurt Vile':'guitar rock','Courtney Barnett':'guitar rock','Kibo':'electronic experimental','Avalon Emerson & the Charm':'electronic pop','June McDoom':'soul guitar','Harry Styles':'pop','The Durutti Column':'guitar ambient','Drake':'hip-hop','Bill Callahan':'guitar country','Interpol':'guitar rock','Jessie Ware':'pop soul','B0YG1RL':'electronic pop','Tomeka Reid Quartet':'jazz','Neil Young and the Chrome Hearts':'guitar rock','Tori Amos':'pop','Carly Rae Jepsen':'pop','Jungle':'soul electronic','Karol G':'pop world','The Rolling Stones':'rock','Blackhaine':'electronic experimental','Billy Strings':'country','Zach Bryan':'country','Overmono':'electronic','Shy One':'electronic beats','Sarah Davachi':'experimental ambient classical','Memorials':'experimental guitar','Alabama Shakes':'soul rock','Mastodon':'metal','By Storm':'hip-hop experimental','The Messthetics & James Brandon Lewis':'jazz guitar','Olof Dreijer':'electronic','Mike D':'hip-hop','Alewya':'electronic world','GENA':'soul beats','The Femcels':'pop electronic','Fire-Toolz':'experimental electronic','Helen':'guitar','Factory Floor':'electronic','DJ Plead':'electronic beats','Lip Critic':'electronic rock','Beatrice M.':'electronic','Tomora':'electronic','Arca':'electronic experimental','Worldpeace DMT':'experimental electronic','Beth Orton':'guitar electronic','Queens of the Stone Age':'rock','Ella Langley':'country','Thoom':'experimental electronic','Lex Walton':'pop rock','Naomi Scott':'pop','Greg Mendez':'guitar','Victoryland':'guitar electronic','The Strokes':'guitar rock','YHWH Nailgun':'experimental rock',
 }
 SONG_GENRES = {
+ "daine":"electronic beats","Don Toliver":"hip-hop","Rylo Rodriguez":"hip-hop","Frost Children":"electronic pop",
+ "Portraits of Tracy":"electronic","Chxrry":"pop","Erika de Casier":"electronic soul","Liim":"experimental",
  "Tinashe":"soul electronic","Yung Miami":"hip-hop","Adéla":"electronic","Slayyyter":"pop","@":"experimental","Karol G":"pop",
  "Ella Langley":"country","Olivia Rodrigo":"pop","Belly Gang Kushington & 21 Savage":"hip-hop","Madonna":"pop","Drake":"hip-hop",
  "The War On Drugs":"guitar","Lana Del Rey":"pop","Kurt Vile":"guitar",
