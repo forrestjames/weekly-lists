@@ -328,3 +328,50 @@ lists:
     # into account. For example: "They went wild for IKEBE 3000. More
     # amapiano." Leave empty if nothing to say.
     feedback: ""
+
+  # London Crates: a one-off crate dig through two London shops, Honest Jon's
+  # and Sounds of the Universe. Paused, so it never runs by itself. It uses
+  # the Dig's page with "records: true", which puts the record first and the
+  # track to play first underneath, with the shop's price.
+  - id: ldn
+    name: London Crates
+    type: dig
+    day: friday
+    paused: true
+    colour: "#d3202f"
+    # Same name twice on purpose: one playlist, not one per edition
+    playlist_name: London Crates
+    weekly_playlist: London Crates
+    site:
+      short: LDN
+      title: ["London", "Crates"]
+      records: true
+      tagline: "Two shops, one record bag: Portobello Road to Soho"
+      running_order: In the order you'd dig them. Honest Jon's first, then into town for Sounds of the Universe.
+      graph: Each dot is a record, high for the loud ones, low for the quiet ones. Click one to jump to it.
+      empty: Nothing in the bag yet.
+      sources_title: Racks we got to
+      shops:
+        - name: Honest Jon's
+          street: Portobello Road
+          postcode: W10
+          number: "278"
+          link: https://www.honestjons.com/shop/latest_100_arrivals
+        - name: Sounds of the Universe
+          street: Broadwick Street
+          postcode: W1
+          number: "7"
+          link: https://soundsoftheuniverse.com/browse/c-music
+    sections:
+      - name: First Through the Door
+        about: Honest Jon's, early, while it's quiet.
+      - name: Elbows in the Racks
+        about: Honest Jon's, once the shop fills up.
+      - name: Soho Side Streets
+        about: Sounds of the Universe, browsing the odd corners.
+      - name: Last Orders
+        about: Sounds of the Universe, the ones for tonight.
+    features:
+      - key: record_of_week
+        name: Pulled off the wall
+        about: the one record to ask for at the counter.

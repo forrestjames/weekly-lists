@@ -49,6 +49,14 @@ Any dig-type list can do the same: `features:` picks from record_of_week,
 artist_of_week, label_spotlight, producers_notebook and vinyl_wishlist
 (all five if left out), and `site:` sets title, short, tagline,
 running_order, graph, empty, listen_for_label and sources_title.
+`site: records: true` puts the record first instead of the track, with its
+shop, price and format, and `site: shops:` adds a street sign per shop that
+filters the list.
+
+## London Crates
+
+A one-off dig through Honest Jon's and Sounds of the Universe, in
+`picks/ldn/`. Its block in `lists.yml` is paused, so it never runs by itself.
 
 ## Adding or changing a list
 
