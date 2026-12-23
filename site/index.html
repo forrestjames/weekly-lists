@@ -1739,7 +1739,9 @@ function renderDig() {
   const route = [];
   items.forEach((t, i) => country(t.country).split(/\s*\/\s*/).forEach(c => { if (c && !route.some(r => r.c === c)) route.push({c, i}); }));
 
-  const r = f.record_of_week, ar = f.artist_of_week, lb = f.label_spotlight;
+  let r = f.record_of_week; const ar = f.artist_of_week, lb = f.label_spotlight;
+  // The featured record is usually in the list too, so borrow its cover if it has none
+  if (r && !safeUrl(r.art)) r = {...r, art: (items.find(t => t.album === r.title || t.title === r.title) || {}).art};
   const rotw = r ? `<section class="dig-rotw" aria-labelledby="rotw-t">
       <div class="sleeve">${safeUrl(r.art) ? `<img src="${esc(r.art)}" alt="Cover of ${esc(r.title)}">` : `<div class="blank">${esc(r.title)}</div>`}</div>
       <div><p class="what">${esc(FN.record_of_week || "Record of the Week")}</p><h4 id="rotw-t">${esc(r.title)}</h4>
