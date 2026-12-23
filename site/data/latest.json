@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:41:21Z",
+  "updated": "2026-12-23T19:43:28Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -2788,8 +2788,8 @@
           "genre": "Blues",
           "energy": 2,
           "based_on": "sources",
-          "spotify_url": "https://open.spotify.com/track/37HhA1padHrIAvaSIqdVp3",
-          "art": "https://i.scdn.co/image/ab67616d0000b27304e915875f1506ff3f34c3f0"
+          "art": "https://i.scdn.co/image/ab67616d0000b27304e915875f1506ff3f34c3f0",
+          "spotify_url": "https://open.spotify.com/track/37HhA1padHrIAvaSIqdVp3"
         },
         {
           "artist": "46,000 Fibres",
@@ -2924,8 +2924,8 @@
           "genre": "Salsa",
           "energy": 4,
           "based_on": "sources",
-          "spotify_url": "https://open.spotify.com/track/1Ics9ai6jbcHHBRaTy1HiD",
-          "art": "https://i.scdn.co/image/ab67616d0000b273d401ded855f7fd747f0de19f"
+          "art": "https://i.scdn.co/image/ab67616d0000b273d401ded855f7fd747f0de19f",
+          "spotify_url": "https://open.spotify.com/track/1Ics9ai6jbcHHBRaTy1HiD"
         },
         {
           "artist": "Fingers Inc.",
@@ -3074,8 +3074,8 @@
           "genre": "Zamrock",
           "energy": 4,
           "based_on": "sources",
-          "spotify_url": "https://open.spotify.com/track/3id8XjEy8GSJRwK91WIrrT",
-          "art": "https://i.scdn.co/image/ab67616d0000b2734ffc6427a2aefdbf97b66533"
+          "art": "https://i.scdn.co/image/ab67616d0000b2734ffc6427a2aefdbf97b66533",
+          "spotify_url": "https://open.spotify.com/track/3id8XjEy8GSJRwK91WIrrT"
         },
         {
           "artist": "Flying Vipers",
@@ -3207,7 +3207,9 @@
           "ok": false,
           "note": "The shop's site refused the request."
         }
-      ]
+      ],
+      "weekly_playlist_url": "https://open.spotify.com/playlist/0T5BqgbEHXU9qL8pBCh98T",
+      "playlist_url": "https://open.spotify.com/playlist/1mcLzpCobWv7gtogFOfHQK"
     }
   }
 }
