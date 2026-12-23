@@ -55,8 +55,11 @@ filters the list.
 
 ## London Crates
 
-A one-off dig through Honest Jon's and Sounds of the Universe, in
-`picks/ldn/`. Its block in `lists.yml` is paused, so it never runs by itself.
+A weekly dig through Honest Jon's and Sounds of the Universe, out on
+Thursdays: about 24 records, chosen for variety. It gets a weekly "London
+Crates — Vol. NNN" playlist and "London Crates — Archive". Sounds of the
+Universe usually refuses automated visits, so its half can run short, and the
+small print on the page says how its records were found.
 
 ## Adding or changing a list
 

@@ -276,9 +276,7 @@ def process(token, path, summary):
     if conf.get("weekly_playlist") and in_order:
         vol = int(picks.get("volume") or 1)
         name = conf["weekly_playlist"].format(vol=vol)
-        # A one-off list can use the same name for both, so it gets one playlist
-        weekly_id = playlist_id if name == conf.get("playlist_name") else find_or_create_playlist(
-            token, name, f"{conf.get('name', '')}, {picks.get('date', '')}")
+        weekly_id = find_or_create_playlist(token, name, f"{conf.get('name', '')}, {picks.get('date', '')}")
         have = existing_uris(token, weekly_id)
         new = [u for u in in_order if u not in have]
         if new:

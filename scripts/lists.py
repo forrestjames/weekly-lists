@@ -111,6 +111,16 @@ def volume(item, day):
     return len(earlier) + 1
 
 
+def is_records(item):
+    """True for a dig-type list about records in shops (London Crates):
+    "records: true" under "site" in lists.yml."""
+    return bool((item.get("site") or {}).get("records"))
+
+
+def shop_names(item):
+    return [s["name"] for s in (item.get("site") or {}).get("shops") or []]
+
+
 def dig_history(item, day):
     """Everything the Dig has featured so far, so it never repeats a track
     and knows which artists and labels it has already covered."""
@@ -123,7 +133,8 @@ def dig_history(item, day):
         except Exception:
             continue
         for it in data.get("items", []):
-            tracks.append(f"- {it.get('artist', '')} — {it.get('title', '')}")
+            on = f" (on {it['album']})" if it.get("album") and is_records(item) else ""
+            tracks.append(f"- {it.get('artist', '')} — {it.get('title', '')}{on}")
             a, l = it.get("artist"), it.get("label")
             if a:
                 artists[a] = artists.get(a, 0) + 1
@@ -338,6 +349,13 @@ def dig_shape(item, day, vol):
     for k, v in hints.items():
         if not v:
             example["items"][0].pop(k, None)
+    if is_records(item):
+        example["items"][0].update({
+            "album": "the record's title, as the shop lists it",
+            "record_by": "only when the record is credited to someone else, e.g. Various",
+            "shop": " or ".join(shop_names(item)), "price": "£24.99, or leave out",
+            "format": "LP, 2LP, 7\", 12\", etc., or leave out", "link": "https://the record's page at the shop"})
+        example["small_print"] = "Two or three plain sentences for the foot of the page."
     return json.dumps(example, indent=2, ensure_ascii=False)
 
 
@@ -361,6 +379,15 @@ def dig_prompt(item, day):
                   "You may keep up to " + str(item.get("hits_max_carry", 4)) + " of these from last week if they're still among the hottest records, "
                   "ideally in the same part of the set. Everything else on the list above is off limits.\n"
                   + "\n".join(f"- {a} — {t}" for a, t in stay) + "\n") if stay else ""
+    rec_block = f"""
+## This list is about records, not tracks
+
+Each item is one record in one shop, and its "title" is the one track to play first. Never use the same record twice, in this edition or an earlier one.
+- "album" is the record's title and is always filled in. "artist" is who plays the track. On a compilation, set "record_by" to "Various".
+- "shop" is exactly one of: {", ".join(shop_names(item))}. "link" is the record's page at that shop when you have it. "price" and "format" come from that page, or are left out.
+- If Spotify only has a different recording of the track, leave spotify_url out and set "spotify" to false, so the scripts don't match the wrong one.
+- "small_print" is shown at the foot of the page. Say which day each shop was read, how the records from a shop you couldn't read were found, that they may have sold out, and that energy levels are your guess because you haven't heard the records.
+""" if is_records(item) else ""
     text = f"""# {item['name']}, Vol. {vol:03d}
 
 Today is {day}. You are running unattended in a scheduled job, so don't ask questions. Make sensible choices and get it done.
@@ -390,7 +417,7 @@ For each track fill in: artist, title, album or EP, label, country or scene, ori
 - You can't listen to the music. Set "based_on" to "sources" when the description comes from what a shop, label or reviewer wrote, or "metadata" when it's your own read from the genre, label and context.
 - Find each track on Spotify with the helper: python3 scripts/spotify_lookup.py "ARTIST" "TITLE" track. Use the URL it prints. If it prints NOT FOUND, try once more with a different spelling, then leave spotify_url out. Never guess a Spotify link. Tracks that aren't on Spotify are still worth including; they're kept on the site.
 - Notes are one to three sentences, plain and specific.
-
+{rec_block}
 ## Editorial features (in "features")
 
 {feats}
@@ -453,6 +480,8 @@ def check(lid, path):
         for key in (f["key"] for f in features(item)):
             if not feats.get(key):
                 problems.append(f'features is missing "{key}"')
+        if is_records(item) and not data.get("small_print"):
+            problems.append('"small_print" is missing')
         if not data.get("sources_checked"):
             problems.append('"sources_checked" should list every source you tried')
         for n, it in enumerate(items, 1):
@@ -460,6 +489,11 @@ def check(lid, path):
                 problems.append(f"item {n}: section should be one of {', '.join(sections)}")
             if not it.get("artist"):
                 problems.append(f"item {n} has no artist")
+            if is_records(item):
+                if not it.get("album"):
+                    problems.append(f"item {n}: album should be the record's title")
+                if it.get("shop") not in shop_names(item):
+                    problems.append(f"item {n}: shop should be one of {', '.join(shop_names(item))}")
             e = it.get("energy")
             if e not in (None, "", "unknown") and not (isinstance(e, int) and 1 <= e <= 5):
                 problems.append(f"item {n}: energy should be a whole number from 1 to 5")

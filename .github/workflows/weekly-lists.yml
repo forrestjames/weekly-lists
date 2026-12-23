@@ -12,6 +12,7 @@ on:
   schedule:
     - cron: "17 6 * * 1"   # Mondays, music lists (06:17 UTC)
     - cron: "47 7 * * 6"   # Saturdays, Design Shelf (07:47 UTC)
+    - cron: "7 6 * * 4"    # Thursdays, London Crates (06:07 UTC)
     - cron: "37 6 * * 5"   # Fridays, The Weekly Dig (06:37 UTC)
     - cron: "27 6 * * 0"   # Sundays, Afro Heat for Monday's class (06:27 UTC)
   workflow_dispatch:
@@ -71,6 +72,7 @@ jobs:
           case "$SCHEDULE" in
             "17 6 * * 1") ARGS+=(--day monday --skip-recent) ;;
             "47 7 * * 6") ARGS+=(--day saturday --skip-recent) ;;
+            "7 6 * * 4") ARGS+=(--day thursday --skip-recent) ;;
             "37 6 * * 5") ARGS+=(--day friday --skip-recent) ;;
             "27 6 * * 0") ARGS+=(--day sunday --skip-recent) ;;
           esac

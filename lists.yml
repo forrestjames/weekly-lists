@@ -329,19 +329,19 @@ lists:
     # amapiano." Leave empty if nothing to say.
     feedback: ""
 
-  # London Crates: a one-off crate dig through two London shops, Honest Jon's
-  # and Sounds of the Universe. Paused, so it never runs by itself. It uses
-  # the Dig's page with "records: true", which puts the record first and the
-  # track to play first underneath, with the shop's price.
+  # London Crates: a weekly crate dig through two London shops, Honest Jon's
+  # and Sounds of the Universe. Out on Thursdays, in time for a weekend dig.
+  # It uses the Dig's page with "records: true", which puts the record first
+  # and the track to play first underneath, with the shop's price.
   - id: ldn
     name: London Crates
     type: dig
-    day: friday
-    paused: true
+    day: thursday
     colour: "#d3202f"
-    # Same name twice on purpose: one playlist, not one per edition
-    playlist_name: London Crates
-    weekly_playlist: London Crates
+    playlist_name: London Crates — Archive
+    weekly_playlist: "London Crates — Vol. {vol:03d}"
+    max_turns: 300
+    timeout_minutes: 90
     site:
       short: LDN
       title: ["London", "Crates"]
@@ -362,16 +362,61 @@ lists:
           postcode: W1
           number: "7"
           link: https://soundsoftheuniverse.com/browse/c-music
+    running_order: quiet to loud through Honest Jon's, then quiet to loud again through Sounds of the Universe, ending on the biggest record
     sections:
       - name: First Through the Door
-        about: Honest Jon's, early, while it's quiet.
+        count: 6
+        about: Honest Jon's, early, while it's quiet. Jazz, folk, blues, ambient, minimalism, the odd corners.
       - name: Elbows in the Racks
-        about: Honest Jon's, once the shop fills up.
+        count: 6
+        about: Honest Jon's, once the shop fills up. Reggae, soul, hip-hop, house, anything with a pulse.
       - name: Soho Side Streets
+        count: 6
         about: Sounds of the Universe, browsing the odd corners.
       - name: Last Orders
+        count: 6
         about: Sounds of the Universe, the ones for tonight.
     features:
       - key: record_of_week
         name: Pulled off the wall
-        about: the one record to ask for at the counter.
+        about: the one record to ask for at the counter this week, best of all with a London story behind it.
+    field_hints:
+      listen_for: ""
+      sample_note: ""
+    brief: >
+      Act as my crate-digging companion for a day out in London. We start at
+      Honest Jon's on Portobello Road and finish in Soho at Sounds of the
+      Universe, and you pull out records for me as we go. Make it feel like
+      being there, with a London voice, but never invent a fact, a stock
+      level or an anecdote.
+
+      I want this list to showcase a wide variety of music. That matters more
+      than anything else. Across the edition cover at least twelve clearly
+      different genres and at least eight countries, with no more than three
+      records from any one genre. Mix decades, new releases with reissues,
+      and seven-inches with albums. Reggae fills these shops' new arrivals,
+      so be strict with it.
+    taste: >
+      Anything good. Jazz, folk, blues, soul, gospel, reggae and dub, hip-hop,
+      house, techno, electro, jungle, disco, post-punk, psych, minimalism,
+      library music, improvised music, and music from Africa, Latin America,
+      the Caribbean, the Middle East and Asia. I like at least one record
+      with a real London connection in every edition.
+    sources:
+      - "Honest Jon's latest 100 arrivals: https://www.honestjons.com/shop/latest_100_arrivals and its pages /2, /3 and /4. Each record's own page has the tracklist, price and sometimes the shop's notes."
+      - "Sounds of the Universe: https://soundsoftheuniverse.com/browse/c-music"
+      - "If that page is refused, https://soundsoftheuniverse.com/ and single record pages, which sometimes still open. Find them with WebSearch limited to soundsoftheuniverse.com, using a different genre or country each time."
+      - "Soul Jazz Records' release schedule (Sounds of the Universe is Soul Jazz's own shop): https://www.deejay.de/Soul_Jazz_Records__L10224"
+      - "Labels, Bandcamp and reviews, only to check facts about records found in the two shops."
+    notes: >
+      Every pick must come from one of the two shops. Prefer records that
+      arrived since the last edition. Sounds of the Universe usually refuses
+      automated visits, so for its half: use the browse page if it opens,
+      then record pages, then record pages that only show up in search
+      results, then new Soul Jazz releases. Give a price only when you read
+      it on the shop's own page this week, and otherwise leave it out. Never
+      say a record is in stock there unless the page said so. If you can't
+      tie six records to a section, run it short rather than filling it from
+      somewhere else.
+    # Write favourites and feedback here and every run takes it into account.
+    feedback: ""
