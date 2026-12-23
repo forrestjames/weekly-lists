@@ -49,6 +49,17 @@ Any dig-type list can do the same: `features:` picks from record_of_week,
 artist_of_week, label_spotlight, producers_notebook and vinyl_wishlist
 (all five if left out), and `site:` sets title, short, tagline,
 running_order, graph, empty, listen_for_label and sources_title.
+`site: records: true` puts the record first instead of the track, with its
+shop, price and format, and `site: shops:` adds a street sign per shop that
+filters the list.
+
+## London Crates
+
+A weekly dig through Honest Jon's and Sounds of the Universe, out on
+Thursdays: about 24 records, chosen for variety. It gets a weekly "London
+Crates — Vol. NNN" playlist and "London Crates — Archive". Sounds of the
+Universe usually refuses automated visits, so its half can run short, and the
+small print on the page says how its records were found.
 
 ## Adding or changing a list
 

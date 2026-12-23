@@ -80,18 +80,20 @@ for _l in list_config.all_lists():
         MUSIC.append(_l["id"])
 
 FIELDS = ["artist", "title", "kind", "tags", "note", "source", "source_url", "spotify_url", "link", "art",
-          "by", "instagram", "shop", "price", "images", "pictures_from",
+          "by", "instagram", "shop", "price", "format", "record_by", "images", "pictures_from",
           # The Weekly Dig's extra details
           "section", "album", "label", "country", "year", "reissue", "genre", "bpm", "energy",
           "based_on", "listen_for", "sample_note", "bandcamp_url", "youtube_url"]
 # Issue-level details a list can carry (The Weekly Dig's editorial features)
-WEEK_FIELDS = ["volume", "intro", "features", "sources_checked", "weekly_playlist_url", "playlist_url"]
+WEEK_FIELDS = ["volume", "intro", "small_print", "features", "sources_checked", "weekly_playlist_url", "playlist_url"]
 MAX_IMAGES = 5
 MAX_SPOTIFY_FAILURES = 3  # give up on Spotify for this run after this many errors in a row
 
 
 def clean(item):
     out = {k: item[k] for k in FIELDS if item.get(k)}
+    if item.get("spotify") is False:   # not there, so don't match another recording
+        out["spotify"] = False
     if isinstance(out.get("tags"), str):
         out["tags"] = [t.strip() for t in out["tags"].split(",") if t.strip()]
     return out
@@ -140,6 +142,8 @@ def spotify_token():
 
 def resolve_on_spotify(token, item):
     """Returns (spotify_url, cover_url) for a pick, or None if Spotify has no match."""
+    if item.get("spotify") is False:
+        return None
     kind = "album" if (item.get("kind") or "album").lower() == "album" else "track"
     sid = sp.id_from_url(item.get("spotify_url"), kind)
     if sid:

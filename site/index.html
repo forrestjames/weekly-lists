@@ -1159,6 +1159,42 @@ body:not(.landing) .dateline b{font-size:13px;font-family:var(--typed);font-weig
 .dig[data-list="afro"]{--hib:#cc3311;--oil:#ffd23f;--palm:#2b1b5c;--paper:#fff3e6}
 .dig[data-list="afro"] .dig-photos div:nth-child(3n+2){background:#e0218a}
 
+/* ===== London Crates (Dec 2026): the Dig's page as a day out digging.
+   Enamel street signs, bus red, stock brick and glazed pub tiles. ===== */
+.dig[data-list="ldn"]{--hib:#c4161f;--oil:#e3b866;--palm:#123f38;--ink:#15171c;--paper:#f6f2e8}
+.dig[data-list="ldn"] .dig-sleeve{border-color:var(--ink);background:#7d3b28 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='48'%3E%3Cpath d='M0 1h72M0 25h72M1 0v24M37 24v24' stroke='%23c79a7c' stroke-opacity='.45' stroke-width='2'/%3E%3C/svg%3E")}
+.dig[data-list="ldn"] .dig-band{display:none}
+.dig[data-list="ldn"] .dig-cat,.dig[data-list="ldn"] .dig-face .under{color:#fff}
+.dig[data-list="ldn"] .dig-face .under{font-weight:700}
+.dig[data-list="ldn"] .dig-face h2{font-family:Inter,"Helvetica Neue",Arial,sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:-.035em;color:#15171c;background:#fbfaf5;
+  border:3px solid #15171c;outline:7px solid #fbfaf5;border-radius:3px;padding:.16em .2em .12em;margin:7px;box-shadow:0 12px 22px 4px #0006;justify-self:start;align-self:flex-start}
+.digmode .dig[data-list="ldn"] .dig-face h2{line-height:.95}
+.dig[data-list="ldn"] .dig-face h2 span{color:#c4161f;padding:0}
+@media (min-width:761px){.digmode .dig[data-list="ldn"] .dig-face h2{font-size:min(11.5cqi,calc(var(--sh) * .22),120px)}}
+@media (max-width:640px){.digmode .dig[data-list="ldn"] .dig-face h2{font-size:clamp(48px,16vw,84px)}}
+.dig[data-list="ldn"] .dig-photos div{background:#c4161f}
+.dig[data-list="ldn"] .dig-photos div:nth-child(even){background:#e3b866}
+.dig[data-list="ldn"] .dig-photos div:nth-child(4n+3){background:#3f7f74}
+.dig[data-list="ldn"] .dig-roundel{background:#c4161f;color:#fff;box-shadow:0 0 0 6px #fbfaf5,0 0 0 8px #15171c}
+.dig[data-list="ldn"] .dig-rotw{border-top-color:#c4161f;background-color:#123f38;
+  background-image:repeating-linear-gradient(#0000 0 46px,#0e362f 46px 48px),repeating-linear-gradient(90deg,#0000 0 94px,#0e362f 94px 96px)}
+/* Street signs: one per shop, and each filters the list */
+.signs{display:flex;flex-wrap:wrap;gap:26px;margin:18px 0 6px}
+.sign{flex:1 1 300px;max-width:520px}
+.sign button{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;width:100%;text-align:left;cursor:pointer;background:#fbfaf5;color:#15171c;
+  border:3px solid #15171c;border-radius:3px;outline:6px solid #fbfaf5;box-shadow:0 0 0 7px #15171c33,0 12px 22px -6px #0008;padding:16px 16px 14px;font:800 clamp(21px,2.4vw,29px)/1 Inter,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;text-transform:uppercase}
+.sign button b{color:#c4161f;font-weight:800}
+.dig .sign button:focus-visible{outline:4px solid #c4161f;outline-offset:3px}
+.sign button[aria-pressed="true"]{background:#15171c;color:#fbfaf5}
+.sign button[aria-pressed="true"] b{color:#e3b866}
+.sign p{margin:18px 0 0;font:400 16px/1.5 var(--typed)}
+.dig[data-list="ldn"] .trk .stamp .y{font-size:20px}
+.trk .first{margin:0 0 10px;font:400 15px/1.45 var(--typed)}
+.trk .first b{font-weight:700}
+.tag{display:inline-block;background:var(--card);border:1px solid var(--line);border-left:4px solid #c4161f;padding:9px 12px;margin:14px 0 0;font:400 15px/1.35 var(--typed)}
+.tag b{font-weight:700;font-size:17px;margin-right:4px}
+.smallprint{margin-top:26px;max-width:44em;color:var(--dim);font:400 16px/1.6 var(--serif)}
+
 /* Add to playlist: the dock's + button, the Dig's "Add to playlist", and the picker */
 #dock .dk button#dockAdd{font-size:20px;font-weight:700}
 #dock.apple #dockAdd{display:none}
@@ -1626,11 +1662,11 @@ function digTip(arc, items, sideOf) {
   arc.addEventListener("focusin", e => { const a = e.target.closest("a.pt"); if (a) show(a); });
   arc.addEventListener("focusout", hide);
 }
-const dig = { issue: "", section: "" };
+const dig = { issue: "", section: "", shop: "" };
 // The graph's dots and the countries jump to a track. They must not touch the
 // address: the router would read "#trk-5" as a page and leave the Dig.
 function jumpToTrack(n) {
-  if (!document.getElementById("trk-" + n) && dig.section) { dig.section = ""; render(); }
+  if (!document.getElementById("trk-" + n) && (dig.section || dig.shop)) { dig.section = dig.shop = ""; render(); }
   const el = document.getElementById("trk-" + n); if (!el) return;
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
   el.scrollIntoView({behavior: still ? "auto" : "smooth", block: "start"});
@@ -1683,16 +1719,17 @@ function renderDig() {
   const w = issues.find(i => i.date === dig.issue) || issues[0];
   const vol = String(w.volume || issues.length - issues.indexOf(w)).padStart(3, "0");
   const f = w.features || {}, items = w.items || [];
+  const unit = S.records ? "records" : "tracks", shops = S.shops || [];
   const order = [...new Set(items.map(i => i.section).filter(Boolean))];
   const sideOf = name => { const k = Math.max(0, order.indexOf(name)); return { letter: SIDES[k] || "", colour: SIDE_COLOURS[k] || "#555" }; };
-  $("#stats").innerHTML = `<b>Vol. ${vol}</b>, ${items.length} tracks`;
+  $("#stats").innerHTML = `<b>Vol. ${vol}</b>, ${items.length} ${unit}`;
 
   const vols = issues.map((i, n) => `<option value="${esc(i.date)}"${i === w ? " selected" : ""}>Vol. ${String(i.volume || issues.length - n).padStart(3, "0")}, ${fmtDate(i.date)}</option>`).join("");
   const archive = w.playlist_url || conf.playlist;
   const actions = [
     safeUrl(w.weekly_playlist_url) && (store.get("wl-svc", "spotify") === "spotify" ? listenBtn({primary: {url: safeUrl(w.weekly_playlist_url)}}, "play", `Play Vol. ${vol}`) : `<a class="play" href="${esc(w.weekly_playlist_url)}" target="_blank" rel="noopener">Play Vol. ${vol} on Spotify</a>`),
-    safeUrl(w.weekly_playlist_url) && addPlBtn(w.weekly_playlist_url, `The Weekly Dig, Vol. ${vol}`, "", "addpl digadd", "+ Add songs to a playlist"),
-    safeUrl(archive) && `<a class="arch" href="${esc(archive)}" target="_blank" rel="noopener">Every track so far</a>`,
+    safeUrl(w.weekly_playlist_url) && addPlBtn(w.weekly_playlist_url, `${conf.name || "The Weekly Dig"}, Vol. ${vol}`, "", "addpl digadd", "+ Add songs to a playlist"),
+    safeUrl(archive) && archive !== w.weekly_playlist_url && `<a class="arch" href="${esc(archive)}" target="_blank" rel="noopener">Every track so far</a>`,
     issues.length > 1 && `<select id="digIssue" aria-label="Choose an edition">${vols}</select>`].filter(Boolean).join("");
 
   // Nine sleeves from this week for the cover, printed in two inks
@@ -1721,27 +1758,32 @@ function renderDig() {
   // each track carries its section as a coloured tag, and the tags filter.
   const counts = Object.fromEntries(order.map(name => [name, items.filter(t => t.section === name).length]));
   if (dig.section && !order.includes(dig.section)) dig.section = "";
+  if (dig.shop && !shops.some(s => s.name === dig.shop)) dig.shop = "";
   const filter = order.length > 1 ? `<div class="dig-filter" role="group" aria-label="Show one section">
-      <button data-dsec="" aria-pressed="${!dig.section}">Whole set <small>${items.length}</small></button>
+      <button data-dsec="" aria-pressed="${!dig.section && !dig.shop}">Whole set <small>${items.length}</small></button>
       ${order.map(name => `<button data-dsec="${esc(name)}" aria-pressed="${dig.section === name}" style="--side:${sideOf(name).colour}"><i></i>${esc(name)} <small>${counts[name]}</small></button>`).join("")}
     </div>` : "";
   const about = Object.fromEntries((conf.sections || []).map(s => [s.name, String(s.about || "").split(". ")[0].replace(/\.$/, "")]));
-  const rows = items.map((t, i) => [t, i]).filter(([t]) => !dig.section || t.section === dig.section).map(([t, i]) => {
+  const rows = items.map((t, i) => [t, i]).filter(([t]) => (!dig.section || t.section === dig.section) && (!dig.shop || t.shop === dig.shop)).map(([t, i]) => {
     const s = sideOf(t.section), e = Number(t.energy) || 0;
-    const meta = [t.album && t.album !== t.title ? t.album : "", t.label, t.genre || (t.tags || []).join(", "), known(t.bpm) && `${t.bpm} BPM`, known(t.reissue) && `Reissued ${t.reissue}`].filter(Boolean);
+    const meta = [!S.records && t.album && t.album !== t.title ? t.album : "", t.label, t.genre || (t.tags || []).join(", "), known(t.bpm) && `${t.bpm} BPM`, known(t.reissue) && `Reissued ${t.reissue}`].filter(Boolean);
     const LT = listenFor(t.artist || "", t.title || "", {spotify: t.spotify_url, other: t.bandcamp_url});
     const links = [(t.spotify_url || t.bandcamp_url) && listenBtn(LT, "lp", `<i class="pi"></i>Listen on ${esc(LT.primary.label)}`), addPlBtn(t.spotify_url, t.title, t.artist), ...LT.others.filter(o => !o.search).map(o => extLink(o.label, o.url)), extLink("YouTube", t.youtube_url), extLink("The record", t.link), extLink(t.source ? `Found at ${t.source}` : "Source", t.source_url)].filter(Boolean).join("");
     return `<article class="trk" id="trk-${i + 1}" style="--side:${s.colour}">
       <div class="num">${i + 1}</div><div class="cover">${sleeveArt(t)}</div>
       <div class="bd"><div class="hd"><span class="sec" title="${esc(about[t.section] || "")}">${esc(t.section || "")}</span>
-        <h4 class="tt">${esc(t.title)}</h4><div class="ar">${esc(t.artist)}</div>
+        <h4 class="tt">${esc(S.records && t.album || t.title)}</h4><div class="ar">${esc(S.records && t.record_by || t.artist)}</div>
         ${e ? `<div class="energy" role="img" aria-label="Energy ${e} of 5">${[1,2,3,4,5].map(k => `<i class="${k <= e ? "on" : ""}"></i>`).join("")}</div>` : ""}</div>
-        <div class="rest">${t.note ? `<p class="why">${esc(t.note)}${t.based_on ? `<span class="basis" title="${t.based_on === "metadata" ? "Claude's own read from the genre, label and context" : "From what the shop, label or a reviewer wrote"}">${t.based_on === "metadata" ? "Claude's read" : "From the source"}</span>` : ""}</p>` : ""}
+        <div class="rest">${S.records ? `<p class="first">Play first: <b>${esc(t.title)}</b>${t.record_by ? `, ${esc(t.artist)}` : ""}</p>` : ""}${t.note ? `<p class="why">${esc(t.note)}${t.based_on ? `<span class="basis" title="${t.based_on === "metadata" ? "Claude's own read from the genre, label and context" : "From what the shop, label or a reviewer wrote"}">${t.based_on === "metadata" ? "Claude's read" : "From the source"}</span>` : ""}</p>` : ""}
         ${meta.length ? `<div class="meta">${meta.map(m => `<span>${esc(m)}</span>`).join("")}</div>` : ""}
+        ${S.records && t.shop ? `<div class="tag"><b>${esc(t.price || "Ask in shop")}</b> ${esc([t.format, t.shop].filter(Boolean).join(", "))}</div>` : ""}
         ${t.listen_for ? `<div class="lf"><strong>${esc(S.listen_for_label || "Listen for")}</strong>${esc(t.listen_for)}${t.sample_note ? `<div class="smp">${esc(t.sample_note)}</div>` : ""}</div>` : ""}
         ${links ? `<div class="lnk">${links}</div>` : ""}</div></div>
-      <div class="stamp"><div class="c">${esc(country(t.country))}</div>${yearOf(t.year) ? `<div class="y">${esc(yearOf(t.year))}</div>` : ""}</div>
+      <div class="stamp"><div class="c">${esc(country(t.country))}</div>${yearOf(t.year) ? `<div class="y">${esc(S.records ? t.year : yearOf(t.year))}</div>` : ""}</div>
     </article>`; }).join("");
+  const signs = shops.length ? `<section class="dig-sec"><h3>${esc(S.shops_title || "Where you're digging")}</h3><p>Tap a sign to see only that shop's records.</p><div class="signs">${shops.map(s =>
+    `<div class="sign"><button type="button" data-dshop="${esc(s.name)}" aria-pressed="${dig.shop === s.name}"><span>${esc(s.street)}</span><b>${esc(s.postcode)}</b></button>
+      <p>${linkOrText(s.name, s.link)}, number ${esc(s.number)}. ${items.filter(t => t.shop === s.name).length} records.</p></div>`).join("")}</div></section>` : "";
   const sides = `<section class="dig-run" aria-labelledby="run-t"><h3 id="run-t">The running order</h3>
     <p>${esc(S.running_order || "Warm and soulful first, up to the dancefloor, then somewhere unexpected to finish.")}</p>${filter}${rows}</section>`;
 
@@ -1760,7 +1802,7 @@ function renderDig() {
         <h2>${esc(title[0])}${title[1] ? ` <span>${esc(title[1])}</span>` : ""}</h2>
         <div><p class="under">${esc(S.tagline || "Records from Africa and its diasporas, dug out every Friday")}</p><div class="dig-band"><i></i><i></i><i></i><i></i></div></div>
       </div>
-      <div class="dig-roundel"><b>${items.length}</b>tracks</div>
+      <div class="dig-roundel"><b>${items.length}</b>${unit}</div>
     </div>
     ${w.intro ? `<p class="dig-intro">${esc(w.intro)}</p>` : ""}
     ${actions ? `<div class="dig-actions">${actions}</div>` : ""}
@@ -1772,10 +1814,10 @@ function renderDig() {
       ${route.length ? `<div class="route" aria-label="Where the set travels">${route.map(r => `<span><a href="#trk-${r.i + 1}" data-trk="${r.i + 1}">${esc(r.c)}</a></span>`).join("")}</div>` : ""}
     </section>
     ${rotw}${pair}
-    ${sides}
+    ${signs}${sides}
     ${nb ? `<section class="dig-sec"><h3>${esc(FN.producers_notebook || "The Producer's Notebook")}</h3><p>Three ideas from this week to try in Ableton.</p><div class="jcards">${nb}</div></section>` : ""}
     ${wl ? `<section class="dig-sec"><h3>${esc(FN.vinyl_wishlist || "The Vinyl Wishlist")}</h3><p>Worth owning on wax.</p><div class="sleeves">${wl}</div></section>` : ""}
-    ${sc ? `<section class="dig-sec"><h3>${esc(S.sources_title || "Crates dug this week")}</h3><p>${missed ? `Crossed out: couldn't be read this week (${missed}).` : "Every source could be read this week."}</p><div class="crates">${sc}</div></section>` : ""}
+    ${sc ? `<section class="dig-sec"><h3>${esc(S.sources_title || "Crates dug this week")}</h3><p>${missed ? `Crossed out: couldn't be read this week (${missed}).` : "Every source could be read this week."}</p><div class="crates">${sc}</div>${w.small_print ? `<p class="smallprint">${esc(w.small_print)}</p>` : ""}</section>` : ""}
   </article>`;
   digTip(main.querySelector(".dig-arc"), items, sideOf);
   const sel = $("#digIssue"); if (sel) sel.onchange = e => { dig.issue = e.target.value; dig.section = ""; render(); scrollTo({top: 0}); };
@@ -2524,7 +2566,8 @@ $("#main").onclick = e => {
   const mo = e.target.closest("[data-more]"); if (mo) return showMore();
   const go = e.target.closest("[data-go]"); if (go) { state.source = go.dataset.go; state.genre = ""; return refresh(true); }
   const cl = e.target.closest("[data-clear]"); if (cl) { if (cl.dataset.clear === "q") state.q = ""; else state.genre = ""; return refresh(false); }
-  const d = e.target.closest("[data-dsec]"); if (d) { dig.section = d.dataset.dsec; return render(); }
+  const d = e.target.closest("[data-dsec]"); if (d) { dig.section = d.dataset.dsec; dig.shop = ""; return render(); }
+  const ds = e.target.closest("[data-dshop]"); if (ds) { const s = ds.dataset.dshop; dig.shop = dig.shop === s ? "" : s; dig.section = ""; render(); document.querySelector(`[data-dshop="${CSS.escape(s)}"]`)?.focus({preventScroll: true}); return; }
   const c = e.target.closest("[data-k]"); if (c) openDetail(c.dataset.k);
 };
 /* Filter sheet (phones) */

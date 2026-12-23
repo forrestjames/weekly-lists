@@ -244,6 +244,11 @@ def process(token, path, summary):
         kind = "album" if (item.get("kind") or "album").lower() == "album" else "track"
         label = f"{artist} — {title}"
 
+        if item.get("spotify") is False:   # marked as not there, e.g. only other recordings are
+            missing.append(label)
+            lines.append(f"- ✗ {label} ({kind}): marked as not on Spotify")
+            continue
+
         sid = id_from_url(item.get("spotify_url"), kind)
         if not sid:
             found = search(token, artist, title, kind)

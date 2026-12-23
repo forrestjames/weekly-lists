@@ -143,7 +143,8 @@ def dig_parts(week, items, conf=None):
             section = it.get("section")
             text += ["", f"-- {section} --"]
             parts.append(f"<h3 style='font-family:Georgia,serif;margin:24px 0 4px;color:{accent}'>{e(section or '')}</h3>")
-        facts = " · ".join(str(x) for x in [it.get("label"), it.get("country"), it.get("year"), it.get("genre"),
+        rec = [it.get("album"), it.get("shop") and (it.get("price") or "ask for the price"), it.get("format"), it.get("shop")] if ((conf or {}).get("site") or {}).get("records") else []
+        facts = " · ".join(str(x) for x in [*rec, it.get("label"), it.get("country"), it.get("year"), it.get("genre"),
                                              it.get("bpm") and str(it["bpm"]).lower() != "unknown" and f"{it['bpm']} BPM",
                                              it.get("energy") and f"energy {it['energy']}/5"] if x)
         text.append(f"{n}. {it.get('title', '')}, by {it.get('artist', '')}")
@@ -181,6 +182,8 @@ def dig_parts(week, items, conf=None):
         ok = [s["name"] for s in srcs if s.get("ok")]
         bad = [f"{s['name']} ({s.get('note', '')})".replace(" ()", "") for s in srcs if not s.get("ok")]
         feature("Sources checked", [ok and "Checked: " + ", ".join(ok), bad and "Couldn't check: " + ", ".join(bad)])
+    if week.get("small_print"):
+        feature("Small print", [week["small_print"]])
     text.append("")
     return text, "\n".join(parts)
 
