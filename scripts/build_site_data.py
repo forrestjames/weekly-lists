@@ -83,7 +83,9 @@ FIELDS = ["artist", "title", "kind", "tags", "note", "source", "source_url", "sp
           "by", "instagram", "shop", "price", "format", "record_by", "images", "pictures_from",
           # The Weekly Dig's extra details
           "section", "album", "label", "country", "year", "reissue", "genre", "bpm", "energy",
-          "based_on", "listen_for", "sample_note", "bandcamp_url", "youtube_url"]
+          "based_on", "listen_for", "sample_note", "bandcamp_url", "youtube_url",
+          # Sleeve Notes
+          "steal", "credits", "alt", "inks"]
 # Issue-level details a list can carry (The Weekly Dig's editorial features)
 WEEK_FIELDS = ["volume", "intro", "small_print", "features", "sources_checked", "weekly_playlist_url", "playlist_url"]
 MAX_IMAGES = 5
@@ -791,6 +793,22 @@ def write_learning():
     print(f"Music Learning: {len(data.get('projects', []))} project(s).")
 
 
+def add_inks(archive, previous, key):
+    """Sleeve Notes: the main colours on each cover, read off the picture once."""
+    import sleeves
+    known = {}
+    for week in ((previous or {}).get("editions", {}).get(key) or {}).get("weeks", []):
+        known.update({it["art"]: it["inks"] for it in week["items"] if it.get("art") and it.get("inks")})
+    for week in archive[key]["weeks"]:
+        for it in week["items"]:
+            if it.get("inks") or not it.get("art"):
+                continue
+            try:
+                it["inks"] = known.get(it["art"]) or sleeves.inks(sleeves.download(it["art"]))
+            except Exception as e:  # noqa: BLE001  the page works without them, and the next run tries again
+                print(f"No colours for {it.get('title')}: {e}", file=sys.stderr)
+
+
 def write_feed(latest, updated):
     """feed.xml: one entry per list per week, so any reader can follow the lists."""
     from xml.sax.saxutils import escape
@@ -835,6 +853,8 @@ def main():
     for key, meta in EDITIONS.items():
         if meta["type"] == "design":   # Design Shelf and any other shop-style list
             add_design_art(archive, previous_archive, key)
+        elif meta["type"] == "art":    # Sleeve Notes
+            add_inks(archive, previous_archive, key)
 
     for key, meta in EDITIONS.items():
         weeks = archive[key]["weeks"]

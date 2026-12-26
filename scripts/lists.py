@@ -202,6 +202,8 @@ def prompt(lid, day):
     item = get(lid)
     if item["type"] == "dig":
         return dig_prompt(item, day)
+    if item["type"] == "art":
+        return art_prompt(item, day)
     out_path = f"out/{lid}.json"
     sources = "\n".join(f"- {s}" for s in item["sources"]) or "- Use your judgement."
     already = "\n".join(recent_picks(item, day=day)) or "- (nothing yet)"
@@ -455,6 +457,123 @@ If the check complains, fix the file and check again.
     print(dest.relative_to(ROOT))
 
 
+ART_SHAPE = """{
+  "list": "%(id)s",
+  "date": "%(date)s",
+  "email_intro": "One or two plain lines about this week's sleeves, or empty.",
+  "small_print": "One or two plain sentences for the foot of the page, such as a credit you couldn't trace.",
+  "items": [
+    {"artist": "...", "title": "...", "label": "...", "year": "1963", "country": "Brazil",
+     "credits": [["Design", "..."], ["Photography", "..."]],
+     "steal": "The idea to steal, in one or two short sentences.",
+     "note": "First item only: three to five sentences on how the cover works.",
+     "alt": "What the picture shows, for someone who can't see it.",
+     "source_url": "https://the page that credits the designer",
+     "spotify_url": "https://open.spotify.com/album/...",
+     "art": "https://the image address the helper printed"}
+  ]
+}"""
+
+
+def art_prompt(item, day):
+    """Sleeve Notes: covers to look at, so the brief makes Claude look at every one."""
+    lid = item["id"]
+    credited = {}
+    for f in sorted((ROOT / folder(item)).glob("*.json")):
+        if f.stem >= day:
+            continue
+        for it in json.loads(f.read_text()).get("items", []):
+            for _, who in it.get("credits") or []:
+                credited[who] = credited.get(who, 0) + 1
+    people = ", ".join(f"{k} ({v})" for k, v in sorted(credited.items(), key=lambda kv: -kv[1])) or "(nobody yet)"
+    already = "\n".join(recent_picks(item, weeks=1000, day=day)) or "- (nothing yet, this is the first edition)"
+    sources = "\n".join(f"- {s}" for s in item["sources"]) or "- Use your judgement."
+    feedback = (item.get("feedback") or "").strip()
+    fb_block = f"\n## My feedback and favourites\n\n{feedback}\n" if feedback else ""
+    text = f"""# {item['name']}, No. {volume(item, day):03d}
+
+Today is {day}. You are running unattended in a scheduled job, so don't ask questions. Make sensible choices and get it done.
+
+{item.get('brief', '').strip()}
+
+What I like: {' '.join(str(item.get('taste', '')).split())}
+
+## Where to look
+
+{sources}
+
+{' '.join(str(item.get('notes') or '').split())}
+
+## This week: {item['count']} sleeves
+
+The first item is the lead, shown big, with a "note". Items 5 and 6 are shown larger than the rest, so give them covers with detail. Put very different covers next to each other.
+
+For every sleeve:
+1. Get the cover: python3 scripts/sleeves.py "ARTIST" "TITLE". It saves the versions it finds and prints where. If it finds nothing, look for the album's link with WebSearch limited to open.spotify.com and run python3 scripts/sleeves.py LINK.
+2. Look at the saved picture with Read. Streaming services often show a reissue's cover instead of the original. If it isn't the original sleeve, try another version, and if none is right, drop the record and choose another. Never write about a cover you haven't looked at.
+3. Check who made it. "credits" is a list of [role, name] pairs, taken from a page you read, and "source_url" is that page. If nobody is credited anywhere, use [["Design", "not credited"]]. Never guess a name.
+4. Write "steal": the one idea a designer could take from it, such as the type, the colour, the crop, the layout or the print trick. Describe only what you can see, or what the source says.
+- "year" is when the record first came out. Leave out "label" or "spotify_url" if you can't confirm it.
+- Copy "art" and "spotify_url" exactly from the helper.
+- No nudity, and nothing gory or degrading: the page is public.
+
+## Never repeat a sleeve
+
+{already}
+
+Credited so far (count): {people}. Favour people who haven't been featured yet.
+{fb_block}
+Voice: {VOICE}
+
+## Output
+
+Write exactly one file, `out/{lid}.json`, as valid JSON in this shape:
+
+```json
+{ART_SHAPE % {"id": lid, "date": day}}
+```
+
+Read web pages with WebFetch. You can't run curl or other shell commands, so don't try.
+Don't edit or commit any other file; the next step does that.
+When the file is written, check it with: python3 scripts/lists.py check {lid} out/{lid}.json
+If the check complains, fix the file and check again.
+"""
+    dest = ROOT / ".weekly" / f"prompt-{lid}.md"
+    dest.parent.mkdir(exist_ok=True)
+    dest.write_text(text)
+    print(dest.relative_to(ROOT))
+
+
+def art_problems(item, data):
+    """What's wrong with a Sleeve Notes picks file, item by item."""
+    out, items = [], data.get("items") or []
+    seen = set(recent_picks(item, weeks=1000, day=data.get("date")))
+    if len(items) < item["count"] - 2:
+        out.append(f"only {len(items)} sleeves; aim for {item['count']}")
+    if items and not items[0].get("note"):
+        out.append("item 1 is the lead, so it needs a note")
+    for n, it in enumerate(items, 1):
+        for k in ("artist", "title", "year", "steal", "alt"):
+            if not it.get(k):
+                out.append(f"item {n} has no {k}")
+        for k in ("art", "source_url"):
+            if not str(it.get(k, "")).startswith("https://"):
+                out.append(f"item {n}: {k} should be an https link")
+        url = it.get("spotify_url", "")
+        if url and not url.startswith("https://open.spotify.com/album/"):
+            out.append(f"item {n}: spotify_url should be an open.spotify.com album link")
+        cr = it.get("credits")
+        if not (isinstance(cr, list) and cr and all(isinstance(c, list) and len(c) == 2 and all(c) for c in cr)):
+            out.append(f'item {n}: credits should be a list of ["role", "name"] pairs')
+        if "—" in f"{it.get('note', '')}{it.get('steal', '')}":
+            out.append(f"item {n} has an em dash")
+        who = f"- {it.get('artist', '')} — {it.get('title', '')}"
+        if who in seen:
+            out.append(f"item {n}: {it.get('title')} has been featured already")
+        seen.add(who)
+    return out
+
+
 def check(lid, path):
     item = get(lid)
     problems = []
@@ -474,6 +593,8 @@ def check(lid, path):
     if not isinstance(items, list) or not items:
         problems.append('"items" should be a non-empty list')
         items = []
+    if item["type"] == "art":
+        problems += art_problems(item, data)
     if item["type"] == "dig":
         sections = [sec["name"] for sec in item.get("sections", [])]
         feats = data.get("features") or {}
@@ -501,6 +622,8 @@ def check(lid, path):
             if url and not url.startswith("https://open.spotify.com/"):
                 problems.append(f"item {n}: spotify_url should be an open.spotify.com link")
     for n, it in enumerate(items, 1):
+        if item["type"] == "art":
+            continue
         if item["type"] == "dig":
             if not it.get("title"):
                 problems.append(f"item {n} has no title")

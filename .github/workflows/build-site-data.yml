@@ -8,6 +8,7 @@ on:
       - "lists.yml"
       - "learning.yml"
       - "design/*.json"
+      - "sleeves/*.json"
       - "scripts/build_site_data.py"
   workflow_dispatch:
   # Once a week, look again for any design pick still missing a picture.
