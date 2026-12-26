@@ -111,7 +111,10 @@ def build(status, spotify, archive):
             body.append(h)
             continue
         for n, it in enumerate(items, 1):
-            if conf["type"] == "design":
+            if conf["type"] == "art":
+                text += art_text(n, it)
+                body.append(art_html(n, it))
+            elif conf["type"] == "design":
                 text += design_text(n, it)
                 body.append(design_html(n, it))
             else:
@@ -222,6 +225,30 @@ def music_html(n, it):
     meta = " · ".join(x for x in [src, listen] if x)
     if meta:
         parts.append(f"<p style='margin:4px 0;color:#777;font-size:14px'>{meta}</p>")
+    return "\n".join(parts)
+
+
+def art_credits(it):
+    return ", ".join(f"{role}: {who}" for role, who in it.get("credits") or [])
+
+
+def art_text(n, it):
+    lines = [f"{n}. {it.get('title', '')}, {it.get('artist', '')} ({it.get('year', '')})", it.get("steal", ""), art_credits(it)]
+    if listen_link(it):
+        lines.append(f"Listen: {listen_link(it)}")
+    return [x for x in lines if x] + [""]
+
+
+def art_html(n, it):
+    e = html.escape
+    parts = []
+    if it.get("art"):
+        parts.append(f"<p style='margin:30px 0 8px'><img src='{e(it['art'])}' alt='{e(it.get('alt', ''))}' width='{520 if n == 1 else 320}' style='max-width:100%;height:auto'></p>")
+    parts.append(f"<p style='margin:4px 0'><b>{e(it.get('steal', ''))}</b></p>")
+    parts.append(f"<p style='margin:4px 0'>{e(it.get('title', ''))}, {e(it.get('artist', ''))} ({e(str(it.get('year', '')))})</p>")
+    link = listen_link(it)
+    listen = f" · <a href='{e(link)}'>Listen</a>" if link else ""
+    parts.append(f"<p style='margin:4px 0;color:#777;font-size:14px'>{e(art_credits(it))}{listen}</p>")
     return "\n".join(parts)
 
 

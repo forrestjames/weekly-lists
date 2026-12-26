@@ -42,9 +42,9 @@ def main(due_json, day):
         entry["intro"] = (data.pop("email_intro", "") or "").strip()
         data["list"] = lid
         data["date"] = data.get("date") or day
-        if item["type"] == "dig":
+        if item["type"] in ("dig", "art"):
             data["volume"] = list_config.volume(item, data["date"])
-            if entry["intro"]:
+            if entry["intro"] and item["type"] == "dig":
                 data["intro"] = entry["intro"]   # shown at the top of the issue on the site
         dest = ROOT / list_config.folder(item) / f"{data['date']}.json"
         dest.parent.mkdir(parents=True, exist_ok=True)

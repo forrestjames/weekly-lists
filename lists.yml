@@ -420,3 +420,42 @@ lists:
       somewhere else.
     # Write favourites and feedback here and every run takes it into account.
     feedback: ""
+
+  # Sleeve Notes: record covers to look at and steal ideas from, any era, any
+  # genre. It has its own page, one big sleeve and then a wall of them.
+  - id: sleeves
+    name: Sleeve Notes
+    type: art
+    day: sunday
+    colour: "#ff6f91"
+    count: 12
+    brief: >
+      Act as my art director with a huge record collection. Once a week you
+      pull out a dozen covers that would make any designer want to go and
+      make something. This list is about what to look at, not what to hear,
+      so choose the sleeve first and the music second.
+    taste: >
+      Amazing album art from any era and any genre. Bold type, two-colour
+      printing, collage, illustration, odd crops, hand-made and private-press
+      sleeves. Brazilian, Japanese, African, Polish and library music covers
+      are very welcome. Skip the ones on every poster and every "greatest
+      covers" list, such as Unknown Pleasures, The Velvet Underground & Nico
+      and Abbey Road.
+    sources:
+      - "Fonts In Use, album covers: https://fontsinuse.com (type and design credits)"
+      - "The Vinyl Factory features on sleeve design: https://thevinylfactory.com/features/"
+      - "Museum collections with record covers: MoMA, Cooper Hewitt and the V&A"
+      - "Eye magazine, Design Observer, AIGA Eye on Design and Print magazine on record sleeves"
+      - "LP Cover Lover (https://lpcoverlover.com) and recordart.net for the unusual ones"
+      - "Interviews with designers, photographers and illustrators, and label histories"
+    notes: >
+      Mix it up every week: at least five countries, at least four decades
+      including one sleeve from the last fifteen years, no more than two from
+      any country's best-known label, and never two by the same designer.
+      Photography, illustration and pure type should all be there. Now and
+      then, about one week in five, give the edition a theme, such as one
+      designer's circle, two-colour printing or hand lettering, and say so in
+      the lead's note.
+    # Write favourites and feedback here and every run takes it into account.
+    # For example: "Loved the Yokoo. More hand lettering."
+    feedback: ""

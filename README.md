@@ -61,6 +61,15 @@ Crates — Vol. NNN" playlist and "London Crates — Archive". Sounds of the
 Universe usually refuses automated visits, so its half can run short, and the
 small print on the page says how its records were found.
 
+## Sleeve Notes
+
+A dozen record covers to look at, out on Sundays (`type: art`). Each has the
+designer's credit, one idea to steal, the cover's main colours and a link to
+hear it. Editions are kept in `sleeves/`. It has no playlist. The weekly run
+looks at every cover with `scripts/sleeves.py` before writing about it, because
+streaming services often show a reissue's sleeve. Favourites and feedback go
+under its `feedback:`.
+
 ## Adding or changing a list
 
 Everything about each list is in `lists.yml`: name, day, colour, playlist,
