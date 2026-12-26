@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T14:23:41Z",
+  "updated": "2026-12-26T11:03:22Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -11191,8 +11191,8 @@
                 "shop": "Honest Jon's",
                 "link": "https://honestjons.com/shop/artist/Mother_Tongue/release/Ande_Booloo_Nu_War",
                 "kind": "album",
-                "spotify_url": "https://open.spotify.com/track/2MKPWoR4DFJtbj9Ps8OAeB",
-                "art": "https://i.scdn.co/image/ab67616d0000b2731b29b7d69aef05f5ba2680d1"
+                "art": "https://i.scdn.co/image/ab67616d0000b2731b29b7d69aef05f5ba2680d1",
+                "spotify_url": "https://open.spotify.com/track/2MKPWoR4DFJtbj9Ps8OAeB"
               },
               {
                 "artist": "Various Artists",
@@ -16063,6 +16063,461 @@
           ],
           "weekly_playlist_url": "https://open.spotify.com/playlist/0T5BqgbEHXU9qL8pBCh98T",
           "playlist_url": "https://open.spotify.com/playlist/1mcLzpCobWv7gtogFOfHQK"
+        }
+      ]
+    },
+    "sleeves": {
+      "name": "Sleeve Notes",
+      "type": "art",
+      "colour": "#ff6f91",
+      "playlist": "",
+      "weeks": [
+        {
+          "date": "2026-12-26",
+          "items": [
+            {
+              "artist": "Vinicius de Moraes & Odette Lara",
+              "title": "Vinicius & Odette Lara",
+              "note": "Start at the logo, drop to Vinicius, cross to Odette, finish on the handwriting: the red leads your eye the whole way round. Two inks, photos pushed until the greys disappear, and an ampersand as big as the people. Odette rests a foot on it. Villela left Odeon to give the new Elenco label its look, and this is that look in one sleeve.",
+              "source_url": "https://estudosemdesign.emnuvens.com.br/design/pt_BR/article/download/165/159",
+              "spotify_url": "https://open.spotify.com/album/6nrNRTZucwc4CH5XKc1HcU",
+              "art": "https://i.scdn.co/image/ab67616d0000b27368c5ff885b199a5faead1f4e",
+              "label": "Elenco",
+              "country": "Brazil",
+              "year": "1963",
+              "steal": "Four red dots do the work of a whole layout.",
+              "credits": [
+                [
+                  "Design",
+                  "Cesar Villela"
+                ]
+              ],
+              "alt": "Two high-contrast black and white figures either side of a giant ampersand, with four small red dots",
+              "inks": [
+                [
+                  "#ffffff",
+                  9
+                ],
+                [
+                  "#191b1a",
+                  5
+                ],
+                [
+                  "#d5312d",
+                  1
+                ]
+              ]
+            },
+            {
+              "artist": "Terry Snyder & The All Stars",
+              "title": "Persuasive Percussion",
+              "source_url": "https://www.cooperhewitt.org/2013/11/21/alberss-album-cover/",
+              "spotify_url": "https://open.spotify.com/album/29uHcT0fok7jHYW6aQmysF",
+              "art": "https://i.scdn.co/image/ab67616d0000b2739187cc5509604dedb990cce7",
+              "label": "Command",
+              "country": "USA",
+              "year": "1959",
+              "steal": "Build a strict grid, then let a few pieces escape. The rhythm is in the ones that got away.",
+              "credits": [
+                [
+                  "Design",
+                  "Josef Albers"
+                ]
+              ],
+              "alt": "A tight grid of black dots with a handful bouncing loose above it",
+              "inks": [
+                [
+                  "#ffffff",
+                  8
+                ],
+                [
+                  "#000000",
+                  5
+                ]
+              ]
+            },
+            {
+              "artist": "Various Artists",
+              "title": "Mambo for Cats",
+              "source_url": "https://www.jimflora.com/category/mambo-for-cats/",
+              "spotify_url": "https://open.spotify.com/album/34K44OAwFHveHT7oM9Tqdr",
+              "art": "https://i.scdn.co/image/ab67616d0000b273c82a9d68c1f3608a7a260bfa",
+              "label": "RCA Victor",
+              "country": "USA",
+              "year": "1955",
+              "steal": "Change ink in the middle of a letter. The title gets the same patchwork as the cats, so type and drawing are one thing.",
+              "credits": [
+                [
+                  "Illustration",
+                  "Jim Flora"
+                ]
+              ],
+              "alt": "Three patchwork cats in teal, coral and black playing drums",
+              "inks": [
+                [
+                  "#fffcf3",
+                  7
+                ],
+                [
+                  "#0a0507",
+                  4
+                ],
+                [
+                  "#009aaa",
+                  4
+                ],
+                [
+                  "#ea5448",
+                  3
+                ],
+                [
+                  "#591b0e",
+                  1
+                ]
+              ]
+            },
+            {
+              "artist": "Fela Ransome Kuti & Africa 70",
+              "title": "Alagbon Close",
+              "source_url": "https://www.okayafrica.com/fela-kuti-album-covers-lemi-ghariokwu/",
+              "spotify_url": "https://open.spotify.com/album/25x3yiSr2ospgzMD2rnyl1",
+              "art": "https://i.scdn.co/image/ab67616d0000b273b3970e179e1fcac335f016ee",
+              "country": "Nigeria",
+              "year": "1974",
+              "steal": "Bend the title to fit the story. Here it hangs in the sky on a chain, the same chain that's snapping off Fela's wrist.",
+              "credits": [
+                [
+                  "Artwork",
+                  "Lemi Ghariokwu"
+                ]
+              ],
+              "alt": "Fela breaking a chain above a whale capsizing a police boat, with a jail behind",
+              "inks": [
+                [
+                  "#333243",
+                  5
+                ],
+                [
+                  "#6c9658",
+                  5
+                ],
+                [
+                  "#fbfcf9",
+                  5
+                ],
+                [
+                  "#d57f21",
+                  3
+                ],
+                [
+                  "#eabd1a",
+                  3
+                ]
+              ]
+            },
+            {
+              "artist": "Haruomi Hosono & Tadanori Yokoo",
+              "title": "Cochin Moon",
+              "source_url": "https://en.wikipedia.org/wiki/Cochin_Moon",
+              "spotify_url": "https://open.spotify.com/album/68IsinNsMQKlrDWSw5FBPC",
+              "art": "https://i.scdn.co/image/ab67616d0000b273bfe31ea59594f6fbe1bfc38b",
+              "label": "King",
+              "country": "Japan",
+              "year": "1978",
+              "steal": "Frame it like a stage. Curtains, a flat yellow moon and letters climbing like stairs hold a wild collage together. It's a poster for a Bollywood film that doesn't exist.",
+              "credits": [
+                [
+                  "Artwork",
+                  "Tadanori Yokoo"
+                ]
+              ],
+              "alt": "A film-star couple in a red lotus under a yellow moon, framed by curtains and elephants. The swastika in the corner is the Hindu good-luck sign",
+              "inks": [
+                [
+                  "#444845",
+                  6
+                ],
+                [
+                  "#d34333",
+                  5
+                ],
+                [
+                  "#fadd41",
+                  3
+                ],
+                [
+                  "#ad6e43",
+                  3
+                ],
+                [
+                  "#18bed4",
+                  2
+                ]
+              ]
+            },
+            {
+              "artist": "Eberhard Weber",
+              "title": "The Colours of Chloë",
+              "source_url": "https://www.manafonistas.de/2017/08/05/maja/",
+              "spotify_url": "https://open.spotify.com/album/6q8vN3Qdyxk6o1fGpY64qz",
+              "art": "https://i.scdn.co/image/ab67616d0000b2739d7db0617013061b61eb2762",
+              "label": "ECM",
+              "country": "Germany",
+              "year": "1974",
+              "steal": "Push everything to the bottom and leave the rest as sky. The type stays tiny because the empty pink is doing the talking.",
+              "credits": [
+                [
+                  "Artwork",
+                  "Maja Weber"
+                ]
+              ],
+              "alt": "A small family standing in front of a hill of roses under a huge pale pink sky",
+              "inks": [
+                [
+                  "#e3bdab",
+                  8
+                ],
+                [
+                  "#6c6e32",
+                  5
+                ],
+                [
+                  "#45321f",
+                  2
+                ],
+                [
+                  "#6d3f44",
+                  2
+                ]
+              ]
+            },
+            {
+              "artist": "Janko Nilovic & Jean-Jacques Debout",
+              "title": "Music Bazaar",
+              "source_url": "https://www.jankonilovic.com/?p=6334",
+              "spotify_url": "https://open.spotify.com/album/2aJpKAo1UlYgHrNGI3KNu3",
+              "art": "https://i.scdn.co/image/ab67616d0000b2736896c8046feeda90cfaed95d",
+              "label": "Tele Music",
+              "country": "France",
+              "year": "1969",
+              "steal": "Overlap two sets of fine lines and let the moiré draw the picture. Then keep the ruled frame and number the next one.",
+              "credits": [
+                [
+                  "Design",
+                  "not credited"
+                ]
+              ],
+              "alt": "A silver moiré pattern in a black ruled frame on magenta",
+              "inks": [
+                [
+                  "#a01664",
+                  8
+                ],
+                [
+                  "#a8a7a8",
+                  6
+                ]
+              ]
+            },
+            {
+              "artist": "Floating Points",
+              "title": "Elaenia",
+              "source_url": "https://en.wikipedia.org/wiki/Elaenia_(album)",
+              "spotify_url": "https://open.spotify.com/album/7rVCUeALk18LDSTP1X2msh",
+              "art": "https://i.scdn.co/image/ab67616d0000b273fb1462cea05b0d407c18d537",
+              "label": "Pluto",
+              "country": "UK",
+              "year": "2015",
+              "steal": "Build the machine and let it draw. Shepherd wired fibre-optic light to a home-made harmonograph, a drawing machine run by pendulums.",
+              "credits": [
+                [
+                  "Artwork",
+                  "Sam Shepherd"
+                ],
+                [
+                  "Design",
+                  "Matthew Cooper"
+                ],
+                [
+                  "Photography",
+                  "Jason Evans"
+                ]
+              ],
+              "alt": "A tangle of black light trails on white under thin geometric lettering",
+              "inks": [
+                [
+                  "#ffffff",
+                  10
+                ],
+                [
+                  "#101010",
+                  2
+                ]
+              ]
+            },
+            {
+              "artist": "Sun Ra & His Solar Arkestra",
+              "title": "Visits Planet Earth",
+              "source_url": "https://designobserver.com/sun-ra-street-priest-and-father-of-d-i-y-jazz/",
+              "spotify_url": "https://open.spotify.com/album/1Dk7VBUVEnWUcvpgednNyQ",
+              "art": "https://i.scdn.co/image/ab67616d0000b273d3532daf95748c52c13f0525",
+              "label": "El Saturn",
+              "country": "USA",
+              "year": "1966",
+              "steal": "Let the colours miss the lines. The blue, red and green slip out of register, and that's where the energy comes from.",
+              "credits": [
+                [
+                  "Drawings",
+                  "Claude Dangerfield"
+                ]
+              ],
+              "alt": "Loose ink drawing of saxophones growing out of a floating green island, in blue, red and green",
+              "inks": [
+                [
+                  "#f4f4f4",
+                  7
+                ],
+                [
+                  "#01a9e6",
+                  3
+                ],
+                [
+                  "#5b9903",
+                  3
+                ],
+                [
+                  "#e7041a",
+                  3
+                ],
+                [
+                  "#f3d802",
+                  1
+                ]
+              ]
+            },
+            {
+              "artist": "Jorge Ben",
+              "title": "A Tábua de Esmeralda",
+              "source_url": "https://en.wikipedia.org/wiki/A_T%C3%A1bua_de_Esmeralda",
+              "spotify_url": "https://open.spotify.com/album/5rcMJNWebtl2r2S18Je1A0",
+              "art": "https://i.scdn.co/image/ab67616d0000b2733bce213e564b833e4e4be01f",
+              "label": "Philips",
+              "country": "Brazil",
+              "year": "1974",
+              "steal": "Find something centuries old and leave it alone. Alchemy engravings fill the sleeve, and one red serif is all the type it needs.",
+              "credits": [
+                [
+                  "Design",
+                  "Aldo Luiz"
+                ],
+                [
+                  "Images",
+                  "after Nicolas Flamel"
+                ]
+              ],
+              "alt": "Hand-coloured alchemical engravings arranged in panels with small red serif type",
+              "inks": [
+                [
+                  "#ffffff",
+                  7
+                ],
+                [
+                  "#070304",
+                  5
+                ],
+                [
+                  "#837f80",
+                  4
+                ],
+                [
+                  "#945a30",
+                  2
+                ],
+                [
+                  "#f8ea45",
+                  1
+                ]
+              ]
+            },
+            {
+              "artist": "Ian Dury & The Blockheads",
+              "title": "Do It Yourself",
+              "source_url": "https://en.wikipedia.org/wiki/Do_It_Yourself_(Ian_Dury_%26_the_Blockheads_album)",
+              "spotify_url": "https://open.spotify.com/album/140IYglt5mYQHliDoQHan5",
+              "art": "https://i.scdn.co/image/ab67616d0000b2731d44ced81198ea99110390b9",
+              "label": "Stiff",
+              "country": "UK",
+              "year": "1979",
+              "steal": "Keep the type and swap the paper. The same black lettering went over at least 34 Crown wallpapers, so there are at least 34 sleeves.",
+              "credits": [
+                [
+                  "Design",
+                  "Barney Bubbles"
+                ]
+              ],
+              "alt": "Heavy black lettering overprinted on striped floral wallpaper",
+              "inks": [
+                [
+                  "#aaa556",
+                  6
+                ],
+                [
+                  "#ccccbc",
+                  5
+                ],
+                [
+                  "#423730",
+                  5
+                ],
+                [
+                  "#c16b46",
+                  4
+                ]
+              ]
+            },
+            {
+              "artist": "Stereolab",
+              "title": "Emperor Tomato Ketchup",
+              "source_url": "https://thevinylfactory.com/features/the-evolution-of-stereolabs-analogue-inspired-record-sleeves/",
+              "spotify_url": "https://open.spotify.com/album/0haIl1ZqGy5akbazF8nxLs",
+              "art": "https://i.scdn.co/image/ab67616d0000b273c4a07676c4e6b7d55eb45930",
+              "label": "Duophonic",
+              "country": "UK",
+              "year": "1996",
+              "steal": "Raid the classical section. The spiral was inspired by the sleeve of an old Bartók LP, and the hot flat colour makes it theirs.",
+              "credits": [
+                [
+                  "Design",
+                  "Andy Hoople"
+                ]
+              ],
+              "alt": "A brown ribbon spiral over yellow stripes and orange rays",
+              "inks": [
+                [
+                  "#5e2c0c",
+                  6
+                ],
+                [
+                  "#fbeb03",
+                  5
+                ],
+                [
+                  "#fa7f0f",
+                  4
+                ],
+                [
+                  "#0abacc",
+                  3
+                ],
+                [
+                  "#bd9807",
+                  2
+                ]
+              ]
+            }
+          ],
+          "volume": 1,
+          "small_print": "Colours are sampled from the cover scans, so treat them as a starting point, not a print spec. Library sleeves were rarely credited, so if you know who made Music Bazaar, that's a gap worth filling."
         }
       ]
     }
