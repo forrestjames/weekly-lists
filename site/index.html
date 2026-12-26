@@ -1281,6 +1281,54 @@ dialog#pl[open]{display:flex}
 .sitefoot a{color:var(--text);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .sitefoot a:hover{text-decoration-thickness:2px}
 .learnmode .sitefoot{padding-left:clamp(20px,4vw,64px);padding-right:clamp(20px,4vw,64px)}
+/* ===== Sleeve Notes (Dec 2026): record covers to look at. One big sleeve, then the rest on a wall.
+   The covers are the only pictures and the only colour, so everything around them stays plain ===== */
+.artmode #view,.artmode #sort,.artmode .size,.artmode #q,.artmode #chips,.artmode .dateline{display:none}
+.slv{padding-top:clamp(20px,3vw,44px)}
+.slv-top{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:16px 40px;border-bottom:3px solid var(--text);padding-bottom:18px;margin-bottom:clamp(20px,2.6vw,36px)}
+.slv-top h2{margin:0 0 0 -.045em;font:760 clamp(56px,11.4vw,176px)/.84 var(--ui);letter-spacing:-.065em}
+.slv-top p{margin:0;font:400 14px/1.45 var(--typed);color:var(--dim);text-align:right}
+.slv-top p b{display:block;color:var(--text)}
+.slv-top select{margin-top:8px;border-radius:0;font:400 14px/1.2 var(--typed)}
+.slv figure{margin:0;min-width:0}
+.slv .cov{position:relative;display:block;aspect-ratio:1;background:var(--panel2);overflow:hidden;color:var(--text);text-decoration:none;outline:1px solid color-mix(in srgb,var(--text) 12%,transparent);outline-offset:-1px}
+.slv .cov img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.slv .cov .nm{position:absolute;inset:auto 0 0;padding:18px;font:760 clamp(20px,2.4vw,34px)/1 var(--ui);letter-spacing:-.04em}
+.slv a:focus-visible,.slv button:focus-visible{outline:3px solid var(--text);outline-offset:4px}
+.slv .steal{margin:0;font:640 clamp(19px,1.7vw,24px)/1.22 var(--ui);letter-spacing:-.025em;text-wrap:pretty}
+.slv .rec{margin:0;font:400 15px/1.4 var(--ui)}
+.slv .rec b{font-weight:700}
+.slv .rec span{color:var(--dim)}
+.slv .cred{margin:0;font:400 14px/1.45 var(--typed);color:var(--dim)}
+.slv .cred b{font-weight:700;color:var(--text)}
+.slv .inks{display:flex;height:26px;margin:0;padding:0;list-style:none}
+.slv .inks li{flex:var(--w,1) 1 0;min-width:26px}
+.slv .inks button{display:block;width:100%;height:26px;min-height:0;border:0;border-radius:0;padding:0;background:var(--c);cursor:pointer;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--text) 14%,transparent)}
+.slv .more{display:flex;flex-wrap:wrap;gap:4px 18px;font:400 14px/1.3 var(--typed)}
+.slv .more a{display:inline-block;padding:8px 0;color:var(--text);text-underline-offset:3px}
+.slv-lead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,3vw,48px);align-items:start}
+.slv-lead .txt{display:grid;gap:18px}
+.slv-lead .steal{font-size:clamp(27px,3.1vw,46px);line-height:1.04;letter-spacing:-.045em;font-weight:720}
+.slv-lead .story{margin:0;font:400 17px/1.55 var(--ui);max-width:34em}
+.slv-lead .rec{font-size:17px}
+.slv-wall{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(44px,5vw,76px) clamp(16px,2vw,30px);margin-top:clamp(52px,6vw,92px)}
+.slv-wall figure{grid-column:span 2;display:grid;gap:14px;align-content:start}
+.slv-wall figure:nth-child(11n+4),.slv-wall figure:nth-child(11n+5){grid-column:span 3}
+.slv-wall figcaption{display:grid;gap:10px}
+.slv-wall .story{display:none}
+.slv-end{margin:clamp(52px,6vw,88px) 0 0;border-top:1px solid var(--line);padding-top:16px;max-width:none;font:400 14px/1.55 var(--typed);color:var(--dim)}
+@media (max-width:900px){
+  .slv-lead{grid-template-columns:1fr}
+  .slv-wall figure,.slv-wall figure:nth-child(n){grid-column:span 3}
+}
+@media (max-width:640px){
+  .slv-top{grid-template-columns:1fr}.slv-top p{text-align:left}
+  .slv-top h2{font-size:clamp(56px,19vw,110px)}
+  .slv-wall figure,.slv-wall figure:nth-child(n){grid-column:1/-1}
+  .slv .cov{margin:0 -16px}
+  .slv .inks,.slv .inks button{height:36px}
+}
+
 /* Embed view (?embed): just the Music Learning content, for use inside another site */
 html.embed header, html.embed .controls, html.embed footer.sitefoot{display:none!important}
 html.embed body{padding-top:0}
@@ -1363,6 +1411,8 @@ const isMusicList = v => MUSIC.includes(v);
 const isDesign = () => (SRC[state.source] || {}).type === "design";   // Design Shelf and other shop lists
 const isDig = () => (SRC[state.source] || {}).type === "dig";         // The Weekly Dig: its own issue page
 const DIG = {};
+const ART = {};                                                       // Sleeve Notes and any other "art" list: id -> its weeks, newest first
+const isArt = () => (SRC[state.source] || {}).type === "art";
 const LEARN = [];                                                      // Music Learning projects (data/learning.json)
 const isYear = () => state.source === "y2026";
 const isLearn = () => state.source === "learn";                                                        // dig id -> its weeks (issues), newest first
@@ -1825,6 +1875,38 @@ function renderDig() {
   const sel = $("#digIssue"); if (sel) sel.onchange = e => { dig.issue = e.target.value; dig.section = ""; render(); scrollTo({top: 0}); };
 }
 
+/* ---------- Sleeve Notes: covers worth stealing from ---------- */
+function renderArt() {
+  const weeks = ART[state.source] || [], main = $("#main"), conf = SRC[state.source];
+  $("#stats").innerHTML = "";
+  if (!weeks.length) { main.innerHTML = `<div class="empty">The first sleeves arrive on Sunday.</div>`; return; }
+  const w = weeks.find(x => x.date === artIssue) || weeks[0];
+  const no = x => String(x.volume || weeks.length - weeks.indexOf(x)).padStart(3, "0");
+  const sleeve = (t, i) => {
+    const L = listenFor(t.artist || "", t.title || "", {spotify: t.spotify_url, other: t.bandcamp_url});
+    const embed = isSpotifyItem(L.primary.url) ? ` data-embed="${esc(L.primary.url.split("?")[0])}"` : "";
+    const inks = (t.inks || []).filter(c => /^#[0-9a-f]{6}$/i.test(c[0]));
+    return `<figure><a class="cov" href="${esc(L.primary.url)}"${embed} target="_blank" rel="noopener" aria-label="Hear ${esc(t.title)} by ${esc(t.artist)}">${
+      safeUrl(t.art) ? `<img src="${esc(t.art)}" alt="${esc(t.alt || `Cover of ${t.title}`)}"${i ? ' loading="lazy"' : ""}>` : `<span class="nm">${esc(t.title)}</span>`}</a>
+      <figcaption class="txt">
+        ${inks.length ? `<ul class="inks" aria-label="Colours on this sleeve">${inks.map(([c, n]) => `<li style="--w:${Number(n) || 1}"><button type="button" data-ink="${esc(c)}" style="--c:${esc(c)}" title="Copy ${esc(c)}" aria-label="Copy colour ${esc(c)}"></button></li>`).join("")}</ul>` : ""}
+        <p class="steal">${esc(t.steal)}</p>
+        ${t.note ? `<p class="story">${esc(t.note)}</p>` : ""}
+        <p class="rec"><b>${esc(t.title)}</b>, ${esc(t.artist)} <span>${esc([t.label, t.year].filter(Boolean).join(", "))}</span></p>
+        <p class="cred">${(t.credits || []).map(([role, who]) => `${esc(role)}: <b>${esc(who)}</b>`).join("<br>")}</p>
+        <div class="more"><a href="${esc(L.primary.url)}"${embed} target="_blank" rel="noopener">${embed ? "Play it" : `Find it on ${esc(L.primary.label)}`}</a>${safeUrl(t.source_url) ? `<a href="${esc(t.source_url)}" target="_blank" rel="noopener">About the sleeve</a>` : ""}</div>
+      </figcaption></figure>`; };
+  const [lead, ...rest] = w.items;
+  main.innerHTML = `<article class="slv">
+    <div class="slv-top"><h2>${esc(conf.name)}</h2><div><p><b>No. ${no(w)}</b>${fmtDate(w.date)}</p>
+      ${weeks.length > 1 ? `<select id="artIssue" aria-label="Choose an edition">${weeks.map(x => `<option value="${esc(x.date)}"${x === w ? " selected" : ""}>No. ${no(x)}, ${fmtDate(x.date)}</option>`).join("")}</select>` : ""}</div></div>
+    ${sleeve(lead, 0).replace("<figure>", '<figure class="slv-lead">')}
+    <div class="slv-wall">${rest.map((t, i) => sleeve(t, i + 1)).join("")}</div>
+    ${w.small_print ? `<p class="slv-end">${esc(w.small_print)}</p>` : ""}</article>`;
+  const sel = $("#artIssue"); if (sel) sel.onchange = e => { artIssue = e.target.value; render(); scrollTo({top: 0}); };
+}
+let artIssue = "";
+
 /* ---------- art + genre lookup (iTunes Search API, cached) ---------- */
 let cache = {};
 try { cache = JSON.parse(localStorage.getItem("wl-art3")||"{}"); } catch {}
@@ -1934,6 +2016,7 @@ async function load() {
     SRC[ed] = {name:e.name, playlist:e.playlist, colour:e.colour, sections:e.sections, site:e.site || {}, features:e.features || {}, type:e.type || (ed === "design" ? "design" : "music")};
     if (SRC[ed].type === "music" && !MUSIC.includes(ed)) MUSIC.push(ed);
     if (SRC[ed].type === "design") { loadDesign(e, map, ed); continue; }
+    if (SRC[ed].type === "art") { ART[ed] = e.weeks; continue; }   // sleeves to look at, on their own page
     if (SRC[ed].type === "dig") { DIG[ed] = e.weeks; continue; }   // shown as issues, not album cards
     for (const w of e.weeks) for (const it of w.items) {
       const key = norm(it.artist) + "|" + norm(it.title);
@@ -2071,6 +2154,7 @@ function dateline() {
 function render() {
   dateline();
   document.body.classList.toggle("digmode", isDig());
+  document.body.classList.toggle("artmode", isArt());
   document.body.classList.toggle("learnpage", state.source === "learn");
   document.body.classList.toggle("landing", state.source === "all" && !state.q && !state.genre && state.view === "grid" && !!Object.keys(DIG)[0]);
   document.body.classList.toggle("learnmode", isLearn());
@@ -2079,6 +2163,7 @@ function render() {
   if (isLearn()) return renderLearning();
   if (isYear()) return renderYear();
   if (isDig()) return renderDig();
+  if (isArt()) return renderArt();
   const all = filtered(), main = $("#main");
   const paged = ["grid", "mosaic", "list"].includes(state.view);
   const items = paged ? all.slice(0, state.limit) : all;
@@ -2557,7 +2642,7 @@ $("#theme").onclick = () => {
   const cur = document.documentElement.dataset.theme || (dark ? "dark" : "light");
   document.documentElement.dataset.theme = cur === "dark" ? "light" : "dark"; save();
 };
-{ const sv = $("#svc"); sv.value = SVC[store.get("wl-svc", "spotify")] ? store.get("wl-svc", "spotify") : "spotify"; sv.onchange = () => { store.set("wl-svc", sv.value); toast("Listening with " + SVC[sv.value]); if (isDig() || isYear()) render(); }; }
+{ const sv = $("#svc"); sv.value = SVC[store.get("wl-svc", "spotify")] ? store.get("wl-svc", "spotify") : "spotify"; sv.onchange = () => { store.set("wl-svc", sv.value); toast("Listening with " + SVC[sv.value]); if (isDig() || isYear() || isArt()) render(); }; }
 $("#home").onclick = e => { e.preventDefault(); history.pushState(null, "", location.pathname + location.search); applyHash(); window.scrollTo(0, 0); };
 $("#chips").onclick = e => { const b = e.target.closest(".chip"); if (!b) return; state.taste = !!b.dataset.t; try { localStorage.setItem("wl-taste", state.taste ? "1" : "0"); } catch {} state.genre = b.dataset.g || ""; refresh(false); };
 $("#main").onclick = e => {
@@ -2569,6 +2654,7 @@ $("#main").onclick = e => {
   const go = e.target.closest("[data-go]"); if (go) { state.source = go.dataset.go; state.genre = ""; return refresh(true); }
   const cl = e.target.closest("[data-clear]"); if (cl) { if (cl.dataset.clear === "q") state.q = ""; else state.genre = ""; return refresh(false); }
   const d = e.target.closest("[data-dsec]"); if (d) { dig.section = d.dataset.dsec; dig.shop = ""; return render(); }
+  const ink = e.target.closest("[data-ink]"); if (ink) { const c = ink.dataset.ink; navigator.clipboard?.writeText(c).then(() => toast(`Copied ${c}`), () => toast(c)); return; }
   const ds = e.target.closest("[data-dshop]"); if (ds) { const s = ds.dataset.dshop; dig.shop = dig.shop === s ? "" : s; dig.section = ""; render(); document.querySelector(`[data-dshop="${CSS.escape(s)}"]`)?.focus({preventScroll: true}); return; }
   const c = e.target.closest("[data-k]"); if (c) openDetail(c.dataset.k);
 };
@@ -2664,20 +2750,21 @@ function buildTabs() {
   st.textContent = css.join("\n");
   const design = Object.keys(SRC).filter(k => SRC[k].type === "design");
   const digs = Object.keys(SRC).filter(k => SRC[k].type === "dig");
+  const arts = Object.keys(SRC).filter(k => SRC[k].type === "art");
   $("#source").innerHTML = `<button data-v="all">All music</button>` +
     digs.map(id => tab(id, SRC[id].name, safe(SRC[id].colour) || `var(--${id})`)).join("") +
     MUSIC.map(id => tab(id, SRC[id].name, safe(SRC[id].colour) || `var(--${id})`)).join("") +
     (MUSIC.length > 1 ? tab("both", MUSIC.length > 2 ? "On 2+ lists" : "On both", "var(--both)") : "") +
     `<span class="tabsep" aria-hidden="true"></span>` +
     (LEARN.length ? tab("learn", "Music Learning", "#2E3A8C") : "") +
-    design.map(id => tab(id, SRC[id].name, safe(SRC[id].colour) || "var(--design)")).join("") +
+    [...arts, ...design].map(id => tab(id, SRC[id].name, safe(SRC[id].colour) || "var(--design)")).join("") +
     (saved.size ? tab("saved", `Saved (${saved.size})`, "#ff6b81") : "") +
     tab("y2026", "2026 in review", "#cf2e1f");
   { const sc = $("#source"); sc.setAttribute("role", "tablist"); sc.setAttribute("aria-label", "Lists");
     sc.querySelectorAll("button").forEach(b => { b.setAttribute("role", "tab"); b.removeAttribute("aria-pressed"); }); }
   // The Dig's accent colour, used by its page
   if (digs.length) document.documentElement.style.setProperty("--dig", safe(SRC[digs[0]].colour) || "#e8b04a");
-  const names = [...MUSIC, ...digs, ...design].map(id => SRC[id].name);
+  const names = [...MUSIC, ...digs, ...arts, ...design].map(id => SRC[id].name);
   $("#subtitle").textContent = names.length ? "/ " + names.slice(0, -1).join(", ") + (names.length > 1 ? " & " : "") + names[names.length-1] : "";
   if (!$(`#source button[data-v="${CSS.escape(state.source)}"]`)) state.source = "all";
   syncTabs();
