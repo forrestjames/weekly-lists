@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T11:03:22Z",
+  "updated": "2026-12-26T14:41:08Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -414,285 +414,269 @@
       "type": "design",
       "colour": "#f5c542",
       "playlist": "",
-      "date": "2026-12-19",
+      "date": "2026-12-26",
       "items": [
         {
-          "title": "Subscription to Mischief: Graffiti Zines of the 1990s",
-          "kind": "book",
-          "tags": [
-            "zines",
-            "graffiti",
-            "lettering",
-            "archive"
-          ],
-          "note": "When the trains were cleaned, graffiti writers kept the work alive in print, trading photos and making their own zines. This book reproduces hundreds of pages from more than three dozen of them, plus ephemera and letters from Greg Lamarche's own archive. David Villorente adds a primer on writing styles and Sacha Jenkins writes the foreword.",
-          "link": "https://letterformarchive.org/shop/subscription-to-mischief-graffiti-zines-of-the-1990s/",
-          "art": "https://letterformarchive.org/wp-content/uploads/2026/09/LFA_SubscriptionToMischief_cover-bc__10539.1792614382.1280.1280.jpg",
-          "by": "Greg Lamarche, Letterform Archive",
-          "instagram": [
-            "@letterformarchive"
-          ],
-          "shop": "Letterform Archive",
-          "price": "$45",
-          "images": [
-            "https://letterformarchive.org/wp-content/uploads/2026/09/LFA_SubscriptionToMischief_cover-bc__10539.1792614382.1280.1280.jpg",
-            "https://letterformarchive.org/wp-content/uploads/2026/09/LfA_SubscriptionToMischief_InteriorSelects8-bc__43621.1792183761.1280.1280.jpg",
-            "https://letterformarchive.org/wp-content/uploads/2026/09/LfA_SubscriptionToMischief_InteriorSelects10-bc__72233.1792183761.1280.1280.jpg",
-            "https://letterformarchive.org/wp-content/uploads/2026/09/S2M_2up_5.jpg",
-            "https://letterformarchive.org/wp-content/uploads/2026/10/S2M_2up_3.jpg"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "The History of Iranian Graphic Design: A Visual Encyclopedia, 1871 to 2021",
-          "kind": "book",
-          "tags": [
-            "design history",
-            "iran",
-            "posters",
-            "typography"
-          ],
-          "note": "An 804-page bilingual survey in English and Persian with more than 4,000 images, six years in the making. It goes well past the famous names to take in magazines, stamps, banknotes, signage and film posters. Abbasi edited the magazine Neshan until it closed in 2020.",
-          "link": "https://chshmh.com/gilgameshpub/book/93594",
-          "art": "https://m.itsnicethat.com/original_images/Book_IHofGD_Cover_E_FINAL.jpg?class=w1080",
-          "by": "Majid Abbasi (ed.)",
-          "instagram": [
-            "@studioabbasiofficial"
-          ],
-          "shop": "Cheshmeh Publishing",
-          "images": [
-            "https://m.itsnicethat.com/original_images/Book_IHofGD_Cover_E_FINAL.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/Book_IHofGD_Cover_F_FINAL.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/Morteza_Momayez_Cover_Ketab-e_Hafteh_No._82_1963.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/Morteza_Momayez_Poster_First_Asian_Graphic_Design_Biennale_1978_.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/Ghobad_Shiva_Poster_800th_Anniversary_of_the_birth_of_Sadi_1984_.jpg?class=w1080"
-          ],
-          "pictures_from": [
-            "https://www.itsnicethat.com/features/majid-abbasi-the-history-of-iranian-graphic-design-publication-spotlight-301126",
-            "https://www.printmag.com/daily-heller/the-daily-heller-150-years-of-iranian-graphic-design/"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "Japanese Music Poster Scrap: Rock",
-          "kind": "book",
-          "tags": [
-            "posters",
-            "music",
-            "japan",
-            "flyers"
-          ],
-          "note": "442 posters and flyers that DJ and producer Yasushi Ide collected over two decades, covering Japanese rock, punk, folk, soul and blues from the 1960s to around 1986. It is also the catalogue for the exhibition of his collection. Jun Takahashi of Undercover writes the afterword.",
-          "link": "https://shop.posterhouse.org/japanese-music-poster-scrap-rock.html",
-          "art": "https://cdn.shoplightspeed.com/shops/623560/files/76917904/image.jpg",
-          "by": "Yasushi Ide and Chika Minami (eds.), Grand Gallery",
-          "instagram": [
-            "@grandgallery_store"
-          ],
-          "shop": "Poster House",
-          "price": "$60",
-          "images": [
-            "https://cdn.shoplightspeed.com/shops/623560/files/76917904/image.jpg",
-            "https://cdn.shoplightspeed.com/shops/623560/files/76917905/image.jpg",
-            "https://cdn.shoplightspeed.com/shops/623560/files/76917906/image.jpg",
-            "https://cdn.shoplightspeed.com/shops/623560/files/76917907/image.jpg",
-            "https://cdn.shoplightspeed.com/shops/623560/files/76917908/image.jpg"
-          ],
-          "pictures_from": [
-            "https://www.ideabooks.nl/9784991160530-japanese-music-poster-scrap-rock"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "Fem Pub: Cold Type, Hot Politics 1960 to 1990",
-          "kind": "book",
-          "tags": [
-            "editorial design",
-            "feminism",
-            "magazines",
-            "print history"
-          ],
-          "note": "About 60 feminist periodicals from around the world, each shown in full colour with notes on its editorial vision, how it was made and who made it. There is a directory of feminist magazines at the back. A big 24 by 32 cm paperback from a small feminist design publisher in Porto.",
-          "link": "https://www.ideabooks.nl/9789893585948-fem-pub-cold-type-hot-politics-1960-1990",
-          "art": "https://www.ideabooks.nl/media/40/1f/5c/1793836262/260838.fempub.9789893585948.jpg.jpg?ts=1793836262",
-          "by": "Clara Meliande and Nina Paim (eds.), Bikini Books",
-          "instagram": [
-            "@bikini.books",
-            "@paimnina"
-          ],
-          "shop": "Idea Books",
-          "price": "$65",
-          "images": [
-            "https://www.ideabooks.nl/media/40/1f/5c/1793836262/260838.fempub.9789893585948.jpg.jpg?ts=1793836262",
-            "https://www.ideabooks.nl/media/44/af/ed/1793836263/260838.fempub.97898935859482.jpg.jpg?ts=1793836263",
-            "https://www.ideabooks.nl/media/33/a9/3a/1777763394/260236.9789893585962.alphabettes.jpg.jpg?ts=1777763394",
-            "https://www.ideabooks.nl/media/f4/74/da/1743644128/250228.made.9789893585924.jpg.jpg?ts=1777298954"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "Dictionary of the Illegible",
+          "title": "Impact Type: Manufacturing Type for Typewriters in Switzerland, 1941 to 1997",
           "kind": "book",
           "tags": [
             "typography",
-            "illegibility",
-            "research"
+            "type history",
+            "switzerland"
           ],
-          "note": "Ten years of research into writing you can't read: metal band logos, comic book grawlixes, occult sigils, coded messages and much more. Brunner arranged it alphabetically so unrelated things end up side by side. A small 480-page hardcover in white faux leather with blue foil.",
-          "link": "https://shop.posterhouse.org/dictionary-of-the-illegible.html",
-          "art": "https://cdn.shoplightspeed.com/shops/623560/files/77314810/image.jpg",
-          "by": "Laurenz Brunner, Source Type",
+          "note": "A history of three Swiss firms, Caractères SA, Setag and Novatype, that made the type for typewriters sold by Remington, IBM, Olivetti and Hermes. Most of their archives were thrown out when the factories closed in the 1990s, so the research was pieced together from primary sources over several years. It won a Swiss Design Award in 2026.",
+          "link": "https://www.triest-verlag.ch/en/produkte/book-26/design-140/impact-type-3039",
+          "art": "https://www.triest-verlag.ch/files/items/3039/9783038630883.jpg",
+          "by": "Sophie Wietlisbach (ed.), Triest Verlag",
+          "shop": "Triest Verlag",
+          "price": "CHF 29",
+          "images": [
+            "https://www.triest-verlag.ch/files/items/3039/9783038630883.jpg",
+            "https://www.triest-verlag.ch/photo/data/978-3-03863-088-3-impact-type-triest-verlag-design-buch-222-28178-2.jpg?ts=1793080662",
+            "https://www.triest-verlag.ch/photo/data/978-3-03863-088-3-impact-type-triest-verlag-design-buch-227-28178-5.jpg?ts=1793080662",
+            "https://www.triest-verlag.ch/photo/data/978-3-03863-089-0-caract-res-triest-verlag-design-buch-531-28477-5.jpg?ts=1793080662",
+            "https://www.triest-verlag.ch/photo/data/978-3-03863-108-8-richard-authier-designer-en-triest-verlag-design-buch-511-35979-5.jpg?ts=1793080662"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Women's Rights are Human Rights: International Posters on Gender-Based Inequality, Violence and Discrimination",
+          "kind": "book",
+          "tags": [
+            "posters",
+            "activism",
+            "feminism"
+          ],
+          "note": "About 100 posters by designers from around the world, on perforated pages you can tear out and pin up. The book grew out of Resnick's touring poster exhibition, and Steven Heller writes the accompanying text. The subjects are hard ones, from wage gaps to violence against women.",
+          "link": "https://www.setmargins.press/books/womens-rights-are-human-rights/",
+          "art": "https://www.setmargins.press/wp-content/uploads/2026/03/SetMargins_WomensRights_097-kopie.jpeg",
+          "by": "Elizabeth Resnick (ed.), Set Margins'",
           "instagram": [
-            "@sourcetype",
-            "@laurenzbrunner"
+            "@setmargins"
           ],
-          "shop": "Poster House",
-          "price": "$40",
+          "shop": "Set Margins'",
+          "price": "€25",
           "images": [
-            "https://cdn.shoplightspeed.com/shops/623560/files/77314810/image.jpg",
-            "https://cdn.shoplightspeed.com/shops/623560/files/77314804/image.jpg",
-            "https://cdn.shoplightspeed.com/shops/623560/files/77314805/image.jpg",
-            "https://m.itsnicethat.com/original_images/Diagram_Laurenz_Brunner.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/7_Illegible_Glyphs.jpg?class=w1080"
+            "https://www.setmargins.press/wp-content/uploads/2026/03/SetMargins_WomensRights_097-kopie.jpeg",
+            "https://s.turbifycdn.com/aah/artbook/women-s-rights-are-human-rights-33.png",
+            "https://s.turbifycdn.com/aah/artbook/women-s-rights-are-human-rights-23.png",
+            "https://s.turbifycdn.com/aah/artbook/women-s-rights-are-human-rights-19.png",
+            "https://s.turbifycdn.com/aah/artbook/women-s-rights-are-human-rights-24.png"
           ],
           "pictures_from": [
-            "https://itsnicethat.com/features/sourcetype-laurenz-brunner-dictionary-of-the-illegible-graphic-design-publication-spotlight-191026"
+            "https://www.artbook.com/9789083605272.html",
+            "https://www.printmag.com/daily-heller/womens-rights-posters/"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "Calendar 2027 / Every day is a new day",
-          "kind": "book",
-          "tags": [
-            "calendar",
-            "monoprints",
-            "letterpress"
-          ],
-          "note": "A tear-off calendar with 365 different compositions, one for each day of 2027. Martens made them with his letterpress monoprint method, printing found metal forms, and they were then digitised. A nice thing to have on the desk.",
-          "link": "https://www.ideabooks.nl/9789464461060-karel-martens-calendar-2027-every-day-is-a-new-day",
-          "art": "https://www.ideabooks.nl/media/10/46/b1/1784247834/260182.calendar.2.9789464461060.jpg.jpg?ts=1784247834",
-          "by": "Karel Martens, Roma Publications",
-          "shop": "Idea Books",
-          "price": "$39.50",
-          "images": [
-            "https://www.ideabooks.nl/media/10/46/b1/1784247834/260182.calendar.2.9789464461060.jpg.jpg?ts=1784247834",
-            "https://www.ideabooks.nl/media/b9/65/84/1784247835/260182.calendar.2.97894644610602.jpg.jpg?ts=1784247835",
-            "https://www.ideabooks.nl/media/c4/e6/68/1797551200/261048.humblet.9789464461206.jpg.jpg?ts=1797551200",
-            "https://www.ideabooks.nl/media/a1/bf/4f/1795218578/260930.2.hinterland.9789464461183.jpg.jpg?ts=1795218578",
-            "https://www.ideabooks.nl/media/b5/ef/f0/1794010570/260869.marcopoulos.9789464461190.jpg.jpg?ts=1794010570"
-          ],
-          "pictures_from": [
-            "https://www.romapublications.org"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "Architecture Record Covers",
-          "kind": "book",
-          "tags": [
-            "album covers",
-            "architecture",
-            "music"
-          ],
-          "note": "A collection of record sleeves that use buildings to picture the music. It runs from Dvořák and Pink Floyd to covers that borrow from Gaudí and Niemeyer. A compact 256-page paperback.",
-          "link": "https://www.ideabooks.nl/9789462089303-architecture-record-covers",
-          "art": "https://www.ideabooks.nl/media/6d/3d/d9/1796686498/261011.architecture.9789462089303.jpg.jpg?ts=1796686498",
-          "by": "Paul Groenendijk, nai010 Publishers",
-          "shop": "Idea Books",
-          "price": "$48",
-          "images": [
-            "https://www.ideabooks.nl/media/6d/3d/d9/1796686498/261011.architecture.9789462089303.jpg.jpg?ts=1796686498",
-            "https://www.ideabooks.nl/media/3a/28/dc/1796686499/261011.architecture.97894620893032.jpg.jpg?ts=1796686499"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "Eye 110",
-          "kind": "magazine",
-          "tags": [
-            "magazine",
-            "criticism",
-            "lettering",
-            "posters"
-          ],
-          "note": "The latest Eye has a Reputations interview with Samar Maakaroun, a piece on the lettering of London pubs and a look at the Berlin show of Tadanori Yokoo's posters. Rick Poynor writes about The Modernist in Manchester, and there are tributes to Andy Altmann. The reviews cover zines, Italian modernist alphabets and Margaret Calvert.",
-          "link": "https://www.eyemagazine.com/magazine/issue-110",
-          "art": "https://www.eyemagazine.com/assets/uploads/magazine/EYE-101-110/Eye-110/110-COVER/Eye110_1000px.jpg",
-          "by": "Eye magazine",
-          "images": [
-            "https://www.eyemagazine.com/assets/uploads/magazine/EYE-101-110/Eye-110/110-COVER/Eye110_1000px.jpg",
-            "https://www.eyemagazine.com/assets/uploads/magazine/EYE-101-110/Eye-110/110-FEATURES/110-TADANORI-YOKOO/WEB110_FEATURES_THUMB_TADANORI-YOKOO_02.jpg",
-            "https://www.eyemagazine.com/assets/uploads/magazine/EYE-101-110/Eye-110/110-FEATURES/110-TRUMAN%E2%80%99S-SHOW/WEB110_THUMB_12.jpg",
-            "https://www.eyemagazine.com/assets/uploads/magazine/EYE-101-110/Eye-110/110-FEATURES/110-GORDON-HOUSE/WEB110_THUMB_01.jpg",
-            "https://www.eyemagazine.com/assets/uploads/magazine/EYE-101-110/Eye-110/110-FRONT-MATTER/110-EDITORIAL/COVER-CROP.jpg"
-          ],
-          "pictures_from": [
-            "https://eyemagazine.escosubs.co.uk/current-issue.htm"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "No Ideas",
+          "title": "Nika Belskaya (Vivid Cereal)",
           "kind": "designer",
           "tags": [
-            "studio",
-            "book design",
+            "art direction",
+            "posters",
             "identity"
           ],
-          "note": "Devin Washburn and Phil DiBello started No Ideas in 2018 and do identities, websites and lots of book work. In 2025 they began their own imprint, Book Ideas, paid for with profits from bigger jobs, starting with Erik Carter's Design Harder. They also designed covers for Paul McCartney's Wings and Will Hermes' Lou Reed book.",
-          "link": "https://www.noideas.website/",
-          "art": "https://cdn.sanity.io/images/mx8iiffl/production/ccc97052963cb0a885b9a5e7ed830b76868d19d7-1180x1605.webp",
-          "by": "Studio, Brooklyn",
+          "note": "A Georgian designer who works as Vivid Cereal, mixing archival and public domain images with her own type, posters and photography. Her Georgian roots run through the work, from an \"Empires Collapse\" T-shirt to the art direction of a documentary cookbook about Georgia. She calls her way of building stories \"a bit Frankenstein\".",
+          "link": "https://www.itsnicethat.com/articles/nika-belskaya-vivid-cereal-graphic-design-discover-191126",
+          "art": "https://m.itsnicethat.com/original_images/12__NikaBelskaya-Itsnicethat-Feminism.png?class=w1080",
+          "by": "Designer, Berlin",
+          "instagram": [
+            "@vividcereal"
+          ],
           "images": [
-            "https://cdn.sanity.io/images/mx8iiffl/production/ccc97052963cb0a885b9a5e7ed830b76868d19d7-1180x1605.webp",
-            "https://m.itsnicethat.com/original_images/no_ideas-Design_Harder-0.png?class=w1080",
-            "https://m.itsnicethat.com/original_images/no_ideas-Design_Harder-3.png?class=w1080",
-            "https://m.itsnicethat.com/original_images/no_ideas-Figma_Config-0.png?class=w1080",
-            "https://m.itsnicethat.com/original_images/No_Ideas-Wings-0.png?class=w1080"
+            "https://m.itsnicethat.com/original_images/12__NikaBelskaya-Itsnicethat-Feminism.png?class=w1080",
+            "https://m.itsnicethat.com/original_images/11__NikaBelskaya-Itsnicethat-Multiverse.png?class=w1080",
+            "https://m.itsnicethat.com/original_images/09__NikaBelskaya-Itsnicethat-Multiverse.png?class=w1080",
+            "https://m.itsnicethat.com/original_images/14__NikaBelskaya-Itsnicethat-Multiverse.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/17__NikaBelskaya-Itsnicethat-Merch.jpg?class=w1080"
           ],
           "pictures_from": [
-            "https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226",
-            "https://www.bookideas.website/"
+            "https://www.itsnicethat.com/articles/nika-belskaya-vivid-cereal-graphic-design-discover-191126"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "Ian Teeple",
-          "kind": "designer",
+          "title": "Logo In Real Life: Notes for a Social History of Visual Identity",
+          "kind": "book",
           "tags": [
-            "gig posters",
-            "flyers",
-            "punk",
-            "collage"
+            "logos",
+            "identity",
+            "visual culture"
           ],
-          "note": "Ian Teeple grew up in the Midwest punk scene and now makes gig posters and flyers in Australia. He draws in ink, oil pastel, crayon and airbrush, then photocopies and collages the results until they look properly worn. Clients include Dry Cleaning, Bikini Kill and his own band Silicone Prairie.",
-          "link": "https://www.itsnicethat.com/articles/ian-teeple-illustration-graphic-design-discover-170826",
-          "art": "https://m.itsnicethat.com/original_images/ian-teeple-illustration-itsnicethat-Bikini_Kill_Snooper_Poster.jpg?class=w1080",
-          "by": "Designer, based in Australia",
+          "note": "A small, thick paperback about what happens to logos once they leave the brand guidelines: memes, counterfeits, protest signs, fashion. Galluzzo treats them as open works that the public copies and reworks. It grew out of his Instagram archive of the same name, and Briar Levit writes the foreword.",
+          "link": "https://www.setmargins.press/books/logo-in-real-life/",
+          "art": "https://www.setmargins.press/wp-content/uploads/2025/08/978-90-835795-9-7.jpg",
+          "by": "Michele Galluzzo, Set Margins'",
           "instagram": [
-            "@silicone_prairie"
+            "@logo_irl",
+            "@setmargins"
           ],
+          "shop": "Set Margins'",
+          "price": "€23",
           "images": [
-            "https://m.itsnicethat.com/original_images/ian-teeple-illustration-itsnicethat-Bikini_Kill_Snooper_Poster.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/ian-teeple-illustration-itsnicethat-Dry_Cleaning.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/ian-teeple-illustration-itsnicethat-MAZE_Show_Flyer.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/ian-teeple-illustration-itsnicethat-Station_Model_Violence_Album_Cover.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/ian-teeple-illustration-itsnicethat-Self_Portrait.jpg?class=w1440"
+            "https://www.setmargins.press/wp-content/uploads/2025/08/978-90-835795-9-7.jpg",
+            "https://s.turbifycdn.com/aah/artbook/logo-in-real-life-34.png",
+            "https://s.turbifycdn.com/aah/artbook/logo-in-real-life-45.png",
+            "https://www.setmargins.press/wp-content/uploads/2023/02/SetMargins_WhatIsPostBranding_011-kopie-500x0-c-default.jpeg",
+            "https://www.setmargins.press/wp-content/uploads/2025/01/Visualizing-Assemblages-1000x0-c-default.jpg"
           ],
           "pictures_from": [
-            "https://www.instagram.com/silicone_prairie/"
+            "https://www.artbook.com/9789083579597.html"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Hansruedi Scheller: Signaletikpionier",
+          "kind": "book",
+          "tags": [
+            "signage",
+            "wayfinding",
+            "swiss design"
+          ],
+          "note": "Scheller designed signage for about 230 big buildings around Zurich and Thurgau from 1967 on: schools, hospitals, car parks, shopping centres. His estate was rediscovered, and Bruggisser, who trained in his studio, rebuilt his working rules for the book. It is in German and illustrated with Scheller's own photographs.",
+          "link": "https://www.triest-verlag.ch/en/produkte/book-26/design-140/hansruedi-scheller-signaletikpionier-3018",
+          "art": "https://www.triest-verlag.ch/photo/data/978-3-03863-078-4-hansruedi-scheller-signaletikpionier-triest-verlag-design-buch-654-26907-2.jpg?ts=1793080662",
+          "by": "Ruedi Weidmann and Thomas Bruggisser, Triest Verlag",
+          "shop": "Triest Verlag",
+          "price": "CHF 39",
+          "images": [
+            "https://www.triest-verlag.ch/photo/data/978-3-03863-078-4-hansruedi-scheller-signaletikpionier-triest-verlag-design-buch-654-26907-2.jpg?ts=1793080662",
+            "https://www.triest-verlag.ch/photo/data/978-3-03863-078-4-hansruedi-scheller-signaletikpionier-triest-verlag-design-buch-223-26984-2.jpg?ts=1793080662",
+            "https://www.triest-verlag.ch/photo/data/978-3-03863-078-4-hansruedi-scheller-signaletikpionier-triest-verlag-design-buch-435-27159-2.jpg?ts=1793080662",
+            "https://www.triest-verlag.ch/photo/data/978-3-03863-078-4-hansruedi-scheller-signaletikpionier-triest-verlag-design-buch-874-27182-2.jpg?ts=1793080662",
+            "https://www.triest-verlag.ch/photo/data/978-3-03863-078-4-hansruedi-scheller-signaletikpionier-triest-verlag-design-buch-411-27206-2.jpg?ts=1793080662"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "The Soulbreaker Codex",
+          "kind": "book",
+          "tags": [
+            "editorial design",
+            "music",
+            "experimental"
+          ],
+          "note": "A book from A.G. Cook's Britpop world, made alongside the Soulbreaker music video and styled like a lore manual for a tabletop game. It is full of schematics, autostereograms and glitchy images, with a bookmark that animates some of the pictures when you slide it across. It also works as a puzzle you have to put effort into reading.",
+          "link": "https://www.itsnicethat.com/articles/jacob-hulmston-martin-uhrecky-the-soulbreaker-codex-graphic-design-publication-project-261126",
+          "art": "https://m.itsnicethat.com/original_images/ag-cook-soulbreaker-publication-itsnicethat-1.png?class=w1080",
+          "by": "Luke Gearing and A.G. Cook, designed by Jacob Hulmston and Martin Uhrecký",
+          "instagram": [
+            "@martinuhrecky"
+          ],
+          "images": [
+            "https://m.itsnicethat.com/original_images/ag-cook-soulbreaker-publication-itsnicethat-1.png?class=w1080",
+            "https://m.itsnicethat.com/original_images/ag-cook-soulbreaker-publication-itsnicethat-15.png?class=w1080",
+            "https://m.itsnicethat.com/original_images/ag-cook-soulbreaker-publication-itsnicethat-12.png?class=w1080",
+            "https://m.itsnicethat.com/original_images/ag-cook-soulbreaker-publication-itsnicethat-8.png?class=w1080",
+            "https://m.itsnicethat.com/original_images/ag-cook-soulbreaker-publication-itsnicethat-4.png?class=w1440"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Répondeur",
+          "kind": "book",
+          "tags": [
+            "editorial design",
+            "reading",
+            "artist book"
+          ],
+          "note": "Slow Reading Club is a half-fictional reading group that has tested odd ways of reading since 2016, with strobe lights and strange postures among them. This book collects their readers, an interview and new texts, laid out as a long scroll. Will Holder did the typesetting.",
+          "link": "https://occasionalpapers.org/product/repondeur/",
+          "art": "https://occasionalpapers.org/wp-content/uploads/2025/08/Slow-reading_club_cover-420x792.jpg",
+          "by": "Slow Reading Club (Bryana Fritz and Henry Andersen), Occasional Papers",
+          "instagram": [
+            "@occasionalpapers"
+          ],
+          "shop": "Occasional Papers",
+          "price": "£22",
+          "images": [
+            "https://occasionalpapers.org/wp-content/uploads/2025/08/Slow-reading_club_cover-420x792.jpg",
+            "https://occasionalpapers.org/wp-content/uploads/2025/08/Slow-reading_club_spreads01-318x300.jpg",
+            "https://occasionalpapers.org/wp-content/uploads/2025/08/Slow-reading_club_spreads02-318x300.jpg",
+            "https://occasionalpapers.org/wp-content/uploads/2025/08/Slow-reading_club_spreads03-318x300.jpg",
+            "https://occasionalpapers.org/wp-content/uploads/2025/08/Slow-reading_club_spreads04-318x300.jpg"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Saint-Urbain",
+          "kind": "designer",
+          "tags": [
+            "branding",
+            "identity",
+            "lettering"
+          ],
+          "note": "Alex Ostroff's studio, named after the Montreal street where his family ran a business for 60 years. Their new identity for Masani Pizza in Queens has a hand-drawn wordmark, drawings of the owners' three kids, and the old pizzeria sign reworked instead of thrown away. There is merch too, down to coasters, hoodies and a keychain.",
+          "link": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
+          "art": "https://m.itsnicethat.com/original_images/01-Masani-St-Urbain-Restaurant.jpg?class=w1080",
+          "by": "Studio, New York and Montreal",
+          "instagram": [
+            "@sainturbain"
+          ],
+          "images": [
+            "https://m.itsnicethat.com/original_images/01-Masani-St-Urbain-Restaurant.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/09-Masani-St-Urbain-Lockup-1.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/05-Masani-St-Urbain-Kids-Lockup.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/13-Masani-St-Urbain-Sign-1.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/03-Masani-St-Urbain-PaperBag.jpg?class=w1080"
+          ],
+          "pictures_from": [
+            "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "The Typography of Protest: Revolution and Rebellion in Protest Art",
+          "kind": "book",
+          "tags": [
+            "protest",
+            "posters",
+            "lettering"
+          ],
+          "note": "Inglis profiles 40 designers and typographers, some famous and some not, who used type to push for change. It covers climate, LGBTQ+ rights, racial justice, feminism and war, with colour pictures of posters, banners and ephemera. A good companion to the Resnick poster book above.",
+          "link": "https://www.rizzoliusa.com/book/9781849949101",
+          "art": "https://images.penguinrandomhouse.com/cover/9781849949101",
+          "by": "Theo Inglis, Batsford",
+          "shop": "Rizzoli",
+          "price": "$40",
+          "images": [
+            "https://images.penguinrandomhouse.com/cover/9781849949101"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Richard Authier, designer: A career at Paillard, 1947 to 1988",
+          "kind": "book",
+          "tags": [
+            "industrial design",
+            "advertising",
+            "swiss design"
+          ],
+          "note": "Authier spent forty years at Paillard, the company behind Hermes typewriters and Bolex cameras. He designed the products but also the ads, manuals, packaging and trade fair stands. The book is part of ECAL's Visual Archives series, with about 400 images and an open spine binding by Omnigroup.",
+          "link": "https://www.triest-verlag.ch/en/produkte/book-26/design-140/richard-authier-designer-en-3100",
+          "art": "https://www.triest-verlag.ch/files/items/3100/9783038631088.jpg",
+          "by": "Laurent Soldini, Sébastien Mettraux and Sophie Wietlisbach (eds.), ECAL and Triest Verlag",
+          "shop": "Triest Verlag",
+          "price": "CHF 32",
+          "images": [
+            "https://www.triest-verlag.ch/files/items/3100/9783038631088.jpg",
+            "https://www.triest-verlag.ch/photo/data/978-3-03863-108-8-richard-authier-designer-en-triest-verlag-design-buch-297-40443-2.jpg",
+            "https://www.triest-verlag.ch/photo/data/978-3-03863-108-8-richard-authier-designer-en-triest-verlag-design-buch-841-40641-2.jpg",
+            "https://www.triest-verlag.ch/photo/data/978-3-03863-108-8-richard-authier-designer-en-triest-verlag-design-buch-941-40664-2.jpg",
+            "https://www.triest-verlag.ch/photo/data/978-3-03863-108-8-richard-authier-designer-en-triest-verlag-design-buch-135-40713-2.jpg"
+          ],
+          "art_checked": true,
+          "images_checked": true
         }
       ]
     },
