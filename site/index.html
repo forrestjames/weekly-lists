@@ -33,7 +33,7 @@ h1 span{color:var(--dim);font-weight:400}
 .stats{color:var(--dim);font-size:13px}
 .stats b{color:var(--text)}
 .controls{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.controls-inner{max-width:1500px;margin:0 auto;padding:10px 16px;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+
 .seg{display:inline-flex;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:3px;gap:2px}
 .seg button{background:none;border:0;padding:6px 12px;border-radius:7px;cursor:pointer;color:var(--dim);white-space:nowrap}
 .seg button:hover{color:var(--text)}
@@ -146,7 +146,7 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
 /* The Weekly Dig: an independent London record shop. A painted shopfront
    sign, a window display, crate dividers cut from card, typed stock cards
    and price stickers. The sleeves bring the colour; the shop stays quiet. */
-.digmode #view,.digmode #sort,.digmode .size,.digmode #q,.digmode #chips{display:none}
+
 .dig{--front:#16241d;--cream:#efe6cf;--kraft:#c8a46e;--sticker:#c0392b;--ink:#141414;--card:#fbf8f1;
   --sign:"Besley","Clarendon","Rockwell",Georgia,serif;--typed:"Courier Prime","Courier New",monospace;
   max-width:1180px;margin:0 auto}
@@ -310,15 +310,15 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
 /* Music Learning: Jim's portfolio of instruments, devices and experiments.
    Dark and full-bleed, like a gallery: the work is the colour. Each project
    page takes its own colours from learning.yml (bg, accent, ink). */
-.learnmode #view,.learnmode #sort,.learnmode .size,.learnmode #q,.learnmode #chips{display:none}
-body.learnmode{--bg:#0d0b0a;--panel:#171412;--panel2:#211d1a;--line:#2e2925;--text:#f3ead6;--dim:#a79e8f;background:var(--lbg,#0d0b0a);color:var(--link,#f3ead6);transition:background .5s ease}
+
+body.learnmode:not(.learnindex){--bg:#0d0b0a;--panel:#171412;--panel2:#211d1a;--line:#2e2925;--text:#f3ead6;--dim:#a79e8f;background:var(--lbg,#0d0b0a);color:var(--link,#f3ead6);transition:background .5s ease}
 .learnmode main{max-width:none;padding:0 0 0}
 .bleed{width:100%}
 .learn-head{padding:clamp(36px,6vw,90px) clamp(18px,5vw,72px) clamp(28px,4vw,56px);max-width:1500px;margin:0 auto}
 .learn-head h2{margin:0;font:800 clamp(64px,11vw,184px)/.86 "Besley",Georgia,serif;letter-spacing:-.02em;color:#f3ead6}
 .learn-head h2 span{display:block;color:#f2b100}
 .learn-head p{margin:26px 0 0;max-width:34em;font:400 clamp(18px,1.8vw,23px)/1.55 var(--serif);color:#cfc5b4}
-@media (max-width:860px){body.learnmode #moreBtn,body.learnmode .hints{display:none}
+@media (max-width:860px){body.learnmode .hints{display:none}
   .learn-head{padding:28px 18px 22px}
   .learn-head h2{font-size:clamp(44px,13vw,60px);line-height:.95}
   .learn-head p{margin-top:14px;font-size:17px;line-height:1.5}}
@@ -388,7 +388,6 @@ body.learnmode.learnlight{--bg:#e9e9e9;--panel:#f4f4f4;--panel2:#dcdcdc;--line:#
   .lp-hero{display:block;min-height:0;overflow:visible;padding-top:min(78vw,380px)}
   .lp-hero>.pic{position:absolute;left:0;right:0;top:0;height:min(78vw,380px);overflow:hidden}
   .lp-hero>.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--fx) var(--fy);transform-origin:var(--fx) var(--fy);transform:scale(var(--fz));animation:none}
-  body.learnmode #subtitle{display:none}
   .lp-hero::before{content:"";position:absolute;left:0;right:0;top:0;height:min(78vw,380px);background:linear-gradient(180deg,rgba(0,0,0,.35),transparent 30%,transparent 70%,var(--lbg));z-index:1;pointer-events:none}
   .lp-hero{overflow:hidden}
   .lp-hero::after{display:none}
@@ -413,7 +412,7 @@ body.learnmode.learnlight{--bg:#e9e9e9;--panel:#f4f4f4;--panel2:#dcdcdc;--line:#
   /* controls: scroll away with the page instead of eating half the screen,
      one control per row, 16px inputs so iOS doesn't zoom on focus */
   .controls{position:static;backdrop-filter:none}
-  .controls-inner{gap:8px;padding:8px 16px}
+  
   .seg{display:flex;width:100%;overflow-x:auto;scrollbar-width:none}
   .seg::-webkit-scrollbar{display:none}
   .seg button{flex:1 0 auto;padding:10px 8px;font-size:14px}
@@ -500,12 +499,12 @@ dialog.immersive .close{position:fixed;top:16px;right:16px;float:none;margin:0;b
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .seg button,.chip,select,.search,#theme{min-height:36px}
 @media (pointer:coarse){
-  .seg button,.chip,select,.search,#theme,#moreBtn{min-height:44px}
+  .seg button,.chip,select,.search,#theme{min-height:44px}
   .seg button{padding:8px 14px}
   .chip{padding:8px 14px}
   .imm-more,.imm-nav,.links a{min-height:44px}
 }
-.seg button:focus-visible,.chip:focus-visible,select:focus-visible,.search:focus-visible,#theme:focus-visible,#moreBtn:focus-visible,.act:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.seg button:focus-visible,.chip:focus-visible,select:focus-visible,.search:focus-visible,#theme:focus-visible,.act:focus-visible{outline:2px solid var(--text);outline-offset:2px}
 .both-flag{font-size:12px!important}
 .mosaic .ph{font-size:12px}
 .facts .k,.imm-cap .k2{font-size:12px}
@@ -536,40 +535,14 @@ dialog.immersive .close{position:fixed;top:16px;right:16px;float:none;margin:0;b
 #toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,30px);background:var(--text);color:var(--bg);padding:12px 18px;border-radius:999px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:80;max-width:90vw}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 /* front door: the Dig */
-.front{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;margin:0 0 22px;padding:14px;border:2px solid var(--dig,#e8b04a);border-radius:14px;text-decoration:none;color:inherit;background:var(--panel);cursor:pointer;width:100%;text-align:left}
-.front .pics{display:grid;grid-template-columns:repeat(2,64px);gap:3px}
-.front .pics span{display:block;aspect-ratio:1;background:var(--panel2);overflow:hidden}
-.front .pics img{width:100%;height:100%;object-fit:cover;display:block}
-.front b{display:block;font-size:20px;letter-spacing:-.01em}
-.front small{color:var(--dim);font-size:14px}
-.front .go2{font-weight:700;background:var(--dig,#e8b04a);color:#141414;padding:11px 16px;border-radius:999px;white-space:nowrap}
-.front:focus-visible{outline:3px solid var(--text);outline-offset:3px}
-/* filter sheet on phones */
-#moreBtn{display:none}
-#more{display:contents}
-#sheetBack{display:none}
+
+
 @media (max-width:760px){
-  .controls-inner{gap:8px}
-  #source{width:100%;overflow-x:auto;scrollbar-width:none}
   .search{flex:1 1 0}
-  #moreBtn{display:inline-flex;align-items:center;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:0 14px;cursor:pointer;font-weight:600}
-  #more{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--panel);border-radius:18px 18px 0 0;padding:18px 16px calc(20px + env(safe-area-inset-bottom));flex-direction:column;align-items:stretch;gap:14px;box-shadow:0 -12px 40px rgba(0,0,0,.45);max-height:80vh;overflow:auto}
-  #more.open{display:flex;animation:sheetup .22s ease-out}
-  #more .seg{display:flex;width:100%}
-  #more .seg button{flex:1}
-  #more select{width:100%}
-  #more .size{justify-content:space-between}
-  #more input[type=range]{width:60%}
-  #more h2{margin:0;font-size:17px}
-  #sheetBack.open{display:block;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:55}
-  .front{grid-template-columns:auto 1fr;}
-  .front .go2{grid-column:1/-1;text-align:center}
+
 }
 @keyframes sheetup{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
-.tl{display:none}
-@media (max-width:760px){.tl{display:inline}}
-#more .done{display:none}
-@media (max-width:760px){#more .done{display:inline-flex;justify-content:center}}
+
 /* motion */
 @media (prefers-reduced-motion:no-preference){
   ::view-transition-old(root){animation:vtout .16s ease both}
@@ -577,7 +550,7 @@ dialog.immersive .close{position:fixed;top:16px;right:16px;float:none;margin:0;b
 }
 @keyframes vtout{to{opacity:0}}
 @keyframes vtin{from{opacity:0}}
-@media (prefers-reduced-motion:reduce){.sk i{animation:none}#more.open{animation:none}#toast{transition:none}}
+@media (prefers-reduced-motion:reduce){.sk i{animation:none}#toast{transition:none}}
 .hints{max-width:1500px;margin:0 auto;padding:0 16px 40px;color:var(--dim);font-size:13px}
 .hints kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;font:inherit;font-size:12px}
 @media (pointer:coarse){.hints{display:none}}
@@ -591,14 +564,7 @@ h1{font-size:20px;font-weight:650;letter-spacing:-.015em}
 .stats{font-size:12px;letter-spacing:.01em}
 /* controls: no boxes, just type and underline */
 .controls{border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--bg) 92%,transparent)}
-.controls-inner{padding:8px 20px;gap:8px 18px}
-#source{max-width:100%;overflow-x:auto;scrollbar-width:none}
-#source::-webkit-scrollbar{display:none}
-#source.seg{background:none;border:0;padding:0;gap:2px;border-radius:0}
-#source.seg button{border-radius:0;padding:10px 12px 9px;font-size:14px;font-weight:550;color:var(--dim);border-bottom:2px solid transparent;background:none;box-shadow:none}
-#source.seg button:hover{color:var(--text)}
-#source.seg button[aria-selected="true"]{color:var(--text);border-bottom-color:var(--text);background:none;box-shadow:none}
-#source.seg .dot{width:7px;height:7px;margin-right:7px;vertical-align:1px}
+
 .search{background:var(--panel2);border:0;border-radius:var(--radius);padding:9px 12px}
 .search:focus{outline:2px solid var(--text);outline-offset:-2px}
 select{background:var(--panel2);border:0;border-radius:var(--radius)}
@@ -624,17 +590,10 @@ main{padding:22px 20px 90px;max-width:1560px}
 .both-flag{border-radius:3px;font-size:12px;font-weight:700;letter-spacing:.02em;padding:3px 6px}
 .newtag{border-radius:3px;font-size:12px;letter-spacing:.02em}
 .heart{background:none;text-shadow:0 1px 8px rgba(0,0,0,.65)}
-/* the Dig lead: a slim feature row, not a poster */
-.front{border:0;border-radius:var(--radius);background:var(--panel);padding:12px 14px;gap:16px;margin-bottom:28px}
-.front .pics{grid-template-columns:repeat(2,48px);gap:2px}
-.front b{font-size:16px;font-weight:650}
-.front small{font-size:13px}
-.front .go2{border-radius:var(--radius);padding:9px 14px;font-size:14px}
-.front:hover{background:var(--panel2)}
+
 @media (max-width:760px){
   header{padding:16px 16px 4px}
-  #subtitle{display:none}
-  .controls-inner{padding:6px 16px}
+  
   main{padding:16px 16px 90px}
   .grid{gap:24px 14px}
   .chips{padding:2px 16px 10px}
@@ -651,11 +610,10 @@ body{font-feature-settings:"tnum","cv11","ss03";letter-spacing:-.005em}
 /* masthead */
 header{align-items:flex-end;padding:30px 20px 18px;border-bottom:0}
 h1{font-size:clamp(42px,8.4vw,120px);font-weight:650;letter-spacing:-.055em;line-height:.86;margin:0}
-h1 span,#subtitle{display:none}
 .stats{text-align:right;font-size:12px;line-height:1.55;color:var(--dim);display:block}
 .stats b{display:inline;font-size:12px}
 .controls{border-top:1px solid var(--text);border-bottom:1px solid var(--line)}
-#source.seg button{font-weight:560;letter-spacing:-.01em}
+
 /* dated sections */
 .wkgrp{margin:0 0 56px}
 .wk{display:grid;grid-template-columns:auto 1fr auto;align-items:end;gap:14px;border-top:1px solid var(--text);padding:10px 0 20px}
@@ -667,19 +625,14 @@ h1 span,#subtitle{display:none}
 .meta .a{letter-spacing:-.005em}
 .art{outline-color:rgba(127,127,127,.14)}
 .art .dots span{width:7px;height:7px;border-radius:1px}
-.front{background:none;border-top:1px solid var(--text);border-bottom:1px solid var(--line);border-radius:0;padding:16px 0;margin-bottom:34px;grid-template-columns:auto 1fr auto}
-.front b{font-size:clamp(22px,3.4vw,40px);font-weight:620;letter-spacing:-.04em;line-height:1}
-.front small{font-size:13px;display:block;margin-top:6px}
-.front .go2{border-radius:0;background:var(--text);color:var(--bg);font-weight:600;padding:11px 16px}
-.front .pics{grid-template-columns:repeat(2,44px)}
+
 @media (max-width:760px){
   header{padding:22px 16px 14px;display:block}
   .stats{text-align:left;margin-top:10px}
   h1{font-size:clamp(40px,13vw,64px)}
   .wk-d{font-size:56px}
   .wkgrp{margin-bottom:44px}
-  .front{grid-template-columns:1fr}
-  .front .pics{display:none}
+
 }
 
 /* ===== Designer pass 2: album page in Inter, portrait covers for the Design Shelf ===== */
@@ -720,36 +673,16 @@ h1 span,#subtitle{display:none}
 .digmode .dig-roundel{transform:rotate(-8deg)}
 @media (max-width:640px){.digmode .dig-face h2{font-size:clamp(60px,20vw,96px)}}
 
-/* ===== Front door: one clear welcome. The Dig is a poster, the rest steps back. ===== */
-.landing .stats,.landing #chips{display:none}
-.landing .controls-inner{padding-bottom:8px}
-.front{--sign:"Besley","Clarendon","Rockwell",Georgia,serif;--typed:"Courier Prime","Courier New",monospace;display:grid!important;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr)!important;grid-template-rows:auto auto auto auto;grid-template-areas:"top top" "t pics" "s pics" "go pics";align-content:start;gap:0 clamp(18px,3vw,40px)!important;align-items:end;
-  background:#cf2e1f!important;color:#f3ead6;border:0!important;border-top:12px solid #f2b100!important;border-bottom:12px solid #0f6b47!important;border-radius:0!important;
-  padding:clamp(20px,3vw,40px)!important;margin:0 calc(50% - 50vw) clamp(36px,5vw,64px)!important;width:100vw!important;max-width:none;text-align:left}
-.front:hover{background:#d8362a!important}
-.front .f-top{grid-area:top;display:flex;justify-content:space-between;font:700 14px/1.3 var(--typed);color:#f2b100;margin-bottom:clamp(14px,2.4vw,28px)}
-.front .f-t{grid-area:t;align-self:end;font:800 clamp(52px,7.2vw,112px)/.92 var(--sign);letter-spacing:-.03em;color:#f3ead6;padding-bottom:.08em}
-.front .f-t em{display:inline;font-style:normal;color:#f2b100}
-.front .f-s{grid-area:s;font:400 15px/1.5 var(--typed);margin:18px 0 22px;max-width:30em;color:#f3ead6}
-.front .go2{grid-area:go;justify-self:start;background:#f2b100!important;color:#141414!important;border-radius:2px!important;font:700 15px/1 var(--typed)!important;padding:15px 20px!important}
-.front .pics{grid-area:pics;display:grid!important;grid-template-columns:repeat(2,1fr)!important;gap:0!important;align-self:end;width:min(100%,340px);justify-self:end;grid-row:2/5}
-.front .pics span{aspect-ratio:1;background:#0f6b47}
-.front .pics span:nth-child(2){background:#f2b100}.front .pics span:nth-child(3){background:#f2b100}.front .pics span:nth-child(4){background:#0f6b47}
-.front .pics img{filter:grayscale(1) contrast(1.2);mix-blend-mode:multiply}
+
 @media (max-width:760px){
   header{padding:14px 16px 10px}
   h1{font-size:clamp(34px,10.5vw,48px)}
-  .front{grid-template-columns:1fr!important;grid-template-areas:"top" "t" "s" "pics" "go";padding:20px 16px!important}
-  .front .pics{display:grid!important;grid-template-columns:repeat(4,1fr)!important;margin:0 0 18px;width:100%;grid-row:auto}
-  .front .f-t{font-size:clamp(52px,17vw,76px)}
-  .front .f-t em{display:inline}
-  .front .f-s{margin:12px 0 18px}
-  .front .go2{justify-self:stretch;text-align:center}
+
 }
 
 /* ===== Album page: cover and title side by side, listen first ===== */
 select{line-height:1.3;min-height:44px}
-#more select{height:auto;padding:12px 14px;line-height:1.3}
+
 dialog.page{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;border:0;border-radius:0;background:var(--bg)}
 dialog.page::backdrop{background:var(--bg)}
 dialog.page .close{position:fixed;top:14px;right:14px;z-index:5;border-radius:4px;background:var(--bg);border:1px solid var(--line)}
@@ -842,10 +775,6 @@ h1 a:focus-visible{outline:2px solid var(--text);outline-offset:4px}
   .list{table-layout:fixed;width:100%}
   .list .ttl{overflow-wrap:anywhere;white-space:normal}
 }
-#more #theme{min-width:44px}
-#more select{-webkit-appearance:none;appearance:none;height:52px;min-height:52px;line-height:normal;padding:0 44px 0 14px;background:var(--panel2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23999' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 16px center;border:1px solid var(--line);border-radius:6px;font-size:16px;color:var(--text)}
-#more #theme{height:52px;text-align:left;padding:0 14px;border-radius:6px}
-#more{gap:12px}
 
 /* ===== Swipe between entries; mosaic shows covers clean ===== */
 .pn{position:fixed;top:14px;left:14px;z-index:5;display:flex;gap:6px}
@@ -889,19 +818,16 @@ dialog.page .close{background:color-mix(in srgb,var(--bg) 45%,transparent);backd
   .page .pick p{font-size:clamp(15px,2.1vh,19px)}
 }
 
-.yearmode #view,.yearmode #sort,.yearmode .size,.yearmode #q,.yearmode #chips{display:none}
 .y26{max-width:1100px;margin:0 auto;padding:0 20px 140px}
 .yh{font-weight:800;letter-spacing:-.045em;line-height:.9;font-size:clamp(44px,9vw,104px);margin:12px 0 16px}
 .ylede{max-width:34em;font-size:clamp(17px,2.2vw,20px);margin:0 0 6px}
 .ymeta{color:var(--dim);font-size:14px;margin:0 0 20px}
 .ypend{border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:14px;color:var(--dim);margin:0 0 24px}.ypend b{color:var(--text)}
-.ytabs{display:flex;gap:4px;padding:4px;background:var(--panel);border-radius:10px;width:max-content;max-width:100%;margin:0 0 24px}
-.ytabs button{border:0;background:none;color:var(--dim);font-weight:600;font-size:15px;font-family:inherit;padding:10px 16px;border-radius:7px;cursor:pointer;min-height:44px}
-.ytabs button[aria-pressed=true]{background:var(--bg);color:var(--text)}
+
 .y26 h2{font-weight:800;letter-spacing:-.03em;font-size:clamp(28px,5vw,44px);line-height:1;margin:36px 0 6px}
 .y26 h3{font-size:22px;margin:28px 0 6px}
 .ysub{color:var(--dim);margin:0 0 20px;font-size:15px}
-.ychips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}.ychips button{border:1px solid var(--line);background:var(--panel);color:var(--dim);font-weight:600;font-size:14px;font-family:inherit;padding:10px 14px;border-radius:999px;cursor:pointer;min-height:44px}.ychips button[aria-pressed=true]{background:var(--text);color:var(--bg);border-color:var(--text)}.ychips small{margin-left:7px;opacity:.7;font-weight:500}
+
 .ygrp{border-top:2px solid var(--text);padding:14px 0 30px}
 .yhd{display:flex;align-items:baseline;gap:12px;margin:0 0 18px;font-weight:600;color:var(--dim)}
 .yn{font-weight:800;letter-spacing:-.045em;line-height:.85;font-size:clamp(44px,7vw,80px);color:#cf2e1f}
@@ -923,40 +849,12 @@ dialog.page .close{background:color-mix(in srgb,var(--bg) 45%,transparent);backd
 .ynote{color:var(--dim);font-size:13px;margin:0 0 12px}.yorig{font-size:13px;margin:0 0 14px;display:inline-block}
 .learnpage #svc{display:none}
 /* One big title at a time: the masthead is big on the landing page only */
-body:not(.landing) h1{font-size:clamp(28px,4.4vw,56px);letter-spacing:-.045em;line-height:.95}
-body:not(.landing) header{padding-bottom:12px}
-body:not(.landing) .stats{margin-top:6px}
+:root body h1{font-size:clamp(28px,4.4vw,56px);letter-spacing:-.045em;line-height:.95}
+:root body header{padding-bottom:12px}
+:root body .stats{margin-top:6px}
 
-/* Dig poster: the covers carry it */
-@media (min-width:761px){.front .pics{grid-auto-rows:1fr}.front .pics span{aspect-ratio:auto!important;min-height:0}.front .pics span img{width:100%;height:100%;object-fit:cover}}
-.front{--pad:clamp(20px,3vw,40px);grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)!important;grid-template-areas:"top pics" "t pics" "s pics" "go pics";padding:var(--pad) 0 var(--pad) var(--pad)!important}
-.front .f-top,.front .f-t,.front .f-s,.front .go2{margin-right:var(--pad)}
-.front .f-top{margin-right:var(--pad)}
-.front .pics{grid-row:1/5;grid-column:2;width:auto!important;justify-self:stretch;align-self:stretch;grid-template-columns:repeat(4,1fr)!important;margin:calc(-1*var(--pad)) 0 calc(-1*var(--pad)) 0;align-content:stretch}
-.front .pics span{background:#0f6b47}
-.front .pics span:nth-child(3n+2){background:#f2b100}
-.front .pics span:nth-child(3n){background:#1b1b1b}
-.front .pics span:nth-child(n+9){display:none}
-@media (max-width:760px){
-  .front{--pad:16px;grid-template-columns:1fr!important;grid-template-areas:"top" "t" "s" "pics" "go";padding:20px var(--pad)!important}
-  .front .pics{grid-row:auto;grid-column:auto;margin:6px calc(-1*var(--pad)) 18px!important}
-  .front .pics span:nth-child(n+9){display:block}
-  .front .f-top,.front .f-t,.front .f-s,.front .go2{margin-right:0}
-}
 
-/* Dig poster: fit the screen */
-.landing .front{overflow:hidden;height:calc(100svh - 335px);min-height:400px;max-height:640px;align-content:stretch}
-.landing .front .f-t{font-size:clamp(40px,min(7.2vw,9.5svh),104px)}
-.landing .front .f-s{margin:12px 0 16px}
-@media (max-width:760px){
-  .landing .front{height:calc(100svh - 185px);min-height:500px;max-height:none;grid-template-rows:auto auto auto minmax(0,1fr) auto!important;padding:16px var(--pad) 16px!important}
-  .landing .front .f-t{font-size:clamp(44px,min(15vw,9svh),72px)}
-  .landing .front .f-s{margin:8px 0 12px;font-size:13px}
-  .landing .front .pics{min-height:0;grid-auto-rows:1fr;margin-bottom:12px!important}
-  .landing .front .pics span{aspect-ratio:auto!important}
-  .landing .front .pics span img{width:100%;height:100%;object-fit:cover}
-  .landing .front .go2{padding:13px 16px!important}
-}
+
 .spemb{flex:1 1 auto;min-width:0;width:100%;min-height:152px}.spemb iframe{width:100%;border:0;border-radius:12px;color-scheme:normal}
 /* Theme toggle: centred square on desktop */
 @media (min-width:761px){#theme{display:inline-grid!important;place-items:center;align-content:center;width:44px!important;height:44px;min-height:44px;padding:0!important;text-align:center;font-size:0;line-height:0;border-radius:8px;flex:none}#theme::before{content:"";width:18px;height:18px;border-radius:50%;border:2px solid currentColor;box-sizing:border-box;background:linear-gradient(90deg,currentColor 50%,transparent 50%)}}
@@ -982,47 +880,37 @@ a.primary.on{opacity:.75}
 /* 1. Masthead: the title is the poster, the dateline sits on the same baseline grid */
 header{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:10px 40px}
 h1{font-weight:760;letter-spacing:-.065em}
-.landing h1{font-size:clamp(64px,12.4vw,190px);line-height:.78;margin-left:-.04em;padding-bottom:.14em;white-space:nowrap}
+
 .mast-side{display:grid;justify-items:end;gap:10px;text-align:right;min-width:0}
 .dateline{margin:0;display:grid;justify-items:end;gap:4px;font:400 13px/1.3 var(--typed);color:var(--dim)}
 .dateline b{font:760 clamp(30px,3.6vw,56px)/.85 var(--ui);letter-spacing:-.06em;color:var(--text)}
-.landing .stats{display:block}
+
 .stats{font:400 12px/1.4 var(--typed);letter-spacing:0}
 .stats b{font-weight:700}
-body:not(.landing) .dateline{display:flex;align-items:baseline;gap:8px}
-body:not(.landing) .dateline b{font-size:13px;font-family:var(--typed);font-weight:700;letter-spacing:0;line-height:1.3}
+:root body .dateline{display:flex;align-items:baseline;gap:8px}
+:root body .dateline b{font-size:13px;font-family:var(--typed);font-weight:700;letter-spacing:0;line-height:1.3}
 .digmode .mast-side,.learnmode .dateline,.yearmode .dateline{display:none}
-.landing .front{height:calc(100svh - 360px)}
+
 @media (max-width:760px){
   header{display:block}
-  .landing h1{font-size:clamp(44px,15vw,88px);padding-bottom:.1em}
+  
   .mast-side{justify-items:start;text-align:left;margin-top:14px;gap:4px}
-  .dateline,body:not(.landing) .dateline{display:flex;align-items:baseline;gap:8px}
-  .dateline b,body:not(.landing) .dateline b{font:700 13px/1.3 var(--typed);letter-spacing:0}
-  .landing .stats{display:none}
-  .landing .front{height:calc(100svh - 230px)}
-  .search,#moreBtn{border-radius:0}
+  .dateline,:root body .dateline{display:flex;align-items:baseline;gap:8px}
+  .dateline b,:root body .dateline b{font:700 13px/1.3 var(--typed);letter-spacing:0}
+
+.search{border-radius:0}
 }
 
 /* 2. Navigation: a heavy rule, square list swatches, music lists apart from everything else;
    the tools below drop their boxes and line up at one height */
 .controls{border-top:3px solid var(--text)}
-#source.seg .dot{width:9px;height:9px;border-radius:0;margin-right:8px;vertical-align:0}
-#source.seg button{transition:color 80ms linear}
-#source.seg button[aria-selected="true"]{border-bottom-width:3px}
-.tabsep{flex:none;align-self:center;width:1px;height:20px;background:var(--line);margin:0 12px}
+
 @media (min-width:761px){
-  .controls-inner{gap:8px 28px}
   .search{height:40px;min-height:40px;background:none;border:0;border-radius:0;box-shadow:inset 0 -1px 0 var(--line);padding:0 2px;font-size:15px}
   .search:focus{outline:0;box-shadow:inset 0 -2px 0 var(--text)}
   .search:focus-visible{outline:0}
-  #view.seg{background:none;padding:0;gap:0;border-radius:0}
-  #view.seg button{min-height:40px;border-radius:0;padding:0 12px;background:none;color:var(--dim);box-shadow:inset 0 -1px 0 var(--line)}
-  #view.seg button:hover{color:var(--text)}
-  #view.seg button[aria-pressed="true"]{background:none;color:var(--text);box-shadow:inset 0 -3px 0 var(--text)}
-  #more select{height:40px;min-height:40px;border:0;border-radius:0;box-shadow:inset 0 -1px 0 var(--line);background-color:transparent;background-position:right 4px center;padding:0 26px 0 2px;font-size:14px}
-  #more select:hover{box-shadow:inset 0 -1px 0 var(--text)}
-  #theme{width:40px!important;height:40px!important;min-height:40px;border-radius:0!important;background:none!important;border:1px solid var(--line)!important}
+
+#theme{width:40px!important;height:40px!important;min-height:40px;border-radius:0!important;background:none!important;border:1px solid var(--line)!important}
   #theme:hover{border-color:var(--text)!important}
   .size{font:400 12px/1 var(--typed)}
   .chip{border-radius:0}
@@ -1283,7 +1171,7 @@ dialog#pl[open]{display:flex}
 .learnmode .sitefoot{padding-left:clamp(20px,4vw,64px);padding-right:clamp(20px,4vw,64px)}
 /* ===== Sleeve Notes (Dec 2026): record covers to look at. One big sleeve, then the rest on a wall.
    The covers are the only pictures and the only colour, so everything around them stays plain ===== */
-.artmode #view,.artmode #sort,.artmode .size,.artmode #q,.artmode #chips,.artmode .dateline{display:none}
+.artmode .dateline{display:none}
 .slv{padding-top:clamp(20px,3vw,44px)}
 .slv-top{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:16px 40px;border-bottom:3px solid var(--text);padding-bottom:18px;margin-bottom:clamp(20px,2.6vw,36px)}
 .slv-top h2{margin:0 0 0 -.045em;font:760 clamp(56px,11.4vw,176px)/.84 var(--ui);letter-spacing:-.065em}
@@ -1332,6 +1220,223 @@ dialog#pl[open]{display:flex}
 /* Embed view (?embed): just the Music Learning content, for use inside another site */
 html.embed header, html.embed .controls, html.embed footer.sitefoot{display:none!important}
 html.embed body{padding-top:0}
+
+/* ===== One wall, Dec 2026: every music list on one wall, five sections in the nav, lists as
+   switches. On a computer the controls are rows under the masthead; on a phone they are panels
+   that open from a bar at the bottom, where a thumb can reach. ===== */
+[hidden]{display:none!important}
+body{overflow-x:clip}
+.controls{display:contents}
+.pane-h,.pane-done,.veil,.tbar,.now,.goto,h1 span{display:none}
+header{padding-bottom:0!important}
+header h1{padding-bottom:.16em}
+.sections{display:flex;gap:clamp(16px,2.2vw,30px)}
+.sections a{color:var(--dim);text-decoration:none;font-size:17px;font-weight:560;letter-spacing:-.015em;padding:8px 0 10px;box-shadow:none}
+.sections a:hover{color:var(--text)}
+.sections a[aria-current]{color:var(--text);box-shadow:inset 0 -4px 0 #cf2e1f}
+/* the list switches */
+.sw{flex:none;display:flex;align-items:center;gap:8px;background:none;border:0;padding:0;min-height:44px;font-size:15px;letter-spacing:-.01em;cursor:pointer;white-space:nowrap}
+.sw b{font-weight:500}
+.sw i{width:13px;height:13px;border:2px solid var(--c);flex:none}
+.sw[aria-pressed=true] i{background:var(--c)}
+.sw[aria-pressed=true] b{font-weight:640}
+.sw:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.sw small,.chip small{font:400 12px/1 var(--typed);color:var(--dim);opacity:1;margin:0}
+.sw:focus-visible,.sections a:focus-visible,.pagebar a:focus-visible,.goto a:focus-visible,.clear:focus-visible,.tbar button:focus-visible,.lbanner a:focus-visible,.pane-h button:focus-visible,.pane-done:focus-visible,#view:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.clear{background:none;border:0;padding:0;min-height:40px;font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.stats{color:var(--text);font:400 14px/1.4 var(--typed)}
+:root body .stats{margin:0}
+/* what one list on its own looks like */
+.lbanner{background:var(--sbg);color:var(--sfg);display:flex;align-items:center;gap:12px clamp(18px,3vw,40px);padding:20px max(20px,calc(50vw - 760px))}
+.lbanner h2{margin:0;color:var(--shl);font:650 clamp(38px,4.8vw,66px)/1 var(--ui);letter-spacing:-.05em;white-space:nowrap}
+.lbanner.slab h2{font:800 clamp(38px,4.8vw,66px)/1 "Besley","Rockwell",Georgia,serif;letter-spacing:-.03em}
+.lbanner p{margin:0;font:400 16px/1.4 var(--typed);flex:1}
+.lbanner a{flex:none;background:var(--shl);color:#141413;font:700 15px/1 var(--typed);padding:16px 18px;text-decoration:none}
+.lbanner a:hover{text-decoration:underline;text-underline-offset:3px}
+/* an issue page: the way back, and the other issues */
+.pagebar:not(:empty){display:flex;gap:26px;border-top:3px solid var(--text);padding:0 max(20px,calc(50vw - 760px))}
+.pagebar a{color:var(--dim);text-decoration:none;font-size:15px;font-weight:540;min-height:46px;display:flex;align-items:center;white-space:nowrap}
+.pagebar a:hover,.pagebar a[aria-current]{color:var(--text)}
+.pagebar a[aria-current]{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.pagebar .back{color:var(--text);font-weight:640}
+/* the label over a mosaic cover */
+.mosaic .card{position:relative;overflow:hidden}
+.mcap{position:absolute;z-index:2;left:0;right:0;bottom:0;display:grid;gap:2px;padding:10px;background:#141413;color:#f4f2ee;text-align:left;transform:translateY(101%);transition:transform .16s var(--ease);pointer-events:none}
+.mcap b{font-size:14px;font-weight:640;line-height:1.2;letter-spacing:-.015em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.mcap>span{font-size:13px;line-height:1.25;color:#cfcac0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mcap small{display:flex;align-items:center;gap:4px;margin-top:5px;font:400 12px/1.2 var(--typed);color:#cfcac0}
+.mcap .mk{width:9px;height:9px;flex:none}
+.mcap .mk:last-of-type{margin-right:2px}
+.mosaic .card:focus-visible .mcap,.mosaic .card.told .mcap{transform:none}
+.mosaic .card:focus-visible{outline:3px solid var(--text);outline-offset:-3px}
+@media (hover:hover){.mosaic .ytile:hover .mcap{transform:none}.mosaic .card:hover .art{filter:none;box-shadow:inset 0 0 0 4px var(--text)}.mosaic .card[data-k]:hover::after{content:"";position:absolute;inset:0;border:4px solid var(--text)}}
+.mosaic .card:focus-within .art,.mosaic .card:focus-visible .art{transform:none;filter:none;box-shadow:none}
+.mosaic .art.fit:has(img){background:#fff!important}
+/* the card beside a cover, with a mouse */
+#hov{position:fixed;z-index:30;width:316px;background:var(--panel);color:var(--text);border:2px solid var(--text);border-top:11px solid var(--c);padding:14px 16px;pointer-events:none;display:grid}
+#hov>b{font-size:20px;font-weight:660;letter-spacing:-.03em;line-height:1.15}
+#hov>span{font-size:15px;margin-top:3px}
+#hov p{margin:10px 0 0;font-size:14px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+#hov small{margin-top:12px;font:400 13px/1.5 var(--typed)}
+#hov .mk{display:inline-block;margin-right:7px}
+/* the start of an edition, in the mosaic */
+.edmark{aspect-ratio:1;min-width:0;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;text-align:left;border:0;padding:10px 11px;background:var(--sbg);color:var(--sfg);font:700 13px/1.2 var(--typed);cursor:pointer;overflow:hidden}
+.edmark b{font:680 clamp(20px,1.75vw,25px)/1 var(--ui);letter-spacing:-.04em;color:var(--shl)}
+.edmark.slab b,.poster.slab b{font-family:"Besley","Rockwell",Georgia,serif;font-weight:800;letter-spacing:-.03em}
+.edmark:hover b,.poster:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.edmark:focus-visible,.poster:focus-visible{outline:3px solid var(--sfg);outline-offset:-6px}
+/* the front page: a poster for each music list */
+.posters:not(:empty){display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-auto-rows:minmax(248px,auto);border-top:3px solid var(--text)}
+.poster{display:flex;flex-direction:column;align-items:stretch;gap:8px;min-width:0;text-align:left;border:0;padding:16px;background:var(--sbg);color:var(--sfg);cursor:pointer}
+.poster b{font:680 clamp(23px,2.35vw,36px)/.98 var(--ui);letter-spacing:-.045em;color:var(--shl)}
+.po-t,.po-go{font:700 13px/1.3 var(--typed)}
+.po-s{font-size:14px;line-height:1.35}
+.po-p{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin-top:auto}
+.po-p img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.po-go{text-decoration:underline;text-underline-offset:3px}
+.poster:first-child{grid-area:span 2/span 2;padding:22px 20px;gap:12px}
+.poster:first-child b{font-size:clamp(48px,5.4vw,100px);line-height:.9;padding-bottom:.14em}
+.poster:first-child .po-s{font-size:17px}
+.poster:first-child .po-p{grid-template-columns:repeat(4,1fr)}
+.poster:first-child .po-go{align-self:flex-start;background:var(--shl);color:#141413;padding:14px 16px;font-size:15px;text-decoration:none}
+.poster:nth-child(6):last-child{grid-column:span 2}
+.poster:not(:first-child):not(:nth-child(6)) img:nth-child(n+4){display:none}
+.poster:nth-child(6):last-child .po-p{grid-template-columns:repeat(6,1fr)}
+/* 2026 as a wall */
+.ytile{display:block;color:inherit;text-decoration:none}
+.mosaic .yart{border-radius:0;background:var(--ink);color:var(--inkfg);padding:8px}
+.ytile.on{outline:4px solid #cf2e1f;outline-offset:-4px}
+.ymark{background:#cf2e1f;color:#fff;aspect-ratio:1;display:flex;flex-direction:column;justify-content:space-between;padding:10px 12px}
+.ymark b{font-size:clamp(26px,2.6vw,38px);font-weight:700;letter-spacing:-.05em;line-height:1}
+.ymark span{font:700 13px/1.2 var(--typed)}
+.ywall-end{max-width:44em;padding:44px 0 0}
+.mosaic+.ymore{margin-top:20px}
+/* Learning's list of projects: each one a full-width spread in its own colours */
+.learnindex main{padding-top:0}
+.learnindex .lv .lgrid{max-width:none;padding:0}
+.learnindex .lv-b .lc{background:var(--tbg);border-top:0;padding-inline:max(clamp(18px,4vw,60px),calc(50vw - 720px));padding-block:clamp(40px,5vw,84px)}
+.learnindex .lv-b .lc :is(h3,p,.lc-kind,.lc-go){color:var(--tink);opacity:1}
+.learnpage:not(.learnindex) h1 span{color:inherit;opacity:.65}
+html:not(.embed) .lp-hero .back{display:none}
+.sitefoot{margin-bottom:0}
+
+@media (min-width:761px){
+  header{align-items:end}
+  .mast-side{gap:4px}
+  .dateline{display:flex!important}
+  #lists,.tools,.chips{padding:0 max(20px,calc(50vw - 760px))}
+  #p-lists{position:sticky;top:0;z-index:20;background:var(--bg);border-top:3px solid var(--text);border-bottom:1px solid var(--line)}
+  .lists{display:flex;gap:4px 22px;overflow-x:auto;scrollbar-width:none}
+  .tools{display:flex;align-items:center;gap:22px;border-bottom:1px solid var(--line);min-height:52px}
+  .controls #p-search{flex:1;min-width:140px}
+  .controls .search{width:100%;height:44px;box-shadow:none;font-size:16px;padding:0 2px}
+  .controls .search:focus-visible{box-shadow:inset 0 -2px 0 var(--text)}
+  .opts{display:flex;align-items:center;gap:18px}
+  .opts .o-svc{display:flex;align-items:center;gap:6px;font-size:15px;color:var(--dim);white-space:nowrap}
+  .opts select{color:var(--text)}
+  .opts label:not(.o-svc)>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .opts select{background:none;border:0;border-radius:0;height:40px;min-height:40px;padding:0 2px;font-size:15px;font-weight:540;cursor:pointer}
+  .opts select option{background:var(--panel);color:var(--text)}
+  .opts .size{position:relative}
+  .found{display:flex;align-items:center;gap:18px;white-space:nowrap}
+  #p-genre{border-bottom:1px solid var(--line)}
+  .chips{max-width:none;gap:2px;min-height:48px;align-items:center;scrollbar-width:none;margin-left:-9px}
+  .chip{font-size:15px;color:var(--text);padding:5px 9px;min-height:34px;font-weight:460}
+  .chip small{margin-left:5px}
+  .chip[aria-pressed=true] small{color:inherit}
+  .subpage #p-lists,.subpage .tools,.subpage #p-genre{display:none}
+  .digmode .mast-side,.artmode .mast-side{display:grid}
+  .digmode .dateline,.artmode .dateline{display:none!important}
+  :root .digmode h1{font-size:clamp(28px,4.4vw,56px)}
+}
+@media (min-width:761px) and (max-width:1100px){.opts .size,.dateline,.opts .o-svc>span{display:none!important}.tools{gap:14px}.opts{gap:12px}}
+
+@media (max-width:760px){
+  :root{--bar:calc(62px + env(safe-area-inset-bottom))}
+  body{padding-bottom:var(--bar)}
+  body.docked{padding-bottom:calc(var(--bar) + 100px)}
+  header{padding:14px 16px 12px!important}
+  :root body h1{font-size:30px;line-height:1}
+  h1 span{display:inline;color:#cf2e1f;font-weight:inherit;margin:0 0 0 .12em;font-size:inherit}
+  .mast-side{display:none!important}
+  .tools{display:contents}
+  .found{display:none}
+  .now:not(:empty){display:flex;align-items:center;gap:4px 12px;padding:0 16px;min-height:48px;border-top:3px solid var(--text);position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+  .now b,.now>span:not(.stats){overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+  .now b{font-weight:660;flex-shrink:0;max-width:60%}
+  .now .stats{flex:none;color:var(--dim)}
+  .now .clear{margin-left:auto;min-height:46px}
+  .pagebar:not(:empty){padding:0 16px;gap:20px;overflow-x:auto;scrollbar-width:none}
+  .pagebar a:not(.back){display:none}
+  main{padding-top:0}
+  .wkgrp:first-child,.sec:first-child,main>.grid:first-child{margin-top:18px}
+  main>.mosaic{margin:0 -16px}
+  .mosaic{grid-template-columns:repeat(3,1fr)}
+  .mcap{padding:8px}
+  .mcap b{font-size:13px}.mcap>span{font-size:12px}
+  .ymark{padding:8px}.ymark b{font-size:25px}.ymark span{font-size:12px}
+  .posters:not(:empty){grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(168px,auto)}
+  .poster{padding:14px 14px 12px}
+  .poster b{font-size:25px}.po-s{display:none}
+  .poster:first-child{grid-area:span 1/span 2;padding:16px}
+  .poster:first-child b{font-size:min(54px,13.6vw)}
+  .poster:first-child .po-s{display:block;font-size:15px}
+  .poster:first-child .po-go{align-self:stretch;text-align:center}
+  .edmark{padding:8px;font-size:12px}.edmark b{font-size:18px}
+  .lbanner{flex-wrap:wrap;padding:16px}
+  .lbanner h2{flex:1 0 100%;font-size:40px!important}
+  .lbanner p{flex:1 0 100%;font-size:15px}
+  .lbanner a{flex:1 0 100%;text-align:center}
+  /* the bar */
+  .tbar{position:fixed;left:0;right:0;bottom:0;z-index:35;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:#141413;padding:0 4px env(safe-area-inset-bottom)}
+  :root[data-theme=dark] .tbar{border-top:1px solid var(--line)}
+  .tbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:62px;background:none;border:0;border-top:4px solid transparent;color:#cfcac0;font-size:13px;font-weight:560;padding:0 0 4px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .tbar .lit,.tbar [aria-expanded=true]{color:#fff;border-top-color:#ff5a3c}
+  .tbar button:focus-visible{outline-color:#fff;outline-offset:-4px}
+  #dock{bottom:var(--bar);z-index:34;padding-bottom:8px}
+  body:has(dialog.page[open]) .tbar{display:none}
+  body:has(dialog.page[open]) #dock{bottom:0;z-index:100;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+  #toast{bottom:calc(var(--bar) + 16px)}
+  /* the panels */
+  .pane{display:none;position:fixed;left:0;right:0;bottom:var(--bar);z-index:33;max-height:calc(100dvh - var(--bar) - 56px);overflow-y:auto;overscroll-behavior:contain;background:var(--bg);color:var(--text);border-top:3px solid var(--text)}
+  [data-open=lists] #p-lists,[data-open=search] #p-search,[data-open=menu] #p-menu,[data-open=genre] #p-genre{display:block;animation:sheetup .18s var(--ease)}
+  body[data-open] #dock{display:none}
+  body[data-open] .veil{display:block;position:fixed;inset:0;z-index:32;border:0;background:rgba(20,20,19,.55)}
+  /* search opens at the top, clear of the keyboard */
+  #p-search{top:0;bottom:auto;border-top:0;border-bottom:3px solid var(--text);padding-bottom:14px}
+  .pane-h{display:flex;align-items:center;justify-content:space-between;padding:6px 6px 6px 16px}
+  .pane-h h2{margin:0;font-size:26px;font-weight:660;letter-spacing:-.04em;line-height:1}
+  .pane-h button{width:46px;height:46px;background:none;border:0;font-size:22px;cursor:pointer}
+  .pane-done{display:block;width:calc(100% - 32px);margin:12px 16px 14px;min-height:50px;border:0;background:var(--text);color:var(--bg);font-weight:620;font-size:16px;cursor:pointer}
+  #p-search .pane-done{margin-bottom:0}
+  .controls .search{display:block;width:calc(100% - 32px);margin:0 16px;min-height:52px;background:none;border:0;border-bottom:3px solid var(--text);padding:0;font-size:20px}
+  .controls .search:focus{outline:0}
+  .sw{width:100%;min-height:54px;padding:0 16px;gap:12px;background:var(--sbg);color:var(--sfg);border-bottom:1px solid var(--line)}
+  .sw.band{border-bottom:0}
+  .sw b,.sw[aria-pressed=true] b{order:1;margin-right:auto;font-size:22px;font-weight:660;letter-spacing:-.035em;color:var(--shl)}
+  .sw.slab b{font-family:"Besley","Rockwell",Georgia,serif;font-weight:800;letter-spacing:-.02em}
+  .sw small{order:2;font-size:15px;font-weight:700;color:inherit}
+  .sw i,.sw[aria-pressed=true] i{order:3;width:24px;height:24px;border-color:var(--sfg);background:none;display:grid;place-items:center}
+  .sw[aria-pressed=true] i::after{content:"";width:12px;height:12px;background:var(--sfg)}
+  .sw:hover b{text-decoration:none}
+  .sw:focus-visible{outline-color:var(--sfg);outline-offset:-4px}
+  .chips{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;padding:0 16px 14px}
+  .chip{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:50px;padding:0 2px;font-size:16px;color:var(--text);text-align:left;border-radius:0;border-bottom:1px solid var(--line);font-weight:540}
+  .chip[aria-pressed=true]{padding:0 10px}
+  .chip[aria-pressed=true] small{color:inherit}
+  .goto{display:block}
+  .goto a{display:grid;gap:2px;padding:9px 16px;min-height:58px;align-content:center;text-decoration:none;color:var(--text);border-top:1px solid var(--line)}
+  .goto b{font-size:21px;font-weight:640;letter-spacing:-.03em;line-height:1.1}
+  .goto span{font-size:14px;line-height:1.3;color:var(--dim)}
+  .goto [aria-current] b{color:#cf2e1f}
+  .opts{display:grid;gap:0;padding:0 16px 14px;border-top:3px solid var(--text)}
+  .opts label{display:flex;align-items:center;justify-content:space-between;min-height:50px;border-bottom:1px solid var(--line);font-size:16px}
+  .opts select{flex:0 1 auto;min-width:0;background:none;border:0;padding:0;font-size:16px;font-weight:600;text-align:right;text-align-last:right}
+  .opts #theme{width:100%!important;min-height:50px;border:0!important;background:none!important;padding:0!important;text-align:left;font-size:16px;cursor:pointer}
+  .opts .size{display:none}
+}
+@media (max-width:350px){.sw b,.sw[aria-pressed=true] b{font-size:19px}}
+[data-section=learn] :is(.o-view,.o-sort,.o-size,.o-svc),[data-section=y2026] .o-sort{display:none!important}
 </style>
 </head>
 <body>
@@ -1348,43 +1453,60 @@ html.embed body{padding-top:0}
 })();
 </script>
 <header>
-  <h1><a href="./" id="home" aria-label="Weekly Lists, back to start">Weekly Lists</a> <span id="subtitle"></span></h1>
-  <div class="mast-side"><p class="dateline" id="dateline"></p><div class="stats" id="stats"></div></div>
+  <h1><a href="./" id="home" aria-label="Weekly Lists, back to start">Weekly Lists</a> <span id="where"></span></h1>
+  <div class="mast-side"><p class="dateline" id="dateline"></p><nav class="sections" id="sections" aria-label="Sections"></nav></div>
 </header>
 
+<!-- One set of controls. On a computer they are rows under the masthead; on a phone each
+     .pane opens as a panel from the bar at the bottom of the screen. -->
 <div class="controls">
-  <div class="controls-inner">
-    <div class="seg" id="source" role="group" aria-label="Source">
-      <button data-v="all" aria-pressed="true">All music</button>
-    </div>
-    <input class="search" id="q" type="search" placeholder="Search artist, album, genre…" aria-label="Search" list="recentQ" autocomplete="off" enterkeyhint="search">
-    <datalist id="recentQ"></datalist>
-    <button id="moreBtn" type="button" aria-expanded="false" aria-controls="more">Filters</button>
-    <div id="more" role="group" aria-label="View options">
-      <h2 class="sr">View options</h2>
-      <div class="seg" id="view" role="group" aria-label="View">
-        <button data-v="grid" aria-pressed="true">Grid</button>
-        <button data-v="mosaic">Mosaic</button>
-        <button data-v="weeks">Weeks</button>
-        <button data-v="genres" id="genresBtn">Genres</button>
-        <button data-v="list">List</button>
+  <nav class="pagebar" id="pagebar" aria-label="Lists with their own page"></nav>
+  <section class="posters" id="posters" aria-label="This week's lists"></section>
+  <section class="pane" id="p-lists" aria-label="Lists">
+    <div class="pane-h"><h2 id="listsT">Lists</h2><button type="button" data-shut aria-label="Close">✕</button></div>
+    <div class="lists" id="lists" role="group"></div>
+    <button type="button" class="pane-done" data-shut></button>
+  </section>
+  <div class="tools">
+    <section class="pane" id="p-search" aria-label="Search">
+      <div class="pane-h"><h2>Search</h2><button type="button" data-shut aria-label="Close">✕</button></div>
+      <input class="search" id="q" type="search" placeholder="Search every list" aria-label="Search" list="recentQ" autocomplete="off" enterkeyhint="search">
+      <datalist id="recentQ"></datalist>
+      <button type="button" class="pane-done" data-shut></button>
+    </section>
+    <section class="pane" id="p-menu" aria-label="Menu">
+      <div class="pane-h"><h2>Menu</h2><button type="button" data-shut aria-label="Close">✕</button></div>
+      <nav class="goto" id="goto" aria-label="Go to"></nav>
+      <div class="opts" role="group" aria-label="View options">
+        <label class="o-view"><span>View</span><select id="view">
+          <option value="mosaic">Mosaic</option>
+          <option value="grid">Grid</option>
+          <option value="weeks">Weeks</option>
+          <option value="genres" id="genresOpt">Genres</option>
+          <option value="list">List</option>
+        </select></label>
+        <label class="o-sort"><span>Sort</span><select id="sort">
+          <option value="date">Newest first</option>
+          <option value="dateAsc">Oldest first</option>
+          <option value="artist" id="sortArtist">Artist A–Z</option>
+          <option value="title" id="sortTitle">Album A–Z</option>
+          <option value="genre" id="sortGenre">Genre</option>
+        </select></label>
+        <label class="o-svc"><span>Listen with</span><select id="svc"><option value="spotify">Spotify</option><option value="apple">Apple Music</option><option value="other">Bandcamp</option></select></label>
+        <label class="size o-size"><span>Size</span><input type="range" id="size" min="140" max="440" value="250"></label>
+        <button id="theme" type="button" aria-label="Light or dark">Light or dark</button>
       </div>
-      <select id="sort" aria-label="Sort">
-        <option value="date">Newest first</option>
-        <option value="dateAsc">Oldest first</option>
-        <option value="artist" id="sortArtist">Artist A–Z</option>
-        <option value="title" id="sortTitle">Album A–Z</option>
-        <option value="genre" id="sortGenre">Genre</option>
-      </select>
-      <select id="svc" aria-label="Listen with"><option value="spotify">Listen with Spotify</option><option value="apple">Listen with Apple Music</option><option value="other">Listen with Bandcamp</option></select>
-      <label class="size">Size <input type="range" id="size" min="140" max="440" value="250"></label>
-      <button class="seg" id="theme" style="padding:7px 10px;cursor:pointer" aria-label="Toggle theme">◐<span class="tl"> Light or dark</span></button>
-      <button class="act done" id="sheetDone" type="button">Done</button>
-    </div>
-    <div id="sheetBack"></div>
+    </section>
+    <div class="found"><span class="stats" id="stats"></span><button type="button" class="clear" data-clear="all" hidden>Clear</button></div>
   </div>
-  <div class="chips" id="chips"></div>
+  <section class="pane" id="p-genre" aria-label="Genre">
+    <div class="pane-h"><h2 id="genreT">Genre</h2><button type="button" data-shut aria-label="Close">✕</button></div>
+    <div class="chips" id="chips"></div>
+  </section>
+  <div class="now" id="now"></div>
 </div>
+<button type="button" class="veil" id="veil" data-shut aria-label="Close" tabindex="-1"></button>
+<div id="banner"></div>
 
 <main id="main" tabindex="-1"><div class="sk" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></main>
 <footer class="sitefoot"><span><b>Weekly Lists</b> by Jim Forrest (Forrest James), songwriter, producer and GCSE music tutor in North London.</span><span>Also by Jim: <a href="https://compositionoffice.com/">The Composition Office, feedback on your GCSE music composition</a></span></footer>
@@ -1393,6 +1515,8 @@ html.embed body{padding-top:0}
 <div class="hints" id="hints"><kbd>/</kbd> search · <kbd>[</kbd> <kbd>]</kbd> change list · <kbd>←</kbd> <kbd>→</kbd> browse an open album · <kbd>s</kbd> save it</div>
 
 <div id="dock" hidden><div id="dockMount"></div><div class="dk"><button type="button" id="dockSize" aria-label="Show track list">⌃</button><button type="button" id="dockX" aria-label="Close player">✕</button><button type="button" id="dockAdd" aria-label="Add this song to one of your playlists" title="Add this song to a playlist" hidden>+</button><a id="dockOpen" href="#" target="_blank" rel="noopener" aria-label="Open in the music app for the full track" title="Open in the app for the full track">↗</a></div></div>
+<nav class="tbar" id="thumb" aria-label="Filters and menu"></nav>
+<div id="hov" aria-hidden="true" hidden></div>
 <dialog id="pl" aria-label="Add to playlist"></dialog>
 <dialog id="dlg"><button class="close" id="dlgClose" aria-label="Close">✕</button><div id="dlgBody"></div></dialog>
 
@@ -1407,17 +1531,23 @@ const hue = s => { let h = 0; for (const c of s) h = (h*31 + c.charCodeAt(0)) >>
    there gets its own tab and colour here without touching this page. */
 const SRC = { design:{name:"Design Shelf"} };
 const MUSIC = [];
-const isMusicList = v => MUSIC.includes(v);
-const isDesign = () => (SRC[state.source] || {}).type === "design";   // Design Shelf and other shop lists
+/* Two walls hold every record and pick: Music ("all") and Design ("shelf"). WALL has the lists
+   on each, in nav order. Lists of type "dig" and "art" also have their own issue page (#s=dig). */
+const WALL = {all: [], shelf: []};
+const hasPage = id => ["dig", "art"].includes((SRC[id] || {}).type);
+const isDesign = () => section() === "shelf";
 const isDig = () => (SRC[state.source] || {}).type === "dig";         // The Weekly Dig: its own issue page
 const DIG = {};
 const ART = {};                                                       // Sleeve Notes and any other "art" list: id -> its weeks, newest first
 const isArt = () => (SRC[state.source] || {}).type === "art";
 const LEARN = [];                                                      // Music Learning projects (data/learning.json)
+// The part of the site we're in; an issue page belongs to the wall its list is on
+const section = () => isDig() ? "all" : isArt() ? "shelf" : state.source;
+const isPage = () => isDig() || isArt() || (isLearn() && !!learnId());   // an issue or a project, not a wall
 const isYear = () => state.source === "y2026";
 const isLearn = () => state.source === "learn";                                                        // dig id -> its weeks (issues), newest first
 
-const state = { taste: (() => { try { return localStorage.getItem("wl-taste") !== "0"; } catch { return true; } })(), source:"all", view:"grid", q:"", sort:"date", genre:"" , albums:[], meta:{}, limit:60 };
+const state = { taste: (() => { try { return localStorage.getItem("wl-taste") !== "0"; } catch { return true; } })(), source:"all", lists:[], two:false, view:"mosaic", q:"", sort:"date", genre:"" , albums:[], meta:{}, limit:60 };
 const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
@@ -1604,6 +1734,7 @@ const save = () => { try { localStorage.setItem("wl-state", JSON.stringify({sour
 
 /* ---------- Music Learning ---------- */
 const learnId = () => (location.hash.match(/^#learn\/([\w-]+)/) || [])[1] || "";
+const learnPass = (x, skip) => (skip === "l" || !state.lists.length || state.lists.includes(x.kind)) && (!state.q || norm(`${x.name} ${x.kind} ${x.summary}`).includes(norm(state.q)));
 const learnLink = (l, cls = "btn") => safeUrl(l.url) ? `<a class="${cls}${l.main ? " main" : ""}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>` : "";
 const hex = c => /^#[0-9a-f]{3,8}$/i.test(c || "") ? c : "";
 // dark or light text on a colour
@@ -1620,13 +1751,14 @@ function learnTheme(p) {
 }
 function renderLearning() {
   const main = $("#main"), id = learnId(), i = LEARN.findIndex(x => x.id === id), p = LEARN[i];
-  $("#stats").innerHTML = `<b>${LEARN.length}</b> projects`;
+  const show = LEARN.filter(x => learnPass(x));
+  found(show.length, LEARN.length, "projects");
   learnTheme(p);
   if (!p) {
     main.innerHTML = `<div class="learn lv lv-b">
-      <div class="learn-head"><h2>${document.documentElement.classList.contains("embed") ? "Music<span>Tech</span>" : "Music<span>Learning</span>"}</h2>
+      <div class="learn-head${document.documentElement.classList.contains("embed") ? "" : " sr"}"><h2>${document.documentElement.classList.contains("embed") ? "Music<span>Tech</span>" : "Music<span>Learning</span>"}</h2>
         <p>${document.documentElement.classList.contains("embed") ? "Playable web instruments, Max for Live devices and tools for learning music, all made by Forrest James. Try them, take them apart, and use them in your own music. Start with The Composition Office, quick feedback on GCSE music compositions." : "Instruments, devices and experiments by Forrest James. Play them, take them apart, and use them in your own music."}</p></div>
-      <div class="lgrid">${LEARN.map((x, n) => { const bg = hex(x.bg) || "#222", acc0 = hex(x.accent) || "#f2b100", acc = (onColour(acc0) === "#ffffff" && parseInt(acc0.slice(1, 3), 16) < 60) ? "#e9e2d4" : acc0, ink = hex(x.ink) || (onColour(bg) === "#141414" ? "#141414" : "#f3ead6");
+      ${show.length ? "" : `<div class="msg"><b>No projects found</b>Try a shorter word, or clear the filter.</div>`}<div class="lgrid">${show.map((x, n) => { const bg = hex(x.bg) || "#222", acc0 = hex(x.accent) || "#f2b100", acc = document.documentElement.classList.contains("embed") && (onColour(acc0) === "#ffffff" && parseInt(acc0.slice(1, 3), 16) < 60) ? "#e9e2d4" : acc0, ink = hex(x.ink) || (onColour(bg) === "#141414" ? "#141414" : "#f3ead6");
         return `<a class="lc" href="#learn/${esc(x.id)}" style="--tbg:${bg};--tacc:${acc};--tink:${ink}">
         <figure class="lc-pic">${(n === 0 && x.tile) || x.image ? `<img src="${esc((n === 0 && x.tile) || x.image)}" alt="" loading="lazy">` : ""}</figure>
         <div class="lc-txt"><span class="lc-no">${String(n + 1).padStart(2, "0")}</span><span class="lc-kind">${esc(x.kind || "")}</span><h3>${esc(x.name)}</h3><p>${esc(x.summary || "")}</p><span class="lc-go">Open project</span></div></a>`; }).join("")}</div></div>`;
@@ -1668,12 +1800,6 @@ function renderLearning() {
   const go = $("#go");
   if (go) go.onclick = () => { if (matchMedia("(max-width:760px)").matches) { open(embed, "_blank", "noopener"); return; } $("#stage").innerHTML = `<iframe src="${esc(embed)}" title="${esc(p.name)}" allow="autoplay; midi; fullscreen; clipboard-write" allowfullscreen></iframe>`; };
 }
-addEventListener("hashchange", () => {
-  // Back and forward between the project list and a project page
-  if (location.hash.startsWith("#learn")) { if (!isLearn()) { state.source = "learn"; buildTabs(); } render(); scrollTo({top: 0}); }
-  else if (isLearn()) { render(); scrollTo({top: 0}); }
-  if (location.hash.startsWith("#2026")) { if (!isYear()) { state.source = "y2026"; buildTabs(); syncTabs(); } render(); scrollTo({top: 0}); }
-});
 
 /* ---------- The Weekly Dig ---------- */
 // The sticker holds the amount only. Editions often write the format into the
@@ -2016,12 +2142,15 @@ async function load() {
     SRC[ed] = {name:e.name, playlist:e.playlist, colour:e.colour, sections:e.sections, site:e.site || {}, features:e.features || {}, type:e.type || (ed === "design" ? "design" : "music")};
     if (SRC[ed].type === "music" && !MUSIC.includes(ed)) MUSIC.push(ed);
     if (SRC[ed].type === "design") { loadDesign(e, map, ed); continue; }
-    if (SRC[ed].type === "art") { ART[ed] = e.weeks; continue; }   // sleeves to look at, on their own page
-    if (SRC[ed].type === "dig") { DIG[ed] = e.weeks; continue; }   // shown as issues, not album cards
+    if (SRC[ed].type === "art") { ART[ed] = e.weeks; loadDesign(e, map, ed); continue; }   // sleeves: on their own page and on the Design wall
+    if (SRC[ed].type === "dig") DIG[ed] = e.weeks;   // on their own issue page, and on the wall with everything else
+    const records = !!(e.site || {}).records;        // this list picks whole records, so its cards carry the record's name
     for (const w of e.weeks) for (const it of w.items) {
-      const key = norm(it.artist) + "|" + norm(it.title);
+      const title = (records && it.album) || it.title, key = norm(it.artist) + "|" + norm(title);
       let a = map.get(key);
-      if (!a) map.set(key, a = {key, artist:it.artist, title:it.title, kind:it.kind||"album", tags:[], picks:[], links:{}});
+      if (!a) map.set(key, a = {key, artist:it.artist, title, kind:(records ? "" : it.kind)||"album", tags:[], picks:[], links:{}, facts:{}});
+      for (const f of ["country", "label", "year", "price", "shop"]) { const v = String(it[f] || "").trim().replace(/^unknown \((.+)\)$/, "$1"); if (v && v !== "unknown" && !a.facts[f]) a.facts[f] = v; }
+      if (it.genre && !a.tags.includes(canonG(it.genre))) a.tags.push(canonG(it.genre));
       a.picks.push({list:ed, date:w.date, source:it.source||"", sourceUrl:it.source_url||"", note:it.note||""});
       if (it.tags) it.tags.forEach(t => { t = canonG(t); a.tags.includes(t) || a.tags.push(t); });
       if (it.spotify_url) a.links.spotify = it.spotify_url;
@@ -2035,13 +2164,26 @@ async function load() {
     a.lists = [...new Set(a.picks.map(p => p.list))];
     return a;
   });
-  state.albums.filter(a => !a.design).forEach(enqueue);   // design picks get their pictures from the build step
+  const ids = t => Object.keys(SRC).filter(k => SRC[k].type === t);
+  WALL.all = [...ids("dig"), ...MUSIC]; WALL.shelf = [...ids("art"), ...ids("design")];
+  // Design tags: the ones on fewer than three picks go under "Other"
+  const n = new Map(); state.albums.forEach(a => { if (a.design) n.set(tagName(a), (n.get(tagName(a)) || 0) + 1); });
+  state.albums.forEach(a => { if (a.design) a.group = n.get(tagName(a)) > 2 ? tagName(a) : "Other"; });
+  // Design picks get their pictures from the build step, and songs with a cover and a genre need nothing more
+  state.albums.filter(a => !a.design && !(a.kind === "track" && a.art && a.tags.length)).forEach(enqueue);
 }
-/* Design Shelf picks: books, magazines and designers to follow. They share the
-   music cards, views and overlay, with "by" in the artist slot and tags as
+/* Design Shelf picks: books, magazines and designers to follow, and the covers in
+   Sleeve Notes. They share the music cards, views and overlay, with "by" in the artist slot and tags as
    genres. Pictures come from the shop page, saved by the build step. */
 function loadDesign(e, map, ed) {
   for (const w of e.weeks) for (const it of w.items) {
+    if (SRC[ed].type === "art") {
+      const key = ed + "|" + norm(it.title) + "|" + norm(it.artist);
+      map.set(key, {key, design:true, sleeve:true, artist:it.artist || "", title:it.title, kind:"sleeve", tags:["album art"], links:{spotify:it.spotify_url || "", other:it.bandcamp_url || ""},
+        picks:[{list:ed, date:w.date, source:[it.label, it.year].filter(Boolean).join(", "), sourceUrl:it.source_url || "", note:[it.steal, it.note].filter(Boolean).join(" ")}],
+        instagram:[], shop:"", price:"", art:it.art || "", images:it.art ? [it.art] : []});
+      continue;
+    }
     const key = ed + "|" + norm(it.title) + "|" + norm(it.by);
     let a = map.get(key);
     if (!a) map.set(key, a = {key, design:true, artist:it.by||"", title:it.title, kind:it.kind||"book", tags:[], picks:[], links:{},
@@ -2054,42 +2196,75 @@ function loadDesign(e, map, ed) {
     if (it.images) a.images = it.images;
   }
 }
-function onMeta() { buildChips(); render(); }
+function onMeta() { render(); }
 
 /* ---------- filtering ---------- */
 const isSaved = () => state.source === "saved";
-function inSource(a) {
-  if (isSaved()) return saved.has(a.key);
-  if (!!a.design !== isDesign()) return false;
-  if (isDesign()) return a.lists.includes(state.source);
-  if (isMusicList(state.source)) return a.lists.includes(state.source);
-  if (state.source === "both") return a.lists.length > 1;
-  return true;
+/* Genres are grouped into families, because every list words them its own way ("Igbo highlife",
+   "idm", "UK jazz"). The word that comes first decides, so "Bikutsi funk" is African. */
+const FAMILIES = [
+  ["Reggae & dub", /reggae|\bdub\b|dancehall|ska\b|lovers|rocksteady|soca|calypso|caribbean/],
+  ["Latin & Brazil", /latin|brazil|cumbia|samba|bossa|salsa|baile|mpb|tropic|cuba|colomb|son\b/],
+  ["African", /afro|highlife|amapiano|bikutsi|township|congol|rumba|soukous|gnawa|mbalax|zimb|ethio|kora|griot|juju|fuji|bongo|gqom|afric|chimurenga|makossa|benga|mbaqanga|kwaito|semba|kuduro|zouk|jit\b|street.pop|taarab|kizomba|palm.wine|somali|mande|wassoulou|desert blues|raï|sahel|coup|chigiyo|mapanta|\bmara\b|funan|champeta|singeli|chopi/],
+  ["Jazz", /jazz|ecm|bop\b|improv/],
+  ["Soul & funk", /soul|funk|r and b|r&b|gospel|disco|boogie|groove/],
+  ["Hip-hop & beats", /hip.?hop|rap\b|beats|grime|trip/],
+  ["Ambient", /ambient|drone|new age|kankyo|field record|meditat/],
+  ["Club & electronic", /electro|techno|house|synth|idm|club|trance|jungle|bass|dubstep|footwork|dance|modular|break|garage|downtempo|rave/],
+  ["Experimental", /experiment|avant|noise|minimal|classical|contemporary|musique|industrial|sound art|leftfield|solo|composition|organ|violin|chamber/],
+  ["Folk & global", /folk|world|arab|psych.*(turk|anatol)|anatol|raga|india|asian|country|blues|turk|persian|traditional|song|dabke|lebanes|egypt/],
+  ["Rock & indie", /rock|indie|punk|shoegaze|guitar|psych|pop|metal|slowcore|emo|wave/]];
+const famMemo = new Map();
+function family(text) {
+  const t = String(text || "").toLowerCase();
+  if (!famMemo.has(t)) {
+    let best = null;
+    for (const [name, re] of FAMILIES) { const i = t.search(re); if (i >= 0 && (!best || i < best[0])) best = [i, name]; }
+    famMemo.set(t, best ? best[1] : "Untagged");
+  }
+  return famMemo.get(t);
 }
+const TAG_GROUPS = {posters:"Posters", magazine:"Magazines", typography:"Typography", "type design":"Typography", logos:"Logos"};
+const tagName = a => { const t = canonG(a.tags[0] || a.kind); return TAG_GROUPS[t] || cap(t); };
+const groupOf = a => a.design ? a.group : family((a.tags || []).join(", ") || info(a).genre);
+function inSource(a) { return isSaved() ? saved.has(a.key) : !!a.design === isDesign(); }
+const inLists = a => state.two ? a.lists.length > 1 : !state.lists.length || (isSaved() ? state.lists.includes(a.design ? "design" : "music") : a.lists.some(l => state.lists.includes(l)));
 // "New" means picked since your last visit (kept on this device).
 let seenBefore = "";
 const isNew = a => !!seenBefore && a.added > seenBefore;
 // Jim's listening taste: electronic, experimental, jazz, soul, world, ambient, guitar-based and beat-based.
 // Records whose genre we can't tell yet stay in, so nothing is hidden just because it is untagged.
 const TASTE = /electro|techno|house|synth|idm|club|trance|jungle|drum.?(and|&|n).?bass|dubstep|footwork|gqom|modular|breakbeat|dance|downtempo|experiment|avant|noise|drone|improv|leftfield|industrial|kosmische|krautrock|psych|jazz|ecm|soul|r&b|r and b|funk|gospel|world|afro|arab|latin|africa|cumbia|dabke|highlife|brazil|baile|asian|raga|reggae|dub|caribbean|ambient|kankyo|new age|guitar|shoegaze|post-punk|slowcore|beats|beat-based|hip-hop|hip hop|trip-hop|boom bap|grime/i;
-const tasteOn = () => state.taste && !isDesign() && !isSaved() && !state.q;
-const matchesTaste = a => { const t = [...(a.tags || []), (info(a).genre || "")].join(" ").trim(); return !t || TASTE.test(t); };
-function filtered() {
+const tasteOn = () => state.taste && !isDesign() && !isSaved() && !state.q && !state.genre;
+// The Dig, Afro Heat and London Crates are chosen for that taste already.
+const matchesTaste = a => { if (a.lists.some(l => SRC[l].type === "dig")) return true; const t = [...(a.tags || []), (info(a).genre || "")].join(" ").trim(); return !t || TASTE.test(t); };
+// Does a pick pass the filters? skip "l" or "g" leaves that one out, to count what each choice would show.
+function passes(a, skip) {
   const q = norm(state.q);
-  let out = state.albums.filter(a => {
-    if (!inSource(a)) return false;
-    if (tasteOn() && !a.design && !matchesTaste(a)) return false;
+  if (!inSource(a)) return false;
+  if (skip !== "l" && !inLists(a)) return false;
+  if (skip !== "g") {
+    if (tasteOn() && !matchesTaste(a)) return false;
     if (state.genre === "__new") { if (!isNew(a)) return false; }
-    else if (state.genre && genreOf(a) !== state.genre) return false;
-    if (q && !norm(`${a.artist} ${a.title} ${genreOf(a)} ${a.tags.join(" ")} ${a.shop || ""} ${(a.instagram || []).join(" ")}`).includes(q)) return false;
-    return true;
-  });
+    else if (state.genre && groupOf(a) !== state.genre) return false;
+  }
+  const f = a.facts || {};
+  return !q || norm(`${a.artist} ${a.title} ${genreOf(a)} ${groupOf(a)} ${a.tags.join(" ")} ${a.shop || ""} ${(a.instagram || []).join(" ")} ${f.country || ""} ${f.label || ""} ${f.shop || ""}`).includes(q);
+}
+// The edition a record is shown under: its latest pick, on the lists that are switched on
+const listOrder = l => [...WALL.all, ...WALL.shelf].indexOf(l);
+function editionOf(a) {
+  const mine = isSaved() || !state.lists.length ? a.picks : a.picks.filter(p => state.lists.includes(p.list));
+  return (mine.length ? mine : a.picks).reduce((m, p) => p.date > m.date || (p.date === m.date && listOrder(p.list) < listOrder(m.list)) ? p : m);
+}
+function filtered() {
+  const out = state.albums.filter(a => passes(a)), ed = new Map(out.map(a => [a, editionOf(a)]));
   const cmp = {
-    date: (x,y) => y.latest.localeCompare(x.latest) || x.artist.localeCompare(y.artist),
+    date: (x,y) => ed.get(y).date.localeCompare(ed.get(x).date) || listOrder(ed.get(x).list) - listOrder(ed.get(y).list) || x.artist.localeCompare(y.artist),
     dateAsc: (x,y) => x.added.localeCompare(y.added) || x.artist.localeCompare(y.artist),
     artist: (x,y) => norm(x.artist).localeCompare(norm(y.artist)),
     title: (x,y) => norm(x.title).localeCompare(norm(y.title)),
-    genre: (x,y) => (genreOf(x)||"~").localeCompare(genreOf(y)||"~") || norm(x.artist).localeCompare(norm(y.artist)),
+    genre: (x,y) => groupOf(x).localeCompare(groupOf(y)) || genreOf(x).localeCompare(genreOf(y)) || norm(x.artist).localeCompare(norm(y.artist)),
   }[state.sort];
   return out.sort(cmp);
 }
@@ -2105,8 +2280,22 @@ function artHTML(a, withBadges=true) {
   const img = u ? `<img src="${esc(u.replace("600x600","400x400"))}" data-k="${esc(a.key)}" data-u="${esc(u)}" alt="" width="400" height="400" loading="lazy" decoding="async" onload="this.classList.add('in')" onerror="artFailed(this)">` : "";
   const dots = withBadges && !a.design ? `<div class="badges">${a.lists.map(l=>`<span class="badge ${l}" title="${esc(SRC[l].name)}"></span>`).join("")}</div>${a.lists.length>1?`<span class="both-flag">${a.lists.length} LISTS</span>`:""}` : "";
   const nw = withBadges && isNew(a) ? `<span class="newtag">New</span>` : "";
-  return `<div class="art${a.design ? " fit" : ""}">${ph}${img}${dots}${nw}</div>`;
+  return `<div class="art${a.design && !a.sleeve ? " fit" : ""}">${ph}${img}${dots}${nw}</div>`;
 }
+// In the mosaic, newest first, a tile in the list's colours starts each edition
+function markers(all) {
+  if (state.sort !== "date" || isSaved()) return () => "";
+  const id = a => { const p = editionOf(a); return p.date + "|" + p.list; }, n = new Map(); let was = "";
+  all.forEach(a => n.set(id(a), (n.get(id(a)) || 0) + 1));
+  return a => {
+    const k = id(a); if (k === was) return ""; was = k;
+    const [date, l] = k.split("|"), L = look(l);
+    return `<button type="button" class="edmark${L.slab ? " slab" : ""}" ${wayIn(l, date)} style="--sbg:${L.bg};--sfg:${L.fg};--shl:${L.hl}"><span>${shortDay(date)}</span><b>${esc(SRC[l].name)}</b><span>${n.get(k)} ${isDesign() ? "picks" : "records"}</span></button>`;
+  };
+}
+// The label that slides up over a cover in the mosaic
+const capHTML = (title, artist, foot) => `<span class="mcap"><b>${esc(title)}</b><span>${esc(artist)}</span><small>${foot}</small></span>`;
+const listNames = a => a.lists.map(l => `<i class="mk ${l}"></i>`).join("") + (a.lists.length > 1 ? `On ${a.lists.length} lists` : esc(SRC[a.lists[0]].name));
 const heartBtn = a => `<button type="button" class="heart" data-save="${esc(a.key)}" aria-pressed="${saved.has(a.key)}" aria-label="${saved.has(a.key) ? "Remove from saved" : "Save"}: ${esc(a.title)}">${saved.has(a.key) ? "♥" : "♡"}</button>`;
 function cardHTML(a) {
   // a real button inside a wrapper, so the heart is its own control
@@ -2156,10 +2345,13 @@ function render() {
   document.body.classList.toggle("digmode", isDig());
   document.body.classList.toggle("artmode", isArt());
   document.body.classList.toggle("learnpage", state.source === "learn");
-  document.body.classList.toggle("landing", state.source === "all" && !state.q && !state.genre && state.view === "grid" && !!Object.keys(DIG)[0]);
   document.body.classList.toggle("learnmode", isLearn());
   if (!isLearn()) learnTheme(null);
   document.body.classList.toggle("yearmode", isYear());
+  document.body.classList.toggle("learnindex", isLearn() && !learnId() && !document.documentElement.classList.contains("embed"));
+  document.body.classList.toggle("subpage", isPage());
+  document.body.dataset.section = section();
+  drawControls();
   if (isLearn()) return renderLearning();
   if (isYear()) return renderYear();
   if (isDig()) return renderDig();
@@ -2168,41 +2360,41 @@ function render() {
   const paged = ["grid", "mosaic", "list"].includes(state.view);
   const items = paged ? all.slice(0, state.limit) : all;
   const pool = state.albums.filter(inSource);
-  const nGenre = new Set(pool.map(genreOf).filter(Boolean)).size;
-  const noun = isSaved() ? "saved" : isDesign() ? "picks" : "albums";
-  $("#stats").innerHTML = `<b>${all.length}</b> of ${pool.length} ${noun} · ${nGenre} ${isDesign() ? "tags" : "genres"} · ${new Set(pool.flatMap(a=>a.picks.map(p=>p.date))).size} weeks`;
+  const noun = isSaved() ? "saved" : isDesign() ? "picks" : "records";
+  found(all.length, pool.length, noun);
   document.documentElement.style.setProperty("--size", $("#size").value + "px");
   say(`${all.length} ${noun} shown`);
   if (!all.length) {
     const why = isSaved() && !state.q ? `<b>Nothing saved yet</b>Tap the heart on any album or pick to keep it here.` :
-      state.q ? `<b>No results for “${esc(state.q)}”</b>Try a shorter word, or an artist or genre.` : `<b>Nothing here yet</b>This filter has no picks.`;
-    main.innerHTML = `<div class="msg">${why}<div>${state.q ? `<button class="act" data-clear="q">Clear search</button>` : ""}${state.genre ? `<button class="act" data-clear="g">Clear filter</button>` : ""}</div></div>`;
+      state.q ? `<b>No results for “${esc(state.q)}”</b>Try a shorter word, or an artist or genre.` : `<b>Nothing here</b>No ${noun} match all of these filters.`;
+    main.innerHTML = `<div class="msg">${why}<div>${state.q ? `<button class="act" data-clear="q">Clear search</button>` : ""}${state.genre || state.lists.length || state.two ? `<button class="act" data-clear="all">Clear everything</button>` : ""}</div></div>`;
     return;
   }
-  let html = "";
+  let html = ""; const mark = markers(all);
   if (state.view === "grid" && (state.sort === "date" || state.sort === "dateAsc") && !isSaved()) {
     const groups = []; let cur = null;
-    for (const a of items) { if (!cur || cur.d !== a.added) groups.push(cur = {d: a.added, list: []}); cur.list.push(a); }
-    const total = new Map(); all.forEach(a => total.set(a.added, (total.get(a.added) || 0) + 1));
+    const day = a => state.sort === "date" ? editionOf(a).date : a.added;
+    for (const a of items) { if (!cur || cur.d !== day(a)) groups.push(cur = {d: day(a), list: []}); cur.list.push(a); }
+    const total = new Map(); all.forEach(a => total.set(day(a), (total.get(day(a)) || 0) + 1));
     html = groups.map(g => { const dt = new Date(g.d + "T00:00:00");
-      return `<section class="wkgrp"><div class="wk"><span class="wk-d">${dt.getDate()}</span><span class="wk-m"><b>${dt.toLocaleDateString("en-GB", {weekday: "long"})}</b>${dt.toLocaleDateString("en-GB", {month: "long"})} ${dt.getFullYear()}</span><span class="wk-n">Week ${isoWeek(g.d)}<br>${total.get(g.d)} ${isDesign() ? "picks" : "albums"}</span></div><div class="grid">${g.list.map(cardHTML).join("")}</div></section>`; }).join("");
+      return `<section class="wkgrp"><div class="wk"><span class="wk-d">${dt.getDate()}</span><span class="wk-m"><b>${dt.toLocaleDateString("en-GB", {weekday: "long"})}</b>${dt.toLocaleDateString("en-GB", {month: "long"})} ${dt.getFullYear()}</span><span class="wk-n">Week ${isoWeek(g.d)}<br>${total.get(g.d)} ${noun}</span></div><div class="grid">${g.list.map(cardHTML).join("")}</div></section>`; }).join("");
   }
   else if (state.view === "grid") html = `<div class="grid">${items.map(cardHTML).join("")}</div>`;
-  else if (state.view === "mosaic") html = `<div class="mosaic">${items.map(a=>`<button class="card" data-k="${esc(a.key)}" title="${esc(a.artist)} — ${esc(a.title)}">${artHTML(a,false)}</button>`).join("")}</div>`;
+  else if (state.view === "mosaic") html = `<div class="mosaic">${items.map(a => `${mark(a)}<button type="button" class="card" data-k="${esc(a.key)}">${artHTML(a,false)}${capHTML(a.title, a.artist, listNames(a))}</button>`).join("")}</div>`;
   else if (state.view === "weeks") {
     const dates = [...new Set(items.flatMap(a => a.picks.map(p=>p.date)))].sort().reverse();
     if (state.sort === "dateAsc") dates.reverse();
     html = dates.map(d => {
-      const sub = (isDesign() ? [state.source] : MUSIC).map(l => {
+      const sub = [...WALL.all, ...WALL.shelf].map(l => {
         const here = items.filter(a => a.picks.some(p => p.date===d && p.list===l));
-        if (isMusicList(state.source) && l!==state.source || !here.length) return "";
+        if (!here.length || !isSaved() && state.lists.length && !state.lists.includes(l)) return "";
         return `<div class="sub"><span class="dot" style="background:var(--${l})"></span>${esc(SRC[l].name)} · ${here.length}</div><div class="grid">${here.map(cardHTML).join("")}</div>`;
       }).join("");
       return sub ? `<section class="sec"><h2>${fmtDate(d)}</h2>${sub}</section>` : "";
     }).join("");
   } else if (state.view === "genres") {
     const groups = new Map();
-    items.forEach(a => { const g = genreOf(a) || (isDesign() ? "Untagged" : "Unknown / loading"); (groups.get(g) || groups.set(g,[]).get(g)).push(a); });
+    items.forEach(a => { const g = groupOf(a); (groups.get(g) || groups.set(g,[]).get(g)).push(a); });
     html = [...groups].sort((x,y) => y[1].length - x[1].length || x[0].localeCompare(y[0])).map(([g,list]) =>
       `<section class="sec"><h2>${esc(g)} <small>${list.length}</small></h2><div class="grid">${list.map(cardHTML).join("")}</div></section>`).join("");
   } else {
@@ -2214,7 +2406,7 @@ function render() {
   }
   const more = paged && all.length > items.length
     ? `<div class="more-row" id="moreRow"><button class="act" type="button" data-more>Show ${Math.min(60, all.length - items.length)} more <span class="dim">(${all.length - items.length} left)</span></button></div>` : "";
-  main.innerHTML = frontDoor() + html + more;
+  main.innerHTML = html + more;
   watchMore();
 }
 
@@ -2231,38 +2423,116 @@ function showMore() {
   const y = scrollY; render(); scrollTo(0, y);
 }
 
-/* The Weekly Dig is the best page here, so it's the first thing on the front page. */
-function frontDoor() {
-  if (state.source !== "all" || state.q || state.genre || state.view !== "grid") return "";
-  const id = Object.keys(DIG)[0], wk = id && DIG[id]?.[0]; if (!wk) return "";
-  const arts = (wk.items || []).map(t => safeUrl(t.art)).filter(Boolean).slice(0, 12);
-  const n = (wk.items || []).length;
-  const date = wk.date ? fmtDate(wk.date) : "";
-  return `<button class="front" type="button" data-go="${esc(id)}">
-    <span class="f-top"><span>${wk.volume ? `Dig ${esc(String(wk.volume).padStart(3, "0"))}` : "Dig"}</span><span>${esc(date)}</span></span>
-    <span class="f-t">The Weekly <em>Dig</em></span>
-    <span class="f-s">${n} tracks from Africa and its diasporas, every Friday</span>
-    <span class="pics">${arts.map(u => `<span><img src="${esc(u)}" alt="" width="96" height="96" loading="lazy" decoding="async" onerror="this.remove()"></span>`).join("")}</span>
-    <span class="go2">Open this week's issue</span></button>`;
+/* ---------- the controls: sections, lists, genres ---------- */
+// How each list dresses in its banner and its row in the phone panel. A new list
+// needs nothing here: it gets its colour from lists.yml.
+const LOOK = {
+  dig: {bg: "#cf2e1f", fg: "#f3ead6", hl: "#f2b100", slab: 1, say: "Crate finds from Africa and its diasporas"},
+  afro: {bg: "#2b1b5c", fg: "#fff3e6", hl: "#ffd23f", slab: 1, say: "Afrobeats for Monday's dance class"},
+  ldn: {bg: "#123f38", fg: "#f6f2e8", hl: "#e3b866", slab: 1, say: "Two shops, one record bag"},
+  rob: {say: "New albums, chosen weekly"}, juno: {say: "New records from the shop racks"}, pitchfork: {fg: "#141413", say: "The best-reviewed albums of the week"},
+  sleeves: {bg: "#141413", fg: "#f4f2ee", hl: "#ff9db2", say: "Album art worth stealing from"},
+  design: {say: "Books, magazines and posters"}, fashion: {bg: "#a99df9", say: "Pieces and brands to follow"},
+};
+function look(id) {
+  const e = SRC[id] || {}, bg = LOOK[id]?.bg || hex(e.colour) || "#141413", fg = LOOK[id]?.fg || onColour(bg);
+  return {say: (e.site || {}).tagline || "", ...LOOK[id], bg, fg, hl: LOOK[id]?.hl || fg, c: hex(e.colour) || bg};
+}
+const SECTIONS = () => {
+  const n = d => state.albums.filter(a => !!a.design === d).length, names = ids => ids.map(id => SRC[id].name).join(", ");
+  return [["all", "Music", "./", `${n(false)} records from ${WALL.all.length} weekly lists`], ["shelf", "Design", "#s=shelf", names(WALL.shelf)],
+    ...(LEARN.length ? [["learn", "Learning", "#learn", `${LEARN.length} instruments, devices and tools`]] : []),
+    ["y2026", "2026", "#2026", "Every year-end list, put together"], ["saved", "Saved", "#s=saved", saved.size ? `${saved.size} kept on this device` : "Tap a heart to keep something"]];
+};
+const ICON = d => `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="${d}"/></svg>`;
+const BAR = {lists: ICON("M4 5h16M4 12h16M4 19h16"), genre: ICON("M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 10a2 2 0 1 0 0 4a2 2 0 1 0 0-4"), search: ICON("M11 4a7 7 0 1 0 0 14a7 7 0 1 0 0-14M16 16l5 5"), menu: ICON("M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z")};
+
+// Redraw a set of buttons without losing the one that has the keyboard
+function paint(el, html) {
+  if (el._html === html) return;
+  const at = [...el.children].indexOf(document.activeElement?.closest?.(`#${el.id} > *`));
+  el.innerHTML = el._html = html;
+  if (at >= 0) el.children[at]?.focus({preventScroll: true});
+}
+// The switches for this section: lists on a wall, types in Learning, Albums/Songs/Every list in 2026
+function switches() {
+  const sec = section(), paper = {bg: "var(--bg)", fg: "var(--text)", hl: "var(--text)", c: "var(--text)"}, red = {...paper, c: "#cf2e1f"};
+  const all = {id: "", name: "Everything", on: !state.two && !state.lists.length, look: red};
+  const sw = (id, name, n, lk) => ({id, name, n, look: lk, on: state.lists.includes(id)});
+  if (sec === "learn") return [all, ...[...new Set(LEARN.map(x => x.kind))].filter(Boolean).map(k => sw(k, k, LEARN.filter(x => x.kind === k && learnPass(x, "l")).length, {...paper, c: "#5b6bd6"}))];
+  if (sec === "y2026") return [["albums", "Albums"], ["songs", "Songs"], ["lists", "Every list"]].map(([id, name]) => ({id, name, n: Y && (id === "lists" ? Y.sources.length : Y[id].length), look: red, on: yView === id}));
+  const pool = state.albums.filter(a => passes(a, "l")), n = f => pool.filter(f).length;
+  if (sec === "saved") return [all, sw("music", "Music", n(a => !a.design), paper), sw("design", "Design", n(a => a.design), paper)];
+  return [all, ...WALL[sec].map(id => sw(id, SRC[id].name, n(a => a.lists.includes(id)), look(id))),
+    ...(sec === "all" ? [{id: "2plus", name: "On 2+ lists", n: n(a => a.lists.length > 1), look: paper, on: state.two}] : [])];
+}
+// The genre (or tag) chips, counted within the other filters
+function genreChips() {
+  const chip = (v, name, n, on) => `<button type="button" class="chip" data-g="${esc(v)}" aria-pressed="${on}">${esc(name)}${n == null ? "" : `<small>${n}</small>`}</button>`;
+  const year = isYear(); if (isLearn() || isSaved() || (year && (!Y || yView === "lists"))) return "";
+  const pool = year ? Y[yView].filter(i => yPass(i, "g")) : state.albums.filter(a => passes(a, "g"));
+  const of = year ? i => family(yGenre(i)) : groupOf, counts = new Map(), last = g => g === "Untagged" || g === "Other";
+  pool.forEach(a => counts.set(of(a), (counts.get(of(a)) || 0) + 1));
+  if (state.genre && state.genre !== "__new" && !counts.has(state.genre)) counts.set(state.genre, 0);
+  const taste = isDesign() ? 0 : pool.filter(year ? yFits : matchesTaste).length, t = !!taste && taste < pool.length && !state.q, nNew = year ? 0 : pool.filter(isNew).length;
+  return (t ? chip("__taste", "For your taste", taste, !state.genre && state.taste) : "") +
+    chip("", isDesign() ? "All tags" : "All genres", pool.length, !state.genre && !(t && state.taste)) +
+    (nNew && nNew < pool.length || state.genre === "__new" ? chip("__new", "New since your last visit", nNew, state.genre === "__new") : "") +
+    [...counts].sort((x, y) => last(x[0]) - last(y[0]) || y[1] - x[1] || x[0].localeCompare(y[0])).map(([g, n]) => chip(g, g, n, state.genre === g)).join("");
+}
+function drawControls() {
+  const sec = section(), secs = SECTIONS(), here = secs.find(x => x[0] === sec) || secs[0], page = isPage(), sws = switches(), chips = genreChips();
+  const cur = x => x[0] === sec ? ` aria-current="${page ? "true" : "page"}"` : "";
+  paint($("#sections"), secs.map(x => `<a href="${x[2]}" data-go="${x[0]}"${cur(x)}>${x[1]}</a>`).join(""));
+  paint($("#goto"), secs.map(x => `<a href="${x[2]}" data-go="${x[0]}"${cur(x)}><b>${x[1]}</b><span>${esc(x[3])}</span></a>`).join(""));
+  $("#where").textContent = here[1];
+  // Lists
+  $("#p-lists").hidden = page && isLearn();
+  $("#listsT").textContent = {learn: "Type", y2026: "Show", saved: "Show"}[sec] || "Lists";
+  paint($("#lists"), sws.map(x => `<button type="button" class="sw${x.look.slab ? " slab" : ""}${x.look.bg[0] === "#" ? " band" : ""}" data-l="${esc(x.id)}" aria-pressed="${x.on}" style="--c:${x.look.c};--sbg:${x.look.bg};--sfg:${x.look.fg};--shl:${x.look.hl}"><i></i><b>${esc(x.name)}</b>${x.n == null ? "" : `<small>${x.n}</small>`}</button>`).join(""));
+  // Genres
+  $("#genreT").textContent = isDesign() ? "Tags" : "Genre";
+  paint($("#chips"), chips); $("#p-genre").hidden = !chips;
+  // What's on, in words (phones), and Clear
+  const on = sws.filter(x => x.on && x.id).map(x => x.name), dirty = !!(state.q || state.genre || (!isYear() && (state.two || state.lists.length)));
+  const what = on.length > 2 ? `${on.length} lists` : on.join(" + ") || "Everything", chip = $("#chips [aria-pressed=true]"), g = chip && chip.dataset.g ? chip.firstChild.textContent : "";
+  $("#now").innerHTML = page ? "" : `<b>${esc(what)}</b>${g ? `<span>${esc(g)}</span>` : ""}${state.q ? `<span>“${esc(state.q)}”</span>` : ""}<span class="stats"></span>${dirty ? `<button type="button" class="clear" data-clear="all">Clear</button>` : ""}`;
+  $(".found .clear").hidden = !dirty;
+  // An issue page: the way back, and the other lists that have one
+  const back = {all: "All music", shelf: "All design", learn: "All projects"}[sec];
+  paint($("#pagebar"), !page ? "" : `<a class="back" href="${here[2]}" data-go="${sec}">← ${back}</a>` + (WALL[sec] || []).filter(hasPage).map((id, _, a) => a.length < 2 ? "" : `<a href="#s=${esc(id)}" data-go="${esc(id)}"${id === state.source ? ' aria-current="page"' : ""}>${esc(SRC[id].name)}</a>`).join(""));
+  // The bar at the bottom on phones
+  const lit = {lists: !page && on.length > 0 && !isYear(), genre: !!state.genre, search: !!state.q}, items = [["lists", $("#listsT").textContent], ["genre", isDesign() ? "Tags" : "Genre"], ["search", "Search"], ["menu", "Menu"]];
+  paint($("#thumb"), items.filter(x => x[0] !== "genre" || chips).map(([k, t]) => `<button type="button" data-pane="${k}" aria-expanded="${pane() === k}"${lit[k] ? ' class="lit"' : ""}>${BAR[k]}${t}</button>`).join(""));
+  drawBanner(); drawPosters();
+}
+// How many are showing: in the tools row, beside the filters on a phone, and on the panels' buttons
+function found(n, total, noun) {
+  document.querySelectorAll(".controls .stats").forEach(x => x.innerHTML = n === total ? `<b>${n}</b> ${noun}` : `<b>${n}</b> of ${total}`);
+  document.querySelectorAll(".pane-done").forEach(x => x.textContent = `Show ${n} ${noun}`);
+}
+// One list on its own gets its banner, and a way into its latest issue if it has a page
+function drawBanner() {
+  const id = !isPage() && WALL[state.source] && state.lists.length === 1 && !state.two ? state.lists[0] : "", el = $("#banner");
+  if (!id) return paint(el, "");
+  const L = look(id), last = state.albums.reduce((m, a) => a.picks.reduce((m, p) => p.list === id && p.date > m ? p.date : m, m), "");
+  const day = last && new Date(last + "T12:00:00").toLocaleDateString("en-GB", {day: "numeric", month: "long"});
+  paint(el, `<section class="lbanner${L.slab ? " slab" : ""}" style="--sbg:${L.bg};--sfg:${L.fg};--shl:${L.hl}" aria-label="${esc(SRC[id].name)}"><h2>${esc(SRC[id].name)}</h2><p>${esc(L.say)}${L.say ? ". " : ""}${day ? `Latest ${day}.` : ""}</p>${hasPage(id) ? `<a href="#s=${esc(id)}" data-go="${esc(id)}">Open the latest issue</a>` : ""}</section>`);
+}
+const shortDay = d => new Date(d + "T12:00:00").toLocaleDateString("en-GB", {day: "numeric", month: "short"});
+// Where a list's poster or edition marker leads: its own page if it has one, or the wall with just that list
+const wayIn = (id, issue) => hasPage(id) ? `data-go="${esc(id)}"${issue ? ` data-issue="${esc(issue)}"` : ""}` : `data-only="${esc(id)}"`;
+/* The front page: a poster for each music list, over the wall. They step aside once you filter. */
+function drawPosters() {
+  const on = state.source === "all" && !state.q && !state.genre && !state.two && !state.lists.length && ["mosaic", "grid"].includes(state.view);
+  paint($("#posters"), !on ? "" : WALL.all.map((id, i) => {
+    const L = look(id), mine = state.albums.filter(a => a.lists.includes(id)), at = a => a.picks.reduce((m, p) => p.list === id && p.date > m ? p.date : m, ""), last = mine.reduce((m, a) => at(a) > m ? at(a) : m, "");
+    const now = mine.filter(a => at(a) === last), arts = [...new Set(now.map(a => safeUrl(a.art)).filter(Boolean))].slice(0, i ? 6 : 8), vol = hasPage(id) && DIG[id]?.[0]?.volume;
+    return `<button type="button" class="poster${L.slab ? " slab" : ""}" ${wayIn(id)} style="--sbg:${L.bg};--sfg:${L.fg};--shl:${L.hl}"><span class="po-t"><span>${vol ? `Vol. ${esc(String(vol).padStart(3, "0"))}, ` : ""}${last ? shortDay(last) : ""}</span></span><b>${esc(SRC[id].name)}</b><span class="po-s">${esc(L.say)}</span><span class="po-p">${arts.map(u => `<img src="${esc(u.replace("ab67616d0000b273", "ab67616d00001e02"))}" alt="" loading="lazy" decoding="async" onerror="this.remove()">`).join("")}</span><span class="po-go">${hasPage(id) ? "Open this week's issue" : "See the list"}</span></button>`;
+  }).join(""));
 }
 
-function buildChips() {
-  const base = state.albums.filter(inSource);
-  const nNew = base.filter(isNew).length;
-  const counts = new Map();
-  base.forEach(a => { const g = genreOf(a); if (g) counts.set(g,(counts.get(g)||0)+1); });
-  const top = [...counts].sort((x,y)=>y[1]-x[1]||x[0].localeCompare(y[0]));
-  if (state.genre && state.genre !== "__new" && !counts.has(state.genre)) state.genre = "";
-  if (state.genre === "__new" && !nNew) state.genre = "";
-  const nTaste = isDesign() || isSaved() ? 0 : base.filter(matchesTaste).length;
-  const tOn = !!nTaste && state.taste;
-  $("#chips").innerHTML = (nTaste && nTaste < base.length ? `<button class="chip" data-t="1" aria-pressed="${tOn && !state.genre}">For your taste<small>${nTaste}</small></button>` : "") +
-    `<button class="chip" data-g="" aria-pressed="${!state.genre && !(nTaste && nTaste < base.length && state.taste)}">${isDesign() ? "All tags" : "Everything"}${isDesign() ? "" : `<small>${base.length}</small>`}</button>` +
-    (nNew ? `<button class="chip" data-g="__new" aria-pressed="${state.genre === "__new"}">New since your last visit<small>${nNew}</small></button>` : "") +
-    top.map(([g,n]) => `<button class="chip" data-g="${esc(g)}" aria-pressed="${state.genre===g}">${esc(g)}<small>${n}</small></button>`).join("");
-}
-
-const KIND = { book:"Book", magazine:"Magazine", designer:"Designer to follow", piece:"Piece", brand:"Brand to follow" };
+const KIND = { sleeve:"Sleeve", book:"Book", magazine:"Magazine", designer:"Designer to follow", piece:"Piece", brand:"Brand to follow" };
 function openDesign(a) {
   const pics = [artOf(a), ...a.images.filter(u => u !== a.art)].filter(Boolean).slice(0, 5);
   const kicker = `${esc(SRC[a.lists[0]].name)} · ${fmtDate(a.added)} · ${esc(KIND[a.kind] || cap(a.kind))}`;
@@ -2274,7 +2544,7 @@ function openDesign(a) {
   const link = safeUrl(a.links.other);
   const go = a.kind === "designer" || a.kind === "brand" ? `See their work` : `View at ${a.shop || "the shop"}`;
   const ig = a.instagram.map(h => h.replace(/^@/, "")).filter(h => /^[\w.]+$/.test(h));
-  const links = `<div class="links">${link ? `<a href="${esc(link)}" target="_blank" rel="noopener">${esc(go)}</a>` : ""}
+  const links = a.sleeve ? `<div class="links">${listenBtn(listen(a), "")}<a class="alt" href="#s=${esc(a.lists[0])}">Open ${esc(SRC[a.lists[0]].name)}</a></div>` : `<div class="links">${link ? `<a href="${esc(link)}" target="_blank" rel="noopener">${esc(go)}</a>` : ""}
     ${ig.map(h => `<a class="alt" href="https://www.instagram.com/${esc(h)}/" target="_blank" rel="noopener">Instagram @${esc(h)}</a>`).join("")}</div>`;
   const thumbs = pics.length > 1 ? `<div class="imm-thumbs">${pics.map((u, i) =>
     `<button data-i="${i}" aria-pressed="${i === 0}" aria-label="Picture ${i + 1}"><img src="${esc(u)}" alt="" loading="lazy" onerror="this.parentNode.remove()"></button>`).join("")}</div>` : "";
@@ -2345,7 +2615,7 @@ function toggleSave(key) {
     else b.textContent = on ? "♥ Saved" : "♡ Save";
   });
   toast(on ? "Saved" : "Removed from saved");
-  buildTabs(); if (isSaved()) { buildChips(); render(); }
+  if (isSaved()) render(); else drawControls();
 }
 /* Overlay: opening it, and stepping through entries with the arrow keys in
    the same order they're shown on the page (whatever view, filter or sort). */
@@ -2411,7 +2681,8 @@ const isSpotifyItem = u => /^https:\/\/open\.spotify\.com\/(album|track|playlist
 const listenBtn = (L, cls, text) => `<a class="${cls}" href="${esc(L.primary.url)}" ${isSpotifyItem(L.primary.url) ? `data-embed="${esc(L.primary.url.split("?")[0])}"` : ""} target="_blank" rel="noopener">${text || "Listen on " + esc(L.primary.label)}</a>`;
 
 /* ---------- 2026 in review (a page of the site, so the player keeps going) ---------- */
-let Y = null, yView = "albums"; const yExtra = {albums: 0, songs: 0}, yItem = {};
+let Y = null, yView = "albums";   // albums, songs or lists: the switches at the top
+const yExtra = {albums: 0, songs: 0}, yItem = {};
 const yArt = (() => { try { return JSON.parse(localStorage.getItem("wl-art26b") || "{}"); } catch { return {}; } })();
 const ySaveArt = () => { try { localStorage.setItem("wl-art26b", JSON.stringify(yArt)); } catch {} };
 const yHue = a => { let h = 0; for (const c of a.artist + a.title) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
@@ -2425,6 +2696,14 @@ const yGoAdd = (it, kind, key) => { const b = addPlBtn(it.spotify, it.title, it.
 const yGenre = it => it.g || it.genre || "";
 const yGenreEl = (it, key) => `<span class="yg" data-yg="${esc(key)}">${esc(yGenre(it))}</span>`;
 const yOpen = new Set();   // which of the published lists are open, so a re-render (new service) keeps them open
+// Which albums or songs pass the genre and search filters
+const yFits = i => i.genre ? TASTE.test(i.genre) : i.ranks.wire !== undefined;
+const yPass = (i, skip) => (skip === "g" || (state.genre ? family(yGenre(i)) === state.genre : !state.taste || state.q || yFits(i))) && (!state.q || norm(`${i.artist} ${i.title} ${yGenre(i)}`).includes(norm(state.q)));
+// A cover on the wall: the label says how many lists it's on, and a click plays it
+function yTile(it, kind) {
+  const key = kind + "|" + it.artist + "|" + it.title; yItem[key] = it;
+  return yGo(it, kind, key).replace('class="ygo"', 'class="ytile card"').replace(/ title="[^"]*"/, "").replace('<i class="pi"></i>', yArtTile(it, kind, key) + capHTML(it.title, it.artist, `On ${it.n} ${it.n === 1 ? "list" : "lists"}`));
+}
 function yRow(it, kind, big) {
   const key = kind + "|" + it.artist + "|" + it.title; yItem[key] = it;
   const lists = Object.entries(it.ranks).sort((x, y) => (x[1] || 999) - (y[1] || 999)).map(([id, r]) => `${esc(Y.src[id].name)}${r ? " #" + r : ""}`).join(" · ");
@@ -2447,28 +2726,37 @@ function renderYear() {
       .catch(() => { main.innerHTML = `<div class="empty">Could not load the lists. Try again in a moment.</div>`; });
     return;
   }
+  drawControls();
   const na = Y.sources.filter(x => x.kind === "albums").length, ns = Y.sources.length - na, top = Y.albums.filter(a => a.n >= 10).length;
   const dt = new Date(Y.updated + "T12:00:00").toLocaleDateString("en-GB", {day: "numeric", month: "long", year: "numeric"});
-  let body = "";
+  let body = "", wall = "";
   if (yView === "albums" || yView === "songs") {
-    const all = Y[yView], fit = i => i.genre ? TASTE.test(i.genre) : i.ranks.wire !== undefined, nFit = all.filter(fit).length;
-    const items = state.taste ? all.filter(fit) : all, nLists = Y.sources.filter(x => x.kind === yView).length, base = yView === "albums" ? 4 : 2, min = Math.max(base - yExtra[yView], 1);
-    const by = new Map(); items.filter(i => i.n >= min).forEach(i => (by.get(i.n) || by.set(i.n, []).get(i.n)).push(i));
-    body = `<div class="ychips"><button type="button" data-ytaste="1" aria-pressed="${state.taste}">For your taste<small>${nFit}</small></button><button type="button" data-ytaste="0" aria-pressed="${!state.taste}">Everything<small>${all.length}</small></button></div>
-      ${state.taste ? `<p class="ysub">Electronic, experimental, ambient, jazz, soul, world, guitar and beat-based. ${yView === "albums" ? "Albums" : "Songs"} on fewer than ${yView === "albums" ? 3 : 2} lists aren't sorted by genre yet, so they only show under Everything, unless The Wire picked them.</p>` : ""}
+    const all = Y[yView], items = all.filter(i => yPass(i)), nLists = Y.sources.filter(x => x.kind === yView).length, base = yView === "albums" ? 4 : 2, min = state.q ? 1 : Math.max(base - yExtra[yView], 1);
+    const shown = items.filter(i => i.n >= min); found(shown.length, all.length, yView);
+    const by = new Map(); shown.forEach(i => (by.get(i.n) || by.set(i.n, []).get(i.n)).push(i));
+    const more = min > 1 ? `<button class="ymore" data-ymore>Show ${yView} on ${min - 1} ${min - 1 === 1 ? "list" : "lists"} too</button>` : `<p class="ysub">That is everything: ${items.length} ${yView} in all.</p>`;
+    if (state.view === "mosaic") {   // the wall: a red tile starts each band
+      let band = "";
+      wall = `<div class="mosaic">${[...by.entries()].sort((a, b) => b[0] - a[0]).flatMap(([n, arr]) => arr).map(i => {
+        const b = i.n >= 20 ? "20+" : i.n >= 10 ? "10 to 19" : i.n >= 5 ? "5 to 9" : i.n > 1 ? "2 to 4" : "1", mark = b === band ? "" : `<div class="ymark"><b>${b}</b><span>year-end ${b === "1" ? "list" : "lists"}</span></div>`; band = b;
+        return mark + yTile(i, yView); }).join("")}</div>${shown.length ? more : ""}`;
+    }
+    body = `${state.taste && !state.genre && !state.q ? `<p class="ysub">Electronic, experimental, ambient, jazz, soul, world, guitar and beat-based. ${yView === "albums" ? "Albums" : "Songs"} on fewer than ${yView === "albums" ? 3 : 2} lists aren't sorted by genre yet, so they only show under All genres, unless The Wire picked them.</p>` : ""}
       <h2>Most agreed on</h2><p class="ysub">${yView === "albums" ? "Albums" : "Songs"} grouped by how many of the ${nLists} ${yView === "albums" ? "album" : "song"} lists they are on.</p>` +
       [...by.entries()].sort((a, b) => b[0] - a[0]).map(([n, arr]) => `<section class="ygrp ${n >= 8 ? "big" : ""}"><div class="yhd"><span class="yn">${n}</span><span>of ${nLists} lists</span></div><div class="yitems">${arr.map(i => yRow(i, yView, n >= 8)).join("")}</div></section>`).join("") +
-      (min > 1 ? `<button class="ymore" data-ymore>Show ${yView} on ${min - 1} ${min - 1 === 1 ? "list" : "lists"} too</button>` : `<p class="ysub">That is everything: ${items.length} ${yView} in all.</p>`);
+      more;
   } else {
-    body = `<h2>Every list</h2><p class="ysub">Each source as published. Press play to listen on ${esc(SVC[store.get("wl-svc", "spotify")] || "Spotify")}; you can change that in the menu at the top.</p>` + ["albums", "songs"].map(k => `<h3>${k === "albums" ? "Albums" : "Songs"}</h3>` + Y.sources.filter(x => x.kind === k).map(x => `<details class="ysrc" data-ysrc="${esc(x.id)}"${yOpen.has(x.id) ? " open" : ""}><summary>${esc(x.name)}<small>${x.count}${x.count < x.size ? " of " + x.size : ""}</small></summary>
+    found(Y.sources.length, Y.sources.length, "lists");
+    body = `<h2>Every list</h2><p class="ysub">Each source as published. Press play to listen on ${esc(SVC[store.get("wl-svc", "spotify")] || "Spotify")}; you can change that in the menu.</p>` + ["albums", "songs"].map(k => `<h3>${k === "albums" ? "Albums" : "Songs"}</h3>` + Y.sources.filter(x => x.kind === k && (!state.q || norm(x.name).includes(norm(state.q)))).map(x => `<details class="ysrc" data-ysrc="${esc(x.id)}"${yOpen.has(x.id) ? " open" : ""}><summary>${esc(x.name)}<small>${x.count}${x.count < x.size ? " of " + x.size : ""}</small></summary>
         ${x.note ? `<p class="ynote">${esc(x.note)}</p>` : ""}<a class="yorig" href="${esc(x.url)}" target="_blank" rel="noopener">Open the original list ↗</a>
         <ol>${Y.lists[x.id].map(r => yLi(r, k)).join("")}</ol></details>`).join("")).join("");
   }
-  main.innerHTML = `<div class="y26"><h1 class="yh">2026<br>in review</h1>
+  const pending = `<div class="ypend"><b>Not in yet:</b> The top five of The Guardian's albums list, its songs list (I couldn't read it reliably), Jon Pareles at The New York Times, and a year-end list from Billboard. Only the top 20 of Rolling Stone's 100 could be read, so it counts for less than it should.</div>`;
+  if (wall) main.innerHTML = `<h1 class="sr">2026 in review</h1>${wall}<div class="ywall-end"><p class="ylede">Every year-end list I could read, put together. ${top} albums are on ten or more of the ${na} album lists.</p><p class="ymeta">${na} album lists and ${ns} song lists. Updated ${dt}.</p>${pending}</div>`;
+  else main.innerHTML = `<div class="y26"><h1 class="yh">2026<br>in review</h1>
     <p class="ylede">Every year-end list I could read, put together. ${top} albums are on ten or more of the ${na} album lists.</p>
     <p class="ymeta">${na} album lists and ${ns} song lists. Updated ${dt}.</p>
-    <div class="ypend"><b>Not in yet:</b> The top five of The Guardian's albums list, its songs list (I couldn't read it reliably), Jon Pareles at The New York Times, and a year-end list from Billboard. Only the top 20 of Rolling Stone's 100 could be read, so it counts for less than it should.</div>
-    <div class="ytabs" role="tablist">${[["albums", "Albums"], ["songs", "Songs"], ["lists", "Every list"]].map(([v, l]) => `<button type="button" data-yv="${v}" aria-pressed="${yView === v}">${l}</button>`).join("")}</div>
+    ${pending}
     ${body}</div>`;
   main.querySelectorAll("details[data-ysrc]").forEach(d => d.addEventListener("toggle", () => d.open ? yOpen.add(d.dataset.ysrc) : yOpen.delete(d.dataset.ysrc)));
   document.querySelectorAll(".yart[data-yart]").forEach(el => { const c = yArt[el.dataset.yart], it = yItem[el.dataset.yart]; if (c && c.genre) yPaintGenre(el.dataset.yart, c.genre); if (c && c.art && (c.genre !== undefined || (it && yGenre(it)))) return yPaint(el, c.art); yIO ? yIO.observe(el) : yFetchArt(el); });
@@ -2499,12 +2787,10 @@ function yLookup(key, q, kind) {
 }
 $("#main").addEventListener("click", async e => {
   if (!isYear()) return;
-  const t = e.target.closest("[data-yv]"); if (t) { yView = t.dataset.yv; renderYear(); scrollTo(0, 0); return; }
-  const ta = e.target.closest("[data-ytaste]"); if (ta) { state.taste = ta.dataset.ytaste === "1"; try { localStorage.setItem("wl-taste", state.taste ? "1" : "0"); } catch {} yExtra.albums = yExtra.songs = 0; renderYear(); return; }
   if (e.target.closest("[data-ymore]")) { yExtra[yView]++; renderYear(); return; }
-  const g = e.target.closest("a.ygo"); if (!g) return;
+  const g = e.target.closest("a.ygo,a.ytile"); if (!g || g.classList.contains("ytile") && !firstTap(g, e)) return;
   const pref = store.get("wl-svc", "spotify"), sp = spUri(g.dataset.sp), it = yItem[g.dataset.yk];
-  const mark = () => { document.querySelectorAll("a.ygo.on").forEach(x => x.classList.remove("on")); g.classList.add("on"); };
+  const mark = () => { document.querySelectorAll("a.ygo.on,a.ytile.on").forEach(x => x.classList.remove("on")); g.classList.add("on"); };
   if (pref === "spotify") { if (sp) { e.preventDefault(); dockPlay(sp); mark(); } return; }   // no Spotify link: the button opens a Spotify search
   if (pref === "other") return;
   e.preventDefault();
@@ -2543,7 +2829,7 @@ function openDetail(key, fromPop) {
   }
   if (a.design) { $("#dlg").classList.remove("page"); return openDesign(a); }
   $("#dlg").classList.remove("immersive");
-  const i = info(a);
+  const i = info(a), F = a.facts || {};
   const spot = safeUrl(a.links.spotify) || `https://open.spotify.com/search/${encodeURIComponent(a.artist+" "+a.title)}`;
   const kicker = `${a.lists.map(l => esc(SRC[l].name)).join(" &amp; ")} · ${fmtDate(a.added)}`;
   const picks = a.picks.map(p => `<section class="pick ${esc(p.list)}">
@@ -2551,7 +2837,7 @@ function openDetail(key, fromPop) {
       <div class="when">${fmtDate(p.date)}${p.source ? ` · ${esc(p.source)}` : ""}</div>
       ${p.note ? `<p>${esc(p.note)}</p>` : ""}</section>`).join("");
   const fact = (k, v) => v ? `<div><span class="k">${k}</span><span class="v">${esc(v)}</span></div>` : "";
-  const genres = genreOf(a) ? [genreOf(a), ...a.tags.slice(genreOf(a) === a.tags[0] ? 1 : 0)].join(", ") : "";
+  const genres = genreOf(a) ? [genreOf(a), ...a.tags.filter(t => cap(t) !== genreOf(a))].join(", ") : "";
   const kind = a.kind ? a.kind.charAt(0).toUpperCase() + a.kind.slice(1) : "";
   const L = listen(a);
   const srcs = [...new Map(a.picks.map(sourceLink).filter(Boolean).map(s => [s.url, s])).values()];
@@ -2564,7 +2850,7 @@ function openDetail(key, fromPop) {
     <h3>${esc(a.title)}</h3><div class="by">${esc(a.artist)}</div>
     ${links}${actsHTML(a)}
     <div class="picks">${picks}</div>
-    <div class="facts">${fact("Genre", genres)}${fact("Released", i.year)}${fact("Format", kind)}</div>
+    <div class="facts">${fact("Genre", genres)}${fact("Released", F.year || i.year)}${fact("Country", F.country)}${fact("Label", F.label)}${fact("Format", kind)}${fact("Price", F.price && [F.price, F.shop].filter(Boolean).join(", "))}</div>
   </article></div>`;
   showDlg();
 }
@@ -2572,21 +2858,22 @@ function openDetail(key, fromPop) {
 /* ---------- wiring ---------- */
 function relabel() {
   const d = isDesign();
-  $("#q").placeholder = d ? "Search title, author, shop, tag…" : "Search artist, album, genre…";
-  $("#genresBtn").textContent = d ? "Tags" : "Genres";
+  $("#q").placeholder = {shelf: "Search Design", learn: "Search Learning", y2026: "Search 2026", saved: "Search what you saved"}[section()] || "Search every list";
+  $("#genresOpt").textContent = d ? "Tags" : "Genres";
   $("#sortArtist").textContent = d ? "Author / studio A–Z" : "Artist A–Z";
   $("#sortTitle").textContent = d ? "Title A–Z" : "Album A–Z";
   $("#sortGenre").textContent = d ? "Tag" : "Genre";
 }
 /* The address holds the page state (tab, view, filter, search), so Back works
    and any view can be shared. Learning pages keep their own #learn/... form. */
-const HASH_KEYS = {s:"source", v:"view", g:"genre", q:"q", o:"sort"};
-const DEFAULTS = {source:"all", view:"grid", genre:"", q:"", sort:"date"};
+const HASH_KEYS = {s:"source", v:"view", g:"genre", q:"q", o:"sort"};   // and l: the lists switched on, or "2plus"
+const DEFAULTS = {source:"all", view:"mosaic", genre:"", q:"", sort:"date"};
 function hashFor(extra = {}) {
   if (state.source === "learn") return location.hash.startsWith("#learn") ? location.hash : "#learn";
   if (isYear()) return "#2026";
   const ps = new URLSearchParams();
   for (const [k, f] of Object.entries(HASH_KEYS)) if (state[f] !== DEFAULTS[f]) ps.set(k, state[f]);
+  if (!isPage() && (state.two || state.lists.length)) ps.set("l", state.two ? "2plus" : state.lists.join(","));
   for (const [k, v] of Object.entries(extra)) ps.set(k, v);
   const t = ps.toString(); return t ? "#" + t : location.pathname + location.search;
 }
@@ -2597,35 +2884,34 @@ function writeHash(push) {
 }
 function readHash() {
   const h = location.hash;
-  if (h.startsWith("#learn")) { state.source = "learn"; return null; }
-  if (h.startsWith("#2026")) { state.source = "y2026"; return null; }
+  const other = h.startsWith("#learn") ? "learn" : h.startsWith("#2026") ? "y2026" : "";
+  if (other) { if (state.source !== other) Object.assign(state, {source: other, lists: [], two: false, genre: "", q: ""}); return null; }
   const ps = new URLSearchParams(h.slice(1));
-  if (state.source === "learn" || isYear()) state.source = "all";
   for (const [k, f] of Object.entries(HASH_KEYS)) state[f] = ps.get(k) ?? DEFAULTS[f];
+  const s = state.source, l = ps.get("l") || "";
+  state.two = l === "2plus" || s === "both"; state.lists = l && !state.two ? l.split(",") : [];
+  // Links from before the walls: a list without its own page was a tab (#s=rob, #s=design)
+  if (hasPage(s)) state.lists = [s];
+  else if (WALL.all.includes(s)) { state.source = "all"; state.lists = [s]; }
+  else if (WALL.shelf.includes(s)) { state.source = "shelf"; state.lists = [s]; }
+  else if (!["all", "shelf", "saved"].includes(s)) state.source = "all";
+  const known = isSaved() ? ["music", "design"] : WALL[section()] || [];
+  state.lists = state.lists.filter(x => known.includes(x));
+  if (state.genre && state.genre !== "__new" && !state.albums.some(a => inSource(a) && groupOf(a) === state.genre)) state.genre = isDesign() || family(state.genre) === "Untagged" ? "" : family(state.genre);   // an old link to one exact genre
   return ps.get("k");
 }
-const syncTabs = () => $("#source").querySelectorAll("button").forEach(b => { const on = b.dataset.v === state.source; b.setAttribute("aria-selected", on); b.tabIndex = on ? 0 : -1; });
 function refresh(push) {   // one place that redraws after any change
   state.limit = 60;
-  relabel(); buildChips(); syncTabs(); syncSegs();
+  relabel(); syncSegs();
   vt(() => render()); save(); writeHash(push);
 }
-const syncSegs = () => { $("#view").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === state.view)); $("#sort").value = state.sort; $("#q").value = state.q; };
-$("#source").addEventListener("click", e => { const b = e.target.closest("button"); if (b && b.dataset.go) { location.href = b.dataset.go; return; } if (!b || b.dataset.v === state.source) return; state.source = b.dataset.v; state.genre = ""; if (b.dataset.v !== "learn" && location.hash.startsWith("#learn")) history.replaceState(null, "", location.pathname + location.search); buzz(6); if (b.dataset.v === "learn") { learnTheme(null); history.pushState(null, "", "#learn"); refresh(false); } else refresh(true); });
-// Arrow keys move between tabs, as on any tab list
-$("#source").addEventListener("keydown", e => {
-  const k = e.key; if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(k)) return;
-  const tabs = [...$("#source").querySelectorAll("button")], i = tabs.indexOf(document.activeElement); if (i < 0) return;
-  e.preventDefault();
-  const n = k === "Home" ? 0 : k === "End" ? tabs.length - 1 : (i + (k === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length;
-  tabs[n].focus();
-});
-$("#view").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; state.view = b.dataset.v; refresh(false); });
+const syncSegs = () => { $("#view").value = state.view; $("#sort").value = state.sort; $("#q").value = state.q; };
+$("#view").onchange = e => { state.view = e.target.value; refresh(false); };
 relabel();
 $("#sort").value = state.sort;
 $("#sort").onchange = e => { state.sort = e.target.value; refresh(false); };
 let qT;
-$("#q").oninput = e => { state.q = e.target.value; clearTimeout(qT); qT = setTimeout(() => { state.limit = 60; render(); writeHash(false); }, 120); };
+$("#q").oninput = e => { state.q = e.target.value; clearTimeout(qT); qT = setTimeout(() => { const left = leavePage(); state.limit = 60; render(); writeHash(left); }, 120); };
 $("#q").addEventListener("change", () => rememberSearch());   // fires when a search is finished
 $("#q").addEventListener("keydown", e => { if (e.key === "Enter") { rememberSearch(); e.target.blur(); } if (e.key === "Escape" && state.q) { state.q = ""; e.target.value = ""; refresh(false); } });
 function rememberSearch() {
@@ -2644,40 +2930,109 @@ $("#theme").onclick = () => {
 };
 { const sv = $("#svc"); sv.value = SVC[store.get("wl-svc", "spotify")] ? store.get("wl-svc", "spotify") : "spotify"; sv.onchange = () => { store.set("wl-svc", sv.value); toast("Listening with " + SVC[sv.value]); if (isDig() || isYear() || isArt()) render(); }; }
 $("#home").onclick = e => { e.preventDefault(); history.pushState(null, "", location.pathname + location.search); applyHash(); window.scrollTo(0, 0); };
-$("#chips").onclick = e => { const b = e.target.closest(".chip"); if (!b) return; state.taste = !!b.dataset.t; try { localStorage.setItem("wl-taste", state.taste ? "1" : "0"); } catch {} state.genre = b.dataset.g || ""; refresh(false); };
 $("#main").onclick = e => {
   const jt = e.target.closest(".dig-arc [data-trk]"); if (jt) { e.preventDefault(); return jumpToTrack(jt.dataset.trk); }
   const em = e.target.closest("a[data-embed]"); if (em) { e.preventDefault(); dockPlay(spUri(em.dataset.embed)); document.querySelectorAll("#main a.on").forEach(x => x.classList.remove("on")); em.classList.add("on"); return; }
   const pl = e.target.closest("[data-play]"); if (pl) { e.stopPropagation(); const a = state.albums.find(x => x.key === pl.dataset.play); if (a) { const u = listen(a).primary.url, id = spUri(u); if (id) dockPlay(id); else openOut(u); } return; }
   const sv = e.target.closest("[data-save]"); if (sv) { e.stopPropagation(); return toggleSave(sv.dataset.save); }
   const mo = e.target.closest("[data-more]"); if (mo) return showMore();
-  const go = e.target.closest("[data-go]"); if (go) { state.source = go.dataset.go; state.genre = ""; return refresh(true); }
-  const cl = e.target.closest("[data-clear]"); if (cl) { if (cl.dataset.clear === "q") state.q = ""; else state.genre = ""; return refresh(false); }
   const d = e.target.closest("[data-dsec]"); if (d) { dig.section = d.dataset.dsec; dig.shop = ""; return render(); }
   const ink = e.target.closest("[data-ink]"); if (ink) { const c = ink.dataset.ink; navigator.clipboard?.writeText(c).then(() => toast(`Copied ${c}`), () => toast(c)); return; }
   const ds = e.target.closest("[data-dshop]"); if (ds) { const s = ds.dataset.dshop; dig.shop = dig.shop === s ? "" : s; dig.section = ""; render(); document.querySelector(`[data-dshop="${CSS.escape(s)}"]`)?.focus({preventScroll: true}); return; }
-  const c = e.target.closest("[data-k]"); if (c) openDetail(c.dataset.k);
+  const c = e.target.closest("[data-k]"); if (c && firstTap(c)) openDetail(c.dataset.k);
 };
-/* Filter sheet (phones) */
-const sheet = open => { $("#more").classList.toggle("open", open); $("#sheetBack").classList.toggle("open", open); $("#moreBtn").setAttribute("aria-expanded", open); if (open) $("#view button").focus(); else $("#moreBtn").focus(); };
-$("#moreBtn").onclick = () => sheet(!$("#more").classList.contains("open"));
-$("#sheetBack").onclick = $("#sheetDone").onclick = () => sheet(false);
+/* Sections, lists and genres */
+function goSection(id, issue = "") {   // a section ("all", "shelf", "learn", "y2026", "saved") or a list's own page, at an issue (its date) or the latest
+  dig.issue = artIssue = issue; dig.section = dig.shop = "";
+  openPane("", true); buzz(6);
+  Object.assign(state, {source: id, lists: hasPage(id) ? [id] : [], two: false, genre: "", q: ""});
+  if (id === "learn") { learnTheme(null); history.pushState(null, "", "#learn"); refresh(false); } else refresh(true);
+  scrollTo(0, 0);
+}
+// Picking a filter on an issue or project page goes back to the wall it belongs to
+function leavePage() {
+  if (!isPage()) return false;
+  if (isLearn()) { learnTheme(null); history.pushState(null, "", "#learn"); } else { state.source = section(); state.lists = []; }
+  return true;
+}
+document.addEventListener("click", e => {
+  const go = e.target.closest("[data-go]");
+  if (go) { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); return goSection(go.dataset.go, go.dataset.issue); }
+  const only = e.target.closest("[data-only]"); if (only) { state.lists = [only.dataset.only]; state.two = false; refresh(true); return scrollTo(0, 0); }
+  if (e.target.closest("[data-shut]")) return openPane("");
+  const b = e.target.closest("[data-pane]"); if (b) return openPane(pane() === b.dataset.pane ? "" : b.dataset.pane);
+  const cl = e.target.closest("[data-clear]");
+  if (cl) { state.q = ""; if (cl.dataset.clear === "all") { state.genre = ""; state.two = false; state.lists = []; } return refresh(true); }
+});
+$("#lists").onclick = e => {
+  const b = e.target.closest("[data-l]"); if (!b) return;
+  const id = b.dataset.l; buzz(6);
+  if (isYear()) { yView = id; yExtra.albums = yExtra.songs = 0; state.genre = ""; refresh(false); return; }
+  leavePage();
+  if (id === "2plus") { state.two = !state.two; state.lists = []; }
+  else { state.two = false; state.lists = !id ? [] : state.lists.includes(id) ? state.lists.filter(x => x !== id) : [...state.lists, id]; }
+  refresh(true);
+};
+$("#chips").onclick = e => {
+  const b = e.target.closest("[data-g]"); if (!b) return;
+  const g = b.dataset.g; leavePage();
+  if (g === "__taste" || g === "") { state.genre = ""; state.taste = g === "__taste"; try { localStorage.setItem("wl-taste", state.taste ? "1" : "0"); } catch {} }
+  else state.genre = state.genre === g ? "" : g;
+  if (pane()) openPane("");
+  refresh(true);
+};
+/* Panels from the bar at the bottom (phones) */
+const pane = () => document.body.dataset.open || "";
+function openPane(name, quiet) {
+  const was = pane(); if (name === was) return;
+  if (name) document.body.dataset.open = name; else delete document.body.dataset.open;
+  document.querySelectorAll("#thumb [data-pane]").forEach(b => b.setAttribute("aria-expanded", b.dataset.pane === name));
+  $("#thumb")._html = "";
+  if (name === "search") $("#q").focus();
+  else if (name) $(`#p-${name} [data-shut]`).focus({preventScroll: true});
+  else if (!quiet) $(`#thumb [data-pane="${was}"]`)?.focus({preventScroll: true});
+}
+// On a touch screen the first tap on a mosaic cover shows its label, and the second opens it
+function firstTap(el, e) {
+  if (!el.closest(".mosaic") || !matchMedia("(hover:none)").matches || el.classList.contains("told")) return true;
+  document.querySelectorAll(".told").forEach(x => x.classList.remove("told")); el.classList.add("told");
+  e?.preventDefault(); return false;
+}
+// With a mouse, a card beside the cover says what the record is and why it was picked
+let hovT;
+const hoverOff = () => { clearTimeout(hovT); $("#hov").hidden = true; };
+$("#main").addEventListener("mouseover", e => {
+  if (!matchMedia("(hover:hover)").matches) return;
+  const el = e.target.closest(".mosaic .card[data-k]"), h = $("#hov"); if (el && el === h._for && !h.hidden) return;
+  hoverOff(); if (!el) return;
+  hovT = setTimeout(() => {
+    const a = state.albums.find(x => x.key === el.dataset.k); if (!a || !el.isConnected || $("#dlg").open) return;
+    const p = editionOf(a), f = a.facts || {}, more = [a.sleeve ? "" : groupOf(a), f.country, [f.label, f.year].filter(Boolean).join(" "), a.design && !a.sleeve ? [a.shop, a.price].filter(Boolean).join(", ") : ""].filter(x => x && x !== "Untagged");
+    h.innerHTML = `<b>${esc(a.title)}</b><span>${esc(a.artist)}</span>${p.note ? `<p>${esc(p.note)}</p>` : ""}<small><i class="mk ${esc(p.list)}"></i><strong>${esc(SRC[p.list].name)}, ${shortDay(p.date)}</strong>${a.lists.length > 1 ? `, on ${a.lists.length} lists` : ""}<br>${esc(more.join(", "))}</small>`;
+    h.style.setProperty("--c", `var(--${p.list})`); h.hidden = false; h._for = el;
+    const r = el.getBoundingClientRect(), w = h.offsetWidth, tall = h.offsetHeight, right = r.right + 8 + w < document.documentElement.clientWidth;
+    h.style.left = Math.max(8, right ? r.right + 8 : r.left - w - 8) + "px";
+    h.style.top = Math.max(8, Math.min(r.top, innerHeight - tall - 8 - ($("#dock").hidden ? 0 : 100))) + "px";
+  }, 90);
+});
+$("#main").addEventListener("mouseleave", hoverOff);
+$("#main").addEventListener("click", hoverOff);
+addEventListener("scroll", () => { $("#hov").hidden = true; }, {passive: true});
 /* Keyboard: / searches, [ and ] change list, s saves the open album, Esc closes the sheet */
 document.addEventListener("keydown", e => {
   if (e.metaKey || e.ctrlKey || e.altKey) return;
   const typing = /^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement?.tagName);
-  if (e.key === "Escape" && $("#more").classList.contains("open")) return sheet(false);
+  if (e.key === "Escape" && pane()) return openPane("");
   if (typing) return;
   if ($("#dlg").open) { if (e.key === "Escape") { $("#dlg").close(); return; } if (e.key === "s" && current) toggleSave(current); return; }
-  if (e.key === "/") { e.preventDefault(); $("#q").focus(); }
+  if (e.key === "/") { e.preventDefault(); if (leavePage()) { syncSegs(); relabel(); render(); writeHash(true); } $("#q").focus(); }
   if (e.key === "[" || e.key === "]") stepTab(e.key === "]" ? 1 : -1);
 });
-function stepTab(d) {
-  const tabs = [...$("#source").querySelectorAll("button")].map(b => b.dataset.v), i = tabs.indexOf(state.source);
-  if (i < 0) return;
-  state.source = tabs[(i + d + tabs.length) % tabs.length]; state.genre = "";
-  if (state.source === "learn") { history.pushState(null, "", "#learn"); refresh(false); } else refresh(true);
-  $("#source button[aria-selected=true]")?.scrollIntoView({inline: "center", block: "nearest"});
+function stepTab(d) {   // the next list along: its page if we're on one, or the wall with just that list
+  const wall = WALL[section()]; if (!wall) return;
+  const ids = isPage() ? wall.filter(hasPage) : ["", ...wall], at = ids.indexOf(isPage() ? state.source : state.lists[0] || ""), id = ids[(at + d + ids.length) % ids.length];
+  if (isPage()) return goSection(id);
+  state.two = false; state.lists = id ? [id] : []; refresh(true);
 }
 /* Swipe sideways to change list (phones). Ignored over anything that scrolls sideways. */
 let sw = null;
@@ -2692,14 +3047,13 @@ $("#main").addEventListener("touchend", e => {
 }, {passive: true});
 /* Back and forward */
 function applyHash() {
-  const k = readHash();
-  if (state.source === "learn" || isYear()) { buildChips(); syncTabs(); render(); scrollTo(0, 0); return; }
-  relabel(); buildChips(); syncTabs(); syncSegs(); render();
+  const was = state.source, k = readHash(); openPane("", true);
+  relabel(); syncSegs(); render();
+  if (state.source !== was || isLearn()) scrollTo(0, 0);
   if (k && state.albums.some(a => a.key === k)) { if (!$("#dlg").open) openDetail(k, true); }
   else if ($("#dlg").open) $("#dlg").close();
 }
 addEventListener("popstate", applyHash);
-addEventListener("hashchange", () => { if (location.hash.startsWith("#learn")) applyHash(); });
 addEventListener("offline", () => toast("You're offline. Showing what was saved on this device."));
 addEventListener("online", () => toast("Back online"));
 $("#dlgClose").onclick = () => $("#dlg").close();
@@ -2736,10 +3090,9 @@ $("#dlgBody").addEventListener("touchend", e => {
 $("#dlgBody").addEventListener("click", e => { const b = e.target.closest("[data-step]"); if (b) step(+b.dataset.step); });
 $("#dlg").addEventListener("click", e => { if (e.target === $("#dlg")) $("#dlg").close(); });
 
-/* One tab per list, coloured from lists.yml. */
-function buildTabs() {
-  const css = [], tab = (v, label, colour) =>
-    `<button data-v="${esc(v)}"><span class="dot" style="background:${esc(colour)}"></span>${esc(label)}</button>`;
+/* Each list's colour comes from lists.yml. */
+function listColours() {
+  const css = [];
   const safe = c => /^#[0-9a-f]{3,8}$/i.test(c || "") ? c : "";
   for (const [id, e] of Object.entries(SRC)) {
     const c = safe(e.colour); if (!c || !/^[a-z0-9_-]+$/i.test(id)) continue;
@@ -2748,27 +3101,8 @@ function buildTabs() {
   let st = document.getElementById("list-colours");
   if (!st) { st = document.createElement("style"); st.id = "list-colours"; document.head.appendChild(st); }
   st.textContent = css.join("\n");
-  const design = Object.keys(SRC).filter(k => SRC[k].type === "design");
-  const digs = Object.keys(SRC).filter(k => SRC[k].type === "dig");
-  const arts = Object.keys(SRC).filter(k => SRC[k].type === "art");
-  $("#source").innerHTML = `<button data-v="all">All music</button>` +
-    digs.map(id => tab(id, SRC[id].name, safe(SRC[id].colour) || `var(--${id})`)).join("") +
-    MUSIC.map(id => tab(id, SRC[id].name, safe(SRC[id].colour) || `var(--${id})`)).join("") +
-    (MUSIC.length > 1 ? tab("both", MUSIC.length > 2 ? "On 2+ lists" : "On both", "var(--both)") : "") +
-    `<span class="tabsep" aria-hidden="true"></span>` +
-    (LEARN.length ? tab("learn", "Music Learning", "#2E3A8C") : "") +
-    [...arts, ...design].map(id => tab(id, SRC[id].name, safe(SRC[id].colour) || "var(--design)")).join("") +
-    (saved.size ? tab("saved", `Saved (${saved.size})`, "#ff6b81") : "") +
-    tab("y2026", "2026 in review", "#cf2e1f");
-  { const sc = $("#source"); sc.setAttribute("role", "tablist"); sc.setAttribute("aria-label", "Lists");
-    sc.querySelectorAll("button").forEach(b => { b.setAttribute("role", "tab"); b.removeAttribute("aria-pressed"); }); }
   // The Dig's accent colour, used by its page
-  if (digs.length) document.documentElement.style.setProperty("--dig", safe(SRC[digs[0]].colour) || "#e8b04a");
-  const names = [...MUSIC, ...digs, ...arts, ...design].map(id => SRC[id].name);
-  $("#subtitle").textContent = names.length ? "/ " + names.slice(0, -1).join(", ") + (names.length > 1 ? " & " : "") + names[names.length-1] : "";
-  if (!$(`#source button[data-v="${CSS.escape(state.source)}"]`)) state.source = "all";
-  syncTabs();
-  relabel();
+  const d = Object.keys(DIG)[0]; if (d) document.documentElement.style.setProperty("--dig", safe(SRC[d].colour) || "#e8b04a");
 }
 
 function boot() {
@@ -2778,7 +3112,7 @@ function boot() {
     const newest = state.albums.reduce((m, a) => a.added > m ? a.added : m, "");
     if (newest) store.set("wl-seen", newest);
     const k = readHash();
-    buildTabs(); relabel(); buildChips(); syncSegs(); render();
+    listColours(); relabel(); syncSegs(); render();
     if (k && state.albums.some(a => a.key === k)) openDetail(k, true);
   }).catch(err => {
     $("#main").innerHTML = `<div class="msg"><b>Couldn't load the lists</b>Check your connection and try again.<div><button class="act" type="button" id="retry">Try again</button></div></div>`;
