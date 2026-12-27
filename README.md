@@ -163,11 +163,19 @@ MusicBrainz. A lookup that fails (offline, rate limited) is retried after an
 hour; one that finds nothing is retried after a week. Genre comes from a
 pick's `tags` first, then iTunes.
 
-Views: Grid, Mosaic (covers only), Weeks, Genres, List. Filter by list
-(Rob / Juno / on both), genre chip, or search. The Design Shelf button
-switches the same views over to the design picks, with tags in place of
-genres and an overlay showing the shop, price, extra pictures and Instagram
-links.
+The nav has five sections: Music, Design, Learning, 2026 and Saved. Music is
+one wall holding every music list, including The Weekly Dig, Afro Heat and
+London Crates; Design holds Sleeve Notes, Design Shelf and Menswear. The lists
+are switches on their wall, and search and the genre filter go through all of
+them. Genres are grouped into families (`FAMILIES` in `site/index.html`).
+
+The Music front page opens with a poster for each list. Lists of type `dig` and
+`art` keep their own issue page too (`#s=dig`), reached from the poster, the
+list's banner or the tiles that start each edition in the mosaic. A list's
+colours come from `lists.yml`; `LOOK` in `site/index.html` can give it its own
+poster colours and tagline. Views: Mosaic, Grid, Weeks, Genres, List.
+
+On a phone the controls are panels that open from a bar at the bottom.
 
 To preview locally: `python3 -m http.server -d site`, then open
 http://localhost:8000.
