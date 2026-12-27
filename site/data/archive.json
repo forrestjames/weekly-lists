@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:40:47Z",
+  "updated": "2026-12-27T13:54:24Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -14526,6 +14526,448 @@
         "artist_of_week": "Artist to Watch"
       },
       "weeks": [
+        {
+          "date": "2026-12-27",
+          "items": [
+            {
+              "artist": "Joeboy",
+              "title": "Pretty Girls",
+              "kind": "track",
+              "note": "Out 6 November. notJustOk calls it an easygoing Afropop single with bright guitar and bouncy percussion, made for parties and celebrating women on the dance floor. BellaNaija calls it a sweet, dance-ready tribute to confident women.",
+              "source": "notJustOk, BellaNaija",
+              "source_url": "https://notjustok.com/songs/joeboy-pretty-girls/",
+              "spotify_url": "https://open.spotify.com/track/59DqgKpSKsyCc2VE8h1SvD",
+              "link": "https://notjustok.com/songs/joeboy-pretty-girls/",
+              "section": "Warm-Up",
+              "album": "Pretty Girls (single)",
+              "label": "Young Legend, Warner Music Africa",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afropop",
+              "bpm": "unknown",
+              "energy": 2,
+              "based_on": "sources",
+              "art": "https://i.scdn.co/image/ab67616d0000b27372fb385c3b203c4c43b536ed"
+            },
+            {
+              "artist": "Falz, Simi",
+              "title": "Jaiye",
+              "kind": "track",
+              "note": "Out 20 November, their first duet since 2024. BellaNaija hears bright, feel-good rhythms and a playful song about making time for fun. Simi's voice carries it.",
+              "source": "BellaNaija, notJustOk",
+              "source_url": "https://www.bellanaija.com/2026/11/best-new-nigerian-songs-this-week-rema-wizkid-falz-simi/",
+              "spotify_url": "https://open.spotify.com/track/4PFfKC41HENssbhVhFMLJJ",
+              "link": "https://notjustok.com/songs/falz-simi-jaiye/",
+              "section": "Warm-Up",
+              "album": "Jaiye (single)",
+              "label": "unknown",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afropop",
+              "bpm": "unknown",
+              "energy": 3,
+              "based_on": "sources",
+              "art": "https://i.scdn.co/image/ab67616d0000b273f0eef9682f1e84ded507e638"
+            },
+            {
+              "artist": "Mr Eazi",
+              "title": "Sugar Daddy",
+              "kind": "track",
+              "note": "Kept from last week, same section. New on the UK Afrobeats chart at No. 8. notJustOk says it samples the Colombian song Curura over Latin percussion, and BellaNaija calls the percussion breezy.",
+              "source": "UK Official Afrobeats Chart, notJustOk",
+              "source_url": "https://www.officialcharts.com/charts/afrobeats-chart/",
+              "spotify_url": "https://open.spotify.com/track/6vikwtSo8Jz8yBfMVjXr69",
+              "link": "https://notjustok.com/songs/mr-eazi-sugar-daddy/",
+              "section": "Warm-Up",
+              "album": "Sugar Daddy (two-track single)",
+              "label": "Choplife Company, emPawa Africa",
+              "country": "Nigeria / Ghana",
+              "year": "2026",
+              "genre": "Afrobeats, Latin fusion",
+              "bpm": "unknown",
+              "energy": 3,
+              "based_on": "sources",
+              "art": "https://i.scdn.co/image/ab67616d0000b2737e3f48e4e36aff112ae647b8"
+            },
+            {
+              "artist": "Kizz Daniel",
+              "title": "December",
+              "kind": "track",
+              "note": "Out 17 December and on notJustOk's Best New Music list. BellaNaija calls it a short, upbeat festive record built for repeat plays. It runs just over two minutes.",
+              "source": "notJustOk, BellaNaija",
+              "source_url": "https://www.bellanaija.com/2026/12/5-new-nigerian-music-videos/",
+              "spotify_url": "https://open.spotify.com/track/0kvKYB3JR9tGV4niaLf7gt",
+              "link": "https://notjustok.com/songs/kizz-daniel-december/",
+              "section": "Build",
+              "album": "December (single)",
+              "label": "unknown",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afrobeats",
+              "bpm": "unknown",
+              "energy": 3,
+              "based_on": "sources",
+              "art": "https://i.scdn.co/image/ab67616d0000b2737ac6c7e374eab5e68fd68c82"
+            },
+            {
+              "artist": "DJ Zinhle, Nayvee Womculo, MaWhoo, MÖRDA, Funk Tone",
+              "title": "Amacala",
+              "kind": "track",
+              "note": "Out 27 November. Music In Africa describes soulful vocals over groove-driven production. It follows Nayvee's Prayer, which Briefly and Music In Africa report spent weeks at No. 1 in South Africa. A woman DJ leads it, with MaWhoo and Nayvee on vocals.",
+              "source": "Music In Africa, Apple Music South Africa Top 100",
+              "source_url": "https://musicinafrica.net/magazine/sa-dj-zinhle-teams-up-with-mawhoo-morda-and-nayvee-womculo-on-new-single/",
+              "spotify_url": "https://open.spotify.com/track/6L1mqJcZ7Ol3LYr68uVTA3",
+              "link": "https://musicinafrica.net/magazine/sa-dj-zinhle-teams-up-with-mawhoo-morda-and-nayvee-womculo-on-new-single/",
+              "section": "Build",
+              "album": "Amacala (single)",
+              "label": "unknown",
+              "country": "South Africa",
+              "year": "2026",
+              "genre": "South African dance music",
+              "bpm": "unknown",
+              "energy": 3,
+              "based_on": "sources",
+              "art": "https://i.scdn.co/image/ab67616d0000b273d4cedee72ae2d7c28d4790f7"
+            },
+            {
+              "artist": "Adekunle Gold, Blaqbonez",
+              "title": "Money In A Wheelbarrow",
+              "kind": "track",
+              "note": "Out 20 November. BellaNaija calls it a celebratory track with a warm, melodic hook from Adekunle Gold. Artistrack calls it a fast, upbeat crossover that is over in two and a half minutes.",
+              "source": "BellaNaija, Artistrack",
+              "source_url": "https://www.bellanaija.com/2026/11/best-new-nigerian-songs-this-week-rema-wizkid-falz-simi/",
+              "spotify_url": "https://open.spotify.com/track/65K31Yui1Sfn4pSub3uKJP",
+              "link": "https://notjustok.com/songs/adekunle-gold-blaqbonez-money-in-a-wheelbarrow/",
+              "section": "Build",
+              "album": "Money In A Wheelbarrow (single)",
+              "label": "unknown",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afrobeats, rap",
+              "bpm": "unknown",
+              "energy": 3,
+              "based_on": "sources",
+              "art": "https://i.scdn.co/image/ab67616d0000b2739d06ed1d2ccee35af962543b"
+            },
+            {
+              "artist": "BNXN, Asake",
+              "title": "Eja Meja",
+              "kind": "track",
+              "note": "Out 29 July and still No. 11 on the UK Afrobeats chart. notJustOk hears smooth Afrobeats over deep, rolling amapiano log drums, mid-tempo, with a catchy, simple chorus. A song the room will half know.",
+              "source": "notJustOk, UK Official Afrobeats Chart",
+              "source_url": "https://notjustok.com/songs/bnxn-asake-eja-meja/",
+              "spotify_url": "https://open.spotify.com/track/5Ca1fyuX04EKHCc8Cnb791",
+              "link": "https://notjustok.com/songs/bnxn-asake-eja-meja/",
+              "section": "Build",
+              "album": "Still in Charge",
+              "label": "T.Y.E., EMPIRE",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afrobeats, amapiano",
+              "bpm": "unknown",
+              "energy": 4,
+              "based_on": "sources",
+              "listen_for": "The rolling log drums notJustOk points out, and Asake's high-register entry after BNXN's verse.",
+              "art": "https://i.scdn.co/image/ab67616d0000b2739a7fa1aa096871716cda8bdc"
+            },
+            {
+              "artist": "Peruzzi, Zlatan, Shoday, Davido, Kidd Carder",
+              "title": "LOYAL",
+              "kind": "track",
+              "note": "Out 18 December on the MOTION I EP, which notJustOk put on its Best New Music list. BellaNaija says the verse switches keep everything moving at a brisk pace. Five voices passing the song around keeps the energy up.",
+              "source": "BellaNaija, notJustOk",
+              "source_url": "https://www.bellanaija.com/2026/12/5-new-nigerian-music-videos/",
+              "spotify_url": "https://open.spotify.com/track/6kMwAwNJWywcboIgAMNrrd",
+              "link": "https://notjustok.com/songs/ep/peruzzi-zlatan-shoday-motion-i/",
+              "section": "Pure Fire",
+              "album": "MOTION I",
+              "label": "Motion Boyz, ONErpm",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afropop, street-pop",
+              "bpm": "unknown",
+              "energy": 4,
+              "based_on": "sources",
+              "art": "https://i.scdn.co/image/ab67616d0000b27317af1abbe998c73b7836aaa6"
+            },
+            {
+              "artist": "Victony, Rema",
+              "title": "SLICK (Afro Remix)",
+              "kind": "track",
+              "note": "Out 23 December. The original SLICK topped the UK Afrobeats chart this year, and Mixgraph lists it at 110 BPM, though the remix tempo isn't listed. The Hype Magazine calls the remix smooth and confident, made for the club, and notJustOk says fans are praising Rema's verse.",
+              "source": "notJustOk, The Hype Magazine, mixgraph.io",
+              "source_url": "https://notjustok.com/news/how-are-fans-reacting-to-victony-and-remas-slick-remix/",
+              "spotify_url": "https://open.spotify.com/track/0ltHYt5FZuXqG1N0EIREMj",
+              "link": "https://www.thehypemagazine.com/2026/12/25/victony-rema-slick-afro-remix/",
+              "section": "Pure Fire",
+              "album": "SLICK Afro Remix (single)",
+              "label": "unknown",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afrobeats",
+              "bpm": "unknown",
+              "energy": 4,
+              "based_on": "sources",
+              "art": "https://i.scdn.co/image/ab67616d0000b2732fa81e62a8202dd25568f641"
+            },
+            {
+              "artist": "FOLA, Olamide",
+              "title": "swagged out",
+              "kind": "track",
+              "note": "Kept from last week, same section. New on the UK Afrobeats chart at No. 14. OkayAfrica hears a dark bassline that switches into an amapiano beat.",
+              "source": "UK Official Afrobeats Chart, OkayAfrica",
+              "source_url": "https://www.okayafrica.com/the-african-songs-you-need-to-hear-this-week/1443156",
+              "spotify_url": "https://open.spotify.com/track/1p3Soc1xfFdEr90DAloqEX",
+              "link": "https://notjustok.com/songs/fola-olamide-swagged-out/",
+              "section": "Pure Fire",
+              "album": "swagged out (single)",
+              "label": "unknown",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Street-pop, amapiano",
+              "bpm": "unknown",
+              "energy": 4,
+              "based_on": "sources",
+              "listen_for": "The switch into the amapiano beat, which OkayAfrica points out.",
+              "art": "https://i.scdn.co/image/ab67616d0000b273e23de916f180ad685426f888"
+            },
+            {
+              "artist": "Rema, BNYX",
+              "title": "TANZANIA",
+              "kind": "track",
+              "note": "Kept from last week, same section. Holding at No. 4 on the UK Afrobeats chart. notJustOk calls it a hypnotic, bass-heavy blend of Afrorave and trap.",
+              "source": "UK Official Afrobeats Chart, notJustOk",
+              "source_url": "https://www.officialcharts.com/charts/afrobeats-chart/",
+              "spotify_url": "https://open.spotify.com/track/2iz77djY2EC2swPRvRbFco",
+              "link": "https://notjustok.com/lyrics/tanzania-lyrics-by-rema-bnyx/",
+              "section": "Pure Fire",
+              "album": "E-Mortal Boy",
+              "label": "unknown",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afrorave, trap",
+              "bpm": "unknown",
+              "energy": 4,
+              "based_on": "sources",
+              "art": "https://i.scdn.co/image/ab67616d0000b273782a7a03d4e6ee8f27bf76fb"
+            },
+            {
+              "artist": "EF Moon",
+              "title": "Me Gan Gan",
+              "kind": "track",
+              "note": "Out 25 November and up 16 places to No. 2 on the UK Afrobeats chart, after topping Spotify and Apple Music in Nigeria. Reports describe a chant-style delivery over Andre Vibez's upbeat street-pop percussion. Beatport lists it at 122 BPM, but none of my three BPM sites had it.",
+              "source": "UK Official Afrobeats Chart, Vistanaij, SounDisruptr",
+              "source_url": "https://www.vistanaij.com/news/ef-moon-jumps-16-places-to-uk-afrobeats-no-2-with-me-gan-gan/",
+              "spotify_url": "https://open.spotify.com/track/11FIkIgmpU9IViyh7li1gZ",
+              "link": "https://soundisruptr.com/ef-moon-me-gan-gan-viral-moment/",
+              "section": "Pure Fire",
+              "album": "Me Gan Gan (single)",
+              "label": "Inner Circle Entertainment, under licence from Moonites Limited",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Street-pop, Afrobeats",
+              "bpm": "unknown",
+              "energy": 5,
+              "based_on": "sources",
+              "listen_for": "The chanted hook. Chartex reportedly ranked it the top TikTok sound in Nigeria in mid-December.",
+              "art": "https://i.scdn.co/image/ab67616d0000b273bd00443d74f448352db33911"
+            },
+            {
+              "artist": "Seyi Vibez, Burna Boy",
+              "title": "Akpan Akpari (Remix)",
+              "kind": "track",
+              "note": "Out 17 December on the SWAGUU deluxe, which tops notJustOk's Best New Music list this week. notJustOk describes heavy-hitting party energy built for the dance floor, driven by hypnotic street chants. BellaNaija calls the video loud in the best way.",
+              "source": "notJustOk, BellaNaija",
+              "source_url": "https://notjustok.com/lyrics/akpan-akpari-remix-lyrics-by-seyi-vibez-ft-burna-boy/",
+              "spotify_url": "https://open.spotify.com/track/2HOclBmLlQdNuYVkYxxWRJ",
+              "link": "https://notjustok.com/songs/albums/seyi-vibez-swaguu-deluxe/",
+              "section": "Pure Fire",
+              "album": "SWAGUU (Deluxe)",
+              "label": "unknown",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Street-pop",
+              "bpm": "unknown",
+              "energy": 5,
+              "based_on": "sources",
+              "listen_for": "The street chants notJustOk describes.",
+              "art": "https://i.scdn.co/image/ab67616d0000b2737cf23b3dbabd4b076bac6579"
+            },
+            {
+              "artist": "Teni, Timaya",
+              "title": "Whine Am",
+              "kind": "track",
+              "note": "Kept from last week as the peak, so the class can keep last week's routine. BellaNaija says it wastes zero time getting to the dance floor, and OkayAfrica says it was made for sweating.",
+              "source": "BellaNaija, OkayAfrica",
+              "source_url": "https://www.bellanaija.com/2026/12/new-african-songs-teni-kwesi-arthur-major-league-djz/",
+              "spotify_url": "https://open.spotify.com/track/5lwndk3Nh38L9Ake3QdyPh",
+              "link": "https://www.okayafrica.com/the-african-songs-you-need-to-hear-this-week/1442915",
+              "section": "Pure Fire",
+              "album": "Teni's Party Pack",
+              "label": "unknown",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afro-dancehall",
+              "bpm": "unknown",
+              "energy": 5,
+              "based_on": "sources",
+              "listen_for": "The Diwali Riddim, the early-2000s dancehall beat it is built on.",
+              "art": "https://i.scdn.co/image/ab67616d0000b2735e1ca93143d30b6d34a336a2"
+            },
+            {
+              "artist": "Wendy Shay, KiDi",
+              "title": "Temperature",
+              "kind": "track",
+              "note": "Out 18 December. notJustOk calls it a steamy, highlife-influenced Afrobeats duet with a smooth groove, sung in English, Pidgin and Twi. Wendy Shay leads it.",
+              "source": "notJustOk",
+              "source_url": "https://notjustok.com/lyrics/temperature-lyrics-by-wendy-shay-ft-kidi/",
+              "spotify_url": "https://open.spotify.com/track/4QrL59oGdBsoc1G5kHYYmh",
+              "link": "https://notjustok.com/lyrics/temperature-lyrics-by-wendy-shay-ft-kidi/",
+              "section": "Cool-Down",
+              "album": "Girl From Ghana",
+              "label": "unknown",
+              "country": "Ghana",
+              "year": "2026",
+              "genre": "Afrobeats, highlife",
+              "bpm": "unknown",
+              "energy": 2,
+              "based_on": "sources",
+              "art": "https://i.scdn.co/image/ab67616d0000b2738067ec61da0483c00980a4bf"
+            },
+            {
+              "artist": "Obongjayar, Ayra Starr",
+              "title": "Something Good",
+              "kind": "track",
+              "note": "Out 18 December, from the Tems-curated film soundtrack. BellaNaija calls it a warm, reassuring song about hope, intimate and uplifting, with melodic vocals from Ayra Starr. A gentle way to end the year.",
+              "source": "BellaNaija, OkayAfrica",
+              "source_url": "https://www.bellanaija.com/2026/12/ayra-starr-obongjayar-something-good/",
+              "spotify_url": "https://open.spotify.com/track/0Y0ORZkcNj3bCdC7VPk9IP",
+              "link": "https://www.bellanaija.com/2026/12/ayra-starr-obongjayar-something-good/",
+              "section": "Cool-Down",
+              "album": "Children of Blood and Bone (Original Motion Picture Soundtrack)",
+              "label": "unknown",
+              "country": "Nigeria",
+              "year": "2026",
+              "genre": "Afropop, soundtrack",
+              "bpm": "unknown",
+              "energy": 1,
+              "based_on": "sources",
+              "art": "https://i.scdn.co/image/ab67616d0000b273c38aaf2ebe3718699c835db5"
+            }
+          ],
+          "volume": 4,
+          "intro": "Afro Heat, week four, the last class of 2026. EF Moon's Me Gan Gan jumped to No. 2 on the UK Afrobeats chart, Victony and Rema dropped a SLICK remix two days before Christmas, and Seyi Vibez brought Burna Boy in for a party remix. Four songs stay from last week so the class can keep the steps, and EF Moon is our Artist to Watch.",
+          "features": {
+            "record_of_week": {
+              "artist": "BNXN, Asake",
+              "title": "Eja Meja",
+              "label": "T.Y.E., EMPIRE",
+              "year": "2026",
+              "why": "It has been out since July and it is still No. 11 on the UK Afrobeats chart, so plenty of the class will already know it. notJustOk hears smooth Afrobeats grooves over deep, rolling amapiano log drums, at a mid-tempo pace, with a catchy, simple chorus. BNXN's relaxed verse and Asake's high-register entry give you two clear sections to build steps around, and the log drums give you a steady pulse for the footwork. BNXN says the song is a reminder to enjoy life and stay present, which is a good theme for the last class of the year. No source names a dance for it, so the routine is yours.",
+              "link": "https://notjustok.com/songs/bnxn-asake-eja-meja/",
+              "spotify_url": "https://open.spotify.com/track/5Ca1fyuX04EKHCc8Cnb791",
+              "kind": "album",
+              "art": "https://i.scdn.co/image/ab67616d0000b2739a7fa1aa096871716cda8bdc"
+            },
+            "artist_of_week": {
+              "name": "EF Moon",
+              "background": "EF Moon is Elijah Friday, a Lagos-based singer from Kogi State whose sound mixes Afrobeats with rock, trap and alternative music. He is known for the crescent moon tattoo on his forehead, a nod to a name his grandfather gave him. His first single came out in November 2023. He broke through in April 2026 with I Knoww, then put out his nine-track debut album MOON 1 in June. Life Is Slo II with Ayo Maff and I Knoww II with Blaqbonez followed. In mid-November a stage jump at Lead City University in Ibadan went viral, and Me Gan Gan, produced by Andre Vibez, came out on 25 November. It went to No. 1 on Spotify and Apple Music in Nigeria and this week climbed to No. 2 on the UK Afrobeats chart.",
+              "tracks": [
+                {
+                  "title": "Me Gan Gan",
+                  "link": "https://open.spotify.com/track/11FIkIgmpU9IViyh7li1gZ"
+                },
+                {
+                  "title": "I Knoww II (EF Moon, Blaqbonez)",
+                  "link": "https://open.spotify.com/track/0DlXEJiBF5RsnbiYqKndsV"
+                },
+                {
+                  "title": "Life is Slo II (EF Moon, Ayo Maff)",
+                  "link": "https://open.spotify.com/track/3xCPXDqOccN4MtnXWX3qPy"
+                }
+              ]
+            }
+          },
+          "sources_checked": [
+            {
+              "name": "UK Official Afrobeats Chart",
+              "ok": true,
+              "note": "Chart for 20 to 26 December. EF Moon's Na Me Gan Gan up from 18 to 2, TANZANIA steady at 4, Sugar Daddy new at 8, swagged out new at 14, Eja Meja at 11."
+            },
+            {
+              "name": "notJustOk",
+              "ok": true,
+              "note": "Best New Music for the week of 27 December, plus pages for Eja Meja, Pretty Girls, Falz and Simi's Jaiye, December, the MOTION I EP, the SLICK remix news, the Akpan Akpari remix and Temperature."
+            },
+            {
+              "name": "OkayAfrica",
+              "ok": true,
+              "note": "Weekly column from 18 December (no newer one found), the amapiano list from 28 October and the Best African Songs of 2026 list from 2 December. The column index page only showed a 2025 entry."
+            },
+            {
+              "name": "BellaNaija music",
+              "ok": true,
+              "note": "The 15 December '10 New African Songs' list, the 24 November 'Best New Nigerian Songs' list, the 19 December music video roundup and the Something Good post. No new songs list for the week of 22 December."
+            },
+            {
+              "name": "Music In Africa",
+              "ok": true,
+              "note": "DJ Zinhle's Amacala (3 December), the SASEZOLA chart story (June) and the Top amapiano songs of 2026 list, which is from February. No December amapiano list."
+            },
+            {
+              "name": "Billboard U.S. Afrobeats Songs",
+              "ok": false,
+              "note": "The chart page redirects to a paywall and returned 402 Payment Required."
+            },
+            {
+              "name": "Billboard Africa",
+              "ok": false,
+              "note": "Not read. It redirected to billboard.com last week, and the Billboard chart pages are behind a paywall."
+            },
+            {
+              "name": "Apple Music Nigeria and South Africa Top 100",
+              "ok": true,
+              "note": "Pages only showed featured artists, not the song list. Nigeria named Seyi Vibez, BNXN, Asake, EF Moon and Peruzzi. South Africa named DJ Zinhle and Nayvee Womculo first, which led me to Amacala."
+            },
+            {
+              "name": "Spotify Afro Hits and Amapiano Grooves",
+              "ok": false,
+              "note": "Not checked this week."
+            },
+            {
+              "name": "Pulse Nigeria, The Native, Afrocritik",
+              "ok": false,
+              "note": "Not checked this week. Ran out of time after the main sources."
+            },
+            {
+              "name": "Official Charts Afrobeats news",
+              "ok": false,
+              "note": "Not checked directly. Vistanaij's report on EF Moon's chart jump covered the same story."
+            },
+            {
+              "name": "Vistanaij, SounDisruptr, The Hype Magazine, Artistrack, Briefly (via search and direct reads)",
+              "ok": true,
+              "note": "EF Moon's chart run and background, the SLICK Afro Remix release, Money In A Wheelbarrow reviews and Nayvee's Prayer chart news."
+            },
+            {
+              "name": "mixgraph.io",
+              "ok": true,
+              "note": "Victony's page lists the original SLICK at 110 BPM. Joeboy's page doesn't have Pretty Girls. No pages for EF Moon or DJ Zinhle."
+            },
+            {
+              "name": "songbpm.com",
+              "ok": true,
+              "note": "Artist pages for Victony, BNXN, Kizz Daniel and Seyi Vibez. None of this week's tracks were on the pages I could read. Direct track URLs returned 404."
+            },
+            {
+              "name": "tunebat.com",
+              "ok": false,
+              "note": "Track pages returned 403 Forbidden."
+            }
+          ],
+          "weekly_playlist_url": "https://open.spotify.com/playlist/3e3BQqz58GSI4HS35ipVqX",
+          "playlist_url": "https://open.spotify.com/playlist/03VGOVHAnSk9QnOBk1yrrf"
+        },
         {
           "date": "2026-12-20",
           "items": [
