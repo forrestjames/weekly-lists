@@ -2751,7 +2751,7 @@ function renderYear() {
         ${x.note ? `<p class="ynote">${esc(x.note)}</p>` : ""}<a class="yorig" href="${esc(x.url)}" target="_blank" rel="noopener">Open the original list ↗</a>
         <ol>${Y.lists[x.id].map(r => yLi(r, k)).join("")}</ol></details>`).join("")).join("");
   }
-  const pending = `<div class="ypend"><b>Not in yet:</b> The top five of The Guardian's albums list, its songs list (I couldn't read it reliably), Jon Pareles at The New York Times, and a year-end list from Billboard. Only the top 20 of Rolling Stone's 100 could be read, so it counts for less than it should.</div>`;
+  const pending = `<div class="ypend"><b>Not in yet:</b> The top five of The Guardian's albums list, Jon Pareles at The New York Times, and a year-end critics' list from Billboard. The Guardian's songs list is in, but only from a news summary that names the first track of each entry. Only the top 20 of Rolling Stone's 100 could be read, so it counts for less than it should.</div>`;
   if (wall) main.innerHTML = `<h1 class="sr">2026 in review</h1>${wall}<div class="ywall-end"><p class="ylede">Every year-end list I could read, put together. ${top} albums are on ten or more of the ${na} album lists.</p><p class="ymeta">${na} album lists and ${ns} song lists. Updated ${dt}.</p>${pending}</div>`;
   else main.innerHTML = `<div class="y26"><h1 class="yh">2026<br>in review</h1>
     <p class="ylede">Every year-end list I could read, put together. ${top} albums are on ten or more of the ${na} album lists.</p>

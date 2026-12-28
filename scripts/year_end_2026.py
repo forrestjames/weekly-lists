@@ -2399,6 +2399,161 @@ src("nylon-s", "Nylon", "https://www.nylon.com/entertainment/soundcheck-100-best
 1|Olivia Rodrigo|The Cure
 """, note="Featured guests left off the artist name.")
 
+src("guardian-s", "The Guardian", "https://www.diken.com.tr/the-guardiana-gore-2026nin-en-iyi-20-sarkisi/", "songs", 20, """
+1|Olivia Rodrigo|Expectations
+2|Tinashe|Melatonin
+3|Madonna|Danceteria
+4|Fontaines D.C.|Where Is Gone?
+5|Robyn|Talk to Me
+6|@|Autosmile
+7|Phoebe Bridgers|Lost Boys
+8|Adéla|Nicole Kidman
+9|Slayyyter|Brand New Chanel$
+10|Grace Ives|Stupid Bitches
+11|Charli XCX|SS26
+12|Wendy Eisenberg|Meaning Business
+13|300SkullsAndCounting & Jenny Sparks|The Ballad of St Nick's Park
+14|My New Band Believe|Love Story
+15|Harry Styles|Aperture
+16|Kim Petras|Brutalist
+17|Kim Gordon|Not Today
+18|Lana Del Rey|White Feather Hawk Tail Deer Hunter
+19|Haute and Freddy|Dance the Pain Away
+20|The Tubs|Who's Gonna Love You Now?
+""", note="Read from a Turkish news summary of the Guardian's list. Where an entry named several tracks, only the first is counted. Featured guests left off the artist name.")
+
+src("bostonglobe", "The Boston Globe", "https://www.bostonglobe.com/2026/12/23/arts/best-albums-of-2026/", "albums", 30, """
+|Andrew Sa|American Rough
+|The Animeros|¡Qué Bárbaro!
+|Anitta|EquiQUILIBRIVM
+|Billy Bragg and Wilco|Mermaid Avenue: The Complete Sessions
+|Cameron Winter|Live at Carnegie Hall
+|Charli XCX|Wuthering Heights
+|El Rubio Acordeón|Ensamble Etéreo
+|Erykah Badu & The Alchemist|Before the World Blows
+|Fenne Lily|Win Win
+|Fontaines D.C.|Dopamine Chamber
+|Genesis Owusu|Redstar Wu & the Worldwide Scourge
+|Immanuel Wilkins Quartet|Live at the Village Vanguard
+|John Coltrane|The Tiberi Tapes
+|Krill|Secret Language
+|Los Gaiteros de San Jacinto con Fruko y Carmelo Torres|Madre Cumbia
+|Morphine|Cocoon
+|Mystery Skulls|Moving to New York Mixtape
+|Neurosis|An Undying Love for a Burning World
+|Nina Ott Trio|Loudcloud
+|The Olivia Tremor Control|The Same Place
+|Perennial|Modernism
+|Sam Burton|Fairweather Friend
+|Soma79|Drinking Songs for Children
+|Termanology and Paul Wall|Repeat Repeat Repeat
+|Tinashe|Popstar
+|Tyler Halverson|In Defense of Drinking
+|Vanishing Twin|Archives
+|Vince Staples|Cry Baby
+|Willow|The Thread
+|The Womack Sisters|The Womack Sisters
+""", note="Unranked, in alphabetical order.")
+
+src("spectrum", "Spectrum Culture", "https://spectrumculture.com/2026/12/17/top-20-albums-of-2026/", "albums", 20, """
+1|Phoebe Bridgers|Lost Weekend
+2|Boards of Canada|Inferno
+3|Tinashe|Popstar
+4|The Twilight Sad|It's the Long Goodbye
+5|Bill Callahan|My Days of 58
+6|Protomartyr|Hotel Usona
+7|Dry Cleaning|Secret Love
+8|Vince Staples|Cry Baby
+9|Mandy, Indiana|URGH
+10|The Messthetics and James Brandon Lewis|Deface the Currency
+11|Ratboys|Singin' to an Empty Chair
+12|Olivia Rodrigo|You Seem Pretty Sad for a Girl So in Love
+13|Slayyyter|WOR$T GIRL IN AMERICA
+14|Neurosis|An Undying Love for a Burning World
+15|Armand Hammer|Snakes & Ladders
+16|American Football|LP4
+17|The Olivia Tremor Control|The Same Place
+18|Mountain Goats|Days
+19|Paul McCartney|The Boys of Dungeon Lane
+20|Chat Pile|Who Loves the Sun
+""")
+
+src("conversation", "The Conversation", "https://theconversation.com/the-ten-best-albums-of-2026-according-to-music-experts-296618", "albums", 10, """
+1|Phoebe Bridgers|Lost Weekend
+2|Paul McCartney|The Boys of Dungeon Lane
+3|Rachel Chinouriri|I Think I Spoke Too Soon
+4|Michael Kiwanuka|Fudge
+5|Kali Malone|Before We Burn
+6|Bill Orcutt|Four Louies Live
+7|Morphine|Cocoon
+8|Boards of Canada|Inferno
+9|Godflesh|Decay
+10|Olivia Rodrigo|You Seem Pretty Sad for a Girl So in Love
+""", note="The page gives entry 5 as Before We Burn in its heading but names a different track in the text.")
+
+src("clash-s", "Clash", "https://www.clashmusic.com/features/songs-of-the-year-2026/", "songs", 60, """
+1|Tinashe|Melatonin
+2|Alewya|Cairo FM
+3|300SkullsAndCounting & Jenny Sparks|The Ballad of St Nick's Park
+4|Fontaines D.C.|Where Is Gone?
+5|Olivia Rodrigo|The Cure
+6|Madonna|Danceteria
+7|Portraits of Tracy|Caught in a Jam
+8|Slayyyter|Dance
+9|underscores|The Peace
+10|Ecco2k|Aldehydes and Ketones
+11|Zara Larsson & PinkPantheress|Midnight Sun (Girls Trip)
+12|Victony|Slick
+13|Skepta|Currency
+14|GENA|Circlesz
+15|Natanya|Candyland!
+16|John Glacier|Bond Girl
+17|Steve Lacy|Nice Shoes
+18|@|Autosmile
+19|Kelela|linknb
+20|Phoebe Bridgers|Lost Boys
+21|Adéla|Ain't in LA
+22|Erika de Casier|Whispers
+23|Vince Staples|White Flag
+24|Grace Ives|Stupid Bitches
+25|Kim Gordon|Not Today
+26|James Blake|Doesn't Just Happen
+27|Navy Blue|Belladonna
+28|Ryan Beatty|Delancey
+29|nomi.|Sweet Talk
+30|Jump Source|Shattered
+31|Jill Scott|Me 4
+32|Westside Cowboy|Kick Stones (The Boys)
+33|The Strokes|Lonely in the Future
+34|Blackhaine|Consumer
+35|Naomi Scott|Hellbent
+36|Aldous Harding|One Stop
+37|Lancer|If I Hurt Myself
+38|Keo|That's Me
+39|Soccer Mommy|Rings of Saturn
+40|Troye Sivan|Party
+41|Earl Sweatshirt, MIKE & Surf Gang|Leadbelly
+42|My New Band Believe|Love Story
+43|Carré|Hibiscus
+44|Dry Cleaning|Joy
+45|DJ Suzy|Dream
+46|Beth Orton|Celestial Light
+47|FAUZIA|Without Me
+48|Yung Miami|Spend Dat
+49|Bleachers|Dirty Wedding Dress
+50|Kim Petras|Brutalist
+51|Worldpeace DMT|Ivy
+52|Chxrry|Main Character
+53|waterbaby|Memory Be a Blade
+54|Bel Cobain|Am I Dumb
+55|LIIM|Is Loving Really Bad?
+56|This Is Lorelei|Billy Came Back
+57|Don Toliver|Vogue
+58|Fine|Everything in the Shade
+59|Tara Clerkin Trio|Lazy Daisy
+60|FLO|Leak It
+""", note="Featured guests left off the artist name.")
+
 # ---- genres for the site's "For your taste" filter ---------------------------
 # Words match the taste filter on the site (electronic, experimental, ambient, jazz, soul, world,
 # guitar, beats...). Only albums on 3+ lists and songs on 2+ lists are tagged; anything else is
@@ -2418,6 +2573,7 @@ ALBUM_GENRES = {
  "The Tubs":"guitar","SML":"jazz","RAYE":"soul pop","Fcukers":"electronic","Star Moles":"indie","Marina Herlop":"experimental",
  "Erykah Badu & The Alchemist":"soul hip-hop","ear":"experimental","Kim Gordon":"experimental noise guitar","Kacey Musgraves":"country",
  "Ecco2k":"electronic","Bill Orcutt & Mabe Fratti":"experimental guitar","Quiet Light":"experimental","Jill Scott":"soul","Xaviersobased":"hip-hop",
+ 'The Olivia Tremor Control':'guitar rock',
  'Genesis Owusu':'hip-hop soul','Loidis':'electronic ambient','Dry Cleaning':'guitar rock','Emma Ogier':'electronic pop','Isaiah Rashad':'hip-hop','Jack White':'guitar rock','Arlo Parks':'soul pop','Kim Petras':'electronic pop','Tiffany Day':'electronic pop','Chanel Beads':'experimental pop','Radie Peat':'world experimental','Tyler Ballgame':'guitar pop','Michael Kiwanuka':'soul guitar','Ezra Collective':'jazz beats','The Avalanches':'electronic beats','Julia Jacklin':'guitar','Protomartyr':'guitar rock','Kelsey Lu':'experimental soul','Kneecap':'hip-hop electronic','Sideshow':'electronic beats','Mary in the Junkyard':'guitar rock','Picture':'electronic experimental','The Womack Sisters':'soul','Charlotte Cornfield':'guitar country','Sunn O)))':'experimental metal ambient','Panda Bear & Sonic Boom':'electronic pop','Iceage':'guitar rock','Converge':'metal','Greg Freeman':'guitar rock','heavensouls':'electronic beats','Horse Lords':'experimental guitar','Troye Sivan':'pop','Shygirl':'electronic pop','Dummy':'guitar experimental','Jalen Ngonda':'soul','Hekt':'electronic','Kurt Vile':'guitar rock','Courtney Barnett':'guitar rock','Kibo':'electronic experimental','Avalon Emerson & the Charm':'electronic pop','June McDoom':'soul guitar','Harry Styles':'pop','The Durutti Column':'guitar ambient','Drake':'hip-hop','Bill Callahan':'guitar country','Interpol':'guitar rock','Jessie Ware':'pop soul','B0YG1RL':'electronic pop','Tomeka Reid Quartet':'jazz','Neil Young and the Chrome Hearts':'guitar rock','Tori Amos':'pop','Carly Rae Jepsen':'pop','Jungle':'soul electronic','Karol G':'pop world','The Rolling Stones':'rock','Blackhaine':'electronic experimental','Billy Strings':'country','Zach Bryan':'country','Overmono':'electronic','Shy One':'electronic beats','Sarah Davachi':'experimental ambient classical','Memorials':'experimental guitar','Alabama Shakes':'soul rock','Mastodon':'metal','By Storm':'hip-hop experimental','The Messthetics & James Brandon Lewis':'jazz guitar','Olof Dreijer':'electronic','Mike D':'hip-hop','Alewya':'electronic world','GENA':'soul beats','The Femcels':'pop electronic','Fire-Toolz':'experimental electronic','Helen':'guitar','Factory Floor':'electronic','DJ Plead':'electronic beats','Lip Critic':'electronic rock','Beatrice M.':'electronic','Tomora':'electronic','Arca':'electronic experimental','Worldpeace DMT':'experimental electronic','Beth Orton':'guitar electronic','Queens of the Stone Age':'rock','Ella Langley':'country','Thoom':'experimental electronic','Lex Walton':'pop rock','Naomi Scott':'pop','Greg Mendez':'guitar','Victoryland':'guitar electronic','The Strokes':'guitar rock','YHWH Nailgun':'experimental rock',
 }
 SONG_GENRES = {
@@ -2426,6 +2582,11 @@ SONG_GENRES = {
  "Tinashe":"soul electronic","Yung Miami":"hip-hop","Adéla":"electronic","Slayyyter":"pop","@":"experimental","Karol G":"pop",
  "Ella Langley":"country","Olivia Rodrigo":"pop","Belly Gang Kushington & 21 Savage":"hip-hop","Madonna":"pop","Drake":"hip-hop",
  "The War On Drugs":"guitar","Lana Del Rey":"pop","Kurt Vile":"guitar",
+ 'Fontaines D.C.':'guitar rock','Kim Petras':'pop','300SkullsAndCounting & Jenny Sparks':'electronic experimental','Phoebe Bridgers':'guitar',
+ 'Grace Ives':'pop','My New Band Believe':'guitar','This Is Lorelei':'guitar rock','Kim Gordon':'experimental guitar','Troye Sivan':'pop',
+ 'Zara Larsson & PinkPantheress':'electronic pop','Aldous Harding':'guitar','Harry Styles':'pop','Westside Cowboy':'country','Fine':'jazz',
+ 'VICTONY':'world','Tara Clerkin Trio':'experimental','Naomi Scott':'pop','Beth Orton':'guitar','Dry Cleaning':'guitar rock',
+ 'Earl Sweatshirt, MIKE & Surf Gang':'hip-hop','The Avalanches':'electronic','Fcukers':'electronic','Tomeka Reid Quartet':'jazz','Quiet Light':'experimental',
  'underscores':'electronic pop','Kelela':'electronic soul','Charli XCX':'electronic pop','ear':'electronic experimental','Jump Source':'electronic','Robyn':'electronic pop','Kacey Musgraves':'country','Iceage':'guitar rock',
 }
 
