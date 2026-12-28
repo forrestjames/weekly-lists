@@ -1,0 +1,132 @@
+{
+  "list": "juno",
+  "date": "2026-12-28",
+  "items": [
+    {
+      "artist": "SAULT",
+      "title": "Untitled (Courage)",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/4Mu94fRjdSBRAMvNTTsXRW",
+      "tags": [
+        "soul",
+        "funk",
+        "jazz"
+      ],
+      "note": "A surprise ten-track album, their second of the year, mixing soul, funk, jazz and hip-hop. Pino Palladino plays bass and Jimmy Jam plays Rhodes, and Stereogum points to the vocal outburst on \"Olive & Popeye\".",
+      "source": "Stereogum (Juno Soul / Funk)",
+      "source_url": "https://stereogum.com/2636020/sault-release-latest-surprise-album-untitled-courage/music"
+    },
+    {
+      "artist": "Dijon",
+      "title": "Unfinished Bizness (2023ish-2025)",
+      "kind": "album",
+      "link": "https://dijondijon.bandcamp.com/album/unfinished-bizness-2023ish-2025",
+      "tags": [
+        "soul",
+        "r&b",
+        "lo-fi"
+      ],
+      "note": "Fourteen short, unfinished songs from the sessions around his album Baby, free on Bandcamp only. Stereogum heard wavering synths, warm melodies and fat bass, plus a KRS-One flip turned into a ballad.",
+      "source": "Stereogum (Juno Soul / Funk)",
+      "source_url": "https://stereogum.com/2641793/dijon-shares-comp-of-unfinished-songs-featuring-mk-gee-andrew-sarlo-more/music"
+    },
+    {
+      "artist": "Danny Paul Grody",
+      "title": "Furniture Music III",
+      "kind": "album",
+      "link": "https://dannypaulgrody.bandcamp.com/album/furniture-music-iii",
+      "tags": [
+        "guitar",
+        "ambient",
+        "folk"
+      ],
+      "note": "The third volume of his quiet, stripped-back series, mostly guitar with one piano piece. It collects new tracks alongside a few released elsewhere, recorded in San Francisco between 2022 and 2026.",
+      "source": "Stereogum (Juno Balearic / Downtempo)",
+      "source_url": "https://stereogum.com/2575640/bask-in-the-low-key-splendor-of-danny-paul-grodys-furniture-music-iii/music"
+    },
+    {
+      "artist": "Califone",
+      "title": "Deceleration Three",
+      "kind": "album",
+      "spotify_url": "https://open.spotify.com/album/1Ic1HYTRPgWg3AOMGwh1BG",
+      "tags": [
+        "experimental",
+        "drone",
+        "field recordings"
+      ],
+      "note": "A Christmas Day surprise, the third of their instrumental Deceleration series. Two long pieces: looped and delayed guitar over night insects, then pump organ over rain falling into a barrel.",
+      "source": "Stereogum (Juno Ambient / Drone / Experimental)",
+      "source_url": "https://stereogum.com/2644799/califone-surprise-release-deceleration-three-23-years-after-previous-installment/music"
+    },
+    {
+      "artist": "MONO",
+      "title": "Heaven Vol. 5",
+      "kind": "album",
+      "link": "https://monoofjapan.bandcamp.com/album/heaven-vol-5",
+      "tags": [
+        "post-rock",
+        "ambient",
+        "guitar"
+      ],
+      "note": "Their fifth Christmas EP in a row, three slow-building pieces on Bandcamp only. A Closer Listen hears it as a follow-on from Snowdrop, with a trumpet climax on \"Hypericum (Sadness Doesn't Last)\".",
+      "source": "A Closer Listen (Juno Ambient / Drone / Experimental)",
+      "source_url": "https://acloserlisten.com/2026/12/26/mono-heaven-vol-5/"
+    },
+    {
+      "artist": "exm",
+      "title": "ceq",
+      "kind": "album",
+      "link": "https://exmat.bandcamp.com/album/ceq",
+      "tags": [
+        "dark ambient",
+        "broken beat",
+        "electronic"
+      ],
+      "note": "Jeroen Bax's self-released album starts in dark ambient and broken-beat territory, then turns to gritty electronics and abstract percussion. Igloo says the effects work is woven right into the music.",
+      "source": "Igloo Magazine (Juno Leftfield)",
+      "source_url": "https://igloomag.com/reviews/exm-ceq"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "Breathe",
+      "kind": "album",
+      "link": "https://kahvicollective.bandcamp.com/album/breathe",
+      "tags": [
+        "idm",
+        "downtempo",
+        "glitch"
+      ],
+      "note": "Kahvi Collective's yearly compilation: 21 tracks, mostly unsigned submissions plus some names from the archive. It runs from minimal techno and shoegaze-tinged breaks to lounge downtempo and glitch, and Igloo found it calming.",
+      "source": "Igloo Magazine (Juno Leftfield)",
+      "source_url": "https://igloomag.com/reviews/breathe-kahvi-collective"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "PCLVA 021: 21st Listen",
+      "kind": "album",
+      "link": "https://peoplecanlisten.bandcamp.com/album/pclva-021-21st-listen",
+      "tags": [
+        "idm",
+        "braindance",
+        "breakbeat"
+      ],
+      "note": "Fifteen tracks from the Minsk label People Can Listen, across braindance, breakbeat, modular and old-school IDM. Igloo singles out Ndorfik, ENV(itre) and Collagist.",
+      "source": "Igloo Magazine (Juno Leftfield)",
+      "source_url": "https://igloomag.com/newswire/21st-listen-people-can-listen"
+    },
+    {
+      "artist": "DJ Sabrina The Teenage DJ",
+      "title": "Mystic",
+      "kind": "album",
+      "link": "https://djsabrinatheteenagedj.bandcamp.com/album/mystic",
+      "tags": [
+        "house",
+        "lo-fi house",
+        "techno"
+      ],
+      "note": "A three-hour, 28-track album, out on Bandcamp on Christmas Eve and on streaming from 30 December. Stereogum calls it a smorgasbord of music, drawing on Chicago and Detroit house.",
+      "source": "Stereogum (Juno Deep House)",
+      "source_url": "https://stereogum.com/2641804/dj-sabrina-the-teenage-dj-releases-new-album-mystic/music"
+    }
+  ]
+}

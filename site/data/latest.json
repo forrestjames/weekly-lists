@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:54:24Z",
+  "updated": "2026-12-28T16:56:25Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -160,155 +160,143 @@
       "type": "music",
       "colour": "#4fd1c5",
       "playlist": "",
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "items": [
         {
-          "artist": "MIKE",
-          "title": "hang in there, it gets worse",
+          "artist": "SAULT",
+          "title": "Untitled (Courage)",
           "kind": "album",
           "tags": [
-            "hip-hop",
-            "underground rap",
-            "live band"
+            "soul",
+            "funk",
+            "jazz"
           ],
-          "note": "Twenty new tracks out today on his own 10k label, the follow-up to Mt. Misery. Much of it was played with his live band, Band of the Century, and Max B and baby angel are among the guests.",
-          "source": "The Line of Best Fit · Juno Leftfield",
-          "source_url": "https://www.thelineofbestfit.com/news/mike-announces-hang-in-there-it-gets-worse-album-and-tour-dates",
-          "spotify_url": "https://open.spotify.com/album/4JIJGl7mnXQqLxf2KaZIcU",
-          "art": "https://i.scdn.co/image/ab67616d0000b27371bb29831c2db95025be9824"
+          "note": "A surprise ten-track album, their second of the year, mixing soul, funk, jazz and hip-hop. Pino Palladino plays bass and Jimmy Jam plays Rhodes, and Stereogum points to the vocal outburst on \"Olive & Popeye\".",
+          "source": "Stereogum (Juno Soul / Funk)",
+          "source_url": "https://stereogum.com/2636020/sault-release-latest-surprise-album-untitled-courage/music",
+          "spotify_url": "https://open.spotify.com/album/4Mu94fRjdSBRAMvNTTsXRW",
+          "art": "https://i.scdn.co/image/ab67616d0000b273b9155e45066848a613bd631f"
         },
         {
-          "artist": "Photons, Gauthier Toux",
-          "title": "DONNE",
-          "kind": "track",
-          "tags": [
-            "electro-jazz",
-            "nu-jazz"
-          ],
-          "note": "A first taste of Lucide, the next album from pianist Gauthier Toux's electro-jazz quartet, due 29 January. The band is piano, keys and machines over guitar, double bass and drums.",
-          "source": "Drowned in Sound · Juno Broken Beat / Nu-Jazz",
-          "source_url": "https://community.drownedinsound.com/t/new-releases-18-december-2026/98150",
-          "spotify_url": "https://open.spotify.com/track/5Mhu1UmqnL6PWeCJX7CtrW",
-          "art": "https://i.scdn.co/image/ab67616d0000b273b8773c04cd5fe27e4e3d68eb"
-        },
-        {
-          "artist": "Tim Reaper",
-          "title": "Farlands",
+          "artist": "Dijon",
+          "title": "Unfinished Bizness (2023ish-2025)",
           "kind": "album",
           "tags": [
-            "jungle",
-            "drum and bass"
+            "soul",
+            "r&b",
+            "lo-fi"
           ],
-          "note": "A four-track jungle EP on Nia Archives' Up Ya Archives label. The lead track, In On It, was made with 90s jungle veteran Harmony, and it comes ahead of his debut album on Hyperdub in February.",
-          "source": "DJ Mag · Juno Leftfield",
-          "source_url": "https://djmag.com/news/tim-reaper-lands-ya-archives-farlands-ep-shares-single-listen",
-          "spotify_url": "https://open.spotify.com/album/0ifG7JDPeddgaqeIKibug9",
-          "art": "https://i.scdn.co/image/ab67616d0000b2730afeef6533845b56ab66ca52"
+          "note": "Fourteen short, unfinished songs from the sessions around his album Baby, free on Bandcamp only. Stereogum heard wavering synths, warm melodies and fat bass, plus a KRS-One flip turned into a ballad.",
+          "source": "Stereogum (Juno Soul / Funk)",
+          "source_url": "https://stereogum.com/2641793/dijon-shares-comp-of-unfinished-songs-featuring-mk-gee-andrew-sarlo-more/music",
+          "link": "https://dijondijon.bandcamp.com/album/unfinished-bizness-2023ish-2025",
+          "art": "https://f4.bcbits.com/img/a3032783435_5.jpg"
         },
         {
-          "artist": "Harijs Ločmelis, Rūdolfs Matīss Stikuts",
-          "title": "NEUMA",
+          "artist": "Danny Paul Grody",
+          "title": "Furniture Music III",
           "kind": "album",
           "tags": [
-            "jazz",
-            "sacred",
-            "latvian"
-          ],
-          "note": "A Latvian record on Jersika that sets sacred texts and Gregorian melodies in a jazz frame. The review called it contemplative, calming and beautiful.",
-          "source": "Cultural Attaché · Juno Jazz",
-          "source_url": "https://culturalattache.co/2026/12/18/new-in-music-december-18-2026/",
-          "spotify_url": "https://open.spotify.com/album/5Dp0uMnuZaVzVm3lC70zHK",
-          "art": "https://i.scdn.co/image/ab67616d0000b273f58538dd6e585383c5c11ec0"
-        },
-        {
-          "artist": "Scanner",
-          "title": "WINTER",
-          "kind": "track",
-          "tags": [
+            "guitar",
             "ambient",
+            "folk"
+          ],
+          "note": "The third volume of his quiet, stripped-back series, mostly guitar with one piano piece. It collects new tracks alongside a few released elsewhere, recorded in San Francisco between 2022 and 2026.",
+          "source": "Stereogum (Juno Balearic / Downtempo)",
+          "source_url": "https://stereogum.com/2575640/bask-in-the-low-key-splendor-of-danny-paul-grodys-furniture-music-iii/music",
+          "link": "https://dannypaulgrody.bandcamp.com/album/furniture-music-iii",
+          "art": "https://f4.bcbits.com/img/a0591203781_5.jpg"
+        },
+        {
+          "artist": "Califone",
+          "title": "Deceleration Three",
+          "kind": "album",
+          "tags": [
             "experimental",
-            "tape loops"
+            "drone",
+            "field recordings"
           ],
-          "note": "Robin Rimbaud's 16-minute take on In the Bleak Midwinter, which he calls the darkest version of the carol, built on a four-track tape looper. It's only on sale until 26 December.",
-          "source": "Bandcamp · Juno Ambient / Drone / Experimental",
-          "source_url": "https://scanner.bandcamp.com/album/winter",
-          "link": "https://scanner.bandcamp.com/album/winter",
-          "art": "https://f4.bcbits.com/img/a3493139352_5.jpg"
+          "note": "A Christmas Day surprise, the third of their instrumental Deceleration series. Two long pieces: looped and delayed guitar over night insects, then pump organ over rain falling into a barrel.",
+          "source": "Stereogum (Juno Ambient / Drone / Experimental)",
+          "source_url": "https://stereogum.com/2644799/califone-surprise-release-deceleration-three-23-years-after-previous-installment/music",
+          "spotify_url": "https://open.spotify.com/album/1Ic1HYTRPgWg3AOMGwh1BG",
+          "art": "https://i.scdn.co/image/ab67616d0000b2739ae0faceaad424f82cbd56ad"
         },
         {
-          "artist": "Ekin Fil",
-          "title": "In Place of Sun",
+          "artist": "MONO",
+          "title": "Heaven Vol. 5",
           "kind": "album",
           "tags": [
+            "post-rock",
             "ambient",
-            "drone"
+            "guitar"
           ],
-          "note": "A new EP from Istanbul's Ekin Üzeltüzenci, out on 16 December. All I could find about it was a note calling it an ambient EP. Ambient is what she has been doing for over a decade.",
-          "source": "Drowned in Sound · Juno Ambient / Drone / Experimental",
-          "source_url": "https://community.drownedinsound.com/t/new-releases-18-december-2026/98150",
-          "spotify_url": "https://open.spotify.com/album/3IZMcyQo0pGZlBwSEwzIp5",
-          "art": "https://i.scdn.co/image/ab67616d0000b2734200cc6a4dd378805e24a4b2"
+          "note": "Their fifth Christmas EP in a row, three slow-building pieces on Bandcamp only. A Closer Listen hears it as a follow-on from Snowdrop, with a trumpet climax on \"Hypericum (Sadness Doesn't Last)\".",
+          "source": "A Closer Listen (Juno Ambient / Drone / Experimental)",
+          "source_url": "https://acloserlisten.com/2026/12/26/mono-heaven-vol-5/",
+          "link": "https://monoofjapan.bandcamp.com/album/heaven-vol-5",
+          "art": "https://f4.bcbits.com/img/a0797875594_5.jpg"
+        },
+        {
+          "artist": "exm",
+          "title": "ceq",
+          "kind": "album",
+          "tags": [
+            "dark ambient",
+            "broken beat",
+            "electronic"
+          ],
+          "note": "Jeroen Bax's self-released album starts in dark ambient and broken-beat territory, then turns to gritty electronics and abstract percussion. Igloo says the effects work is woven right into the music.",
+          "source": "Igloo Magazine (Juno Leftfield)",
+          "source_url": "https://igloomag.com/reviews/exm-ceq",
+          "link": "https://exmat.bandcamp.com/album/ceq",
+          "art": "https://f4.bcbits.com/img/a2201115364_5.jpg"
         },
         {
           "artist": "Various Artists",
-          "title": "NEW WORLD",
+          "title": "Breathe",
           "kind": "album",
           "tags": [
-            "techno",
-            "experimental techno",
-            "electro"
+            "idm",
+            "downtempo",
+            "glitch"
           ],
-          "note": "The fourth and last compilation from Athens label Pi Electronics: 24 tracks of psychedelic and experimental techno from Phase Fatale, Fiedel, Headless Horseman and more. RA notes a posthumous track from Jamaica Suk.",
-          "source": "Resident Advisor · Juno Techno",
-          "source_url": "https://ra.co/news/86577",
-          "link": "https://pielectronics.bandcamp.com/album/new-world-2",
-          "art": "https://i.scdn.co/image/ab67616d0000b273bf8c051bdbf2c66d2a41a6aa",
-          "spotify_url": "https://open.spotify.com/album/1NBvucstf1UFYrguLxQrxO"
-        },
-        {
-          "artist": "Yasmine Hamdan",
-          "title": "I remember I forget Live",
-          "kind": "album",
-          "tags": [
-            "arabic",
-            "electronic",
-            "live"
-          ],
-          "note": "Live versions of the Lebanese singer's 2025 album I Remember I Forget, which she made in Paris with Marc Collin. A good way in if the studio record passed you by.",
-          "source": "Drowned in Sound · Juno Balearic / Downtempo",
-          "source_url": "https://community.drownedinsound.com/t/new-releases-18-december-2026/98150",
-          "spotify_url": "https://open.spotify.com/album/740XWjyoM5Bdx8xJwNI81n",
-          "art": "https://i.scdn.co/image/ab67616d0000b2738c69eb497241374a225b3672"
-        },
-        {
-          "artist": "John Maus",
-          "title": "Mausoleum 1",
-          "kind": "album",
-          "tags": [
-            "synth",
-            "lo-fi",
-            "outsider pop"
-          ],
-          "note": "Twenty-six previously unreleased tracks from the vaults, out on Young. Not a reissue, just a big pile of songs that never came out before.",
-          "source": "Drowned in Sound · Juno Leftfield",
-          "source_url": "https://community.drownedinsound.com/t/new-releases-18-december-2026/98150",
-          "spotify_url": "https://open.spotify.com/album/37kiNDxEg1zzJRuIUYf8M7",
-          "art": "https://i.scdn.co/image/ab67616d0000b2736793ddd61164e0975b19250b"
+          "note": "Kahvi Collective's yearly compilation: 21 tracks, mostly unsigned submissions plus some names from the archive. It runs from minimal techno and shoegaze-tinged breaks to lounge downtempo and glitch, and Igloo found it calming.",
+          "source": "Igloo Magazine (Juno Leftfield)",
+          "source_url": "https://igloomag.com/reviews/breathe-kahvi-collective",
+          "link": "https://kahvicollective.bandcamp.com/album/breathe",
+          "spotify_url": "https://open.spotify.com/album/5J5Rkqk6zx5aWMpOYcVUTl",
+          "art": "https://i.scdn.co/image/ab67616d0000b27307a8b8a86b44ade1507a15c2"
         },
         {
           "artist": "Various Artists",
-          "title": "Mineral Echoes - Four",
+          "title": "PCLVA 021: 21st Listen",
           "kind": "album",
           "tags": [
-            "dub techno",
-            "deep techno",
-            "ambient"
+            "idm",
+            "braindance",
+            "breakbeat"
           ],
-          "note": "The last 19 tracks of a 78-track dub techno series from Leipzig netlabel Insectorama. Deep chords, long delays and lots of reverb, good for late winter nights.",
-          "source": "Bandcamp · Juno Deep House",
-          "source_url": "https://insectorama.bandcamp.com/album/mineral-echoes-four",
-          "link": "https://insectorama.bandcamp.com/album/mineral-echoes-four",
-          "art": "https://f4.bcbits.com/img/a2642023714_5.jpg"
+          "note": "Fifteen tracks from the Minsk label People Can Listen, across braindance, breakbeat, modular and old-school IDM. Igloo singles out Ndorfik, ENV(itre) and Collagist.",
+          "source": "Igloo Magazine (Juno Leftfield)",
+          "source_url": "https://igloomag.com/newswire/21st-listen-people-can-listen",
+          "link": "https://peoplecanlisten.bandcamp.com/album/pclva-021-21st-listen",
+          "art": "https://f4.bcbits.com/img/a3885562774_5.jpg"
+        },
+        {
+          "artist": "DJ Sabrina The Teenage DJ",
+          "title": "Mystic",
+          "kind": "album",
+          "tags": [
+            "house",
+            "lo-fi house",
+            "techno"
+          ],
+          "note": "A three-hour, 28-track album, out on Bandcamp on Christmas Eve and on streaming from 30 December. Stereogum calls it a smorgasbord of music, drawing on Chicago and Detroit house.",
+          "source": "Stereogum (Juno Deep House)",
+          "source_url": "https://stereogum.com/2641804/dj-sabrina-the-teenage-dj-releases-new-album-mystic/music",
+          "link": "https://djsabrinatheteenagedj.bandcamp.com/album/mystic",
+          "art": "https://f4.bcbits.com/img/a1925728957_5.jpg"
         }
       ]
     },
@@ -317,95 +305,22 @@
       "type": "music",
       "colour": "#ff4f70",
       "playlist": "https://open.spotify.com/playlist/3dpMdHl7DgSw0ORy7GumJo",
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "items": [
         {
-          "artist": "nowhere else to be",
-          "title": "nowhere else to be",
+          "artist": "Fenne Lily",
+          "title": "Win Win",
           "kind": "album",
           "tags": [
+            "indie folk",
             "indie rock",
             "guitar"
           ],
-          "note": "Pitchfork 7.9, the top new score of the week. It's the debut from an enigmatic Canadian duo, and Ian Cohen calls it ambitious and meticulously crafted, with echoes of two decades of indie rock classics. Out December 4.",
-          "source": "Pitchfork (via B-Side Guys)",
-          "source_url": "https://bsideguys.com/releases/nowhere-else-to-be-nowhere-else-to-be/",
-          "spotify_url": "https://open.spotify.com/album/0i6eir1WVbcTXYq5TfbpPy",
-          "art": "https://i.scdn.co/image/ab67616d0000b2736719de484bdf49ca4ae4745b"
-        },
-        {
-          "artist": "Oklou & ROB",
-          "title": "In Waves (Original Soundtrack)",
-          "kind": "album",
-          "tags": [
-            "soundtrack",
-            "electronic",
-            "ambient"
-          ],
-          "note": "Pitchfork 7.6. This is Oklou's first film score, written with the French composer ROB for the animated surf film In Waves. It has 22 tracks and came out December 11, the day the film hit Netflix.",
-          "source": "Pitchfork (via B-Side Guys)",
-          "source_url": "https://bsideguys.com/releases/oklou-in-waves/",
-          "spotify_url": "https://open.spotify.com/album/2GIrthQ8FcBeNKLrXpwayO",
-          "art": "https://i.scdn.co/image/ab67616d0000b2733038452d43b44e0386746208"
-        },
-        {
-          "artist": "Vanishing Twin",
-          "title": "Archives",
-          "kind": "album",
-          "tags": [
-            "psych-pop",
-            "experimental"
-          ],
-          "note": "Pitchfork 7.6. Their fifth album was made remotely, with the members now split between France and England. Pitchfork says the leisurely tinkering \"yields sprawling, enchanting psych-pop songs.\" Out October 2.",
-          "source": "Pitchfork (via B-Side Guys)",
-          "source_url": "https://bsideguys.com/releases/vanishing-twin-archives/",
-          "spotify_url": "https://open.spotify.com/album/4Ljv5I3EQtAZtSw0wZxkob",
-          "art": "https://i.scdn.co/image/ab67616d0000b273787772bfe16950fbfe145193"
-        },
-        {
-          "artist": "Cameron Winter & Dave Harrington",
-          "title": "Heavy Metal Redux (Harrington Dub)",
-          "kind": "album",
-          "tags": [
-            "dub",
-            "remix",
-            "experimental"
-          ],
-          "note": "Pitchfork 7.5. Darkside's Dave Harrington rebuilt the Geese singer's solo album Heavy Metal from its stems and soaked it in space echo. He calls it \"half prank, half gesture of honor.\" It's Bandcamp only, out December 2.",
-          "source": "Pitchfork (via B-Side Guys)",
-          "source_url": "https://bsideguys.com/releases/cameron-winter-dave-harrington-heavy-metal-redux/",
-          "link": "https://maximumoverdub.bandcamp.com/album/heavy-metal-redux-harrington-dub",
-          "art": "https://f4.bcbits.com/img/a0458461604_5.jpg"
-        },
-        {
-          "artist": "Yuma Koda",
-          "title": "Amid Kinos",
-          "kind": "album",
-          "tags": [
-            "jazz",
-            "ambient",
-            "neo-classical"
-          ],
-          "note": "Pitchfork 7.4. This debut by a Japanese film composer mixes jazz, ambient, downtempo and musique concrète, inspired by growing up in his father's independent cinema. Mei Semones, Yuma Abe and Shun Ishiwaka all play on it. Out October 2.",
-          "source": "Pitchfork (via B-Side Guys)",
-          "source_url": "https://bsideguys.com/releases/yuma-koda-amid-kinos/",
-          "link": "https://yumakoda.bandcamp.com/album/amid-kinos",
-          "art": "https://f4.bcbits.com/img/a3431115465_5.jpg"
-        },
-        {
-          "artist": "Tyondai Braxton",
-          "title": "Splayed Werks",
-          "kind": "album",
-          "tags": [
-            "electronic",
-            "electroacoustic",
-            "experimental"
-          ],
-          "note": "Pitchfork 6.9, so it's a mixed review. His fifth solo album runs over 70 minutes of electronic pieces he worked on from 2018 to 2025, and Pitchfork says it still feels tied to rock and classical music. Out August 21 on Erased Tapes.",
+          "note": "Catch-up pick, not new this week. It came out October 23 on Nettwerk, and Pitchfork reviewed it on December 15 with a 6.1. Her fourth album was recorded mostly live and partly to tape, and it's the only recent guitar record in Pitchfork's feed you haven't had.",
           "source": "Pitchfork (via Metacritic)",
           "source_url": "https://www.metacritic.com/publication/pitchfork/",
-          "spotify_url": "https://open.spotify.com/album/3gralcjkI8QCnIgCmlJ6RP",
-          "art": "https://i.scdn.co/image/ab67616d0000b2734636e0e93d9897bea8868c2c"
+          "spotify_url": "https://open.spotify.com/album/1m7TJkQQIOxx7gfkvaKt6f",
+          "art": "https://i.scdn.co/image/ab67616d0000b27325e05bc6661ce24e015b9e38"
         }
       ]
     },
@@ -685,528 +600,548 @@
       "type": "design",
       "colour": "#8b7cf6",
       "playlist": "",
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "items": [
         {
-          "title": "Chunky Wool Knit Cardigan, Brown",
+          "title": "(5011-76) French Work Pant, Wide Fit, Army Green",
           "kind": "piece",
           "tags": [
-            "knitwear",
-            "cardigan",
+            "trousers",
+            "wide leg",
+            "workwear",
             "made in japan"
           ],
-          "note": "A relaxed cardigan in wool with a little cashmere, washed twice so it holds its shape more like a jacket. Cable knitting runs from the sleeves across the back. Made in Japan.",
-          "link": "https://havenshop.com/products/tohnai-chunky-wool-knit-cardigan-brown-fw26",
-          "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/TOHNAI-Chanky-Wool-Knit-Cardigan-Brown-1.jpg?v=1796315426",
-          "by": "TOHNAI",
-          "instagram": [
-            "@tohnai_design",
-            "@havenshop"
-          ],
-          "shop": "Haven",
-          "price": "$494.00 CAD",
-          "images": [
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/TOHNAI-Chanky-Wool-Knit-Cardigan-Brown-1.jpg?v=1796315426",
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/TOHNAI-Chanky-Wool-Knit-Cardigan-Brown-2.jpg?v=1796315426",
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/TOHNAI-Chanky-Wool-Knit-Cardigan-Brown-3.jpg?v=1796315426",
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/TOHNAI-Chanky-Wool-Knit-Cardigan-Brown-4.jpg?v=1796315426"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "Time Travel Jean Wide Corduroy, Dark Green",
-          "kind": "piece",
-          "tags": [
-            "trousers",
-            "corduroy",
-            "wide leg"
-          ],
-          "note": "Wide, slightly tapered five-pocket jeans cut in dense Japanese 10-wale corduroy. The rise is deep and the surface is finished to look a bit rugged. Made in Japan.",
-          "link": "https://havenshop.com/products/unlikely-time-travel-jean-wide-corduroy-dark-green-fw26",
-          "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/Unlikely-Time-Travel-Jean-Wide-Corduroy-Dark-Green-1.jpg?v=1796332053",
-          "by": "Unlikely",
-          "instagram": [
-            "@unlikely_drygoods",
-            "@havenshop"
-          ],
-          "shop": "Haven",
-          "price": "$419.00 CAD",
-          "images": [
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/Unlikely-Time-Travel-Jean-Wide-Corduroy-Dark-Green-1.jpg?v=1796332053",
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/Unlikely-Time-Travel-Jean-Wide-Corduroy-Dark-Green-2.jpg?v=1796332053",
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/Unlikely-Time-Travel-Jean-Wide-Corduroy-Dark-Green-3.jpg?v=1796332053",
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/Unlikely-Time-Travel-Jean-Wide-Corduroy-Dark-Green-4.jpg?v=1796332053",
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/Unlikely-Time-Travel-Jean-Wide-Corduroy-Dark-Green-5.jpg?v=1796332053"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "Pantin Corduroy Pant, Dusty D.Khaki",
-          "kind": "piece",
-          "tags": [
-            "trousers",
-            "corduroy",
-            "pleated"
-          ],
-          "note": "Two front pleats give room through the thigh before the leg tapers. The corduroy is woven in Hamamatsu and garment dyed for a worn-in colour. Made in Japan.",
-          "link": "https://havenshop.com/products/auberge-pantin-dusty-d-khaki-fw26",
-          "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/AUBERGE-Pantin-Two-Pleat-Corduroy-Pant-Dusty-D.Khaki-1.jpg?v=1796249772",
-          "by": "AUBERGE",
-          "instagram": [
-            "@auberge_official",
-            "@havenshop"
-          ],
-          "shop": "Haven",
-          "price": "$451.00 CAD",
-          "images": [
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/AUBERGE-Pantin-Two-Pleat-Corduroy-Pant-Dusty-D.Khaki-1.jpg?v=1796249772",
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/AUBERGE-Pantin-Two-Pleat-Corduroy-Pant-Dusty-D.Khaki-2.jpg?v=1796249772",
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/AUBERGE-Pantin-Two-Pleat-Corduroy-Pant-Dusty-D.Khaki-3.jpg?v=1796249772",
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/AUBERGE-Pantin-Two-Pleat-Corduroy-Pant-Dusty-D.Khaki-4.jpg?v=1796249771"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "Cloud Cap, Loro Piana Zelander Merino Wool Charcoal",
-          "kind": "piece",
-          "tags": [
-            "hats",
-            "wool",
-            "accessories"
-          ],
-          "note": "A merino flannel cap with a thin PrimaLoft layer and a Windstopper liner, so it should keep out a cold wind. The lining is a Masuda feather ripstop. Made in Japan.",
-          "link": "https://havenshop.com/products/haven-cloud-cap-loro-piana-zelander-superfine-merino-wool-charcoal-fw26",
-          "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/HAVEN-Cloud-Cap---Loro-Piana-Zelander-Superfine-Merino-Wool-Charcoal-1.jpg?v=1796238496",
-          "by": "HAVEN",
-          "instagram": [
-            "@havenshop"
-          ],
-          "shop": "Haven",
-          "price": "$180.00 CAD",
-          "images": [
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/HAVEN-Cloud-Cap---Loro-Piana-Zelander-Superfine-Merino-Wool-Charcoal-1.jpg?v=1796238496",
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/HAVEN-Cloud-Cap---Loro-Piana-Zelander-Superfine-Merino-Wool-Charcoal-2.jpg?v=1796238496",
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/HAVEN-Cloud-Cap---Loro-Piana-Zelander-Superfine-Merino-Wool-Charcoal-3.jpg?v=1796238497",
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/HAVEN-Cloud-Cap---Loro-Piana-Zelander-Superfine-Merino-Wool-Charcoal-4.jpg?v=1796238496"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "(5126-81) 30's Painter Pants Wide Fit, One Wash",
-          "kind": "piece",
-          "tags": [
-            "trousers",
-            "denim",
-            "wide leg"
-          ],
-          "note": "A boxier, roomier take on orSlow's painter pant, based on 1930s American work trousers. The 9oz selvedge denim uses grey warp yarns, which gives it a soft, dusty look. Hammer loop, tool pocket and big back pockets, all made in Japan.",
-          "link": "https://www.thebureaubelfast.com/shop/19533/512681-30s-painter-pants-wide",
+          "note": "A wider version of orSlow's French work pant, based on French work trousers from around the 1960s. The cotton herringbone is a little heavier than the usual one and has a firm feel. Made in Japan.",
+          "link": "https://www.thebureaubelfast.com/shop/19531/501176-french-work-pant-wide",
           "by": "orSlow",
           "instagram": [
-            "@orslow"
+            "@orslow",
+            "@thebureaubelfast"
           ],
           "shop": "The Bureau Belfast",
-          "price": "£220.00",
+          "price": "£225.00",
           "images": [
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/86de73159601472ae0c283e1a7213f07.jpg",
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/29619c9206716f7bb53010ef6a8e0718.jpg",
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/347b00b731c32aaecea7d5cb637ab59a.jpg",
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/ff6fd119f1171086c83151f5a1f9c588.jpg"
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/f426e1d051b09a005bcf095b89cc2f3f.jpg",
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/c8c7c714f459c6e0559dd6aca6af1fdd.jpg",
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/e902878a0c9d9f044bfffcbfb5337df7.jpg",
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/4ea4e2b43ad807216aba1e9029b73ffc.jpg"
           ]
         },
         {
-          "title": "(JK33U) Haori Jacket 3YR Wash Indigo",
+          "title": "(TP32R) Pleats Cardigan, 3 Year Wash Indigo",
           "kind": "piece",
           "tags": [
-            "jackets",
+            "cardigan",
+            "denim",
             "indigo",
-            "boro"
+            "made in japan"
           ],
-          "note": "A haori, the loose kimono-style overcoat, pieced together from different indigo fabrics in the spirit of boro patchwork. It has a three-year wash, so it already looks lived in. Made in Japan.",
-          "link": "https://www.thebureaubelfast.com/shop/19485/jk33u-haori-jacket-3yr-wash",
+          "note": "A relaxed, collarless cardigan with a noragi-style shape, cut from stiff Japanese indigo denim with pleats worked into it. This one has a three year wash look. Made in Japan and reduced from £260.",
+          "link": "https://www.thebureaubelfast.com/shop/19484/tp32r-pleats-cardigan-3yyrs-wash",
           "by": "FDMTL",
           "instagram": [
-            "@fdmtldenim"
+            "@fdmtldenim",
+            "@thebureaubelfast"
           ],
           "shop": "The Bureau Belfast",
-          "price": "£300.00",
+          "price": "£195.00",
           "images": [
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/0388df6a2fb63e2ceceda06a296f5694.jpg",
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/b9ac2b8a0da3561f4fccfbb70e94cebc.jpg",
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/d8f087dedd98b979f5f6022cdfc7f061.jpg",
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/a6abcc72f70d0c39ca71f40b988bc4b0.jpg"
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/ede0bc60c060c22c7e22e896704744cd.jpg",
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/fc3316699548c237ed905e9c2a785650.jpg",
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/c120a778b5316d2bdf0d34a05ed6f563.jpg",
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/88f9a9071d81c4d1eb3f1211043d49f8.jpg"
           ]
         },
         {
-          "title": "Corduroy Utility CPO Shirt, Beige",
+          "title": "REC x Needles Deck Crew Hoody, Polyester Boa, Beige",
           "kind": "piece",
           "tags": [
-            "shirts",
-            "corduroy",
-            "layering"
+            "hoodie",
+            "fleece",
+            "relaxed fit"
           ],
-          "note": "MODMNT is a project with Nanga and Daiki Suzuki. This one takes the military CPO shirt and plays up its pockets, so you can wear it as a shirt or as a light jacket. Cotton corduroy, made in Japan.",
-          "link": "https://www.thebureaubelfast.com/shop/19493/corduroy-utility-cpo-shirt-beige",
-          "by": "MODMNT",
+          "note": "A hoodie built on deck jacket details, wide in the body and a bit longer than usual. The outside is a soft boa with a wool-like look and the lining is a very light micro ripstop. Made in Japan and reduced from £375.",
+          "link": "https://www.thebureaubelfast.com/shop/19549/rec-x-needles-deck-crew",
+          "by": "Needles",
+          "instagram": [
+            "@needles_tokyo_official",
+            "@thebureaubelfast"
+          ],
           "shop": "The Bureau Belfast",
-          "price": "£185.00",
+          "price": "£281.25",
           "images": [
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/709c3f9ed5eca61b12df79f81aec358e.jpg",
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/b74f0487d3a91c738faf1a75d0e3bf93.jpg",
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/093942eaa976153f56ae1e72ebf7b7d1.jpg",
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/6ebccc6c437ef8073ebc57546b069fb5.jpg"
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/98abcf0573542a48ce2d0f642be7dee3.jpg",
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/5a9adde25b627da6794f489fdcfc0116.jpg",
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/41d9fc8c37a0a39e65073ee94946406f.jpg",
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/ebc095f941f518eda40f02b2aad5f1ce.jpg",
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/e6f5a97758467b25933ae979f4ccb61a.jpg"
           ]
         },
         {
-          "title": "(Lot 1082) Duck Digger Chinos, Beige",
-          "kind": "piece",
-          "tags": [
-            "trousers",
-            "chinos",
-            "military"
-          ],
-          "note": "Military-style chinos in West Point cloth, made from combed cotton with a soft sheen. The sulfur dye is meant to fade into a vintage look over time. From the Osaka reproduction maker Warehouse, made in Japan.",
-          "link": "https://www.thebureaubelfast.com/shop/19465/lot-1082-duck-digger-chinos",
-          "by": "Warehouse & Co",
-          "instagram": [
-            "@warehouse.co"
-          ],
-          "shop": "The Bureau Belfast",
-          "price": "£175.00",
-          "images": [
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/caa3f1c1c9665ff5b1579a995ea68289.jpg",
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/43134a40c2c81c8b9d95bee71454a2b0.jpg",
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/829f1adb1adce9ba4a3bf8e798cb7fde.jpg"
-          ]
-        },
-        {
-          "title": "(RR5190) Aizome Indigo Washable Merino Beanie, Shibori",
-          "kind": "piece",
-          "tags": [
-            "hats",
-            "indigo",
-            "accessories"
-          ],
-          "note": "A seamless merino beanie, hand dyed with natural indigo at a workshop in Nara. The shibori dyeing makes each one a little different. Wash it on its own, as the indigo can run.",
-          "link": "https://www.thebureaubelfast.com/shop/19411/rr5190-aizome-indigo-washable-merino",
-          "by": "RoToTo",
-          "instagram": [
-            "@rototo_store"
-          ],
-          "shop": "The Bureau Belfast",
-          "price": "£160.00",
-          "images": [
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/dfd20e5115875103056b85e75044ef2f.jpg",
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/b3b0a1345dddb5cbf3715adf16dd8274.jpg",
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/3aa4f841d3c13fc40fda6e78b134dbdf.jpg",
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/37fee93d61d5093de31073eddeb736c0.jpg"
-          ]
-        },
-        {
-          "title": "IH-750 12oz Recycled Cotton Denim Wide Work Pants, Indigo",
-          "kind": "piece",
-          "tags": [
-            "trousers",
-            "denim",
-            "wide leg"
-          ],
-          "note": "Iron Heart's widest trousers, with a relaxed leg and a mid-to-high rise. The nep denim is spun from garment offcuts and is softer than most 12oz cloth. Pre-washed, chain-stitched and made in Japan.",
-          "link": "https://www.bluebuttonshop.com/PDETAILS/M/124103/Iron-Heart-IH-750-12oz-Recycled-Cotton-Denim-Wide-Work-Pants-Indigo-IH-750-IND-noe",
-          "art": "https://www.bluebuttonshop.com/imagedepot/S34/products/Iron-Heart-IH-750-12oz-Recycled-Cotton-Denim-Wide-Work-Pants-Indigo-IH-750-IND-noe-01-m.jpg",
-          "by": "Iron Heart",
-          "instagram": [
-            "@ironheartdenim"
-          ],
-          "shop": "Blue Button Shop",
-          "price": "CAD 480.00",
-          "images": [
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Iron-Heart-IH-750-12oz-Recycled-Cotton-Denim-Wide-Work-Pants-Indigo-IH-750-IND-noe-01-m.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Iron-Heart-IH-750-12oz-Recycled-Cotton-Denim-Wide-Work-Pants-Indigo-IH-750-IND-noe-02-m.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Iron-Heart-IH-750-12oz-Recycled-Cotton-Denim-Wide-Work-Pants-Indigo-IH-750-IND-noe-03-m.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Iron-Heart-IH-750-12oz-Recycled-Cotton-Denim-Wide-Work-Pants-Indigo-IH-750-IND-noe-04-m.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Iron-Heart-IH-750-12oz-Recycled-Cotton-Denim-Wide-Work-Pants-Indigo-IH-750-IND-noe-05-m.jpg"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "9oz Organic Cotton Back Sateen Baker's Pants, Olive Drab Green",
-          "kind": "piece",
-          "tags": [
-            "trousers",
-            "military",
-            "baker pants"
-          ],
-          "note": "A high-rise, relaxed cut based on 1950s US Army fatigues, wider than most Iron Heart trousers. The back sateen has a slubby weft, so it has a bit of cross-hatch texture. Button cinches at the back, made in Japan.",
-          "link": "https://www.bluebuttonshop.com/PDETAILS/M/124131/Iron-Heart-9oz-Organic-Cotton-Back-Sateen-Baker-s-Pants-Olive-Drab-Green-IH-751-ODG",
-          "art": "https://www.bluebuttonshop.com/imagedepot/S34/products/Iron-Heart-9oz-Organic-Cotton-Back-Sateen-Baker-s-Pants-Olive-Drab-Green-IH-751-ODG-01-m.jpg",
-          "by": "Iron Heart",
-          "instagram": [
-            "@ironheartdenim"
-          ],
-          "shop": "Blue Button Shop",
-          "price": "CAD 482.00",
-          "images": [
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Iron-Heart-9oz-Organic-Cotton-Back-Sateen-Baker-s-Pants-Olive-Drab-Green-IH-751-ODG-01-m.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Iron-Heart-9oz-Organic-Cotton-Back-Sateen-Baker-s-Pants-Olive-Drab-Green-IH-751-ODG-02-m.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Iron-Heart-9oz-Organic-Cotton-Back-Sateen-Baker-s-Pants-Olive-Drab-Green-IH-751-ODG-03-m.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Iron-Heart-9oz-Organic-Cotton-Back-Sateen-Baker-s-Pants-Olive-Drab-Green-IH-751-ODG-04-m.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Iron-Heart-9oz-Organic-Cotton-Back-Sateen-Baker-s-Pants-Olive-Drab-Green-IH-751-ODG-05-m.jpg"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "Fulling Wool HAPPY Scarf BUTTERFLY",
-          "kind": "piece",
-          "tags": [
-            "scarves",
-            "wool",
-            "accessories"
-          ],
-          "note": "A felted wool scarf covered in small butterflies, soft and a bit fluffy. It is about 185cm long and comes in white, green or black. Made in Japan.",
-          "link": "https://www.bluebuttonshop.com/PDETAILS/M/124224/Kapital-Fulling-Wool-HAPPY-Scarf-BUTTERFLY-3-Colors-EK-1328XM",
-          "art": "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-Fulling-Wool-HAPPY-Scarf-BUTTERFLY-3-Colors-EK-1328XM-01.jpg",
-          "by": "Kapital",
-          "instagram": [
-            "@kapitalglobal"
-          ],
-          "shop": "Blue Button Shop",
-          "price": "CAD 349.00",
-          "images": [
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-Fulling-Wool-HAPPY-Scarf-BUTTERFLY-3-Colors-EK-1328XM-01.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-Fulling-Wool-HAPPY-Scarf-BUTTERFLY-3-Colors-EK-1328XM-02.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-Fulling-Wool-HAPPY-Scarf-BUTTERFLY-3-Colors-EK-1328XM-03.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-Fulling-Wool-HAPPY-Scarf-BUTTERFLY-3-Colors-EK-1328XM-04.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-Fulling-Wool-HAPPY-Scarf-BUTTERFLY-3-Colors-EK-1328XM-05.jpg"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "12oz BLK Broken Denim 5P MONKEY COWBOY-TH",
+          "title": "(Lot S1003XX Ltd) 30th Anniversary Limited Edition, Indigo Denim",
           "kind": "piece",
           "tags": [
             "jeans",
-            "black denim",
-            "wide leg"
+            "selvedge",
+            "limited",
+            "made in japan"
           ],
-          "note": "Black jeans in a zigzag broken twill, cut relaxed and wide with a slight taper. They have pointed Western back pockets and dark rivets. Made in Japan.",
-          "link": "https://www.bluebuttonshop.com/PDETAILS/M/124152/Kapital-12oz-BLK-Broken-Denim-5P-MONKEY-COWBOY-TH-K2609LP026-kw",
-          "art": "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-12oz-BLK-Broken-Denim-5P-MONKEY-COWBOY-TH-K2609LP026-kw-01-m.jpg",
-          "by": "Kapital",
+          "note": "A limited jean for Warehouse's 30th year, copying the simplified five-pocket jeans made under WWII rationing. The 14oz selvedge was woven on old shuttle looms by Kurabo, the first time Warehouse has used them for a model like this. It is unsanforised, so it shrinks to the tagged size.",
+          "link": "https://www.thebureaubelfast.com/shop/19534/lot-s1003xx-ltd-30th-anni",
+          "by": "Warehouse & Co",
           "instagram": [
-            "@kapitalglobal"
+            "@warehouse.co",
+            "@thebureaubelfast"
           ],
-          "shop": "Blue Button Shop",
-          "price": "CAD 519.00",
+          "shop": "The Bureau Belfast",
+          "price": "£260.00",
           "images": [
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-12oz-BLK-Broken-Denim-5P-MONKEY-COWBOY-TH-K2609LP026-kw-01-m.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-12oz-BLK-Broken-Denim-5P-MONKEY-COWBOY-TH-K2609LP026-kw-02-m.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-12oz-BLK-Broken-Denim-5P-MONKEY-COWBOY-TH-K2609LP026-kw-03-m.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-12oz-BLK-Broken-Denim-5P-MONKEY-COWBOY-TH-K2609LP026-kw-04-m.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-12oz-BLK-Broken-Denim-5P-MONKEY-COWBOY-TH-K2609LP026-kw-05-m.jpg"
-          ],
-          "images_checked": true,
-          "art_checked": true
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/0e1572b68b0e42061a528cdfa71d7004.jpg",
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/b5d93a9505ee5f377b0e7199bcdd581a.jpg",
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/6e6da75a60134c395a7d5d7781dfc3ac.jpg",
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/393bf61195b973014c75e3c87b3f0405.jpg",
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/3d3942ed1c097838c744be77db9b2328.jpg"
+          ]
         },
         {
-          "title": "Flannel Check Relax-Fit Shirt, Navy",
+          "title": "(8141-81K) 1930s Pullover Shirt Jacket, One Wash",
           "kind": "piece",
           "tags": [
-            "shirts",
-            "flannel",
-            "relaxed fit"
+            "shirt jacket",
+            "denim",
+            "military",
+            "made in japan"
           ],
-          "note": "A relaxed flannel shirt in organic cotton woven in Japan, brushed so it feels a bit shaggy. The only branding is a small embroidered scorpion on the chest.",
-          "link": "https://www.bluebuttonshop.com/PDETAILS/M/124111/SOPHNET-Flannel-Check-Relax-Fit-Shirt-Navy-SPNT-262005",
-          "art": "https://www.bluebuttonshop.com/imagedepot/S34/products/SOPHNET-Flannel-Check-Relax-Fit-Shirt-Navy-SPNT-262005-01-m.jpg",
-          "by": "SOPHNET.",
+          "note": "A denim pullover based on a pre-war US Army issue shirt, worn for fatigue duty and mechanical work before herringbone uniforms took over in 1941. It is 100% cotton in a one wash finish. Made in Japan.",
+          "link": "https://www.thebureaubelfast.com/shop/19523/814181k-1930s-pullover-shirt-jacket",
+          "by": "orSlow",
           "instagram": [
-            "@soph_co_ltd"
+            "@orslow",
+            "@thebureaubelfast"
           ],
-          "shop": "Blue Button Shop",
-          "price": "CAD 329.00",
+          "shop": "The Bureau Belfast",
+          "price": "£260.00",
           "images": [
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/SOPHNET-Flannel-Check-Relax-Fit-Shirt-Navy-SPNT-262005-01-m.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/SOPHNET-Flannel-Check-Relax-Fit-Shirt-Navy-SPNT-262005-02-m.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/SOPHNET-Flannel-Check-Relax-Fit-Shirt-Navy-SPNT-262005-03-m.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/SOPHNET-Flannel-Check-Relax-Fit-Shirt-Navy-SPNT-262005-04-m.jpg",
-            "https://www.bluebuttonshop.com/imagedepot/S34/products/SOPHNET-Flannel-Check-Relax-Fit-Shirt-Navy-SPNT-262005-05-m.jpg"
-          ],
-          "images_checked": true,
-          "art_checked": true
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/be3eee8af1413f49cb1bba8abadad9c8.jpg",
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/c3e2b03afc3cfaba237b1e0b156624f7.jpg",
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/5b28ec87b65b477c1202d2aeab5aac17.jpg",
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/1e5f4dac123f1af339ef19e1a337e5f4.jpg"
+          ]
         },
         {
-          "title": "Trek Pant 8W Corduroy, Brown",
+          "title": "707H Baker Pants OW Corduroy, Indigo",
           "kind": "piece",
           "tags": [
             "trousers",
             "corduroy",
-            "outdoor"
+            "indigo",
+            "made in japan"
           ],
-          "note": "Easy-fitting 8-wale corduroy trousers with an elastic waist, a quick-release belt and drawcord cuffs. Zipped pockets front and back. Made in Japan.",
-          "link": "https://www.kafkamercantile.com/uk/item/49781/South2West8/Trek-Pant-8W-Corduroy---Brown.html",
-          "art": "https://www.kafkamercantile.com/images/products/large/1796390835s2w8_.jpg",
+          "note": "Baker pants based on the old US military fatigue trouser, cut in 8-wale corduroy that has been dyed indigo. Patch pockets, button flaps on the back and strap adjusters at the sides. Made in Japan.",
+          "link": "https://www.kafkamercantile.com/uk/item/49841/Spellbound/707H-Baker-Pants-OW-Corduroy---Indigo.html",
+          "art": "https://www.kafkamercantile.com/images/products/large/1797093125spell_6777.jpg",
+          "by": "Spellbound",
+          "instagram": [
+            "@spellbound_1981",
+            "@kafkamercantile"
+          ],
+          "shop": "Kafka Mercantile",
+          "price": "£190.00",
+          "images": [
+            "https://www.kafkamercantile.com/images/products/large/1797093125spell_6777.jpg",
+            "https://www.kafkamercantile.com/images/products/large/1797093125spell_6778.jpg",
+            "https://www.kafkamercantile.com/images/products/large/1797093126spell_6779.jpg",
+            "https://www.kafkamercantile.com/images/products/large/1797093126spell_6780.jpg",
+            "https://www.kafkamercantile.com/images/products/large/1797093127spell_6781.jpg"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "01-6049-53 1930's Canvas Hunt Jacket, Brown",
+          "kind": "piece",
+          "tags": [
+            "jacket",
+            "canvas",
+            "outdoor",
+            "made in japan"
+          ],
+          "note": "An old-style hunting jacket in Japanese cotton canvas with a corduroy collar and three buttons. Four patch pockets on the front and an open poacher pocket across the back. Made in Japan and down from £315.",
+          "link": "https://www.kafkamercantile.com/uk/item/49536/orSlow/01-6049-53-1930s-Canvas-Hunt-Jacket---Brown.html",
+          "art": "https://www.kafkamercantile.com/images/products/large/1793714479orslow_5088.JPG",
+          "by": "orSlow",
+          "instagram": [
+            "@orslow",
+            "@kafkamercantile"
+          ],
+          "shop": "Kafka Mercantile",
+          "price": "£235.00",
+          "images": [
+            "https://www.kafkamercantile.com/images/products/large/1793714479orslow_5088.JPG",
+            "https://www.kafkamercantile.com/images/products/large/1793705292orslow_5089.JPG",
+            "https://www.kafkamercantile.com/images/products/large/1793705293orslow_5090.JPG",
+            "https://www.kafkamercantile.com/images/products/large/1793705293orslow_5091.JPG",
+            "https://www.kafkamercantile.com/images/products/large/1793705294orslow_5092.JPG"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Wool Shaggy Check Long Jacket, Charcoal",
+          "kind": "piece",
+          "tags": [
+            "jacket",
+            "wool",
+            "check"
+          ],
+          "note": "A longer jacket that borrows from American Mackinaw coats, made in a bonded wool plaid. It has a fold-down rib collar, flap chest pockets with a carabiner, zip handwarmer pockets and knit cuffs. Easy fit, and reduced from £385.",
+          "link": "https://www.kafkamercantile.com/uk/item/49829/andWander/Wool-Shaggy-Check-Long-Jacket---Charcoal.html",
+          "art": "https://www.kafkamercantile.com/images/products/large/1796478283andw20261120_0249.jpg",
+          "by": "and wander",
+          "instagram": [
+            "@andwander_official",
+            "@kafkamercantile"
+          ],
+          "shop": "Kafka Mercantile",
+          "price": "£285.00",
+          "images": [
+            "https://www.kafkamercantile.com/images/products/large/1796478283andw20261120_0249.jpg",
+            "https://www.kafkamercantile.com/images/products/large/1796478283andw20261120_0250.jpg",
+            "https://www.kafkamercantile.com/images/products/large/1796478285andw20261120_0251.jpg",
+            "https://www.kafkamercantile.com/images/products/large/1796478285andw20261120_0252.jpg",
+            "https://www.kafkamercantile.com/images/products/large/1796478287andw20261120_0253.jpg"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Binocular Bag Medium, Suntan",
+          "kind": "piece",
+          "tags": [
+            "bag",
+            "canvas",
+            "made in japan"
+          ],
+          "note": "A cotton canvas shoulder bag with a buckled leather strap and a shoulder pad. Inside is one big compartment and a narrower one at the front, about 11 by 9 by 4 inches. Made in Japan and down from £260.",
+          "link": "https://www.kafkamercantile.com/uk/item/49783/South2West8/Binocular-Bag-Medium---Suntan.html",
+          "art": "https://www.kafkamercantile.com/images/products/large/1796403032s2_6454.jpg",
           "by": "South2 West8",
           "instagram": [
             "@south2_west8_official",
             "@kafkamercantile"
           ],
           "shop": "Kafka Mercantile",
-          "price": "£265.00",
+          "price": "£185.00",
           "images": [
-            "https://www.kafkamercantile.com/images/products/large/1796390835s2w8_.jpg",
-            "https://www.kafkamercantile.com/images/products/large/1796390833s2w8_1.jpg",
-            "https://www.kafkamercantile.com/images/products/large/1796390833s2w8_2.jpg",
-            "https://www.kafkamercantile.com/images/products/large/1796390834s2w8_3.jpg",
-            "https://www.kafkamercantile.com/images/products/large/1796390834s2w8_4.jpg"
+            "https://www.kafkamercantile.com/images/products/large/1796403032s2_6454.jpg",
+            "https://www.kafkamercantile.com/images/products/large/1796400112s2_6449.jpg",
+            "https://www.kafkamercantile.com/images/products/large/1796400113s2_6451.jpg",
+            "https://www.kafkamercantile.com/images/products/large/1796400112s2_6450.jpg",
+            "https://www.kafkamercantile.com/images/products/large/1796400114s2_6453.jpg"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "702C Wide Tapered One Wash, Indigo",
+          "title": "D-01191 40's USN Knit Cap, Navy",
           "kind": "piece",
           "tags": [
-            "jeans",
-            "selvedge",
-            "wide leg"
+            "hat",
+            "wool",
+            "made in japan"
           ],
-          "note": "Loose, vintage-fit jeans in 12oz one-wash Japanese selvedge denim, with a button fly. They are good value for made-in-Japan selvedge at this cut.",
-          "link": "https://www.kafkamercantile.com/uk/item/49836/Spellbound/702C-Wide-Tapered-One-Wash---Indigo.html",
-          "art": "https://www.kafkamercantile.com/images/products/large/1797104323spell_6806.jpg",
-          "by": "Spellbound",
+          "note": "A rib knit wool cap based on vintage US Navy watch caps, with a four-point join at the top. Wear it with a single or double turn-up. Made in Japan.",
+          "link": "https://www.kafkamercantile.com/uk/item/49831/HWDogCo/D-01191-40s-USN-Knit-Cap---Navy.html",
+          "art": "https://www.kafkamercantile.com/images/products/large/1796914698hw_6684.jpg",
+          "by": "The H.W. Dog & Co.",
           "instagram": [
-            "@spellbound_1981",
+            "@thehwdogandco",
             "@kafkamercantile"
           ],
           "shop": "Kafka Mercantile",
-          "price": "£205.00",
+          "price": "£75.00",
           "images": [
-            "https://www.kafkamercantile.com/images/products/large/1797104323spell_6806.jpg",
-            "https://www.kafkamercantile.com/images/products/large/1797104324spell_6807.jpg",
-            "https://www.kafkamercantile.com/images/products/large/1797104324spell_6808.jpg",
-            "https://www.kafkamercantile.com/images/products/large/1797104325spell_6809.jpg",
-            "https://www.kafkamercantile.com/images/sizeguides/Mens-Denim.jpg"
+            "https://www.kafkamercantile.com/images/products/large/1796914698hw_6684.jpg",
+            "https://www.kafkamercantile.com/images/products/large/1796914698hw_6685.jpg",
+            "https://www.kafkamercantile.com/images/products/large/1796914700hw_6686.jpg"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "934H Corduroy 8W Coverall, Charcoal",
+          "title": "Square Shoulder Bag Big, Natural",
           "kind": "piece",
           "tags": [
-            "jackets",
-            "corduroy",
-            "workwear"
+            "bag",
+            "cotton jute",
+            "made in japan"
           ],
-          "note": "A charcoal corduroy work jacket with a throat tab, two chest pockets and brass buttons. It is based on old American coveralls and made in Japan.",
-          "link": "https://www.kafkamercantile.com/uk/item/49857/Spellbound/934H-Corduroy-8W-Coverall---Charcoal.html",
-          "art": "https://www.kafkamercantile.com/images/products/large/1797020605spellbound_6732.jpg",
-          "by": "Spellbound",
+          "note": "An oversized shoulder bag in heavy cotton and jute twill, with a wide adjustable strap and a gusseted base. It closes with a magnetic leather tab and has raw cowhide trims and a folio pocket inside. Made in Japan.",
+          "link": "https://havenshop.com/products/hender-scheme-square-shoulder-bag-big-natural-fw26",
+          "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/Hender-Scheme-Square-Shoulder-Bag-Big-Natural-1.jpg?v=1798046117",
+          "by": "Hender Scheme",
           "instagram": [
-            "@spellbound_1981",
-            "@kafkamercantile"
+            "@henderscheme",
+            "@havenshop"
           ],
-          "shop": "Kafka Mercantile",
-          "price": "£235.00",
+          "shop": "Haven",
+          "price": "$359.00 CAD",
           "images": [
-            "https://www.kafkamercantile.com/images/products/large/1797020605spellbound_6732.jpg",
-            "https://www.kafkamercantile.com/images/products/large/1797020605spellbound_6733.jpg",
-            "https://www.kafkamercantile.com/images/products/large/1797020606spellbound_6734.jpg",
-            "https://www.kafkamercantile.com/images/products/large/1797020606spellbound_6735.jpg",
-            "https://www.kafkamercantile.com/images/sizeguides/Mens-Jacket.jpg"
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Hender-Scheme-Square-Shoulder-Bag-Big-Natural-1.jpg?v=1798046117",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Hender-Scheme-Square-Shoulder-Bag-Big-Natural-2.jpg?v=1798046117",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Hender-Scheme-Square-Shoulder-Bag-Big-Natural-3.jpg?v=1798046117",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Hender-Scheme-Square-Shoulder-Bag-Big-Natural-4.jpg?v=1798046117",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Hender-Scheme-Square-Shoulder-Bag-Big-Natural-5.jpg?v=1798046117"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "LOOSE 170 Jeans, Brown",
+          "title": "Morgan, Black",
           "kind": "piece",
           "tags": [
-            "trousers",
-            "corduroy",
-            "loose fit"
+            "shoes",
+            "leather",
+            "mule",
+            "made in japan"
           ],
-          "note": "Loose five-pocket trousers in garment-dyed organic cotton corduroy. Sunflower is from Copenhagen rather than Japan, but the cut fits the relaxed look.",
-          "link": "https://kyoto.dk/en/products/sunflower-loose-170-brown-1",
-          "art": "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/sunflower-loose-170-jeans-brown-kyotosunflower-1340819.jpg?v=1794991155",
-          "by": "Sunflower",
+          "note": "A mule that is part penny loafer, part clog, in pebble grain leather with a nubuck lining and a cork footbed. The toe is hand sewn and it sits on a Vibram sole. Made in Japan.",
+          "link": "https://havenshop.com/products/hender-scheme-morgan-black-fw26",
+          "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/Hender-Scheme-Morgan-Black-1.jpg?v=1798046191",
+          "by": "Hender Scheme",
           "instagram": [
-            "@_hello_sunflower"
+            "@henderscheme",
+            "@havenshop"
           ],
-          "shop": "Kyoto",
-          "price": "1,600 DKK",
+          "shop": "Haven",
+          "price": "$517.00 CAD",
           "images": [
-            "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/sunflower-loose-170-jeans-brown-kyotosunflower-1340819.jpg?v=1794991155",
-            "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/sunflower-loose-170-jeans-brown-kyotosunflower-6349193.jpg?v=1794991155",
-            "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/sunflower-loose-170-jeans-brown-kyotosunflower-7963257.jpg?v=1794991154",
-            "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/sunflower-loose-170-jeans-brown-kyotosunflower-3081815.jpg?v=1794991154",
-            "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/sunflower-loose-170-jeans-brown-kyotosunflower-1726795.jpg?v=1794991155"
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Hender-Scheme-Morgan-Black-1.jpg?v=1798046191",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Hender-Scheme-Morgan-Black-2.jpg?v=1798046191",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Hender-Scheme-Morgan-Black-3.jpg?v=1798046191",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Hender-Scheme-Morgan-Black-4.jpg?v=1798046191"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "G-Pant, Brown Pigment",
+          "title": "Folded Card Case, Black",
           "kind": "piece",
           "tags": [
-            "trousers",
-            "outdoor",
-            "pigment dyed"
+            "leather goods",
+            "wallet",
+            "made in japan"
           ],
-          "note": "The Gramicci G-Pant in a pigment-dyed brown, new in at Kyoto. At 1,000 kroner, roughly £115, it is the cheapest pair of trousers on this list.",
-          "link": "https://kyoto.dk/en/products/gramicci-pant-brown-pigment",
-          "art": "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/gramicci-g-pant-brown-pigment-kyotogramicci-8152279.webp?v=1789557013",
-          "by": "GRAMICCI",
+          "note": "A small, stiff cow leather card case with a single fold and three card slots, about 11 by 7.5 cm. Haven says it softens and picks up character with use. Made in Japan.",
+          "link": "https://havenshop.com/products/hender-scheme-folded-card-case-black-fw26",
+          "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/Hender-Scheme-Folded-Card-Case-Black-1_71fa7e84-738d-4108-8b47-7713a5c31648.jpg?v=1798046043",
+          "by": "Hender Scheme",
           "instagram": [
-            "@gramicci_jp"
+            "@henderscheme",
+            "@havenshop"
           ],
-          "shop": "Kyoto",
-          "price": "1,000 DKK",
+          "shop": "Haven",
+          "price": "$158.00 CAD",
           "images": [
-            "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/gramicci-g-pant-brown-pigment-kyotogramicci-8152279.webp?v=1789557013",
-            "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/gramicci-g-pant-brown-pigment-kyotogramicci-4961702.webp?v=1789557014",
-            "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/gramicci-g-pant-brown-pigment-kyotogramicci-1377185.webp?v=1789557014",
-            "https://cdn.shopify.com/s/files/1/0345/9134/2651/files/gramicci-g-pant-brown-pigment-kyotogramicci-8714228.webp?v=1789557014",
-            "https://kyoto.dk/cdn/shop/files/gramicci-g-pant-brown-pigment-kyotogramicci-8152279.webp?v=1789557013"
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Hender-Scheme-Folded-Card-Case-Black-1_71fa7e84-738d-4108-8b47-7713a5c31648.jpg?v=1798046043",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Hender-Scheme-Folded-Card-Case-Black-2_9afbab1b-5837-4f2f-b586-1bf9c1bc6f31.jpg?v=1798046043",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/Hender-Scheme-Folded-Card-Case-Black-3_75303292-d4f0-423b-b7d2-93da87624c1b.jpg?v=1798046043"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "BATONER",
+          "title": "HAVEN / REGAL Shoe & Co. Chukka Boot, Suede GORE-TEX, Clay",
+          "kind": "piece",
+          "tags": [
+            "boots",
+            "suede",
+            "made in japan"
+          ],
+          "note": "A mid-height suede chukka made with Regal for Haven, with full-grain leather panels and a waterproof GORE-TEX lining. It is Goodyear welted on a Vibram MegaGrip sole. Handmade in Japan.",
+          "link": "https://havenshop.com/products/haven-x-regal-desert-boot-suede-gore-tex-clay-fw26",
+          "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/HAVEN-Regal-GTX-Desert-Boot-Peat-1_19313e13-d86b-4509-a6b6-9365be8f7967.jpg?v=1797007263",
+          "by": "REGAL Shoe & Co.",
+          "instagram": [
+            "@regal_official_jp",
+            "@havenshop"
+          ],
+          "shop": "Haven",
+          "price": "$540.00 CAD",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/HAVEN-Regal-GTX-Desert-Boot-Peat-1_19313e13-d86b-4509-a6b6-9365be8f7967.jpg?v=1797007263",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/HAVEN-Regal-GTX-Desert-Boot-Peat-2_93b26c55-5f92-428a-9653-d7641c732ca6.jpg?v=1797007263",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/HAVEN-Regal-GTX-Desert-Boot-Peat-3_cc6c0eb2-f171-45f3-97b6-83cebb0d86e8.jpg?v=1797007263",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/HAVEN-Regal-GTX-Desert-Boot-Peat-4_a35de292-1685-4c5d-9be7-2ed5f4260db5.jpg?v=1797007263",
+            "https://cdn.shopify.com/s/files/1/0051/7042/files/HAVEN-Regal-2026-IG-Feed-10_1.jpg?v=1796756895"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "8oz Denim FOLK-DOJO Embroidery KESA Scarf, Midtone",
+          "kind": "piece",
+          "tags": [
+            "scarf",
+            "denim",
+            "sashiko",
+            "made in japan"
+          ],
+          "note": "A padded scarf in mid-blue denim, stitched all over in a sashiko pattern taken from judo uniforms. It has a fleece lining and batting, and one end tucks through a slit in the other so it sits thick at the neck. Made in Japan.",
+          "link": "https://www.bluebuttonshop.com/PDETAILS/M/124237/Kapital-8oz-Denim-FOLK-DOJO-Embroidery-KESA-Scarf-Midtone-K2610XM519-CHU-ta",
+          "art": "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-8oz-Denim-FOLK-DOJO-Embroidery-KESA-Scarf-Midtone-K2610XM519-CHU-ta-01.jpg",
+          "by": "Kapital",
+          "instagram": [
+            "@kapitalglobal",
+            "@bluebuttonshop"
+          ],
+          "shop": "Blue Button Shop",
+          "price": "CAD 309.00",
+          "images": [
+            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-8oz-Denim-FOLK-DOJO-Embroidery-KESA-Scarf-Midtone-K2610XM519-CHU-ta-01.jpg",
+            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-8oz-Denim-FOLK-DOJO-Embroidery-KESA-Scarf-Midtone-K2610XM519-CHU-ta-02.jpg",
+            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-8oz-Denim-FOLK-DOJO-Embroidery-KESA-Scarf-Midtone-K2610XM519-CHU-ta-03.jpg",
+            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-8oz-Denim-FOLK-DOJO-Embroidery-KESA-Scarf-Midtone-K2610XM519-CHU-ta-04.jpg",
+            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-8oz-Denim-FOLK-DOJO-Embroidery-KESA-Scarf-Midtone-K2610XM519-CHU-ta-05.jpg"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "#6 Canvas MORE-LITTLE SNUFKIN Bag",
+          "kind": "piece",
+          "tags": [
+            "bag",
+            "canvas",
+            "made in japan"
+          ],
+          "note": "A smaller version of Kapital's Snufkin bag in cotton canvas with cowhide trims, worn on the shoulder or across the body. It has an inside zip pocket and a strap you adjust with a double ring. About 59 by 19 cm, in black, natural, camel and aubergine, made in Japan.",
+          "link": "https://www.bluebuttonshop.com/PDETAILS/M/122790/Kapital-6-Canvas-MORE-LITTLE-SNUFKIN-Bag-5-Colors-EK-1935XB-bbs-noe",
+          "art": "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-6-Canvas-MORE-LITTLE-SNUFKIN-Bag-5-Colors-EK-1935XB-bbs-noe-30a.jpg",
+          "by": "Kapital",
+          "instagram": [
+            "@kapitalglobal",
+            "@bluebuttonshop"
+          ],
+          "shop": "Blue Button Shop",
+          "price": "CAD 489.00",
+          "images": [
+            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-6-Canvas-MORE-LITTLE-SNUFKIN-Bag-5-Colors-EK-1935XB-bbs-noe-30a.jpg",
+            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-6-Canvas-MORE-LITTLE-SNUFKIN-Bag-5-Colors-EK-1935XB-bbs-noe-31.jpg",
+            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-6-Canvas-MORE-LITTLE-SNUFKIN-Bag-5-Colors-EK-1935XB-bbs-noe-32.jpg",
+            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-6-Canvas-MORE-LITTLE-SNUFKIN-Bag-5-Colors-EK-1935XB-bbs-noe-40-m.jpg",
+            "https://www.bluebuttonshop.com/imagedepot/S34/products/Kapital-6-Canvas-MORE-LITTLE-SNUFKIN-Bag-5-Colors-EK-1935XB-bbs-noe-41-m.jpg"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Recycle Wool Flight Watch Cap FW-2001, Brown",
+          "kind": "piece",
+          "tags": [
+            "hat",
+            "wool",
+            "made in japan"
+          ],
+          "note": "A light, warm watch cap from the Kobe hat maker Câbleami, in a recycled wool blend. Rendez-Vous lists it as made in Japan.",
+          "link": "https://rendez-vous-store.com/shop/men-selection-discover-our-selection-rendez-vous-store/hats-scarves-discover-our-selection-rendez-vous-store/cableami-recycle-wool-flight-watch-cap-fw-2001-brown-rendez-vous-store/",
+          "art": "https://rendez-vous-store.com/app/uploads/2026/12/rdv_cableami_18-scaled.webp",
+          "by": "Câbleami",
+          "instagram": [
+            "@rendezvoustore_official"
+          ],
+          "shop": "Rendez-Vous Store",
+          "price": "120,00 €",
+          "images": [
+            "https://rendez-vous-store.com/app/uploads/2026/12/rdv_cableami_18-scaled.webp",
+            "https://rendez-vous-store.com/app/uploads/2026/12/rdv_cableami_17-scaled.webp",
+            "https://rendez-vous-store.com/app/uploads/2026/12/rdv_cableami_19-scaled.webp"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Boa Toque FW-1004, Black",
+          "kind": "piece",
+          "tags": [
+            "hat",
+            "fleece",
+            "made in japan"
+          ],
+          "note": "A fluffy boa toque with a cotton lining, warm but light. A softer option next to the wool watch caps this week. Made in Japan.",
+          "link": "https://rendez-vous-store.com/shop/men-selection-discover-our-selection-rendez-vous-store/hats-scarves-discover-our-selection-rendez-vous-store/cableami-boa-toque-fw-1004-black-rendez-vous-store/",
+          "art": "https://rendez-vous-store.com/app/uploads/2026/12/rdv_cableami_13-scaled.webp",
+          "by": "Câbleami",
+          "instagram": [
+            "@rendezvoustore_official"
+          ],
+          "shop": "Rendez-Vous Store",
+          "price": "135,00 €",
+          "images": [
+            "https://rendez-vous-store.com/app/uploads/2026/12/rdv_cableami_13-scaled.webp",
+            "https://rendez-vous-store.com/app/uploads/2026/12/rdv_cableami_14-scaled.webp",
+            "https://rendez-vous-store.com/app/uploads/2026/12/rdv_cableami_15-scaled.webp"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "MODMNT",
           "kind": "brand",
           "tags": [
-            "knitwear",
+            "military",
+            "outerwear",
             "made in japan",
             "brand"
           ],
-          "note": "A knitwear label started in 2013 by Okuyama Meriyasu, a factory in Sagae, Yamagata, that has made knits since 1951. Haven has just got a run of relaxed, dropped-shoulder sweaters made for them, including a merino V-neck at $340 CAD.",
-          "link": "https://www.batoner.com/",
-          "art": "https://cdn.shopify.com/s/files/1/0051/7042/files/Batoner-for-HAVEN-V-Neck-Sweater-Cash-Wool-Extra-Fine-Wool-Smoke-Beige-1.jpg?v=1797013180",
-          "by": "BATONER",
-          "instagram": [
-            "@batoner_japanmade"
-          ],
+          "note": "A newer Japanese label from NANGA, the down jacket maker, that takes apart old military and outdoor clothing and rebuilds it as pieces you layer and combine. The name mixes module, mode, equipment and element, and most of it is made in Japan. Kafka and The Bureau both have the liner down vests and corduroy CPO shirts on sale now.",
+          "link": "https://hypebeast.com/2026/9/modmnts-fw-2026-collection-turns-military-release-info",
+          "art": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F09%2F15%2Fhttps-jp.hypebeast.com-files-2026-09-09-modmnt-2026-autumn-winter-collection-deliverly-release-info-04.jpg.jpg?q=90&w=800&cbr=1&fit=max",
+          "by": "MODMNT",
           "images": [
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/Batoner-for-HAVEN-V-Neck-Sweater-Cash-Wool-Extra-Fine-Wool-Smoke-Beige-1.jpg?v=1797013180",
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/Batoner-for-HAVEN-V-Neck-Sweater-Cash-Wool-Extra-Fine-Wool-Smoke-Beige-3.jpg?v=1797013180",
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/Batoner-for-HAVEN-Roll-Neck-Sweater-Donegal-Yarn-Unshin-1.jpg?v=1797013197",
-            "https://cdn.shopify.com/s/files/1/0051/7042/files/Batoner-for-HAVEN-Roll-Neck-Sweater-Donegal-Yarn-Unshin-2.jpg?v=1797013197",
-            "https://www.batoner.com/common/images/ogp.jpg"
+            "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F09%2F15%2Fhttps-jp.hypebeast.com-files-2026-09-09-modmnt-2026-autumn-winter-collection-deliverly-release-info-04.jpg.jpg?q=90&w=800&cbr=1&fit=max",
+            "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F09%2F15%2Fhttps-jp.hypebeast.com-files-2026-09-09-modmnt-2026-autumn-winter-collection-deliverly-release-info-13.jpg.jpg?q=90&w=800&cbr=1&fit=max",
+            "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F09%2F15%2Fhttps-jp.hypebeast.com-files-2026-09-09-modmnt-2026-autumn-winter-collection-deliverly-release-info-02.jpg.jpg?q=90&w=800&cbr=1&fit=max",
+            "https://www.kafkamercantile.com/images/products/large/1795882281mod_6290.jpg",
+            "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F09%2F15%2Fhttps-jp.hypebeast.com-files-2026-09-09-modmnt-2026-autumn-winter-collection-deliverly-release-info-16.jpg-2.jpg?cbr=1&q=90&w=1200&h=630&fit=crop"
           ],
           "pictures_from": [
-            "https://havenshop.com/products/batoner-for-haven-v-neck-sweater-cash-wool-extra-fine-wool-smoke-beige-fw26",
-            "https://havenshop.com/products/batoner-for-haven-roll-neck-sweater-donegal-yarn-unshin-fw26"
+            "https://www.kafkamercantile.com/uk/item/49732/MODMNT/Liner-Down-Vest---Olive.html",
+            "https://www.fashionsnap.com/article/2025-09-03/modmnt-debut/"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "YUICHI TOYAMA.",
+          "kind": "brand",
+          "tags": [
+            "eyewear",
+            "accessories",
+            "made in japan",
+            "brand"
+          ],
+          "note": "Eyewear by Yuichi Toyama, who worked for a frame maker in Fukui before starting his own label in 2009. His Double Dutch frames join front and temple with two lines, and there is a line made with five craftsmen in Sabae. Blue Button Shop has just taken in a batch of new frames, though most sit above this list's usual price.",
+          "link": "https://www.fashion-press.net/brands/2280",
+          "art": "https://www.bluebuttonshop.com/imagedepot/S34/products/Yuichi-Toyama-Kepes-Antique-Silver-U-169-03-01a.jpg",
+          "by": "Yuichi Toyama",
+          "instagram": [
+            "@yuichi_toyama_official",
+            "@bluebuttonshop"
+          ],
+          "images": [
+            "https://www.bluebuttonshop.com/imagedepot/S34/products/Yuichi-Toyama-Kepes-Antique-Silver-U-169-03-01a.jpg",
+            "https://www.bluebuttonshop.com/imagedepot/S34/products/Yuichi-Toyama-Kepes-Antique-Silver-U-169-03-02a.jpg",
+            "https://www.bluebuttonshop.com/imagedepot/S34/products/Yuichi-Toyama-Kepes-Antique-Silver-U-169-03-03a.jpg",
+            "https://www.fashion-press.net/img/news/148499/w500_YuichiToyama_26aw-001.jpg",
+            "https://www.fashion-press.net/img/news/153015/w300_top.jpg"
+          ],
+          "pictures_from": [
+            "https://www.bluebuttonshop.com/PDETAILS/M/124200/Yuichi-Toyama-Kepes-Antique-Silver-U-169-03",
+            "https://www.bluebuttonshop.com/shop/NEWARRIVAL/M/ALL/ALL/0"
+          ],
+          "art_checked": true,
+          "images_checked": true
         }
       ]
     },
@@ -1350,8 +1285,8 @@
             "shop": "Mr Bongo",
             "link": "https://www.mrbongo.com/collections/classic-african/products/esa-esa-vinyl-lp",
             "kind": "album",
-            "spotify_url": "https://open.spotify.com/album/5a8mgfdChv5IQdJhWDYB1b",
-            "art": "https://i.scdn.co/image/ab67616d0000b273d6cd7258e32dfe1f70cd5fb4"
+            "spotify_url": "https://open.spotify.com/album/0WBW76gxebuznute9DwVPd",
+            "art": "https://i.scdn.co/image/ab67616d0000b2737a7a68ed3f3e6645a5c252e8"
           },
           {
             "artist": "Assa'd Khoury",
