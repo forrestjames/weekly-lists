@@ -119,6 +119,9 @@
 "art": "https://i.scdn.co/image/ab67616d0000b27359654022fe74df87ff7cf866",
 "g": "alternative"
 },
+"albums|americanfootball|lp4": {
+"g": ""
+},
 "albums|amilraja|ephemera": {
 "spotify": "https://open.spotify.com/album/1jgg4R1KKIz4QC1Zcvw7Ok",
 "art": "https://i.scdn.co/image/ab67616d0000b273675662bc935ce1bdc7f32342",
@@ -165,10 +168,20 @@
 "albums|anginedepoitrine|volii": {
 "g": "rock"
 },
+"albums|animeros|quebarbaro": {
+"spotify": "https://open.spotify.com/album/6nBeDRWDSPU6heYL9QOQlg",
+"art": "https://i.scdn.co/image/ab67616d0000b27320691f284c83eb2510348784",
+"g": "latin"
+},
 "albums|anitta|equilibrivm": {
 "spotify": "https://open.spotify.com/album/0SU1jLaS0QasvGqIT8XIVg",
 "art": "https://i.scdn.co/image/ab67616d0000b273fc561bc173dc5cf4a08e0ab7",
 "g": "latin"
+},
+"albums|anitta|equiquilibrivm": {
+"spotify": "https://open.spotify.com/album/0X22dVuwJtKnZDlie1Eln5",
+"art": "https://i.scdn.co/image/ab67616d0000b2738173497b91977fea7e2937cc",
+"g": ""
 },
 "albums|anjangozi|context": {
 "spotify": "https://open.spotify.com/album/3uWTwVpwY4JqyxviITfrwN",
@@ -424,10 +437,20 @@
 "art": "https://i.scdn.co/image/ab67616d0000b2738ada2c89fe006e6f396de58a",
 "g": "folk"
 },
+"albums|billorcutt|fourlouieslive": {
+"spotify": "https://open.spotify.com/album/7k7LoOmpn81rlILNYHlvnN",
+"art": "https://i.scdn.co/image/ab67616d0000b2730140520d871c81e4665c68c6",
+"g": ""
+},
 "albums|billorcutt|musicincontinuousmotion": {
 "spotify": "https://open.spotify.com/album/0HwKpolq77HN9P0IwCCgnk",
 "art": "https://i.scdn.co/image/ab67616d0000b27389bf0a9fa602df4ecc065dc8",
 "g": "rock"
+},
+"albums|billybraggandwilco|mermaidavenuethecompletesessions": {
+"spotify": "https://open.spotify.com/album/2BUzgT0Z9A8S6URfLtjvXL",
+"art": "https://i.scdn.co/image/ab67616d0000b2732a41923311da858fcd6a40a1",
+"g": "folk"
 },
 "albums|billystrings|somuchforgoodbyes": {
 "spotify": "https://open.spotify.com/album/6tcLBCFSo3nmGDiYq6opGu",
@@ -1050,6 +1073,11 @@
 "art": "https://i.scdn.co/image/ab67616d0000b27342f20751be132a739eb764b1",
 "g": "r&b/soul"
 },
+"albums|elrubioacordeon|ensambleetereo": {
+"spotify": "https://open.spotify.com/album/6yuvMhJGEWC5WIwXVNeejQ",
+"art": "https://i.scdn.co/image/ab67616d0000b27385081644572d0e1bacba6ce5",
+"g": "latin"
+},
 "albums|elucidandsebbbash|iguessuhadtobethere": {
 "g": "hip-hop/rap"
 },
@@ -1142,6 +1170,11 @@
 "spotify": "https://open.spotify.com/album/7EA0BJIxzjox8bBpMXSvqF",
 "art": "https://i.scdn.co/image/ab67616d0000b27397ed1d722583dc82820122b5",
 "g": ""
+},
+"albums|fennelily|winwin": {
+"spotify": "https://open.spotify.com/album/1m7TJkQQIOxx7gfkvaKt6f",
+"art": "https://i.scdn.co/image/ab67616d0000b27325e05bc6661ce24e015b9e38",
+"g": "indie pop"
 },
 "albums|fightbite|party": {
 "spotify": "https://open.spotify.com/album/0zRnvnIwsFnrb1ybUjZq2w",
@@ -1549,6 +1582,11 @@
 "art": "https://i.scdn.co/image/ab67616d0000b273b477401812062bce9146a512",
 "g": ""
 },
+"albums|immanuelwilkinsquartet|liveatthevillagevanguard": {
+"spotify": "https://open.spotify.com/album/3hF2wgxqoKyx9MI3ZOkB91",
+"art": "https://i.scdn.co/image/ab67616d0000b273f6e1c577bd3b4e0e5f088e1c",
+"g": ""
+},
 "albums|immanuelwilkins|immanuelwilkinsquartetliveatthevillagevanguardvol1": {
 "spotify": "https://open.spotify.com/album/3hF2wgxqoKyx9MI3ZOkB91",
 "art": "https://i.scdn.co/image/ab67616d0000b273f6e1c577bd3b4e0e5f088e1c",
@@ -1713,6 +1751,11 @@
 "art": "https://i.scdn.co/image/ab67616d0000b273a9e01ea0d28cd0a9f4f6e8d6",
 "g": "alternative"
 },
+"albums|johncoltrane|thetiberitapes": {
+"spotify": "https://open.spotify.com/album/7MRyYR1eJoCftw6inMlFGz",
+"art": "https://i.scdn.co/image/ab67616d0000b273c2695aa12495786569810f14",
+"g": "jazz"
+},
 "albums|johnmcguire|doublestringtrios": {
 "spotify": "https://open.spotify.com/album/1EuGAOzjqVKZyNxxdrDLZm",
 "art": "https://i.scdn.co/image/ab67616d0000b2737a50685a78b282e001854626",
@@ -1808,6 +1851,9 @@
 "spotify": "https://open.spotify.com/album/1quFS6EneVBW7PTbipPlNg",
 "art": "https://i.scdn.co/image/ab67616d0000b273db4692c1c73f5e63cbeeb2fe",
 "g": "country"
+},
+"albums|kalimalone|beforeweburn": {
+"g": ""
 },
 "albums|kalimalone|burningsong": {
 "g": "classical crossover"
@@ -1917,6 +1963,9 @@
 },
 "albums|koqueen|girlsgirlsgirls": {
 "g": ""
+},
+"albums|krill|secretlanguage": {
+"g": "alternative"
 },
 "albums|kristengallerneaux|lifeday": {
 "spotify": "https://open.spotify.com/album/3UYK2wrLeIBO9q1GZPW0hs",
@@ -2105,6 +2154,9 @@
 "albums|lordjahmonteogbon|asofnow": {
 "spotify": "https://open.spotify.com/album/48RsaYXq0MyJHYZH8STL0C",
 "art": "https://i.scdn.co/image/ab67616d0000b27310ec0b8b447d7c2005d502a2",
+"g": ""
+},
+"albums|losgaiterosdesanjacintoconfrukoycarmelotorres|madrecumbia": {
 "g": ""
 },
 "albums|losthuthanaka|waka": {
@@ -2345,8 +2397,18 @@
 "albums|moreeaze|valleyandstructure": {
 "g": "electronic"
 },
+"albums|morphine|cocoon": {
+"spotify": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC",
+"art": "https://i.scdn.co/image/ab67616d0000b273f9f780a9c4c69d657b187f56",
+"g": "alternative"
+},
 "albums|mosesboyd|songsforsinners": {
 "g": ""
+},
+"albums|mountaingoats|days": {
+"spotify": "https://open.spotify.com/album/4ZQoBXedhDE2cpJE7MGslJ",
+"art": "https://i.scdn.co/image/ab67616d0000b273b19e9ef5657be6ba9af870cd",
+"g": "alternative"
 },
 "albums|mptlmicroplastics|sodinheaven": {
 "spotify": "https://open.spotify.com/album/04Ixr0DaUUWMkoib1b4LfQ",
@@ -2372,6 +2434,11 @@
 "spotify": "https://open.spotify.com/album/0FypCc1StF9mNiLemcuJ3J",
 "art": "https://i.scdn.co/image/ab67616d0000b273b2de727fc0b3d644cd8b7e57",
 "g": "alternative"
+},
+"albums|mysteryskulls|movingtonewyorkmixtape": {
+"spotify": "https://open.spotify.com/album/3sfbv3s9Wj15VUEBLbnDmg",
+"art": "https://i.scdn.co/image/ab67616d0000b2731714c6c4010fec73efa2a1eb",
+"g": ""
 },
 "albums|naomiscott|fig": {
 "spotify": "https://open.spotify.com/album/1zz0xielltztZ2Uvh7xzdX",
@@ -2417,6 +2484,9 @@
 "albums|nicoleatkins|drama": {
 "spotify": "https://open.spotify.com/album/7KPk3hjKhEpxzHQqMF39oI",
 "art": "https://i.scdn.co/image/ab67616d0000b273934ec83ce4dd54d654b60855",
+"g": ""
+},
+"albums|ninaotttrio|loudcloud": {
 "g": ""
 },
 "albums|ninawinderlind|wildlove": {
@@ -2610,6 +2680,11 @@
 "spotify": "https://open.spotify.com/album/6gCIqW8uTdkgNNnXmDj5rD",
 "art": "https://i.scdn.co/image/ab67616d0000b273f40ddb882b9f51ad122f9af6",
 "g": ""
+},
+"albums|perennial|modernism": {
+"spotify": "https://open.spotify.com/album/5PLxFXqUOJjx2liBrbjREu",
+"art": "https://i.scdn.co/image/ab67616d0000b27377df015c3887f701d5bff8e7",
+"g": "alternative"
 },
 "albums|peteyorn|allthebeauty": {
 "spotify": "https://open.spotify.com/album/5EsW9CmHPYWZpBa6K1GYSz",
@@ -2846,6 +2921,11 @@
 "art": "https://i.scdn.co/image/ab67616d0000b2734fdc77f737fb6ed4be13a68c",
 "g": "pop"
 },
+"albums|samburton|fairweatherfriend": {
+"spotify": "https://open.spotify.com/album/65AZvUTONNxZ6QaRRyNCka",
+"art": "https://i.scdn.co/image/ab67616d0000b273bb30e3163b5014f5a65d976d",
+"g": "alternative folk"
+},
 "albums|santosbravos|dual": {
 "spotify": "https://open.spotify.com/album/5y3kJTo3x5PBOK6aJSKWMD",
 "art": "https://i.scdn.co/image/ab67616d0000b273a02753a8d814fd3185f146cc",
@@ -3016,6 +3096,9 @@
 "art": "https://i.scdn.co/image/ab67616d0000b27342dea8b698e926615dd62fea",
 "g": ""
 },
+"albums|soma79|drinkingsongsforchildren": {
+"g": ""
+},
 "albums|sons|timeechoes": {
 "g": ""
 },
@@ -3170,6 +3253,11 @@
 "art": "https://i.scdn.co/image/ab67616d0000b273b15d902a31b2fc6de69d0506",
 "g": ""
 },
+"albums|termanologyandpaulwall|repeatrepeatrepeat": {
+"spotify": "https://open.spotify.com/album/54dBz6T2bFDhrvBFu5rkE9",
+"art": "https://i.scdn.co/image/ab67616d0000b2739a0a2b9f737c05e1f712eab2",
+"g": ""
+},
 "albums|thisislorelei|thesingerinmyband": {
 "g": "alternative"
 },
@@ -3308,6 +3396,11 @@
 "spotify": "https://open.spotify.com/album/4vS7m3LfEKnQgcIAjvHVqy",
 "art": "https://i.scdn.co/image/ab67616d0000b2732537143c1e1ec09cb8821ef7",
 "g": ""
+},
+"albums|tylerhalverson|indefenseofdrinking": {
+"spotify": "https://open.spotify.com/album/2CU1ydBFrQ1JFbt0GG1txx",
+"art": "https://i.scdn.co/image/ab67616d0000b273b33f5cc2ab4905149d0fe115",
+"g": "country"
 },
 "albums|tysegall|chrome": {
 "spotify": "https://open.spotify.com/album/6XvOQXCzVu4QczH2ABQovW",
@@ -3608,11 +3701,13 @@
 },
 "songs|a2olite|neon": {
 "spotify": "https://open.spotify.com/track/5PvLNQRNRj61y3CU4SFIY4",
-"art": "https://i.scdn.co/image/ab67616d0000b27325b69ed0c9ed813822eb3a3a"
+"art": "https://i.scdn.co/image/ab67616d0000b27325b69ed0c9ed813822eb3a3a",
+"g": "k-pop"
 },
 "songs|adela|aintinla": {
 "spotify": "https://open.spotify.com/track/02HyFYmpzt02VJ8k0CqxKj",
-"art": "https://i.scdn.co/image/ab67616d0000b273b176fc721e1faba78b1ef35b"
+"art": "https://i.scdn.co/image/ab67616d0000b273b176fc721e1faba78b1ef35b",
+"g": "pop"
 },
 "songs|adela|kgb": {
 "spotify": "https://open.spotify.com/track/3eXYltBvZSCOs6fM1La6ho",
@@ -3628,9 +3723,15 @@
 "art": "https://i.scdn.co/image/ab67616d0000b27373870381d130b608e2deb080",
 "g": "alternative"
 },
+"songs|alewya|cairofm": {
+"spotify": "https://open.spotify.com/track/6v7hCIRoJkuYShT0wls1gD",
+"art": "https://i.scdn.co/image/ab67616d0000b2731ee28f525d2cbe7813e242d2",
+"g": "electronic"
+},
 "songs|alexgandpaulbuchanan|painistheheartoflove": {
 "spotify": "https://open.spotify.com/track/16aCAD1wmZL2slFfxT7zs2",
-"art": "https://i.scdn.co/image/ab67616d0000b273af96e01c5fffd8c2183df057"
+"art": "https://i.scdn.co/image/ab67616d0000b273af96e01c5fffd8c2183df057",
+"g": "soundtrack"
 },
 "songs|americanfootball|badmoons": {
 "spotify": "https://open.spotify.com/track/2B2Iqhbjv1TuOtiV32gku7",
@@ -3656,7 +3757,8 @@
 },
 "songs|angele|lovetriangle": {
 "spotify": "https://open.spotify.com/track/5AdL0XU6R5bN6RweaQsCHr",
-"art": "https://i.scdn.co/image/ab67616d0000b273dcb400c42317c8dd32a19bae"
+"art": "https://i.scdn.co/image/ab67616d0000b273dcb400c42317c8dd32a19bae",
+"g": "pop"
 },
 "songs|anginedepoitrine|fabienk": {
 "spotify": "https://open.spotify.com/track/1KVkzkmFBx4A8bCma6ruKA",
@@ -3664,7 +3766,8 @@
 },
 "songs|anginedepoitrine|sarniezz": {
 "spotify": "https://open.spotify.com/track/6iDKiCR13L8Ba6bkK6cqqt",
-"art": "https://i.scdn.co/image/ab67616d0000b2734821b77fd92093513d7634b5"
+"art": "https://i.scdn.co/image/ab67616d0000b2734821b77fd92093513d7634b5",
+"g": "rock"
 },
 "songs|at|autosmile": {
 "g": "alternative"
@@ -3680,7 +3783,8 @@
 },
 "songs|azchike|looklikemymama": {
 "spotify": "https://open.spotify.com/track/2TwW2fNE3TPPLum0vi9rUK",
-"art": "https://i.scdn.co/image/ab67616d0000b27377f5646738f431bc00fffec3"
+"art": "https://i.scdn.co/image/ab67616d0000b27377f5646738f431bc00fffec3",
+"g": "hip-hop/rap"
 },
 "songs|azchike|negative": {
 "spotify": "https://open.spotify.com/track/0RDb7mW6zljLNIzWwPbso9",
@@ -3688,7 +3792,8 @@
 },
 "songs|b0yg1rlandnovagang|littlehaiti": {
 "spotify": "https://open.spotify.com/track/298VmtiWYWKrcHpr4FTi8h",
-"art": "https://i.scdn.co/image/ab67616d0000b273b64e331d3c042fbe2b892af3"
+"art": "https://i.scdn.co/image/ab67616d0000b273b64e331d3c042fbe2b892af3",
+"g": "electronic"
 },
 "songs|babychiefdoit|ghettolovestory": {
 "spotify": "https://open.spotify.com/track/6g8cuDwreIt5rLEBlkukQa",
@@ -3705,7 +3810,8 @@
 },
 "songs|babyrose|friendsagain": {
 "spotify": "https://open.spotify.com/track/10AL4TaEo02p5ddxmOP0cv",
-"art": "https://i.scdn.co/image/ab67616d0000b2731d1bd14e251142f2f9b06171"
+"art": "https://i.scdn.co/image/ab67616d0000b2731d1bd14e251142f2f9b06171",
+"g": "r&b/soul"
 },
 "songs|badgyal|uncoroyya": {
 "spotify": "https://open.spotify.com/track/6KynDHaG3hD04Nw4I4KXGb",
@@ -3713,15 +3819,22 @@
 },
 "songs|bassvictim|sometimesibelieveingodsometimesibelieveinme": {
 "spotify": "https://open.spotify.com/track/71A11TmU6YQJq64e3lbsPw",
-"art": "https://i.scdn.co/image/ab67616d0000b2739912e7226c73d91f457a8bf4"
+"art": "https://i.scdn.co/image/ab67616d0000b2739912e7226c73d91f457a8bf4",
+"g": "alternative"
 },
 "songs|bbtrickz|alamala": {
 "spotify": "https://open.spotify.com/track/7mzVhsCXQmjVUbH0rpTvF3",
-"art": "https://i.scdn.co/image/ab67616d0000b273ee517ce1b5d89455cb0d0102"
+"art": "https://i.scdn.co/image/ab67616d0000b273ee517ce1b5d89455cb0d0102",
+"g": "hip-hop/rap"
 },
 "songs|beabadoobee|writemealetter": {
 "spotify": "https://open.spotify.com/track/2NQKHBLNYbTKyd3jHzAdoo",
-"art": "https://i.scdn.co/image/ab67616d0000b27312c805544ba208842da0d9f3"
+"art": "https://i.scdn.co/image/ab67616d0000b27312c805544ba208842da0d9f3",
+"g": "rock"
+},
+"songs|belcobain|amidumb": {
+"spotify": "https://open.spotify.com/track/1sIVgEvTlxQ67GPZREOahZ",
+"art": "https://i.scdn.co/image/ab67616d0000b27341d8799eb8b8c3456b1e9dc5"
 },
 "songs|bellygangkushingtonand21savage|wtfgoin": {
 "spotify": "https://open.spotify.com/track/0a5qYlqZgVqynD4lsGwvPT",
@@ -3730,7 +3843,8 @@
 },
 "songs|bethorton|celestiallight": {
 "spotify": "https://open.spotify.com/track/1UXnhRReVCC4YIGd0iBNQq",
-"art": "https://i.scdn.co/image/ab67616d0000b2737b3c19207864e04f65e16741"
+"art": "https://i.scdn.co/image/ab67616d0000b2737b3c19207864e04f65e16741",
+"g": "alternative"
 },
 "songs|bethorton|loveyouright": {
 "spotify": "https://open.spotify.com/track/3JD6IArPCdryhfhowCVer5",
@@ -3738,7 +3852,8 @@
 },
 "songs|beverlyglenncopeland|lightoftheheavens": {
 "spotify": "https://open.spotify.com/track/42VTCKgALNn0JY0dbHK7N6",
-"art": "https://i.scdn.co/image/ab67616d0000b2738e53aaae4da2ff3af63d5b63"
+"art": "https://i.scdn.co/image/ab67616d0000b2738e53aaae4da2ff3af63d5b63",
+"g": "new age"
 },
 "songs|beyonce|cuerpotumbao": {
 "spotify": "https://open.spotify.com/track/5VXKx33wTSpbq3Dm5b1qU9",
@@ -3747,19 +3862,31 @@
 },
 "songs|billboardstyle|billboardstyle": {
 "spotify": "https://open.spotify.com/track/3jMxDTWo9SLdD9zL4tW3mv",
-"art": "https://i.scdn.co/image/ab67616d0000b273158e50cbe4612d670967daad"
+"art": "https://i.scdn.co/image/ab67616d0000b273158e50cbe4612d670967daad",
+"g": "indie rock"
 },
 "songs|billcallahan|whydomensing": {
 "spotify": "https://open.spotify.com/track/3XOapyiO6vB1v6k9KqHz2O",
-"art": "https://i.scdn.co/image/ab67616d0000b2736172648d29acadc71f725e35"
+"art": "https://i.scdn.co/image/ab67616d0000b2736172648d29acadc71f725e35",
+"g": "alternative folk"
 },
 "songs|billorcuttandmabefratti|forcedandforcedandforced": {
 "spotify": "https://open.spotify.com/track/1O0OwGO2YysR8JcBeEmjq1",
-"art": "https://i.scdn.co/image/ab67616d0000b27378b9a524f5f90f84c5abffbf"
+"art": "https://i.scdn.co/image/ab67616d0000b27378b9a524f5f90f84c5abffbf",
+"g": "folk"
+},
+"songs|blackhaine|consumer": {
+"spotify": "https://open.spotify.com/track/63c44noYGmbnelCK4rwyGf",
+"art": "https://i.scdn.co/image/ab67616d0000b273955750752d6e3fb4e916b4a9",
+"g": ""
 },
 "songs|bladee|eyelash": {
 "spotify": "https://open.spotify.com/track/52wpFNuwZEr4Im7BSoo2vF",
 "art": "https://i.scdn.co/image/ab67616d0000b273c68b61db6c5e04fa03e815e6"
+},
+"songs|bleachers|dirtyweddingdress": {
+"spotify": "https://open.spotify.com/track/1zjHdaG27ff3e1n22lXZxE",
+"art": "https://i.scdn.co/image/ab67616d0000b27318cdf1e2b9a0ab04b987699b"
 },
 "songs|blondshell|stonefruit": {
 "spotify": "https://open.spotify.com/track/0GuYLoC2G9eXMGwwXH8xt1",
@@ -3771,7 +3898,8 @@
 },
 "songs|bricknasty|bobinov": {
 "spotify": "https://open.spotify.com/track/0QKX3DNioMEdp2LcuQ0a2p",
-"art": "https://i.scdn.co/image/ab67616d0000b273b43e06de13cfcfe9697547d5"
+"art": "https://i.scdn.co/image/ab67616d0000b273b43e06de13cfcfe9697547d5",
+"g": "alternative"
 },
 "songs|brucespringsteen|streetsofminneapolis": {
 "spotify": "https://open.spotify.com/track/6AtgHxdvghUjcjdPX1VhWN",
@@ -3794,7 +3922,8 @@
 },
 "songs|campthehills|brayfool": {
 "spotify": "https://open.spotify.com/track/5eoIH4MwZ9YQ7dvg9Txw6i",
-"art": "https://i.scdn.co/image/ab67616d0000b273e2a966860f33b9730fba8390"
+"art": "https://i.scdn.co/image/ab67616d0000b273e2a966860f33b9730fba8390",
+"g": "electronic"
 },
 "songs|cancerhouse|flowersoverthere": {
 "spotify": "https://open.spotify.com/track/16hQhR1Eq4vIQ8YdDM5l4I",
@@ -3806,11 +3935,13 @@
 },
 "songs|carre|hibiscus": {
 "spotify": "https://open.spotify.com/track/3DAkxGV8Wk1QCrmBnl9m5R",
-"art": "https://i.scdn.co/image/ab67616d0000b273a1afbd916a46cb53a7651d1c"
+"art": "https://i.scdn.co/image/ab67616d0000b273a1afbd916a46cb53a7651d1c",
+"g": "dubstep"
 },
 "songs|cavalier|deadbirds": {
 "spotify": "https://open.spotify.com/track/5TiQjmTlOmmhSub41DJALY",
-"art": "https://i.scdn.co/image/ab67616d0000b273c93802480bba76c622b68166"
+"art": "https://i.scdn.co/image/ab67616d0000b273c93802480bba76c622b68166",
+"g": "hip-hop/rap"
 },
 "songs|chanelbeads|songforthemessenger": {
 "spotify": "https://open.spotify.com/track/5CmwokYs7WrZdNb8VhpweH",
@@ -3839,10 +3970,16 @@
 },
 "songs|charlixcx|yeah": {
 "spotify": "https://open.spotify.com/track/0N7tCm0qrH7JFmDfwkRfRI",
-"art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
+"art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d",
+"g": "pop"
 },
 "songs|chxrry|callsecurity": {
 "spotify": "https://open.spotify.com/track/4guaicBZF35p1P5IQHheAV",
+"art": "https://i.scdn.co/image/ab67616d0000b273db01e0965d8a3ce0dbbaa5a3",
+"g": "r&b/soul"
+},
+"songs|chxrry|maincharacter": {
+"spotify": "https://open.spotify.com/track/0TlnjGlz8KYtg9kEsX5zjO",
 "art": "https://i.scdn.co/image/ab67616d0000b273db01e0965d8a3ce0dbbaa5a3"
 },
 "songs|chxrry|umeandmyego": {
@@ -3852,7 +3989,8 @@
 },
 "songs|cobrah|dog": {
 "spotify": "https://open.spotify.com/track/7ESSAGx96yIcYmYXFXRPeC",
-"art": "https://i.scdn.co/image/ab67616d0000b2732ff145b6049bec5f37fc493a"
+"art": "https://i.scdn.co/image/ab67616d0000b2732ff145b6049bec5f37fc493a",
+"g": ""
 },
 "songs|colinstetsonandbrighdechaimbeul|dirtdance": {
 "spotify": "https://open.spotify.com/track/4OKm8hL6Amr9gEqptr3nOf",
@@ -3866,11 +4004,13 @@
 },
 "songs|cynnarco|prolly": {
 "spotify": "https://open.spotify.com/track/1S7V43q3Q0T9nW4Ys24Qk6",
-"art": "https://i.scdn.co/image/ab67616d0000b273a2d2b97dd8e3a818ccf25ded"
+"art": "https://i.scdn.co/image/ab67616d0000b273a2d2b97dd8e3a818ccf25ded",
+"g": ""
 },
 "songs|dagmarzuniga|evengodgetsstuckindevotion": {
 "spotify": "https://open.spotify.com/track/5ogWb6eQzDSwSf9TkKm6xp",
-"art": "https://i.scdn.co/image/ab67616d0000b273031e28ef249d685cf1c6ca0c"
+"art": "https://i.scdn.co/image/ab67616d0000b273031e28ef249d685cf1c6ca0c",
+"g": "alternative"
 },
 "songs|daine|pqc": {
 "spotify": "https://open.spotify.com/track/0bP1I4aL8vehpEkXQ3dmgO",
@@ -3879,11 +4019,13 @@
 },
 "songs|dalvinlamelodia|amnesia": {
 "spotify": "https://open.spotify.com/track/6CXcbp6VRSATjxFG8AYEpf",
-"art": "https://i.scdn.co/image/ab67616d0000b273b770d1ca71c8f4bdb481bea1"
+"art": "https://i.scdn.co/image/ab67616d0000b273b770d1ca71c8f4bdb481bea1",
+"g": "música tropical"
 },
 "songs|danielleponder|skn": {
 "spotify": "https://open.spotify.com/track/1uF5cPeYip659f6jFP2Ywa",
-"art": "https://i.scdn.co/image/ab67616d0000b2736b3fae7ae1ef8360e0b2254f"
+"art": "https://i.scdn.co/image/ab67616d0000b2736b3fae7ae1ef8360e0b2254f",
+"g": "alternative"
 },
 "songs|daniiltrifonov|levante": {
 "spotify": "https://open.spotify.com/track/6xnGr6qJxd0p4UumqUdhZc",
@@ -3895,7 +4037,8 @@
 },
 "songs|dawuna|becarefulii": {
 "spotify": "https://open.spotify.com/track/5XjiozytXOWnBQFXrvy16G",
-"art": "https://i.scdn.co/image/ab67616d0000b273a9d8964c015609a93f66ffaa"
+"art": "https://i.scdn.co/image/ab67616d0000b273a9d8964c015609a93f66ffaa",
+"g": "alternative"
 },
 "songs|deathcabforcutie|peptalk": {
 "spotify": "https://open.spotify.com/track/3ra7fDLqfUHBWBL702fOAn",
@@ -3903,15 +4046,18 @@
 },
 "songs|debasement|cuttheline": {
 "spotify": "https://open.spotify.com/track/3Fxebmm6QwVVS1HsuqyeqN",
-"art": "https://i.scdn.co/image/ab67616d0000b273e5cc1b91f7838d8dedf0ae02"
+"art": "https://i.scdn.co/image/ab67616d0000b273e5cc1b91f7838d8dedf0ae02",
+"g": "electronic"
 },
 "songs|debbiidawson|wherehaveallthegoodmengone": {
 "spotify": "https://open.spotify.com/track/2eUn6PBAZawXLeNEEcbTKu",
-"art": "https://i.scdn.co/image/ab67616d0000b273d0d10db37e512565fbd4fa65"
+"art": "https://i.scdn.co/image/ab67616d0000b273d0d10db37e512565fbd4fa65",
+"g": "pop"
 },
 "songs|debit|assimilate": {
 "spotify": "https://open.spotify.com/track/1236C4HqaxBD0xwNgMhnVY",
-"art": "https://i.scdn.co/image/ab67616d0000b273caa01a3a7e5107aad4a9148d"
+"art": "https://i.scdn.co/image/ab67616d0000b273caa01a3a7e5107aad4a9148d",
+"g": "electronic"
 },
 "songs|dewaalitandgamelansalukat|sukattacala": {
 "spotify": "https://open.spotify.com/track/17ITkPxzjTFGpXTL3K7yvY",
@@ -3932,12 +4078,21 @@
 },
 "songs|djplead|pa700": {
 "spotify": "https://open.spotify.com/track/0SqqAF6V4ClXmpZ2LKAZLf",
-"art": "https://i.scdn.co/image/ab67616d0000b273a83e9a2ffa7a453fbbf0d8c5"
+"art": "https://i.scdn.co/image/ab67616d0000b273a83e9a2ffa7a453fbbf0d8c5",
+"g": "electronic"
+},
+"songs|djsuzy|dream": {
+"spotify": "https://open.spotify.com/track/4Xjw8z313o5PuU1qXTn4Bq",
+"art": "https://i.scdn.co/image/ab67616d0000b2732603a049a6d16445aa90eeb2"
 },
 "songs|dontoliver|e85": {
 "spotify": "https://open.spotify.com/track/3B4cjvGlPvyBLNG3AzEgkZ",
 "art": "https://i.scdn.co/image/ab67616d0000b27325c28f3c9fbdbab1a88dd619",
 "g": "hip-hop/rap"
+},
+"songs|dontoliver|vogue": {
+"spotify": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo",
+"art": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26"
 },
 "songs|drake|janicestfu": {
 "spotify": "https://open.spotify.com/track/65okMHrX31lksWRLOykgoe",
@@ -3946,7 +4101,8 @@
 },
 "songs|drycleaning|joy": {
 "spotify": "https://open.spotify.com/track/6HpSFu3gX3y9IVP2MZ8p6R",
-"art": "https://i.scdn.co/image/ab67616d0000b273d343f4e0355170f37c16704c"
+"art": "https://i.scdn.co/image/ab67616d0000b273d343f4e0355170f37c16704c",
+"g": "alternative"
 },
 "songs|duasaleh|idoido": {
 "spotify": "https://open.spotify.com/track/4ha5appG0HTTgloJvhjlnl",
@@ -3958,24 +4114,31 @@
 },
 "songs|earlsweatshirtmikeandsurfgang|leadbelly": {
 "spotify": "https://open.spotify.com/track/6hbQ0SREyPzXaB6oBVZzpe",
-"art": "https://i.scdn.co/image/ab67616d0000b2732da17f0e1d1ff1a6e9ccc424"
+"art": "https://i.scdn.co/image/ab67616d0000b2732da17f0e1d1ff1a6e9ccc424",
+"g": ""
 },
 "songs|earlsweatshirt|chali2na": {
 "spotify": "https://open.spotify.com/track/47seTvH1YSWoivVlICiGix",
-"art": "https://i.scdn.co/image/ab67616d0000b2732da17f0e1d1ff1a6e9ccc424"
+"art": "https://i.scdn.co/image/ab67616d0000b2732da17f0e1d1ff1a6e9ccc424",
+"g": ""
 },
 "songs|earlsweatshirt|leadbelly": {
 "spotify": "https://open.spotify.com/track/6hbQ0SREyPzXaB6oBVZzpe",
-"art": "https://i.scdn.co/image/ab67616d0000b2732da17f0e1d1ff1a6e9ccc424"
+"art": "https://i.scdn.co/image/ab67616d0000b2732da17f0e1d1ff1a6e9ccc424",
+"g": ""
 },
 "songs|ear|neplusultra": {
 "spotify": "https://open.spotify.com/track/3JcLs0pJ2u3ptbFDfbGxBg",
 "art": "https://i.scdn.co/image/ab67616d0000b273ff70e306fc821eefc96552c1",
 "g": "electronica"
 },
+"songs|ecco2k|aldehydesandketones": {
+"g": "electronic"
+},
 "songs|elaminusandnickleon|quelespasoamisamigos": {
 "spotify": "https://open.spotify.com/track/5m1V6BHPqQr9yNNoMfkdot",
-"art": "https://i.scdn.co/image/ab67616d0000b273aafd33a97b6e892727f7e8cc"
+"art": "https://i.scdn.co/image/ab67616d0000b273aafd33a97b6e892727f7e8cc",
+"g": "electronic"
 },
 "songs|elianaglass|onthewaydowneathomeversion": {
 "spotify": "https://open.spotify.com/track/6Wq0hIfjLMvSAdK3adpp6c",
@@ -3988,7 +4151,8 @@
 },
 "songs|ellamai|theregoesmyheart": {
 "spotify": "https://open.spotify.com/track/3UndDLgqFJQjSjX2lk7gNc",
-"art": "https://i.scdn.co/image/ab67616d0000b273ccdb62638c861d1e7ce30905"
+"art": "https://i.scdn.co/image/ab67616d0000b273ccdb62638c861d1e7ce30905",
+"g": "r&b/soul"
 },
 "songs|emmaogier|babydonthurtme": {
 "spotify": "https://open.spotify.com/track/0OQF8xlN3K5QbVzICe90G1",
@@ -3996,22 +4160,26 @@
 },
 "songs|emmaogier|rocksteadyheavymetal": {
 "spotify": "https://open.spotify.com/track/2xTxrgbbcWsyEQObLgkd3O",
-"art": "https://i.scdn.co/image/ab67616d0000b273fb285991562003a72e0e38a6"
+"art": "https://i.scdn.co/image/ab67616d0000b273fb285991562003a72e0e38a6",
+"g": ""
 },
 "songs|emylrusevjuanduquejuliana|asidericovaunoaveryveremizzz": {
 "spotify": "https://open.spotify.com/track/5Vv1JUpzsQYBQdRiRdi9EE",
-"art": "https://i.scdn.co/image/ab67616d0000b273ba250848ed94b9f0af6ba805"
+"art": "https://i.scdn.co/image/ab67616d0000b273ba250848ed94b9f0af6ba805",
+"g": ""
 },
 "songs|erikadecasier|whispers": {
 "g": "alternative"
 },
 "songs|esdeekid|rockwave": {
 "spotify": "https://open.spotify.com/track/7umWv57SsTnh1P4FFTa8bg",
-"art": "https://i.scdn.co/image/ab67616d0000b2730b9c3f8b8888c0ce5cd9ccad"
+"art": "https://i.scdn.co/image/ab67616d0000b2730b9c3f8b8888c0ce5cd9ccad",
+"g": ""
 },
 "songs|fakemink|blowthespeaker": {
 "spotify": "https://open.spotify.com/track/27P75rHB4CvezhpyTJvn18",
-"art": "https://i.scdn.co/image/ab67616d0000b273423ed6dcc25a665806ded0c0"
+"art": "https://i.scdn.co/image/ab67616d0000b273423ed6dcc25a665806ded0c0",
+"g": ""
 },
 "songs|fakemink|nightbloomingjasmine": {
 "spotify": "https://open.spotify.com/track/4WKUmjoUeYkzyoEvTbiVdW",
@@ -4019,11 +4187,17 @@
 },
 "songs|fakemink|tellmewhatyouremissing": {
 "spotify": "https://open.spotify.com/track/5Xgb6rEXZcSQuoLcoTeqe7",
-"art": "https://i.scdn.co/image/ab67616d0000b2734987b5a78ae7e264e17aa35e"
+"art": "https://i.scdn.co/image/ab67616d0000b2734987b5a78ae7e264e17aa35e",
+"g": ""
 },
 "songs|fatherjohnmisty|thepayoff": {
 "spotify": "https://open.spotify.com/track/2WIcSjSoGt78KKBnzViTdC",
-"art": "https://i.scdn.co/image/ab67616d0000b273c2fca7bee1a94bec88294556"
+"art": "https://i.scdn.co/image/ab67616d0000b273c2fca7bee1a94bec88294556",
+"g": "alternative"
+},
+"songs|fauzia|withoutme": {
+"spotify": "https://open.spotify.com/track/4MtIIJJTct7sajaYYBvFwL",
+"art": "https://i.scdn.co/image/ab67616d0000b273897930ef8a4b7aa132a04a95"
 },
 "songs|fcukers|lucky": {
 "spotify": "https://open.spotify.com/track/2zljh354j3qDj79AUyLa1t",
@@ -4032,27 +4206,33 @@
 },
 "songs|feeblelittlehorse|dior": {
 "spotify": "https://open.spotify.com/track/3qvJiQOb5Qa0jO7MdLoBp3",
-"art": "https://i.scdn.co/image/ab67616d0000b273b89878a9b4cf4b7b71625711"
+"art": "https://i.scdn.co/image/ab67616d0000b273b89878a9b4cf4b7b71625711",
+"g": "alternative"
 },
 "songs|feeblelittlehorse|dmt": {
 "spotify": "https://open.spotify.com/track/4vKQV5PL5wbzjryEOHfGhr",
-"art": "https://i.scdn.co/image/ab67616d0000b273b89878a9b4cf4b7b71625711"
+"art": "https://i.scdn.co/image/ab67616d0000b273b89878a9b4cf4b7b71625711",
+"g": "alternative"
 },
 "songs|feid|paradixe": {
 "spotify": "https://open.spotify.com/track/1SibbsD9N244CWhIL9FzjN",
-"art": "https://i.scdn.co/image/ab67616d0000b27355ab7b349735d19c43d7aea0"
+"art": "https://i.scdn.co/image/ab67616d0000b27355ab7b349735d19c43d7aea0",
+"g": "urbano latino"
 },
 "songs|felicityjlord|nilo": {
 "spotify": "https://open.spotify.com/track/4GqH5PszRupLjulsiDClMt",
-"art": "https://i.scdn.co/image/ab67616d0000b273c61fbc2929ed071b2ce743f7"
+"art": "https://i.scdn.co/image/ab67616d0000b273c61fbc2929ed071b2ce743f7",
+"g": "pop"
 },
 "songs|femcels|indiestgirlatschool": {
 "spotify": "https://open.spotify.com/track/1AchZDcnSaJIbjFPTUQOeI",
-"art": "https://i.scdn.co/image/ab67616d0000b27397ed1d722583dc82820122b5"
+"art": "https://i.scdn.co/image/ab67616d0000b27397ed1d722583dc82820122b5",
+"g": "dance"
 },
 "songs|femcels|isloseranemotionyoufeeltoo": {
 "spotify": "https://open.spotify.com/track/0CGFMWGcwZIuEPvjYdmgMd",
-"art": "https://i.scdn.co/image/ab67616d0000b27397ed1d722583dc82820122b5"
+"art": "https://i.scdn.co/image/ab67616d0000b27397ed1d722583dc82820122b5",
+"g": "dance"
 },
 "songs|fine|everythingintheshade": {
 "spotify": "https://open.spotify.com/track/7fKPeR9gklfFeYAxZeSpTK",
@@ -4061,15 +4241,22 @@
 },
 "songs|fine|sometimesirush": {
 "spotify": "https://open.spotify.com/track/6murorwflaQMzaqRKPlBtj",
-"art": "https://i.scdn.co/image/ab67616d0000b273b9726801e71a6899eb01bfac"
+"art": "https://i.scdn.co/image/ab67616d0000b273b9726801e71a6899eb01bfac",
+"g": "alternative"
 },
 "songs|fkaboursin|fromspacebetween": {
 "spotify": "https://open.spotify.com/track/4dSWbIGKqf1EUdnN0cIYcV",
-"art": "https://i.scdn.co/image/ab67616d0000b2735e410db07b552b3e2de09cb3"
+"art": "https://i.scdn.co/image/ab67616d0000b2735e410db07b552b3e2de09cb3",
+"g": "house"
 },
 "songs|florenceroad|hangingouttodry": {
 "spotify": "https://open.spotify.com/track/1GZ5KqHOdkU0cZoz1JfQo8",
-"art": "https://i.scdn.co/image/ab67616d0000b27309353130c85381670bfaa681"
+"art": "https://i.scdn.co/image/ab67616d0000b27309353130c85381670bfaa681",
+"g": "indie pop"
+},
+"songs|flo|leakit": {
+"spotify": "https://open.spotify.com/track/4dVFXgnyD7eF61QUrh1UoZ",
+"art": "https://i.scdn.co/image/ab67616d0000b273ca22a8f600a5e981d0161d8f"
 },
 "songs|fontainesdc|whereisgone": {
 "spotify": "https://open.spotify.com/track/79qjt8xBRaIZfBzthXsI4D",
@@ -4082,11 +4269,13 @@
 },
 "songs|fredagainandjamiet|lightsburndimmer": {
 "spotify": "https://open.spotify.com/track/0ABgQEAsfdvwtOyCe113lt",
-"art": "https://i.scdn.co/image/ab67616d0000b273f890bbb2cc4c116ea0c8b87a"
+"art": "https://i.scdn.co/image/ab67616d0000b273f890bbb2cc4c116ea0c8b87a",
+"g": "electronic"
 },
 "songs|friko|sevendegrees": {
 "spotify": "https://open.spotify.com/track/5n36FeqUjxHDVrl3QJoioy",
-"art": "https://i.scdn.co/image/ab67616d0000b27366eb2130827a7c52b5928d53"
+"art": "https://i.scdn.co/image/ab67616d0000b27366eb2130827a7c52b5928d53",
+"g": ""
 },
 "songs|frostchildren|satellites": {
 "spotify": "https://open.spotify.com/track/0w1z41tugZvJHNLUWUjXkD",
@@ -4095,11 +4284,18 @@
 },
 "songs|gb|adrenaline": {
 "spotify": "https://open.spotify.com/track/0wnf7nPi7Io06sM2Yss05P",
-"art": "https://i.scdn.co/image/ab67616d0000b273355fe9cfb136e988e9700650"
+"art": "https://i.scdn.co/image/ab67616d0000b273355fe9cfb136e988e9700650",
+"g": "hip-hop/rap"
 },
 "songs|gellihaha|kloudswillcarrymetosleep": {
 "spotify": "https://open.spotify.com/track/6IS0vuIX7G2IO1ivdKDe7f",
-"art": "https://i.scdn.co/image/ab67616d0000b27349e251148fc14df93f68728d"
+"art": "https://i.scdn.co/image/ab67616d0000b27349e251148fc14df93f68728d",
+"g": "electronic"
+},
+"songs|gena|circlesz": {
+"spotify": "https://open.spotify.com/track/0TWqzeAGWe1utMzN7MIJPb",
+"art": "https://i.scdn.co/image/ab67616d0000b273179298893d95ccb23535b27b",
+"g": ""
 },
 "songs|gener8ion|stormii": {
 "spotify": "https://open.spotify.com/track/0FZd4IaxB12sUTKSUUGwWq",
@@ -4129,7 +4325,8 @@
 },
 "songs|gorillaz|orangecounty": {
 "spotify": "https://open.spotify.com/track/5l4Gq3UC0dHKSExIf5xD9N",
-"art": "https://i.scdn.co/image/ab67616d0000b27349da544872f21e12c42841ab"
+"art": "https://i.scdn.co/image/ab67616d0000b27349da544872f21e12c42841ab",
+"g": "alternative"
 },
 "songs|gougeaway|figurine": {
 "spotify": "https://open.spotify.com/track/3eo9ytt9yiJRLUy85Wumnw",
@@ -4151,7 +4348,8 @@
 },
 "songs|gracieabrams|hereyoucomethereyougo": {
 "spotify": "https://open.spotify.com/track/2zUjgk6YpHn78MCzkj4R5B",
-"art": "https://i.scdn.co/image/ab67616d0000b27334d956054901fb19f4376329"
+"art": "https://i.scdn.co/image/ab67616d0000b27334d956054901fb19f4376329",
+"g": "pop"
 },
 "songs|gregfreeman|indu": {
 "spotify": "https://open.spotify.com/track/7jpHxGbTu4voy4jhv6u0CD",
@@ -4163,11 +4361,13 @@
 },
 "songs|hanastretton|asitwasbeforethis": {
 "spotify": "https://open.spotify.com/track/1ku9ecWVgxIE9Zs93A9j6Q",
-"art": "https://i.scdn.co/image/ab67616d0000b273d2290ecce53252e1baa8f964"
+"art": "https://i.scdn.co/image/ab67616d0000b273d2290ecce53252e1baa8f964",
+"g": "alternative folk"
 },
 "songs|harmonyindex|keeponcalling": {
 "spotify": "https://open.spotify.com/track/3jYJms9akNqKtGo8X0ks4d",
-"art": "https://i.scdn.co/image/ab67616d0000b27394f2e1d668bacf762c16c617"
+"art": "https://i.scdn.co/image/ab67616d0000b27394f2e1d668bacf762c16c617",
+"g": "dance"
 },
 "songs|harrystyles|aperture": {
 "spotify": "https://open.spotify.com/track/45Z3m6yazmAi4jZuW0tzW0",
@@ -4176,15 +4376,22 @@
 },
 "songs|harrystyles|season2weightloss": {
 "spotify": "https://open.spotify.com/track/6GteP2UCnpHRWSZTL63QHe",
-"art": "https://i.scdn.co/image/ab67616d0000b27374959140f550b11049c18a38"
+"art": "https://i.scdn.co/image/ab67616d0000b27374959140f550b11049c18a38",
+"g": "pop"
 },
 "songs|haruomihosono|sincerely": {
 "spotify": "https://open.spotify.com/track/6nz7At42lKq9HQSyUm1C79",
-"art": "https://i.scdn.co/image/ab67616d0000b2733af48613b19da7eb6758d587"
+"art": "https://i.scdn.co/image/ab67616d0000b2733af48613b19da7eb6758d587",
+"g": "alternative"
+},
+"songs|hauteandfreddy|dancethepainaway": {
+"spotify": "https://open.spotify.com/track/2CDWWw0WuhGbWhTD348n8a",
+"art": "https://i.scdn.co/image/ab67616d0000b273528f41b9db60ce18ba04f252"
 },
 "songs|hauteandfreddy|femmehysteria": {
 "spotify": "https://open.spotify.com/track/2g8y30PtQ3jO7fR4wKQaOU",
-"art": "https://i.scdn.co/image/ab67616d0000b273528f41b9db60ce18ba04f252"
+"art": "https://i.scdn.co/image/ab67616d0000b273528f41b9db60ce18ba04f252",
+"g": "alternative"
 },
 "songs|heavee|mainframe": {
 "spotify": "https://open.spotify.com/track/5iKuxUjA40IximmeyzUN3h",
@@ -4192,7 +4399,8 @@
 },
 "songs|heavensouls|modelhousing": {
 "spotify": "https://open.spotify.com/track/4usbBhquJcVo3pnlr0MrDS",
-"art": "https://i.scdn.co/image/ab67616d0000b2733b2d8f7b7bfbec80992e39de"
+"art": "https://i.scdn.co/image/ab67616d0000b2733b2d8f7b7bfbec80992e39de",
+"g": "idm/experimental"
 },
 "songs|heladotropical|sensacion": {
 "spotify": "https://open.spotify.com/track/1G6uFYC8vDqwPE8892zrjc",
@@ -4200,15 +4408,18 @@
 },
 "songs|hollyhumberstone|tolovesomebody": {
 "spotify": "https://open.spotify.com/track/4qpOmcLuLFjaSvmbQIq4ft",
-"art": "https://i.scdn.co/image/ab67616d0000b2731f5858d030d755897f007d1c"
+"art": "https://i.scdn.co/image/ab67616d0000b2731f5858d030d755897f007d1c",
+"g": "alternative"
 },
 "songs|horselords|brainofthefirm": {
 "spotify": "https://open.spotify.com/track/0DHt1bMH83gSBStd1aNj36",
-"art": "https://i.scdn.co/image/ab67616d0000b27323570e26e0127a674bd6b14a"
+"art": "https://i.scdn.co/image/ab67616d0000b27323570e26e0127a674bd6b14a",
+"g": "prog-rock/art rock"
 },
 "songs|horselords|demandtobetakentoheavenalive": {
 "spotify": "https://open.spotify.com/track/2ZEtjHn5SfMpx6FWX8p2Se",
-"art": "https://i.scdn.co/image/ab67616d0000b27323570e26e0127a674bd6b14a"
+"art": "https://i.scdn.co/image/ab67616d0000b27323570e26e0127a674bd6b14a",
+"g": "prog-rock/art rock"
 },
 "songs|hulder|viewfromnemeton": {
 "spotify": "https://open.spotify.com/track/6ZVBA3QSHL8ThDIOlZIacn",
@@ -4225,7 +4436,8 @@
 },
 "songs|inji|brightideas": {
 "spotify": "https://open.spotify.com/track/4whVtTnaIfNEvG8eKSEVxB",
-"art": "https://i.scdn.co/image/ab67616d0000b27385a72fff3be98ca0624de760"
+"art": "https://i.scdn.co/image/ab67616d0000b27385a72fff3be98ca0624de760",
+"g": ""
 },
 "songs|isaiahuron|maggie": {
 "spotify": "https://open.spotify.com/track/2b6o3jzIhpH5sWFxrsa0x5",
@@ -4233,15 +4445,23 @@
 },
 "songs|jackwhite|godandthebrokenribs": {
 "spotify": "https://open.spotify.com/track/3wnBqgXscin5xmRqq7trIP",
-"art": "https://i.scdn.co/image/ab67616d0000b2739ac6288d467ebcf60f8fb129"
+"art": "https://i.scdn.co/image/ab67616d0000b2739ac6288d467ebcf60f8fb129",
+"g": "rock"
 },
 "songs|jaestephens|expensiveanddifficult": {
 "spotify": "https://open.spotify.com/track/5M2AlK2QmQEgWbtGjj0epX",
-"art": "https://i.scdn.co/image/ab67616d0000b273072fb1519c99852c1e61c29a"
+"art": "https://i.scdn.co/image/ab67616d0000b273072fb1519c99852c1e61c29a",
+"g": "pop"
 },
 "songs|jakubjoseforlinski|nontamoperilciel": {
 "spotify": "https://open.spotify.com/track/0yjQzvPh6RSoc68UAK6BSp",
-"art": "https://i.scdn.co/image/ab67616d0000b273a65e0cf45d681eda4dff8599"
+"art": "https://i.scdn.co/image/ab67616d0000b273a65e0cf45d681eda4dff8599",
+"g": ""
+},
+"songs|jamesblake|doesntjusthappen": {
+"spotify": "https://open.spotify.com/track/2NI8EpPOnrRQhNs81tAAoe",
+"art": "https://i.scdn.co/image/ab67616d0000b273884dd01508605dca727d8993",
+"g": "alternative"
 },
 "songs|jesswilliamson|goodbyetoallthat": {
 "spotify": "https://open.spotify.com/track/7rvykT4YaOkRwCg0ciXvtJ",
@@ -4253,15 +4473,27 @@
 },
 "songs|jesswilliamson|thegemandmineralshow": {
 "spotify": "https://open.spotify.com/track/0iVjSRBup4QDh4lLUH40Ib",
-"art": "https://i.scdn.co/image/ab67616d0000b27316554b313159ddc71db1bdc1"
+"art": "https://i.scdn.co/image/ab67616d0000b27316554b313159ddc71db1bdc1",
+"g": "alternative"
+},
+"songs|jillscott|me4": {
+"spotify": "https://open.spotify.com/track/3qgi6f6NzlTBznA7oHHazn",
+"art": "https://i.scdn.co/image/ab67616d0000b2737096302e941475f3e2649fc2",
+"g": "r&b/soul"
 },
 "songs|jimlegxacy|idkidk": {
 "spotify": "https://open.spotify.com/track/3CZ0ba4RIVdv40FbjHpOEA",
 "art": "https://i.scdn.co/image/ab67616d0000b2737494797b5555c45d84f8eda6"
 },
+"songs|johnglacier|bondgirl": {
+"spotify": "https://open.spotify.com/track/0t4r8UtTpyhTHflgKoyRsZ",
+"art": "https://i.scdn.co/image/ab67616d0000b273a5332e86ab4be006e49a1eea",
+"g": "hip-hop/rap"
+},
 "songs|johnnyblueskies|dontletgo": {
 "spotify": "https://open.spotify.com/track/5Bb3bQz7BCG01HiTzx5mU5",
-"art": "https://i.scdn.co/image/ab67616d0000b27393fc0d07a15d2a4e8c5c9647"
+"art": "https://i.scdn.co/image/ab67616d0000b27393fc0d07a15d2a4e8c5c9647",
+"g": "rock"
 },
 "songs|joycewrice|wishiknew": {
 "spotify": "https://open.spotify.com/track/63CcTfHILsttIHnUjUUbv2",
@@ -4269,7 +4501,8 @@
 },
 "songs|jtfoley|pindrop": {
 "spotify": "https://open.spotify.com/track/76PpLB394PWwDmg06lOa6u",
-"art": "https://i.scdn.co/image/ab67616d0000b273e0e96eed4cf089e639f7b167"
+"art": "https://i.scdn.co/image/ab67616d0000b273e0e96eed4cf089e639f7b167",
+"g": ""
 },
 "songs|jt|numb": {
 "spotify": "https://open.spotify.com/track/2GeHPJJYtU5ABDo0bS0Jou",
@@ -4277,7 +4510,8 @@
 },
 "songs|judeline|lafalda": {
 "spotify": "https://open.spotify.com/track/3RskBcs0Iu92bHl4KmRryd",
-"art": "https://i.scdn.co/image/ab67616d0000b2732519eb3d852c50b8a7891b92"
+"art": "https://i.scdn.co/image/ab67616d0000b2732519eb3d852c50b8a7891b92",
+"g": "urbano latino"
 },
 "songs|julienbaker|hound": {
 "spotify": "https://open.spotify.com/track/5iBrFAs9no7GJJmKtIUrUr",
@@ -4291,11 +4525,13 @@
 },
 "songs|justice|flowerinahurricane": {
 "spotify": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
-"art": "https://i.scdn.co/image/ab67616d0000b2734c4af9f49f2c276dca687ced"
+"art": "https://i.scdn.co/image/ab67616d0000b2734c4af9f49f2c276dca687ced",
+"g": "alternative"
 },
 "songs|justineskye|heartattack": {
 "spotify": "https://open.spotify.com/track/4Q63gQ3yLIUIGMSt4BYghb",
-"art": "https://i.scdn.co/image/ab67616d0000b2735d91d45089873d41e5b1b2ff"
+"art": "https://i.scdn.co/image/ab67616d0000b2735d91d45089873d41e5b1b2ff",
+"g": "dance"
 },
 "songs|kaceymusgraves|dryspell": {
 "spotify": "https://open.spotify.com/track/5rS4oyksANQJJeUgTNld5b",
@@ -4316,10 +4552,20 @@
 "art": "https://i.scdn.co/image/ab67616d0000b27315c00fa655da7d2b186a470c",
 "g": "r&b/soul"
 },
+"songs|kelela|linknb": {
+"spotify": "https://open.spotify.com/track/1J3tjMAfIQFrSBHApTA3R4",
+"art": "https://i.scdn.co/image/ab67616d0000b27315c00fa655da7d2b186a470c",
+"g": "r&b/soul"
+},
 "songs|kelela|thebridge": {
 "spotify": "https://open.spotify.com/track/1PpODh3GDSFoG7EGOekVu2",
 "art": "https://i.scdn.co/image/ab67616d0000b27315c00fa655da7d2b186a470c",
 "g": "r&b/soul"
+},
+"songs|keo|thatsme": {
+"spotify": "https://open.spotify.com/track/1XIDsouIrqlQyNnBvK7cWY",
+"art": "https://i.scdn.co/image/ab67616d0000b27324d030449f4a0556531f7696",
+"g": "alternative"
 },
 "songs|kevinmorby|javelin": {
 "spotify": "https://open.spotify.com/track/66GKPLUMYSsSWirLHvEr0q",
@@ -4331,7 +4577,8 @@
 },
 "songs|kimgordon|nottoday": {
 "spotify": "https://open.spotify.com/track/37HVCXVernYKmkS6YiIHFZ",
-"art": "https://i.scdn.co/image/ab67616d0000b273f438a9db06b3c200e730feb6"
+"art": "https://i.scdn.co/image/ab67616d0000b273f438a9db06b3c200e730feb6",
+"g": "alternative"
 },
 "songs|kimpetras|brutalist": {
 "spotify": "https://open.spotify.com/track/3lE4ZuXxXKddwOZHsvTSsQ",
@@ -4345,11 +4592,13 @@
 },
 "songs|kllhhr|skin": {
 "spotify": "https://open.spotify.com/track/1EBf1smiS0NphUDjJ5JLpN",
-"art": "https://i.scdn.co/image/ab67616d0000b273076bea639878807a22c76e9a"
+"art": "https://i.scdn.co/image/ab67616d0000b273076bea639878807a22c76e9a",
+"g": ""
 },
 "songs|ksuuvi|shakenbake": {
 "spotify": "https://open.spotify.com/track/4u6hJj8IVs7HLMWxAXwgr0",
-"art": "https://i.scdn.co/image/ab67616d0000b27363f38840df9c9098f0d0c082"
+"art": "https://i.scdn.co/image/ab67616d0000b27363f38840df9c9098f0d0c082",
+"g": ""
 },
 "songs|kurtvile|chancetobleed": {
 "spotify": "https://open.spotify.com/track/562yKTMPiyCsZrzjXzUzSF",
@@ -4358,11 +4607,13 @@
 },
 "songs|kuru|prayfor": {
 "spotify": "https://open.spotify.com/track/1ySxrjvgjDmV9gWTNRklpK",
-"art": "https://i.scdn.co/image/ab67616d0000b273858d1a7c08f66e43a7c12e63"
+"art": "https://i.scdn.co/image/ab67616d0000b273858d1a7c08f66e43a7c12e63",
+"g": "hip-hop/rap"
 },
 "songs|kwata|giveyouspace": {
 "spotify": "https://open.spotify.com/track/33AJHlIRsWH1QPa1bEaAeE",
-"art": "https://i.scdn.co/image/ab67616d0000b273457907cbed3d7d46602be0a6"
+"art": "https://i.scdn.co/image/ab67616d0000b273457907cbed3d7d46602be0a6",
+"g": "dance"
 },
 "songs|lambrinigirls|cultofcelebrity": {
 "spotify": "https://open.spotify.com/track/2ptN3AC6mPNdtLrJaeOEQV",
@@ -4373,13 +4624,20 @@
 "art": "https://i.scdn.co/image/ab67616d0000b2735137f42d1cbb2a831d56ff3f",
 "g": "country"
 },
+"songs|lancer|ifihurtmyself": {
+"spotify": "https://open.spotify.com/track/0rK36qiyRaswqvJFYkkgxq",
+"art": "https://i.scdn.co/image/ab67616d0000b2733ebbb3239b38da2ebe7a1681",
+"g": "alternative"
+},
 "songs|latinmafia|departamento": {
 "spotify": "https://open.spotify.com/track/7bFKJ91RTq6wcZJMK1LQRa",
-"art": "https://i.scdn.co/image/ab67616d0000b27353aacb3099fbd3f03f88d6f9"
+"art": "https://i.scdn.co/image/ab67616d0000b27353aacb3099fbd3f03f88d6f9",
+"g": "alternative"
 },
 "songs|lexwalton|usafagnation": {
 "spotify": "https://open.spotify.com/track/1WFU3fLsRTkzZ54K18vAZS",
-"art": "https://i.scdn.co/image/ab67616d0000b273ebca125e12390615f8a725ac"
+"art": "https://i.scdn.co/image/ab67616d0000b273ebca125e12390615f8a725ac",
+"g": ""
 },
 "songs|lightris|updown": {
 "spotify": "https://open.spotify.com/track/0YSdOfDlW82BI8CYYyDaCI",
@@ -4387,6 +4645,11 @@
 },
 "songs|liim|1980": {
 "spotify": "https://open.spotify.com/track/1s6lWvxDCuTEnW1JmFUbsN",
+"art": "https://i.scdn.co/image/ab67616d0000b2730b580a983bb5a53fbf95e5f6",
+"g": "hip-hop/rap"
+},
+"songs|liim|islovingreallybad": {
+"spotify": "https://open.spotify.com/track/2YNJdUAI8edzdT4AQhbKp3",
 "art": "https://i.scdn.co/image/ab67616d0000b2730b580a983bb5a53fbf95e5f6"
 },
 "songs|liim|rippeace": {
@@ -4396,7 +4659,8 @@
 },
 "songs|lilbaby|deadfresh": {
 "spotify": "https://open.spotify.com/track/5ZAMlvo6ZUjVRZOGu2bJib",
-"art": "https://i.scdn.co/image/ab67616d0000b27399f0c412a5d80626ae972cf4"
+"art": "https://i.scdn.co/image/ab67616d0000b27399f0c412a5d80626ae972cf4",
+"g": "hip-hop/rap"
 },
 "songs|lilykonigsberg|freebyrd": {
 "spotify": "https://open.spotify.com/track/1C5r6FyruvhxF41d3VGKAg",
@@ -4404,15 +4668,18 @@
 },
 "songs|lilyseabird|electionday": {
 "spotify": "https://open.spotify.com/track/4uvanSNfNlCdryYPm3DZWs",
-"art": "https://i.scdn.co/image/ab67616d0000b2739547a1322daa7592a0cb1681"
+"art": "https://i.scdn.co/image/ab67616d0000b2739547a1322daa7592a0cb1681",
+"g": "rock"
 },
 "songs|lindalindas|closer": {
 "spotify": "https://open.spotify.com/track/4u5LrvPErtSxQvTILp0Aol",
-"art": "https://i.scdn.co/image/ab67616d0000b27310fb1010838a88051010df10"
+"art": "https://i.scdn.co/image/ab67616d0000b27310fb1010838a88051010df10",
+"g": "alternative"
 },
 "songs|lizzymcalpine|acarwashandanewpairofpants": {
 "spotify": "https://open.spotify.com/track/2YgS9Lstqqrr8mo1KH2amW",
-"art": "https://i.scdn.co/image/ab67616d0000b2732530375a57729aea52060137"
+"art": "https://i.scdn.co/image/ab67616d0000b2732530375a57729aea52060137",
+"g": "alternative"
 },
 "songs|losthuthanaka|qutacapokullawada": {
 "g": ""
@@ -4422,14 +4689,18 @@
 "art": "https://i.scdn.co/image/ab67616d0000b2739ea5a26ce4370090fc6698f4",
 "g": "indie rock"
 },
-"songs|lucaolivotto|theequalizeroriginalmix": {},
+"songs|lucaolivotto|theequalizeroriginalmix": {
+"g": "house"
+},
 "songs|lucyliyou|crisisidentity": {
 "spotify": "https://open.spotify.com/track/4ja2C0SOldUD70fiTAhmwB",
-"art": "https://i.scdn.co/image/ab67616d0000b273bc14b2998d26f6c1f6634bde"
+"art": "https://i.scdn.co/image/ab67616d0000b273bc14b2998d26f6c1f6634bde",
+"g": "electronic"
 },
 "songs|luracks|jumpinthecrowd": {
 "spotify": "https://open.spotify.com/track/2tMmuaYobBYS4wuYjQuIG1",
-"art": "https://i.scdn.co/image/ab67616d0000b2735135b65cf5d5979dbdc22ecf"
+"art": "https://i.scdn.co/image/ab67616d0000b2735135b65cf5d5979dbdc22ecf",
+"g": ""
 },
 "songs|mackeeper|holymoses": {
 "spotify": "https://open.spotify.com/track/0F0rixNVdD8gRVkxOxQBUV",
@@ -4446,24 +4717,29 @@
 },
 "songs|manwomanchainsaw|nosedive": {
 "spotify": "https://open.spotify.com/track/13Zz75ZnMXnfBGTMHf9E5s",
-"art": "https://i.scdn.co/image/ab67616d0000b273e48828f86517135389d53ffb"
+"art": "https://i.scdn.co/image/ab67616d0000b273e48828f86517135389d53ffb",
+"g": "alternative"
 },
 "songs|marinaherlop|vasvolant": {
 "spotify": "https://open.spotify.com/track/21Kitw7DXM58ZcinFbTqpq",
-"art": "https://i.scdn.co/image/ab67616d0000b2738c83d8f230414d764b19ac92"
+"art": "https://i.scdn.co/image/ab67616d0000b2738c83d8f230414d764b19ac92",
+"g": "electronic"
 },
 "songs|maryinthejunkyard|blood": {
 "spotify": "https://open.spotify.com/track/5qKD8WTc5qIZW96rIcgzXE",
-"art": "https://i.scdn.co/image/ab67616d0000b2737642addd573054269cb9a577"
+"art": "https://i.scdn.co/image/ab67616d0000b2737642addd573054269cb9a577",
+"g": "alternative"
 },
 "songs|massiveattackandtomwaits|bootsontheground": {},
 "songs|mastodon|yourghostagain": {
 "spotify": "https://open.spotify.com/track/0QPNizbrSaI72kjEONXx9E",
-"art": "https://i.scdn.co/image/ab67616d0000b273a90be43a44bddd383672b345"
+"art": "https://i.scdn.co/image/ab67616d0000b273a90be43a44bddd383672b345",
+"g": "metal"
 },
 "songs|measagirl|idontknowwhyisaidthat": {
 "spotify": "https://open.spotify.com/track/0sGgseWHrfxZsCSLZ1YjtZ",
-"art": "https://i.scdn.co/image/ab67616d0000b2732374ee747dde1965373b42ce"
+"art": "https://i.scdn.co/image/ab67616d0000b2732374ee747dde1965373b42ce",
+"g": "pop"
 },
 "songs|mediumbuild|inmygut": {
 "spotify": "https://open.spotify.com/track/4uQa3cPFkMhrFDOUym4Zwh",
@@ -4471,7 +4747,8 @@
 },
 "songs|mediumbuild|itsnoteasyfallinginlove": {
 "spotify": "https://open.spotify.com/track/0C9GRYGgChsl5aHBxSEJoX",
-"art": "https://i.scdn.co/image/ab67616d0000b27374fafb84589a0c6d55ec6264"
+"art": "https://i.scdn.co/image/ab67616d0000b27374fafb84589a0c6d55ec6264",
+"g": "alternative"
 },
 "songs|miimiikds|6oclock": {
 "spotify": "https://open.spotify.com/track/7gt68ukLRTbKf9RXA3dKcP",
@@ -4480,11 +4757,13 @@
 },
 "songs|mitski|fireproof": {
 "spotify": "https://open.spotify.com/track/5zIK1hBFlopgt6hZHfuTon",
-"art": "https://i.scdn.co/image/ab67616d0000b2736c8064f2e044745bcc352983"
+"art": "https://i.scdn.co/image/ab67616d0000b2736c8064f2e044745bcc352983",
+"g": "alternative"
 },
 "songs|mitski|illchangeforyou": {
 "spotify": "https://open.spotify.com/track/0MRooJn2J6iXQnzFdFSpRR",
-"art": "https://i.scdn.co/image/ab67616d0000b273be1cdc30c83c5822adac15a9"
+"art": "https://i.scdn.co/image/ab67616d0000b273be1cdc30c83c5822adac15a9",
+"g": "alternative"
 },
 "songs|monlaferte|noleregalestucorazon": {
 "spotify": "https://open.spotify.com/track/6HgIaxulZol3zqhy1lvCMe",
@@ -4493,11 +4772,13 @@
 },
 "songs|muna|itgetssohot": {
 "spotify": "https://open.spotify.com/track/7gaAXsjeXLtaRJPm1QvdKA",
-"art": "https://i.scdn.co/image/ab67616d0000b2739db5c80354d45ef87ae5bfd3"
+"art": "https://i.scdn.co/image/ab67616d0000b2739db5c80354d45ef87ae5bfd3",
+"g": "alternative"
 },
 "songs|muna|sowhat": {
 "spotify": "https://open.spotify.com/track/1JLOoLimYd0O1KSyBxdAGw",
-"art": "https://i.scdn.co/image/ab67616d0000b2739db5c80354d45ef87ae5bfd3"
+"art": "https://i.scdn.co/image/ab67616d0000b2739db5c80354d45ef87ae5bfd3",
+"g": "alternative"
 },
 "songs|mynewbandbelieve|lovestory": {
 "spotify": "https://open.spotify.com/track/6NZzRwgpQAuKWy8N9OdZpY",
@@ -4511,11 +4792,23 @@
 },
 "songs|naomiscott|hellbent": {
 "spotify": "https://open.spotify.com/track/3l5hwYMk2tR4p50D4QyvZI",
-"art": "https://i.scdn.co/image/ab67616d0000b27312781cf544d17898c15958bd"
+"art": "https://i.scdn.co/image/ab67616d0000b27312781cf544d17898c15958bd",
+"g": "pop"
+},
+"songs|natanya|candyland": {
+"spotify": "https://open.spotify.com/track/0pns0KC4Y67HNy9ZiTCBpw",
+"art": "https://i.scdn.co/image/ab67616d0000b273c76aedb94a9e8201c8f6d863",
+"g": "pop"
 },
 "songs|natanya|dontask": {
 "spotify": "https://open.spotify.com/track/6s3rJYgtq1YL5qS0nQcWhq",
-"art": "https://i.scdn.co/image/ab67616d0000b273c76aedb94a9e8201c8f6d863"
+"art": "https://i.scdn.co/image/ab67616d0000b273c76aedb94a9e8201c8f6d863",
+"g": "pop"
+},
+"songs|navyblue|belladonna": {
+"spotify": "https://open.spotify.com/track/1ielrdn4NJvJPYcKSaSW1z",
+"art": "https://i.scdn.co/image/ab67616d0000b2738eb803b474f2c5deb928ab00",
+"g": ""
 },
 "songs|nettspend|parishilton": {
 "spotify": "https://open.spotify.com/track/2mh2dmPfKLBuh50eyy5jry",
@@ -4523,15 +4816,18 @@
 },
 "songs|nickhakim|realherenow": {
 "spotify": "https://open.spotify.com/track/4sUUqLfVKhX3DGnT1CyFHI",
-"art": "https://i.scdn.co/image/ab67616d0000b27341739711a6214e12572f7e41"
+"art": "https://i.scdn.co/image/ab67616d0000b27341739711a6214e12572f7e41",
+"g": "r&b/soul"
 },
 "songs|nigmatum|pitilessmechanism": {
 "spotify": "https://open.spotify.com/track/2rJ8ItZCjq79wpxjEMclgw",
-"art": "https://i.scdn.co/image/ab67616d0000b273e76d37cda807a75be5083f07"
+"art": "https://i.scdn.co/image/ab67616d0000b273e76d37cda807a75be5083f07",
+"g": "death metal/black metal"
 },
 "songs|nikorubio|tokyo": {
 "spotify": "https://open.spotify.com/track/4dIYdBeZRIG0m1YDcbQRUO",
-"art": "https://i.scdn.co/image/ab67616d0000b273e95b8dd89f0a9e52bfe39f96"
+"art": "https://i.scdn.co/image/ab67616d0000b273e95b8dd89f0a9e52bfe39f96",
+"g": "pop"
 },
 "songs|ninajirachiporterrobinson|wannacry": {
 "spotify": "https://open.spotify.com/track/7JW8FRWVCOQDs40IjEXdPi",
@@ -4539,7 +4835,8 @@
 },
 "songs|ninopaid|cupfullofpain": {
 "spotify": "https://open.spotify.com/track/4NfOvgLHgUKcQPKCpDW8uW",
-"art": "https://i.scdn.co/image/ab67616d0000b273ea4a1c819fdabff02a448353"
+"art": "https://i.scdn.co/image/ab67616d0000b273ea4a1c819fdabff02a448353",
+"g": ""
 },
 "songs|nirostasteel|bosstrixbennyssong": {
 "spotify": "https://open.spotify.com/track/2P8CNrkpifFsc1LYjGXE3w",
@@ -4555,9 +4852,15 @@
 "art": "https://i.scdn.co/image/ab67616d0000b273a47374027a9f559917ba66ba",
 "g": "alternative"
 },
+"songs|nomi|sweettalk": {
+"spotify": "https://open.spotify.com/track/33LW8SnVxNQv6i77CGFQtz",
+"art": "https://i.scdn.co/image/ab67616d0000b27301e189b0425446b855a65bf7",
+"g": "pop"
+},
 "songs|oliviarodrigo|begged": {
 "spotify": "https://open.spotify.com/track/3BnMfPPWs59CVfcQ8CcdfR",
-"art": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46"
+"art": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46",
+"g": "pop"
 },
 "songs|oliviarodrigo|dropdead": {
 "spotify": "https://open.spotify.com/track/0yO9QD2Ga7eUzqnNYsSSPo",
@@ -4575,7 +4878,8 @@
 },
 "songs|oliviarodrigo|stupidsong": {
 "spotify": "https://open.spotify.com/track/4LfCY65LvojKjWEnU7fNN4",
-"art": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46"
+"art": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46",
+"g": "pop"
 },
 "songs|oliviarodrigo|thecure": {
 "spotify": "https://open.spotify.com/track/55pBIZO1cqoldeqpp5WR7H",
@@ -4593,7 +4897,8 @@
 },
 "songs|phoebebridgers|bobby": {
 "spotify": "https://open.spotify.com/track/6TSHGfV9E66qCNu4UP6xZu",
-"art": "https://i.scdn.co/image/ab67616d0000b27325a647ace83ba32770ab5d0f"
+"art": "https://i.scdn.co/image/ab67616d0000b27325a647ace83ba32770ab5d0f",
+"g": "alternative"
 },
 "songs|phoebebridgers|icantwait": {
 "spotify": "https://open.spotify.com/track/5s50vIGQHK8FG8LfSdHC5q",
@@ -4602,7 +4907,8 @@
 },
 "songs|phoebebridgers|lostboys": {
 "spotify": "https://open.spotify.com/track/2Rbkkd9pKlLtBOhsp5NmSI",
-"art": "https://i.scdn.co/image/ab67616d0000b2737d2d1eb695b8384b81bacb9d"
+"art": "https://i.scdn.co/image/ab67616d0000b2737d2d1eb695b8384b81bacb9d",
+"g": "alternative"
 },
 "songs|phoebebridgers|thegovernorswaltz": {
 "spotify": "https://open.spotify.com/track/2hAQCoAswuQ643VhIuRC2p",
@@ -4621,7 +4927,8 @@
 },
 "songs|porchlight|shutout": {
 "spotify": "https://open.spotify.com/track/5zGTcOcS7yjmJlZi47XiGU",
-"art": "https://i.scdn.co/image/ab67616d0000b273b6dd5bf8a0535965ee417a0c"
+"art": "https://i.scdn.co/image/ab67616d0000b273b6dd5bf8a0535965ee417a0c",
+"g": "rock"
 },
 "songs|portraitsoftracy|caughtinajam": {
 "spotify": "https://open.spotify.com/track/67aVjLV3z4QqlXMBrGoOOJ",
@@ -4634,7 +4941,8 @@
 },
 "songs|pz|havana": {
 "spotify": "https://open.spotify.com/track/3WVJfN1JmGewlDXGkQf0I4",
-"art": "https://i.scdn.co/image/ab67616d0000b27357bbd7d01640d557ebfce6e5"
+"art": "https://i.scdn.co/image/ab67616d0000b27357bbd7d01640d557ebfce6e5",
+"g": ""
 },
 "songs|quietlight|berlin": {
 "spotify": "https://open.spotify.com/track/7Ei6t0vqP6QsuEEok9oxZJ",
@@ -4643,31 +4951,38 @@
 },
 "songs|quietlight|selftape": {
 "spotify": "https://open.spotify.com/track/0wjb5CtmUSKxU4m4SOmqnR",
-"art": "https://i.scdn.co/image/ab67616d0000b273f4dce28b1c871707478538ba"
+"art": "https://i.scdn.co/image/ab67616d0000b273f4dce28b1c871707478538ba",
+"g": "pop"
 },
 "songs|rachelchinouriri|onesongawayfromcrying": {
 "spotify": "https://open.spotify.com/track/7E8rNzgr0EmLgH0Vx6jcGH",
-"art": "https://i.scdn.co/image/ab67616d0000b273b68a7b6622190ee15c0b7873"
+"art": "https://i.scdn.co/image/ab67616d0000b273b68a7b6622190ee15c0b7873",
+"g": "alternative"
 },
 "songs|radiepeat|willowgarden": {
 "spotify": "https://open.spotify.com/track/1O3UVNn8D1SdakSk468n5G",
-"art": "https://i.scdn.co/image/ab67616d0000b2734dc8635183ee4689d3b431d4"
+"art": "https://i.scdn.co/image/ab67616d0000b2734dc8635183ee4689d3b431d4",
+"g": "alternative"
 },
 "songs|ravynlenae|bobby": {
 "spotify": "https://open.spotify.com/track/1XtcVaelEjLMK7bELfa7kQ",
-"art": "https://i.scdn.co/image/ab67616d0000b2733ab7676f57b866dd4bb04805"
+"art": "https://i.scdn.co/image/ab67616d0000b2733ab7676f57b866dd4bb04805",
+"g": "pop"
 },
 "songs|ravynlenae|potential": {
 "spotify": "https://open.spotify.com/track/5rcgexKMuDQeb8SSbR2y12",
-"art": "https://i.scdn.co/image/ab67616d0000b2733ab7676f57b866dd4bb04805"
+"art": "https://i.scdn.co/image/ab67616d0000b2733ab7676f57b866dd4bb04805",
+"g": "r&b/soul"
 },
 "songs|raye|clickclacksymphony": {
 "spotify": "https://open.spotify.com/track/5PspYmmQ8nKESNTcBY2LlX",
-"art": "https://i.scdn.co/image/ab67616d0000b273c35881d2aa600c3d1a08dfbb"
+"art": "https://i.scdn.co/image/ab67616d0000b273c35881d2aa600c3d1a08dfbb",
+"g": "pop"
 },
 "songs|remiwolf|bottle": {
 "spotify": "https://open.spotify.com/track/6RE9jLqeJftjRXERFYOK9E",
-"art": "https://i.scdn.co/image/ab67616d0000b2735a04323aeadf6c610d848f5a"
+"art": "https://i.scdn.co/image/ab67616d0000b2735a04323aeadf6c610d848f5a",
+"g": ""
 },
 "songs|remiwolf|champagne": {
 "spotify": "https://open.spotify.com/track/0Rxs96nQeboThWCNzP4H0c",
@@ -4676,15 +4991,18 @@
 },
 "songs|ricardovillalobosandgoatjp|orinricardovillalobosvariation": {
 "spotify": "https://open.spotify.com/track/2cWgGX6nkXCCaO2wg13sq1",
-"art": "https://i.scdn.co/image/ab67616d0000b2735952b3dd926259b4344d6c64"
+"art": "https://i.scdn.co/image/ab67616d0000b2735952b3dd926259b4344d6c64",
+"g": "electronic"
 },
 "songs|ripmagic|screwdark": {
 "spotify": "https://open.spotify.com/track/14D2eYFA0Nigghkhnc5Xsl",
-"art": "https://i.scdn.co/image/ab67616d0000b27327dc1260a1b6682306473476"
+"art": "https://i.scdn.co/image/ab67616d0000b27327dc1260a1b6682306473476",
+"g": "alternative"
 },
 "songs|robyn|sexistential": {
 "spotify": "https://open.spotify.com/track/2UfXaLBHektuW22kD2HKZF",
-"art": "https://i.scdn.co/image/ab67616d0000b27395462e3fa8aca9db0fdd8c19"
+"art": "https://i.scdn.co/image/ab67616d0000b27395462e3fa8aca9db0fdd8c19",
+"g": "pop"
 },
 "songs|robyn|talktome": {
 "spotify": "https://open.spotify.com/track/58bQU5JRk0sBMUMdRy7sjk",
@@ -4701,15 +5019,23 @@
 },
 "songs|rosegray|clubtoyourarms": {
 "spotify": "https://open.spotify.com/track/2LZx0kkWq9wnxpFYBzhaIZ",
-"art": "https://i.scdn.co/image/ab67616d0000b273f8ffcf88dd3a12787697a7dc"
+"art": "https://i.scdn.co/image/ab67616d0000b273f8ffcf88dd3a12787697a7dc",
+"g": "pop"
 },
 "songs|ruthgarbus|ithinkimreadynow": {
 "spotify": "https://open.spotify.com/track/7gfQLX2KvnLP4LHnuW1hWi",
-"art": "https://i.scdn.co/image/ab67616d0000b27310ac405d49068e5fa1db7d1f"
+"art": "https://i.scdn.co/image/ab67616d0000b27310ac405d49068e5fa1db7d1f",
+"g": ""
+},
+"songs|ryanbeatty|delancey": {
+"spotify": "https://open.spotify.com/track/6bq0D6FrO8aRKonl0FFYT8",
+"art": "https://i.scdn.co/image/ab67616d0000b2734d0045f25c5e6da7ad67f94e",
+"g": "pop"
 },
 "songs|ryanbeatty|secretlanguage": {
 "spotify": "https://open.spotify.com/track/2ATWSTxqUGUfqsQD4LIYPB",
-"art": "https://i.scdn.co/image/ab67616d0000b2734d0045f25c5e6da7ad67f94e"
+"art": "https://i.scdn.co/image/ab67616d0000b2734d0045f25c5e6da7ad67f94e",
+"g": "pop"
 },
 "songs|rylorodriguez|lowtopvanz": {
 "spotify": "https://open.spotify.com/track/384mFYERldsNdnpf4ehd7m",
@@ -4718,7 +5044,8 @@
 },
 "songs|saynow|hotandtalking": {
 "spotify": "https://open.spotify.com/track/2P9AVxACR93BZDs3l79cfl",
-"art": "https://i.scdn.co/image/ab67616d0000b273374c61b2c7776a61535e2e98"
+"art": "https://i.scdn.co/image/ab67616d0000b273374c61b2c7776a61535e2e98",
+"g": "pop"
 },
 "songs|saynow|metmymatch": {
 "spotify": "https://open.spotify.com/track/6DgMjSTiKodctEfV68Azlf",
@@ -4729,14 +5056,23 @@
 "art": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
 "g": "pop"
 },
-"songs|shearling|yourreward": {},
+"songs|shearling|yourreward": {
+"g": "alternative"
+},
 "songs|shygirl|mantra": {
 "spotify": "https://open.spotify.com/track/2C03kn5yuBbreti2ZcO1og",
-"art": "https://i.scdn.co/image/ab67616d0000b273386f243bc8f40a2669ba7aa6"
+"art": "https://i.scdn.co/image/ab67616d0000b273386f243bc8f40a2669ba7aa6",
+"g": ""
 },
 "songs|silviaperezcruz|gelando": {
 "spotify": "https://open.spotify.com/track/3uKu0dwDOnYcWtrxgI8GmE",
-"art": "https://i.scdn.co/image/ab67616d0000b27319e98717aaaee466b2f6e1fc"
+"art": "https://i.scdn.co/image/ab67616d0000b27319e98717aaaee466b2f6e1fc",
+"g": "raíces"
+},
+"songs|skepta|currency": {
+"spotify": "https://open.spotify.com/track/2nVP6HXSfFSD5ISwQmaQ8w",
+"art": "https://i.scdn.co/image/ab67616d0000b273bb6ed2bcfdcac86babef4076",
+"g": ""
 },
 "songs|slayyyter|brandnewchanels": {
 "spotify": "https://open.spotify.com/track/3FZoov0ORtnr8TznSNI1y2",
@@ -4750,31 +5086,43 @@
 },
 "songs|slippers|wantsforeveryone": {
 "spotify": "https://open.spotify.com/track/2Ngpq9xcLawOQ6juOpdMhh",
-"art": "https://i.scdn.co/image/ab67616d0000b273bb56dd6a8f7bdfaae036516d"
+"art": "https://i.scdn.co/image/ab67616d0000b273bb56dd6a8f7bdfaae036516d",
+"g": "alternative"
 },
 "songs|slowpulp|betterman": {
 "spotify": "https://open.spotify.com/track/1KMLE9r3Y9nHqtiXHHxX9e",
-"art": "https://i.scdn.co/image/ab67616d0000b2735d1274a8274ff426c48e95e6"
+"art": "https://i.scdn.co/image/ab67616d0000b2735d1274a8274ff426c48e95e6",
+"g": ""
 },
 "songs|sluice|beadie": {
 "spotify": "https://open.spotify.com/track/2TNslJOA7PiSMibQn5ZJk0",
-"art": "https://i.scdn.co/image/ab67616d0000b273cde82ced8b5287571353ac6c"
+"art": "https://i.scdn.co/image/ab67616d0000b273cde82ced8b5287571353ac6c",
+"g": "alternative folk"
 },
 "songs|sml|thedrums": {
 "spotify": "https://open.spotify.com/track/3S4eppvnUjzSCwqKFNhGSS",
-"art": "https://i.scdn.co/image/ab67616d0000b273f247a6b56a768a9b6c1d0250"
+"art": "https://i.scdn.co/image/ab67616d0000b273f247a6b56a768a9b6c1d0250",
+"g": "jazz"
 },
 "songs|snailmail|deadend": {
 "spotify": "https://open.spotify.com/track/1dq6THBhiYAhLgbGxYVr3h",
-"art": "https://i.scdn.co/image/ab67616d0000b273e22bac16a37570489587ad5c"
+"art": "https://i.scdn.co/image/ab67616d0000b273e22bac16a37570489587ad5c",
+"g": ""
+},
+"songs|soccermommy|ringsofsaturn": {
+"spotify": "https://open.spotify.com/track/2nh2i8stFugX5PeT4MUavZ",
+"art": "https://i.scdn.co/image/ab67616d0000b27307211fdd23e8dafa0d8d4c4a",
+"g": "alternative"
 },
 "songs|solanakillertunes|okunkun": {
 "spotify": "https://open.spotify.com/track/670gVLukaZ1JePJ77sRnLS",
-"art": "https://i.scdn.co/image/ab67616d0000b273e5f35482f76119709d97ee0c"
+"art": "https://i.scdn.co/image/ab67616d0000b273e5f35482f76119709d97ee0c",
+"g": ""
 },
 "songs|sophiastel|bitchestalkshit": {
 "spotify": "https://open.spotify.com/track/2Nz3JBwqvo8Lnx9wxxlOLs",
-"art": "https://i.scdn.co/image/ab67616d0000b2738d778398be51399568ec7528"
+"art": "https://i.scdn.co/image/ab67616d0000b2738d778398be51399568ec7528",
+"g": ""
 },
 "songs|sophiastel|ido": {
 "spotify": "https://open.spotify.com/track/6AnJfenC96esArXnbqrGht",
@@ -4793,11 +5141,18 @@
 },
 "songs|spilltab|suckerrr": {
 "spotify": "https://open.spotify.com/track/2K4NWpLHrHQqt1zTyfx9cl",
-"art": "https://i.scdn.co/image/ab67616d0000b273458d5a233ad9afa1839a67e0"
+"art": "https://i.scdn.co/image/ab67616d0000b273458d5a233ad9afa1839a67e0",
+"g": "alternative"
 },
 "songs|starmoles|bornagain": {
 "spotify": "https://open.spotify.com/track/1WwPlmneXG71vStRDHf6m5",
-"art": "https://i.scdn.co/image/ab67616d0000b2737f7c12b29541d4d1128f8590"
+"art": "https://i.scdn.co/image/ab67616d0000b2737f7c12b29541d4d1128f8590",
+"g": "alternative"
+},
+"songs|stevelacy|niceshoes": {
+"spotify": "https://open.spotify.com/track/3HiQJBnNtDkugJdUasvFl9",
+"art": "https://i.scdn.co/image/ab67616d0000b2734ea9ba86cd9506a004bab042",
+"g": ""
 },
 "songs|stevelacy|ohyeah": {
 "spotify": "https://open.spotify.com/track/22NHkFYbgxB2Zirj29Gbp8",
@@ -4806,15 +5161,23 @@
 },
 "songs|steviewonder|imintolivin": {
 "spotify": "https://open.spotify.com/track/6XLz9eG94OkudHCfwBvO3j",
-"art": "https://i.scdn.co/image/ab67616d0000b273abafa26472cccacb2676a918"
+"art": "https://i.scdn.co/image/ab67616d0000b273abafa26472cccacb2676a918",
+"g": "r&b/soul"
 },
 "songs|strokes|goingshopping": {
 "spotify": "https://open.spotify.com/track/18bHbpAKgsf8dor8F6qXHF",
-"art": "https://i.scdn.co/image/ab67616d0000b2736b458d1409d938dad4e3ba2c"
+"art": "https://i.scdn.co/image/ab67616d0000b2736b458d1409d938dad4e3ba2c",
+"g": "alternative"
+},
+"songs|strokes|lonelyinthefuture": {
+"spotify": "https://open.spotify.com/track/5gBMUQu2FVV1OYu92hbJjv",
+"art": "https://i.scdn.co/image/ab67616d0000b2736b458d1409d938dad4e3ba2c",
+"g": ""
 },
 "songs|sukiwaterhouse|jukebox": {
 "spotify": "https://open.spotify.com/track/0FSz3pntgznGeUPkrh0ZXE",
-"art": "https://i.scdn.co/image/ab67616d0000b273a1277199bf4a7b3f4724fb12"
+"art": "https://i.scdn.co/image/ab67616d0000b273a1277199bf4a7b3f4724fb12",
+"g": "alternative"
 },
 "songs|swapmeet|iknow": {
 "spotify": "https://open.spotify.com/track/3HdVQLeUvRVSpdYgYf54z2",
@@ -4832,7 +5195,8 @@
 },
 "songs|thirdcoastpercussionandjlin|granniescherrypie": {
 "spotify": "https://open.spotify.com/track/55ouQ6wGk4L3AJCaoqiyee",
-"art": "https://i.scdn.co/image/ab67616d0000b273671a2d638d76c50ea94f5cf6"
+"art": "https://i.scdn.co/image/ab67616d0000b273671a2d638d76c50ea94f5cf6",
+"g": "contemporary era"
 },
 "songs|thisislorelei|billycameback": {
 "spotify": "https://open.spotify.com/track/0lN4BWaZqamALbP1EX3pDi",
@@ -4850,7 +5214,8 @@
 },
 "songs|tierrawhack|waxpaper": {
 "spotify": "https://open.spotify.com/track/5Ttu6IOHsnbEesU5BzxRwW",
-"art": "https://i.scdn.co/image/ab67616d0000b273117fa2e60be61cd93624753b"
+"art": "https://i.scdn.co/image/ab67616d0000b273117fa2e60be61cd93624753b",
+"g": "hip-hop"
 },
 "songs|tiffanyday|everythingiveeverwanted": {
 "spotify": "https://open.spotify.com/track/40p1AU9WjnKzgUTQu3FBEN",
@@ -4869,20 +5234,30 @@
 },
 "songs|trim|coconutwater": {
 "spotify": "https://open.spotify.com/track/0mgnFP2bLDhkG4NvlIDW41",
-"art": "https://i.scdn.co/image/ab67616d0000b273cf3a9868f5bdf3308487b432"
+"art": "https://i.scdn.co/image/ab67616d0000b273cf3a9868f5bdf3308487b432",
+"g": "hip-hop/rap"
 },
 "songs|troyesivan|party": {
 "spotify": "https://open.spotify.com/track/3OEhcaHabVo4Oc2fdMb6DO",
 "art": "https://i.scdn.co/image/ab67616d0000b2734dae177fcfce289edd39bed2",
 "g": "pop"
 },
+"songs|tubs|whosgonnaloveyounow": {
+"spotify": "https://open.spotify.com/track/6dSC4rr2zmwdi5ICy5F1eX",
+"art": "https://i.scdn.co/image/ab67616d0000b27333ab6667f81024d9bfe75d12"
+},
 "songs|turnstile|birdsslayyyterversion": {
 "spotify": "https://open.spotify.com/track/45vsoreF31oxkbKL9V7d3R",
-"art": "https://i.scdn.co/image/ab67616d0000b273038299eec9d8e7fbf379214f"
+"art": "https://i.scdn.co/image/ab67616d0000b273038299eec9d8e7fbf379214f",
+"g": "pop"
 },
 "songs|twistedteens|isitreal": {
 "spotify": "https://open.spotify.com/track/0gtZYdvwrD5th0JUpc0xfO",
-"art": "https://i.scdn.co/image/ab67616d0000b273b70d5388afd345b4a00010af"
+"art": "https://i.scdn.co/image/ab67616d0000b273b70d5388afd345b4a00010af",
+"g": "punk"
+},
+"songs|tyla|shediditagain": {
+"g": "pop"
 },
 "songs|underscores|doit": {
 "spotify": "https://open.spotify.com/track/4BBL8YQ1SUhSbcsEguX8kL",
@@ -4901,23 +5276,41 @@
 },
 "songs|untitledhalo|howtomakeyourlovestay": {
 "spotify": "https://open.spotify.com/track/0k66KVUV7hzKPsemb6Wmf5",
-"art": "https://i.scdn.co/image/ab67616d0000b273a00988b30de44831ff54d637"
+"art": "https://i.scdn.co/image/ab67616d0000b273a00988b30de44831ff54d637",
+"g": "alternative"
 },
 "songs|victony|slick": {
 "spotify": "https://open.spotify.com/track/3AcgT1ZcF0e9YknCUD269u",
-"art": "https://i.scdn.co/image/ab67616d0000b273b1356b443072b4f8615af24d"
+"art": "https://i.scdn.co/image/ab67616d0000b273b1356b443072b4f8615af24d",
+"g": ""
 },
 "songs|vincestaples|cotton": {
 "spotify": "https://open.spotify.com/track/2rBesRD5DkpI0dyjmXV7lf",
-"art": "https://i.scdn.co/image/ab67616d0000b2737f0258c0a34f6a5b6c4d992c"
+"art": "https://i.scdn.co/image/ab67616d0000b2737f0258c0a34f6a5b6c4d992c",
+"g": "alternative rap"
+},
+"songs|vincestaples|whiteflag": {
+"spotify": "https://open.spotify.com/track/25YNsshClC7sdLI6vvsKP5",
+"art": "https://i.scdn.co/image/ab67616d0000b2737f0258c0a34f6a5b6c4d992c",
+"g": ""
 },
 "songs|visiblecloaks|shapes": {
 "spotify": "https://open.spotify.com/track/05ZviLEAHlq9ixdqEtg53Z",
-"art": "https://i.scdn.co/image/ab67616d0000b273c2d419750ae6691b9a6b7301"
+"art": "https://i.scdn.co/image/ab67616d0000b273c2d419750ae6691b9a6b7301",
+"g": "ambient"
 },
 "songs|warondrugs|whosthat": {
 "spotify": "https://open.spotify.com/track/2YPP52aPZiFUxTmbQTUiR6",
 "art": "https://i.scdn.co/image/ab67616d0000b273ca74e034a90fe5eb152d4e59",
+"g": "alternative"
+},
+"songs|waterbaby|memorybeablade": {
+"spotify": "https://open.spotify.com/track/35P80VDIPyFqmoBcMuL4Li",
+"art": "https://i.scdn.co/image/ab67616d0000b273fddabc1488dae7ce223aeb7c"
+},
+"songs|wendyeisenberg|meaningbusiness": {
+"spotify": "https://open.spotify.com/track/7b8Q7CPNLqnsHj8jwJKQ2x",
+"art": "https://i.scdn.co/image/ab67616d0000b273272a63020eaf0549aaec739f",
 "g": "alternative"
 },
 "songs|wendyeisenberg|oldmythdying": {
@@ -4927,7 +5320,8 @@
 },
 "songs|westsidecowboy|kickstonestheboys": {
 "spotify": "https://open.spotify.com/track/6l5shPEg84qzJcojS0zMrV",
-"art": "https://i.scdn.co/image/ab67616d0000b27359b4c22ba76349483371d480"
+"art": "https://i.scdn.co/image/ab67616d0000b27359b4c22ba76349483371d480",
+"g": "alternative"
 },
 "songs|wet|areyouwilling": {
 "spotify": "https://open.spotify.com/track/6my2GkulHxUnSzKZkRv38d",
@@ -4935,11 +5329,16 @@
 },
 "songs|wishy|lovesick": {
 "spotify": "https://open.spotify.com/track/2y3USdSrIBFxSHkPw3WmAG",
-"art": "https://i.scdn.co/image/ab67616d0000b273654e48d684f793d62201e0ef"
+"art": "https://i.scdn.co/image/ab67616d0000b273654e48d684f793d62201e0ef",
+"g": "alternative"
 },
 "songs|woodz|humanextinction": {
 "spotify": "https://open.spotify.com/track/6lsMGAukr1a1MpRObHuzWr",
 "art": "https://i.scdn.co/image/ab67616d0000b273581f90eb883308fbbdc3eab7"
+},
+"songs|worldpeacedmt|ivy": {
+"spotify": "https://open.spotify.com/track/3HGZUb5t818Ie2MsJJZhMq",
+"art": "https://i.scdn.co/image/ab67616d0000b2735a78b5a1a7a8fd1751b53792"
 },
 "songs|worldpeacedmt|stratocaster": {
 "spotify": "https://open.spotify.com/track/5HbLDz6dsLq4O7Zsvxv3LC",
@@ -4948,7 +5347,8 @@
 },
 "songs|xalfonso|unicornio": {
 "spotify": "https://open.spotify.com/track/1anOWadk0fOfD7FaDyu98b",
-"art": "https://i.scdn.co/image/ab67616d0000b273895a0cafe4b385b7eef0e781"
+"art": "https://i.scdn.co/image/ab67616d0000b273895a0cafe4b385b7eef0e781",
+"g": "alternative"
 },
 "songs|xaviersobasedskrillexanddylanbrady|partyatmyplace": {
 "spotify": "https://open.spotify.com/track/6CtUVW0IkBCejttSw9Bgdi",
@@ -4972,10 +5372,12 @@
 },
 "songs|zaralarssonandpinkpantheress|midnightsungirlstrip": {
 "spotify": "https://open.spotify.com/track/2FHGYrQEmuWGX24QoQtQ13",
-"art": "https://i.scdn.co/image/ab67616d0000b2736466c2a6a595633aecdf4cc7"
+"art": "https://i.scdn.co/image/ab67616d0000b2736466c2a6a595633aecdf4cc7",
+"g": "pop"
 },
 "songs|zsela|kindaguy": {
 "spotify": "https://open.spotify.com/track/4ilXU3QwwIqwtGlw2UjIAX",
-"art": "https://i.scdn.co/image/ab67616d0000b27332056fdd85576a4170423444"
+"art": "https://i.scdn.co/image/ab67616d0000b27332056fdd85576a4170423444",
+"g": "alternative"
 }
 }
