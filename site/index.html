@@ -1338,6 +1338,7 @@ html:not(.embed) .lp-hero .back{display:none}
   .opts select{background:none;border:0;border-radius:0;height:40px;min-height:40px;padding:0 2px;font-size:15px;font-weight:540;cursor:pointer}
   .opts select option{background:var(--panel);color:var(--text)}
   .opts .size{position:relative}
+  .opts label>.val{display:none}
   .found{display:flex;align-items:center;gap:18px;white-space:nowrap}
   #p-genre{border-bottom:1px solid var(--line)}
   .chips{max-width:none;gap:2px;min-height:48px;align-items:center;scrollbar-width:none;margin-left:-9px}
@@ -1431,7 +1432,16 @@ html:not(.embed) .lp-hero .back{display:none}
   .goto [aria-current] b{color:#cf2e1f}
   .opts{display:grid;gap:0;padding:0 16px 14px;border-top:3px solid var(--text)}
   .opts label{display:flex;align-items:center;justify-content:space-between;min-height:50px;border-bottom:1px solid var(--line);font-size:16px}
-  .opts select{flex:0 1 auto;min-width:0;background:none;border:0;padding:0;font-size:16px;font-weight:600;text-align:right;text-align-last:right}
+  .opts select{font-size:16px}
+  /* the whole row is the control: the select lies over it unseen, and .val shows its choice.
+     (iOS won't open a select from its label, and can't right-align one, so it can't just be stretched.) */
+  .opts label:not(.size){position:relative;margin:0 -16px;padding:0 16px}
+  .opts label>span{pointer-events:none}
+  .opts label>select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+  .opts .val{display:flex;align-items:center;gap:9px;font-weight:600}
+  .opts .val::after{content:"";width:7px;height:7px;margin:-4px 3px 0 0;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .opts label:has(select:focus-visible){outline:3px solid var(--text);outline-offset:-3px}
+  .opts label:has(select:active){background:var(--panel2)}
   .opts #theme{width:100%!important;min-height:50px;border:0!important;background:none!important;padding:0!important;text-align:left;font-size:16px;cursor:pointer}
   .opts .size{display:none}
 }
@@ -1484,15 +1494,15 @@ html:not(.embed) .lp-hero .back{display:none}
           <option value="weeks">Weeks</option>
           <option value="genres" id="genresOpt">Genres</option>
           <option value="list">List</option>
-        </select></label>
+        </select><span class="val" aria-hidden="true"></span></label>
         <label class="o-sort"><span>Sort</span><select id="sort">
           <option value="date">Newest first</option>
           <option value="dateAsc">Oldest first</option>
           <option value="artist" id="sortArtist">Artist A–Z</option>
           <option value="title" id="sortTitle">Album A–Z</option>
           <option value="genre" id="sortGenre">Genre</option>
-        </select></label>
-        <label class="o-svc"><span>Listen with</span><select id="svc"><option value="spotify">Spotify</option><option value="apple">Apple Music</option><option value="other">Bandcamp</option></select></label>
+        </select><span class="val" aria-hidden="true"></span></label>
+        <label class="o-svc"><span>Listen with</span><select id="svc"><option value="spotify">Spotify</option><option value="apple">Apple Music</option><option value="other">Bandcamp</option></select><span class="val" aria-hidden="true"></span></label>
         <label class="size o-size"><span>Size</span><input type="range" id="size" min="140" max="440" value="250"></label>
         <button id="theme" type="button" aria-label="Light or dark">Light or dark</button>
       </div>
@@ -2905,7 +2915,10 @@ function refresh(push) {   // one place that redraws after any change
   relabel(); syncSegs();
   vt(() => render()); save(); writeHash(push);
 }
-const syncSegs = () => { $("#view").value = state.view; $("#sort").value = state.sort; $("#q").value = state.q; };
+// On a phone each choice is written out beside its unseen select
+const showVals = () => document.querySelectorAll(".opts .val").forEach(v => { v.textContent = v.previousElementSibling.selectedOptions[0]?.textContent || ""; });
+document.querySelector(".opts").addEventListener("change", showVals);
+const syncSegs = () => { $("#view").value = state.view; $("#sort").value = state.sort; $("#q").value = state.q; showVals(); };
 $("#view").onchange = e => { state.view = e.target.value; refresh(false); };
 relabel();
 $("#sort").value = state.sort;
@@ -2939,7 +2952,7 @@ $("#main").onclick = e => {
   const d = e.target.closest("[data-dsec]"); if (d) { dig.section = d.dataset.dsec; dig.shop = ""; return render(); }
   const ink = e.target.closest("[data-ink]"); if (ink) { const c = ink.dataset.ink; navigator.clipboard?.writeText(c).then(() => toast(`Copied ${c}`), () => toast(c)); return; }
   const ds = e.target.closest("[data-dshop]"); if (ds) { const s = ds.dataset.dshop; dig.shop = dig.shop === s ? "" : s; dig.section = ""; render(); document.querySelector(`[data-dshop="${CSS.escape(s)}"]`)?.focus({preventScroll: true}); return; }
-  const c = e.target.closest("[data-k]"); if (c && firstTap(c)) openDetail(c.dataset.k);
+  const c = e.target.closest("[data-k]"); if (c) openDetail(c.dataset.k);
 };
 /* Sections, lists and genres */
 function goSection(id, issue = "") {   // a section ("all", "shelf", "learn", "y2026", "saved") or a list's own page, at an issue (its date) or the latest
@@ -2985,6 +2998,7 @@ $("#chips").onclick = e => {
 const pane = () => document.body.dataset.open || "";
 function openPane(name, quiet) {
   const was = pane(); if (name === was) return;
+  if (name === "menu") showVals();
   if (name) document.body.dataset.open = name; else delete document.body.dataset.open;
   document.querySelectorAll("#thumb [data-pane]").forEach(b => b.setAttribute("aria-expanded", b.dataset.pane === name));
   $("#thumb")._html = "";
@@ -2992,7 +3006,8 @@ function openPane(name, quiet) {
   else if (name) $(`#p-${name} [data-shut]`).focus({preventScroll: true});
   else if (!quiet) $(`#thumb [data-pane="${was}"]`)?.focus({preventScroll: true});
 }
-// On a touch screen the first tap on a mosaic cover shows its label, and the second opens it
+// On a touch screen the first tap on a 2026 cover shows its label, and the second follows its link out.
+// Covers that open a record here need no first look, so they open on one tap.
 function firstTap(el, e) {
   if (!el.closest(".mosaic") || !matchMedia("(hover:none)").matches || el.classList.contains("told")) return true;
   document.querySelectorAll(".told").forEach(x => x.classList.remove("told")); el.classList.add("told");
