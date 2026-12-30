@@ -1509,7 +1509,7 @@ html:not(.embed) .lp-hero .back{display:none}
 <div id="banner"></div>
 
 <main id="main" tabindex="-1"><div class="sk" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></main>
-<footer class="sitefoot"><span><b>Weekly Lists</b> by Jim Forrest (Forrest James), songwriter, producer and GCSE music tutor in North London.</span><span>Also by Jim: <a href="https://compositionoffice.com/">The Composition Office, feedback on your GCSE music composition</a></span></footer>
+<footer class="sitefoot"><span><b>Weekly Lists</b> by Jim Forrest (Forrest James), songwriter, producer and GCSE music tutor in North London.</span><span>Also by Jim: <a href="https://compositionoffice.com/" target="_blank" rel="noopener">The Composition Office, feedback on your GCSE music composition</a></span></footer>
 <div id="live" class="sr" aria-live="polite" role="status"></div>
 <div id="toast" role="status"></div>
 <div class="hints" id="hints"><kbd>/</kbd> search · <kbd>[</kbd> <kbd>]</kbd> change list · <kbd>←</kbd> <kbd>→</kbd> browse an open album · <kbd>s</kbd> save it</div>
@@ -2645,7 +2645,10 @@ function dockPlay(uri) {
   dockUri = uri; dockTrack = {uri: /^spotify:track:/.test(uri) ? uri : ""}; $("#dock").classList.remove("apple"); $("#dockAdd").hidden = !SP_CLIENT_ID; $("#dock").hidden = false; document.body.classList.add("docked");
   { let big = false; try { big = localStorage.getItem("wl-dockbig") === "1"; } catch {} $("#dock").classList.toggle("big", big); $("#dockSize").setAttribute("aria-label", big ? "Hide track list" : "Show track list"); }
   const make = API => {
-    if (dockCtl) { try { dockCtl.loadUri(uri); dockCtl.play(); } catch {} return; }
+    if (uri !== dockUri) return;   // another song was picked while the player was loading
+    // A new player for each song. loadUri() would add a step to the browser's history, so closing a record
+    // (which goes back one step) would rewind the player to the last song and stop the music.
+    try { dockCtl && dockCtl.destroy(); } catch {} dockCtl = null;
     $("#dockMount").innerHTML = ""; const host = document.createElement("div"); $("#dockMount").appendChild(host); API.createController(host, {uri, width: "100%", height: 80}, c => { dockCtl = c; c.addListener("ready", () => { try { c.play(); } catch {} }); const seen = e => { const u = e && e.data && e.data.playingURI; if (u && /^spotify:track:/.test(u) && u !== dockTrack.uri) dockTrack = {uri: u}; }; c.addListener("playback_started", seen); c.addListener("playback_update", seen); });
   };
   if (window.__spApi) return make(window.__spApi);
