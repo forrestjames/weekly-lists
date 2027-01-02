@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T10:36:53Z",
+  "updated": "2027-01-02T15:01:17Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -329,269 +329,264 @@
       "type": "design",
       "colour": "#f5c542",
       "playlist": "",
-      "date": "2026-12-26",
+      "date": "2027-01-02",
       "items": [
         {
-          "title": "Impact Type: Manufacturing Type for Typewriters in Switzerland, 1941 to 1997",
+          "title": "Fons Hickmann: Posters, Now and Then",
+          "kind": "book",
+          "tags": [
+            "posters",
+            "typography",
+            "monograph"
+          ],
+          "note": "The first full survey of Hickmann's posters, covering more than thirty years of work. It was made for an exhibition at the Brandenburg state museum of modern art in October 2026, and Hickmann designed it with Sven Lindhorst-Emme. A linen hardcover with foil embossing, in German and English.",
+          "link": "https://www.slanted.de/?p=811727",
+          "art": "https://media.typographicposters.com/search-mobile-2x/fons-hickmann-m23/fons-hickmann-m23-poster-r2qz1p3gynhezqrk.jpg",
+          "by": "Fons Hickmann and Ulrike Kremeier (eds.), Slanted Publishers",
+          "instagram": [
+            "@fons_hickmann",
+            "@slanted_publishers"
+          ],
+          "shop": "Slanted",
+          "price": "€35",
+          "images": [
+            "https://media.typographicposters.com/search-mobile-2x/fons-hickmann-m23/fons-hickmann-m23-poster-r2qz1p3gynhezqrk.jpg",
+            "https://media.typographicposters.com/search-mobile-2x/fons-hickmann-m23/fons-hickmann-m23-poster-8h9fh4hy0k5tegct.jpg",
+            "https://media.typographicposters.com/search-mobile-2x/fons-hickmann-m23/fons-hickmann-m23-poster-p5rkepfxt8hp0hwr.jpg",
+            "https://media.typographicposters.com/search-mobile-2x/fons-hickmann-m23/fons-hickmann-m23-poster-679a35be7231cc8360bc5a05.jpg",
+            "https://media.typographicposters.com/search-mobile-2x/fons-hickmann-m23/fons-hickmann-m23-poster-68988d3513b468ca3f6a3fbf.jpg"
+          ],
+          "pictures_from": [
+            "https://www.typographicposters.com/fons-hickmann-m23"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "UN-11: A Typographic Cosmology",
           "kind": "book",
           "tags": [
             "typography",
-            "type history",
-            "switzerland"
+            "type specimen",
+            "object"
           ],
-          "note": "A history of three Swiss firms, Caractères SA, Setag and Novatype, that made the type for typewriters sold by Remington, IBM, Olivetti and Hermes. Most of their archives were thrown out when the factories closed in the 1990s, so the research was pieced together from primary sources over several years. It won a Swiss Design Award in 2026.",
-          "link": "https://www.triest-verlag.ch/en/produkte/book-26/design-140/impact-type-3039",
-          "art": "https://www.triest-verlag.ch/files/items/3039/9783038630883.jpg",
-          "by": "Sophie Wietlisbach (ed.), Triest Verlag",
-          "shop": "Triest Verlag",
-          "price": "CHF 29",
-          "images": [
-            "https://www.triest-verlag.ch/files/items/3039/9783038630883.jpg",
-            "https://www.triest-verlag.ch/photo/data/978-3-03863-088-3-impact-type-triest-verlag-design-buch-222-28178-2.jpg?ts=1793080662",
-            "https://www.triest-verlag.ch/photo/data/978-3-03863-088-3-impact-type-triest-verlag-design-buch-227-28178-5.jpg?ts=1793080662",
-            "https://www.triest-verlag.ch/photo/data/978-3-03863-089-0-caract-res-triest-verlag-design-buch-531-28477-5.jpg?ts=1793080662",
-            "https://www.triest-verlag.ch/photo/data/978-3-03863-108-8-richard-authier-designer-en-triest-verlag-design-buch-511-35979-5.jpg?ts=1793080662"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "Women's Rights are Human Rights: International Posters on Gender-Based Inequality, Violence and Discrimination",
-          "kind": "book",
-          "tags": [
-            "posters",
-            "activism",
-            "feminism"
-          ],
-          "note": "About 100 posters by designers from around the world, on perforated pages you can tear out and pin up. The book grew out of Resnick's touring poster exhibition, and Steven Heller writes the accompanying text. The subjects are hard ones, from wage gaps to violence against women.",
-          "link": "https://www.setmargins.press/books/womens-rights-are-human-rights/",
-          "art": "https://www.setmargins.press/wp-content/uploads/2026/03/SetMargins_WomensRights_097-kopie.jpeg",
-          "by": "Elizabeth Resnick (ed.), Set Margins'",
+          "note": "A very small hardcover, about 6 by 8 cm, that works as a photobook and a specimen at once. It celebrates UN-11, the cut of Univers that Adrian Frutiger adapted for IBM's Selectric typewriter, which Source Type reissued in 2025 in a version by Laurenz Brunner. The pictures start from the Selectric golfball and gather objects that share its shape and scale.",
+          "link": "https://www.artbook.com/9798986918723.html",
+          "art": "https://s.turbifycdn.com/aah/artbook/un-11-a-typographic-cosmology-23.png",
+          "by": "Source Type, introduction by Ben Schwartz",
           "instagram": [
-            "@setmargins"
+            "@sourcetype"
           ],
-          "shop": "Set Margins'",
-          "price": "€25",
+          "shop": "ARTBOOK | D.A.P.",
+          "price": "$25",
           "images": [
-            "https://www.setmargins.press/wp-content/uploads/2026/03/SetMargins_WomensRights_097-kopie.jpeg",
-            "https://s.turbifycdn.com/aah/artbook/women-s-rights-are-human-rights-33.png",
-            "https://s.turbifycdn.com/aah/artbook/women-s-rights-are-human-rights-23.png",
-            "https://s.turbifycdn.com/aah/artbook/women-s-rights-are-human-rights-19.png",
-            "https://s.turbifycdn.com/aah/artbook/women-s-rights-are-human-rights-24.png"
+            "https://s.turbifycdn.com/aah/artbook/un-11-a-typographic-cosmology-23.png",
+            "https://s.turbifycdn.com/aah/artbook/un-11-a-typographic-cosmology-57.png",
+            "https://s.turbifycdn.com/aah/artbook/un-11-a-typographic-cosmology-54.png",
+            "https://s.turbifycdn.com/aah/artbook/un-11-a-typographic-cosmology-58.png"
           ],
-          "pictures_from": [
-            "https://www.artbook.com/9789083605272.html",
-            "https://www.printmag.com/daily-heller/womens-rights-posters/"
-          ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "Nika Belskaya (Vivid Cereal)",
+          "title": "Studio Harby",
           "kind": "designer",
           "tags": [
-            "art direction",
             "posters",
-            "identity"
+            "typography",
+            "iran"
           ],
-          "note": "A Georgian designer who works as Vivid Cereal, mixing archival and public domain images with her own type, posters and photography. Her Georgian roots run through the work, from an \"Empires Collapse\" T-shirt to the art direction of a documentary cookbook about Georgia. She calls her way of building stories \"a bit Frankenstein\".",
-          "link": "https://www.itsnicethat.com/articles/nika-belskaya-vivid-cereal-graphic-design-discover-191126",
-          "art": "https://m.itsnicethat.com/original_images/12__NikaBelskaya-Itsnicethat-Feminism.png?class=w1080",
-          "by": "Designer, Berlin",
-          "instagram": [
-            "@vividcereal"
-          ],
+          "note": "Pegah and Pedram Harby founded the studio in 2007. They are best known for posters for Iranian theatre plays and for book covers, with a witty, light streak. The Typographic Posters archive holds 51 of their posters from 2002 to 2021, including Tehran I Love You and the Tehran Fusion Music Week.",
+          "link": "https://www.typographicposters.com/pedram-harby",
+          "art": "https://media.typographicposters.com/search-mobile-2x/pedram-harby/pedram-harby-poster-62262cf0bf8b895b6f384fa3.jpg",
+          "by": "Studio, Tehran",
           "images": [
-            "https://m.itsnicethat.com/original_images/12__NikaBelskaya-Itsnicethat-Feminism.png?class=w1080",
-            "https://m.itsnicethat.com/original_images/11__NikaBelskaya-Itsnicethat-Multiverse.png?class=w1080",
-            "https://m.itsnicethat.com/original_images/09__NikaBelskaya-Itsnicethat-Multiverse.png?class=w1080",
-            "https://m.itsnicethat.com/original_images/14__NikaBelskaya-Itsnicethat-Multiverse.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/17__NikaBelskaya-Itsnicethat-Merch.jpg?class=w1080"
+            "https://media.typographicposters.com/search-mobile-2x/pedram-harby/pedram-harby-poster-62262cf0bf8b895b6f384fa3.jpg",
+            "https://media.typographicposters.com/search-mobile-2x/pedram-harby/studioharby-00055.jpg",
+            "https://media.typographicposters.com/search-mobile-2x/pedram-harby/studioharby-00054.jpg",
+            "https://media.typographicposters.com/search-mobile-2x/pedram-harby/studioharby-00053.jpg",
+            "https://media.typographicposters.com/search-mobile-2x/pedram-harby/studioharby-00052.jpg"
           ],
           "pictures_from": [
-            "https://www.itsnicethat.com/articles/nika-belskaya-vivid-cereal-graphic-design-discover-191126"
+            "https://www.typographicposters.com/pedram-harby",
+            "https://www.stirworld.com/think-opinions-graphic-design-in-iran-a-journey-of-evolution-and-practices-shaping-the-future"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "Logo In Real Life: Notes for a Social History of Visual Identity",
+          "title": "What Is Post-Branding? How to Counter Fundamentalist Marketplace Semiotics",
           "kind": "book",
-          "tags": [
-            "logos",
-            "identity",
-            "visual culture"
-          ],
-          "note": "A small, thick paperback about what happens to logos once they leave the brand guidelines: memes, counterfeits, protest signs, fashion. Galluzzo treats them as open works that the public copies and reworks. It grew out of his Instagram archive of the same name, and Briar Levit writes the foreword.",
-          "link": "https://www.setmargins.press/books/logo-in-real-life/",
-          "art": "https://www.setmargins.press/wp-content/uploads/2025/08/978-90-835795-9-7.jpg",
-          "by": "Michele Galluzzo, Set Margins'",
-          "instagram": [
-            "@logo_irl",
-            "@setmargins"
-          ],
-          "shop": "Set Margins'",
-          "price": "€23",
-          "images": [
-            "https://www.setmargins.press/wp-content/uploads/2025/08/978-90-835795-9-7.jpg",
-            "https://s.turbifycdn.com/aah/artbook/logo-in-real-life-34.png",
-            "https://s.turbifycdn.com/aah/artbook/logo-in-real-life-45.png",
-            "https://www.setmargins.press/wp-content/uploads/2023/02/SetMargins_WhatIsPostBranding_011-kopie-500x0-c-default.jpeg",
-            "https://www.setmargins.press/wp-content/uploads/2025/01/Visualizing-Assemblages-1000x0-c-default.jpg"
-          ],
-          "pictures_from": [
-            "https://www.artbook.com/9789083579597.html"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "Hansruedi Scheller: Signaletikpionier",
-          "kind": "book",
-          "tags": [
-            "signage",
-            "wayfinding",
-            "swiss design"
-          ],
-          "note": "Scheller designed signage for about 230 big buildings around Zurich and Thurgau from 1967 on: schools, hospitals, car parks, shopping centres. His estate was rediscovered, and Bruggisser, who trained in his studio, rebuilt his working rules for the book. It is in German and illustrated with Scheller's own photographs.",
-          "link": "https://www.triest-verlag.ch/en/produkte/book-26/design-140/hansruedi-scheller-signaletikpionier-3018",
-          "art": "https://www.triest-verlag.ch/photo/data/978-3-03863-078-4-hansruedi-scheller-signaletikpionier-triest-verlag-design-buch-654-26907-2.jpg?ts=1793080662",
-          "by": "Ruedi Weidmann and Thomas Bruggisser, Triest Verlag",
-          "shop": "Triest Verlag",
-          "price": "CHF 39",
-          "images": [
-            "https://www.triest-verlag.ch/photo/data/978-3-03863-078-4-hansruedi-scheller-signaletikpionier-triest-verlag-design-buch-654-26907-2.jpg?ts=1793080662",
-            "https://www.triest-verlag.ch/photo/data/978-3-03863-078-4-hansruedi-scheller-signaletikpionier-triest-verlag-design-buch-223-26984-2.jpg?ts=1793080662",
-            "https://www.triest-verlag.ch/photo/data/978-3-03863-078-4-hansruedi-scheller-signaletikpionier-triest-verlag-design-buch-435-27159-2.jpg?ts=1793080662",
-            "https://www.triest-verlag.ch/photo/data/978-3-03863-078-4-hansruedi-scheller-signaletikpionier-triest-verlag-design-buch-874-27182-2.jpg?ts=1793080662",
-            "https://www.triest-verlag.ch/photo/data/978-3-03863-078-4-hansruedi-scheller-signaletikpionier-triest-verlag-design-buch-411-27206-2.jpg?ts=1793080662"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "The Soulbreaker Codex",
-          "kind": "book",
-          "tags": [
-            "editorial design",
-            "music",
-            "experimental"
-          ],
-          "note": "A book from A.G. Cook's Britpop world, made alongside the Soulbreaker music video and styled like a lore manual for a tabletop game. It is full of schematics, autostereograms and glitchy images, with a bookmark that animates some of the pictures when you slide it across. It also works as a puzzle you have to put effort into reading.",
-          "link": "https://www.itsnicethat.com/articles/jacob-hulmston-martin-uhrecky-the-soulbreaker-codex-graphic-design-publication-project-261126",
-          "art": "https://m.itsnicethat.com/original_images/ag-cook-soulbreaker-publication-itsnicethat-1.png?class=w1080",
-          "by": "Luke Gearing and A.G. Cook, designed by Jacob Hulmston and Martin Uhrecký",
-          "instagram": [
-            "@martinuhrecky"
-          ],
-          "images": [
-            "https://m.itsnicethat.com/original_images/ag-cook-soulbreaker-publication-itsnicethat-1.png?class=w1080",
-            "https://m.itsnicethat.com/original_images/ag-cook-soulbreaker-publication-itsnicethat-15.png?class=w1080",
-            "https://m.itsnicethat.com/original_images/ag-cook-soulbreaker-publication-itsnicethat-12.png?class=w1080",
-            "https://m.itsnicethat.com/original_images/ag-cook-soulbreaker-publication-itsnicethat-8.png?class=w1080",
-            "https://m.itsnicethat.com/original_images/ag-cook-soulbreaker-publication-itsnicethat-4.png?class=w1440"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "Répondeur",
-          "kind": "book",
-          "tags": [
-            "editorial design",
-            "reading",
-            "artist book"
-          ],
-          "note": "Slow Reading Club is a half-fictional reading group that has tested odd ways of reading since 2016, with strobe lights and strange postures among them. This book collects their readers, an interview and new texts, laid out as a long scroll. Will Holder did the typesetting.",
-          "link": "https://occasionalpapers.org/product/repondeur/",
-          "art": "https://occasionalpapers.org/wp-content/uploads/2025/08/Slow-reading_club_cover-420x792.jpg",
-          "by": "Slow Reading Club (Bryana Fritz and Henry Andersen), Occasional Papers",
-          "instagram": [
-            "@occasionalpapers"
-          ],
-          "shop": "Occasional Papers",
-          "price": "£22",
-          "images": [
-            "https://occasionalpapers.org/wp-content/uploads/2025/08/Slow-reading_club_cover-420x792.jpg",
-            "https://occasionalpapers.org/wp-content/uploads/2025/08/Slow-reading_club_spreads01-318x300.jpg",
-            "https://occasionalpapers.org/wp-content/uploads/2025/08/Slow-reading_club_spreads02-318x300.jpg",
-            "https://occasionalpapers.org/wp-content/uploads/2025/08/Slow-reading_club_spreads03-318x300.jpg",
-            "https://occasionalpapers.org/wp-content/uploads/2025/08/Slow-reading_club_spreads04-318x300.jpg"
-          ],
-          "images_checked": true,
-          "art_checked": true
-        },
-        {
-          "title": "Saint-Urbain",
-          "kind": "designer",
           "tags": [
             "branding",
             "identity",
-            "lettering"
+            "critical design"
           ],
-          "note": "Alex Ostroff's studio, named after the Montreal street where his family ran a business for 60 years. Their new identity for Masani Pizza in Queens has a hand-drawn wordmark, drawings of the owners' three kids, and the old pizzeria sign reworked instead of thrown away. There is merch too, down to coasters, hoodies and a keychain.",
-          "link": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
-          "art": "https://m.itsnicethat.com/original_images/01-Masani-St-Urbain-Restaurant.jpg?class=w1080",
-          "by": "Studio, New York and Montreal",
+          "note": "Part critique, part visual essay, part manual. Twenty one-page chapters take apart the ideology of branding, then a mock brand manual built from old instructional diagrams sets out an alternative. It ends with conversations with Brian Holmes and Steven Heller.",
+          "link": "https://www.artbook.com/9789083682013.html",
+          "art": "https://s.turbifycdn.com/aah/artbook/what-is-post-branding-82.png",
+          "by": "Jason Grant and Oliver Vodeb (eds.), Set Margins'",
           "instagram": [
-            "@sainturbain"
+            "@setmargins"
           ],
+          "shop": "ARTBOOK | D.A.P.",
+          "price": "$29.95",
           "images": [
-            "https://m.itsnicethat.com/original_images/01-Masani-St-Urbain-Restaurant.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/09-Masani-St-Urbain-Lockup-1.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/05-Masani-St-Urbain-Kids-Lockup.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/13-Masani-St-Urbain-Sign-1.jpg?class=w1080",
-            "https://m.itsnicethat.com/original_images/03-Masani-St-Urbain-PaperBag.jpg?class=w1080"
+            "https://s.turbifycdn.com/aah/artbook/what-is-post-branding-82.png",
+            "https://s.turbifycdn.com/aah/artbook/what-is-post-branding-83.png",
+            "https://s.turbifycdn.com/aah/artbook/what-is-post-branding-76.png"
           ],
-          "pictures_from": [
-            "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226"
-          ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "The Typography of Protest: Revolution and Rebellion in Protest Art",
+          "title": "Lora Lamm: Graphic Design in Milan 1953 to 1963",
           "kind": "book",
           "tags": [
-            "protest",
             "posters",
-            "lettering"
+            "swiss design",
+            "design history"
           ],
-          "note": "Inglis profiles 40 designers and typographers, some famous and some not, who used type to push for change. It covers climate, LGBTQ+ rights, racial justice, feminism and war, with colour pictures of posters, banners and ephemera. A good companion to the Resnick poster book above.",
-          "link": "https://www.rizzoliusa.com/book/9781849949101",
-          "art": "https://images.penguinrandomhouse.com/cover/9781849949101",
-          "by": "Theo Inglis, Batsford",
-          "shop": "Rizzoli",
+          "note": "Lamm was a Swiss designer who went to Milan, joined La Rinascente in 1954 on Max Huber's suggestion, and ran its creative department from 1958 to 1963. The book gathers her posters and sketches for Rinascente, Pirelli and others, along with invitations, wrapping paper and packaging. There are essays and interviews with Lamm, who died in 2025.",
+          "link": "https://www.artbook.com/9788836660209.html",
+          "art": "https://s.turbifycdn.com/aah/artbook/lora-lamm-3.png",
+          "by": "Lora Lamm and Nicoletta Ossanna Cavadini (eds.), Silvana Editoriale",
+          "shop": "ARTBOOK | D.A.P.",
           "price": "$40",
           "images": [
-            "https://images.penguinrandomhouse.com/cover/9781849949101"
+            "https://s.turbifycdn.com/aah/artbook/lora-lamm-3.png",
+            "https://s.turbifycdn.com/aah/artbook/lora-lamm-11.png",
+            "https://s.turbifycdn.com/aah/artbook/lora-lamm-12.png"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
         },
         {
-          "title": "Richard Authier, designer: A career at Paillard, 1947 to 1988",
+          "title": "Rewriting the World: Isidore Isou and the Lettrist Book",
           "kind": "book",
           "tags": [
-            "industrial design",
-            "advertising",
-            "swiss design"
+            "lettrism",
+            "artist books",
+            "visual culture"
           ],
-          "note": "Authier spent forty years at Paillard, the company behind Hermes typewriters and Bolex cameras. He designed the products but also the ads, manuals, packaging and trade fair stands. The book is part of ECAL's Visual Archives series, with about 400 images and an open spine binding by Omnigroup.",
-          "link": "https://www.triest-verlag.ch/en/produkte/book-26/design-140/richard-authier-designer-en-3100",
-          "art": "https://www.triest-verlag.ch/files/items/3100/9783038631088.jpg",
-          "by": "Laurent Soldini, Sébastien Mettraux and Sophie Wietlisbach (eds.), ECAL and Triest Verlag",
-          "shop": "Triest Verlag",
-          "price": "CHF 32",
+          "note": "A risograph catalogue for the first big US show of Lettrist books. Isou founded Lettrism in Paris in 1945, moving meaning from words to letters and signs, and the movement fed into concrete poetry, Fluxus and the Situationists. It has essays, documents and 64 duotone pictures of Isou's hypergraphic novels and book objects.",
+          "link": "https://www.artbook.com/9781951163228.html",
+          "art": "https://s.turbifycdn.com/aah/artbook/rewriting-the-world-isidore-isou-and-the-lettrist-book-17.png",
+          "by": "Frédéric Acquaviva, Johanna Drucker and others, Center for Book Arts",
+          "shop": "ARTBOOK | D.A.P.",
+          "price": "$27.95",
           "images": [
-            "https://www.triest-verlag.ch/files/items/3100/9783038631088.jpg",
-            "https://www.triest-verlag.ch/photo/data/978-3-03863-108-8-richard-authier-designer-en-triest-verlag-design-buch-297-40443-2.jpg",
-            "https://www.triest-verlag.ch/photo/data/978-3-03863-108-8-richard-authier-designer-en-triest-verlag-design-buch-841-40641-2.jpg",
-            "https://www.triest-verlag.ch/photo/data/978-3-03863-108-8-richard-authier-designer-en-triest-verlag-design-buch-941-40664-2.jpg",
-            "https://www.triest-verlag.ch/photo/data/978-3-03863-108-8-richard-authier-designer-en-triest-verlag-design-buch-135-40713-2.jpg"
+            "https://s.turbifycdn.com/aah/artbook/rewriting-the-world-isidore-isou-and-the-lettrist-book-17.png",
+            "https://s.turbifycdn.com/aah/artbook/rewriting-the-world-isidore-isou-and-the-lettrist-book-7.png",
+            "https://s.turbifycdn.com/aah/artbook/rewriting-the-world-isidore-isou-and-the-lettrist-book-8.png",
+            "https://s.turbifycdn.com/aah/artbook/holiday-exotica-34.png"
           ],
-          "images_checked": true,
-          "art_checked": true
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Bauhaus Typography at 100, Second Edition",
+          "kind": "book",
+          "tags": [
+            "typography",
+            "bauhaus",
+            "design history"
+          ],
+          "note": "The Bauhaus told through its own printed matter: books, magazines, course material, catalogues, stationery and flyers. It covers Moholy-Nagy, Bayer and Joost Schmidt, and the early hand-lettered experiments too. This edition adds more than 40 pages and is due at the end of January.",
+          "link": "https://www.artbook.com/9798903069972.html",
+          "art": "https://s.turbifycdn.com/aah/artbook/bauhaus-typography-at-100-136.png",
+          "by": "Stephen Coles, introduction by Ellen Lupton, Letterform Archive Books",
+          "instagram": [
+            "@letterformarchive"
+          ],
+          "shop": "ARTBOOK | D.A.P.",
+          "price": "$45",
+          "images": [
+            "https://s.turbifycdn.com/aah/artbook/bauhaus-typography-at-100-136.png",
+            "https://s.turbifycdn.com/aah/artbook/bauhaus-typography-at-100-124.png",
+            "https://s.turbifycdn.com/aah/artbook/bauhaus-typography-at-100-125.png",
+            "https://s.turbifycdn.com/aah/artbook/holiday-exotica-34.png"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "LIFE, Issue 01",
+          "kind": "magazine",
+          "tags": [
+            "editorial design",
+            "photography",
+            "magazines"
+          ],
+          "note": "LIFE came back 90 years to the day after its first issue, now as a quarterly, large format, 248 page print magazine with no ads. Richard Turley did the creative direction. About 120 contributors are shown without hierarchy, and the stories are sequenced so spreads play off each other like chapters.",
+          "link": "https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226",
+          "art": "https://m.itsnicethat.com/original_images/LIFE_Magazine_-_Issue_01_-_Cover_Fisherman.jpg?class=w1080",
+          "by": "Creative direction by Richard Turley, Bedford Media",
+          "instagram": [
+            "@life"
+          ],
+          "images": [
+            "https://m.itsnicethat.com/original_images/LIFE_Magazine_-_Issue_01_-_Cover_Fisherman.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/LIFE_Magazine_ISSUE-01_Mockup_Spread_9.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/LIFE_Magazine_ISSUE-01_Mockup_Spread_1.jpeg?class=w1080",
+            "https://m.itsnicethat.com/original_images/LIFE_Magazine_ISSUE-01_Mockup_Spread_7.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/LIFE_Magazine_-_Cover_Front__Back_-_Speed.jpg?class=w1080"
+          ],
+          "pictures_from": [
+            "https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "Casey Roarty",
+          "kind": "designer",
+          "tags": [
+            "branding",
+            "lettering",
+            "record sleeves"
+          ],
+          "note": "A creative director who keeps things clean but adds hand-drawn lettering, illustration and texture. His work includes the tenth anniversary refresh for Chicken Shop Date, branding for Nola coffee in Peckham and a Deptford recording studio, and sleeves for Sigrid and Oh Wonder. He names Brian Roettinger and Ed Ruscha as influences.",
+          "link": "https://www.itsnicethat.com/articles/casey-roarty-graphic-design-discover-231126",
+          "art": "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-5.jpg?class=w1080",
+          "by": "Designer, Oxfordshire",
+          "images": [
+            "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-5.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-3.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-4.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-10.jpg?class=w1080",
+            "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-13.jpg?class=w1080"
+          ],
+          "pictures_from": [
+            "https://www.itsnicethat.com/articles/casey-roarty-graphic-design-discover-231126"
+          ],
+          "art_checked": true,
+          "images_checked": true
+        },
+        {
+          "title": "820 Ebony/Jet: Visions of the Johnson Publishing Company, an American Icon",
+          "kind": "book",
+          "tags": [
+            "visual culture",
+            "magazines",
+            "interiors"
+          ],
+          "note": "Karant spent about three years photographing the Chicago headquarters of Ebony and Jet after the company moved out and before the building came down. It was designed by John Moutoussamy, with interiors by Arthur Elrod and William Raiser, all patterned carpets and bold walls. Archive pictures and staff memories fill the rooms back in.",
+          "link": "https://www.printmag.com/daily-heller/the-daily-heller-ebony-and-jet/",
+          "art": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/9781969303043-Medium.jpeg?resize=543%2C640&quality=89&ssl=1",
+          "by": "Barbara Karant, MW Editions",
+          "images": [
+            "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/9781969303043-Medium.jpeg?resize=543%2C640&quality=89&ssl=1",
+            "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-20-at-8.35.38-AM.png?resize=1000%2C521&quality=80&ssl=1",
+            "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-20-at-8.47.09-AM.png?resize=903%2C563&quality=80&ssl=1",
+            "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-20-at-8.44.45-AM.png?resize=1000%2C518&quality=80&ssl=1",
+            "https://www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-20-at-8.34.54-AM.jpg"
+          ],
+          "pictures_from": [
+            "https://www.printmag.com/daily-heller/the-daily-heller-ebony-and-jet/"
+          ],
+          "art_checked": true,
+          "images_checked": true
         }
       ]
     },

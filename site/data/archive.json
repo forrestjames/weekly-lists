@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T10:36:53Z",
+  "updated": "2027-01-02T15:01:17Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -4042,6 +4042,268 @@
       "colour": "#f5c542",
       "playlist": "",
       "weeks": [
+        {
+          "date": "2027-01-02",
+          "items": [
+            {
+              "title": "Fons Hickmann: Posters, Now and Then",
+              "kind": "book",
+              "tags": [
+                "posters",
+                "typography",
+                "monograph"
+              ],
+              "note": "The first full survey of Hickmann's posters, covering more than thirty years of work. It was made for an exhibition at the Brandenburg state museum of modern art in October 2026, and Hickmann designed it with Sven Lindhorst-Emme. A linen hardcover with foil embossing, in German and English.",
+              "link": "https://www.slanted.de/?p=811727",
+              "art": "https://media.typographicposters.com/search-mobile-2x/fons-hickmann-m23/fons-hickmann-m23-poster-r2qz1p3gynhezqrk.jpg",
+              "by": "Fons Hickmann and Ulrike Kremeier (eds.), Slanted Publishers",
+              "instagram": [
+                "@fons_hickmann",
+                "@slanted_publishers"
+              ],
+              "shop": "Slanted",
+              "price": "€35",
+              "images": [
+                "https://media.typographicposters.com/search-mobile-2x/fons-hickmann-m23/fons-hickmann-m23-poster-r2qz1p3gynhezqrk.jpg",
+                "https://media.typographicposters.com/search-mobile-2x/fons-hickmann-m23/fons-hickmann-m23-poster-8h9fh4hy0k5tegct.jpg",
+                "https://media.typographicposters.com/search-mobile-2x/fons-hickmann-m23/fons-hickmann-m23-poster-p5rkepfxt8hp0hwr.jpg",
+                "https://media.typographicposters.com/search-mobile-2x/fons-hickmann-m23/fons-hickmann-m23-poster-679a35be7231cc8360bc5a05.jpg",
+                "https://media.typographicposters.com/search-mobile-2x/fons-hickmann-m23/fons-hickmann-m23-poster-68988d3513b468ca3f6a3fbf.jpg"
+              ],
+              "pictures_from": [
+                "https://www.typographicposters.com/fons-hickmann-m23"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "UN-11: A Typographic Cosmology",
+              "kind": "book",
+              "tags": [
+                "typography",
+                "type specimen",
+                "object"
+              ],
+              "note": "A very small hardcover, about 6 by 8 cm, that works as a photobook and a specimen at once. It celebrates UN-11, the cut of Univers that Adrian Frutiger adapted for IBM's Selectric typewriter, which Source Type reissued in 2025 in a version by Laurenz Brunner. The pictures start from the Selectric golfball and gather objects that share its shape and scale.",
+              "link": "https://www.artbook.com/9798986918723.html",
+              "art": "https://s.turbifycdn.com/aah/artbook/un-11-a-typographic-cosmology-23.png",
+              "by": "Source Type, introduction by Ben Schwartz",
+              "instagram": [
+                "@sourcetype"
+              ],
+              "shop": "ARTBOOK | D.A.P.",
+              "price": "$25",
+              "images": [
+                "https://s.turbifycdn.com/aah/artbook/un-11-a-typographic-cosmology-23.png",
+                "https://s.turbifycdn.com/aah/artbook/un-11-a-typographic-cosmology-57.png",
+                "https://s.turbifycdn.com/aah/artbook/un-11-a-typographic-cosmology-54.png",
+                "https://s.turbifycdn.com/aah/artbook/un-11-a-typographic-cosmology-58.png"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Studio Harby",
+              "kind": "designer",
+              "tags": [
+                "posters",
+                "typography",
+                "iran"
+              ],
+              "note": "Pegah and Pedram Harby founded the studio in 2007. They are best known for posters for Iranian theatre plays and for book covers, with a witty, light streak. The Typographic Posters archive holds 51 of their posters from 2002 to 2021, including Tehran I Love You and the Tehran Fusion Music Week.",
+              "link": "https://www.typographicposters.com/pedram-harby",
+              "art": "https://media.typographicposters.com/search-mobile-2x/pedram-harby/pedram-harby-poster-62262cf0bf8b895b6f384fa3.jpg",
+              "by": "Studio, Tehran",
+              "images": [
+                "https://media.typographicposters.com/search-mobile-2x/pedram-harby/pedram-harby-poster-62262cf0bf8b895b6f384fa3.jpg",
+                "https://media.typographicposters.com/search-mobile-2x/pedram-harby/studioharby-00055.jpg",
+                "https://media.typographicposters.com/search-mobile-2x/pedram-harby/studioharby-00054.jpg",
+                "https://media.typographicposters.com/search-mobile-2x/pedram-harby/studioharby-00053.jpg",
+                "https://media.typographicposters.com/search-mobile-2x/pedram-harby/studioharby-00052.jpg"
+              ],
+              "pictures_from": [
+                "https://www.typographicposters.com/pedram-harby",
+                "https://www.stirworld.com/think-opinions-graphic-design-in-iran-a-journey-of-evolution-and-practices-shaping-the-future"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "What Is Post-Branding? How to Counter Fundamentalist Marketplace Semiotics",
+              "kind": "book",
+              "tags": [
+                "branding",
+                "identity",
+                "critical design"
+              ],
+              "note": "Part critique, part visual essay, part manual. Twenty one-page chapters take apart the ideology of branding, then a mock brand manual built from old instructional diagrams sets out an alternative. It ends with conversations with Brian Holmes and Steven Heller.",
+              "link": "https://www.artbook.com/9789083682013.html",
+              "art": "https://s.turbifycdn.com/aah/artbook/what-is-post-branding-82.png",
+              "by": "Jason Grant and Oliver Vodeb (eds.), Set Margins'",
+              "instagram": [
+                "@setmargins"
+              ],
+              "shop": "ARTBOOK | D.A.P.",
+              "price": "$29.95",
+              "images": [
+                "https://s.turbifycdn.com/aah/artbook/what-is-post-branding-82.png",
+                "https://s.turbifycdn.com/aah/artbook/what-is-post-branding-83.png",
+                "https://s.turbifycdn.com/aah/artbook/what-is-post-branding-76.png"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Lora Lamm: Graphic Design in Milan 1953 to 1963",
+              "kind": "book",
+              "tags": [
+                "posters",
+                "swiss design",
+                "design history"
+              ],
+              "note": "Lamm was a Swiss designer who went to Milan, joined La Rinascente in 1954 on Max Huber's suggestion, and ran its creative department from 1958 to 1963. The book gathers her posters and sketches for Rinascente, Pirelli and others, along with invitations, wrapping paper and packaging. There are essays and interviews with Lamm, who died in 2025.",
+              "link": "https://www.artbook.com/9788836660209.html",
+              "art": "https://s.turbifycdn.com/aah/artbook/lora-lamm-3.png",
+              "by": "Lora Lamm and Nicoletta Ossanna Cavadini (eds.), Silvana Editoriale",
+              "shop": "ARTBOOK | D.A.P.",
+              "price": "$40",
+              "images": [
+                "https://s.turbifycdn.com/aah/artbook/lora-lamm-3.png",
+                "https://s.turbifycdn.com/aah/artbook/lora-lamm-11.png",
+                "https://s.turbifycdn.com/aah/artbook/lora-lamm-12.png"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Rewriting the World: Isidore Isou and the Lettrist Book",
+              "kind": "book",
+              "tags": [
+                "lettrism",
+                "artist books",
+                "visual culture"
+              ],
+              "note": "A risograph catalogue for the first big US show of Lettrist books. Isou founded Lettrism in Paris in 1945, moving meaning from words to letters and signs, and the movement fed into concrete poetry, Fluxus and the Situationists. It has essays, documents and 64 duotone pictures of Isou's hypergraphic novels and book objects.",
+              "link": "https://www.artbook.com/9781951163228.html",
+              "art": "https://s.turbifycdn.com/aah/artbook/rewriting-the-world-isidore-isou-and-the-lettrist-book-17.png",
+              "by": "Frédéric Acquaviva, Johanna Drucker and others, Center for Book Arts",
+              "shop": "ARTBOOK | D.A.P.",
+              "price": "$27.95",
+              "images": [
+                "https://s.turbifycdn.com/aah/artbook/rewriting-the-world-isidore-isou-and-the-lettrist-book-17.png",
+                "https://s.turbifycdn.com/aah/artbook/rewriting-the-world-isidore-isou-and-the-lettrist-book-7.png",
+                "https://s.turbifycdn.com/aah/artbook/rewriting-the-world-isidore-isou-and-the-lettrist-book-8.png",
+                "https://s.turbifycdn.com/aah/artbook/holiday-exotica-34.png"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Bauhaus Typography at 100, Second Edition",
+              "kind": "book",
+              "tags": [
+                "typography",
+                "bauhaus",
+                "design history"
+              ],
+              "note": "The Bauhaus told through its own printed matter: books, magazines, course material, catalogues, stationery and flyers. It covers Moholy-Nagy, Bayer and Joost Schmidt, and the early hand-lettered experiments too. This edition adds more than 40 pages and is due at the end of January.",
+              "link": "https://www.artbook.com/9798903069972.html",
+              "art": "https://s.turbifycdn.com/aah/artbook/bauhaus-typography-at-100-136.png",
+              "by": "Stephen Coles, introduction by Ellen Lupton, Letterform Archive Books",
+              "instagram": [
+                "@letterformarchive"
+              ],
+              "shop": "ARTBOOK | D.A.P.",
+              "price": "$45",
+              "images": [
+                "https://s.turbifycdn.com/aah/artbook/bauhaus-typography-at-100-136.png",
+                "https://s.turbifycdn.com/aah/artbook/bauhaus-typography-at-100-124.png",
+                "https://s.turbifycdn.com/aah/artbook/bauhaus-typography-at-100-125.png",
+                "https://s.turbifycdn.com/aah/artbook/holiday-exotica-34.png"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "LIFE, Issue 01",
+              "kind": "magazine",
+              "tags": [
+                "editorial design",
+                "photography",
+                "magazines"
+              ],
+              "note": "LIFE came back 90 years to the day after its first issue, now as a quarterly, large format, 248 page print magazine with no ads. Richard Turley did the creative direction. About 120 contributors are shown without hierarchy, and the stories are sequenced so spreads play off each other like chapters.",
+              "link": "https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226",
+              "art": "https://m.itsnicethat.com/original_images/LIFE_Magazine_-_Issue_01_-_Cover_Fisherman.jpg?class=w1080",
+              "by": "Creative direction by Richard Turley, Bedford Media",
+              "instagram": [
+                "@life"
+              ],
+              "images": [
+                "https://m.itsnicethat.com/original_images/LIFE_Magazine_-_Issue_01_-_Cover_Fisherman.jpg?class=w1080",
+                "https://m.itsnicethat.com/original_images/LIFE_Magazine_ISSUE-01_Mockup_Spread_9.jpg?class=w1080",
+                "https://m.itsnicethat.com/original_images/LIFE_Magazine_ISSUE-01_Mockup_Spread_1.jpeg?class=w1080",
+                "https://m.itsnicethat.com/original_images/LIFE_Magazine_ISSUE-01_Mockup_Spread_7.jpg?class=w1080",
+                "https://m.itsnicethat.com/original_images/LIFE_Magazine_-_Cover_Front__Back_-_Speed.jpg?class=w1080"
+              ],
+              "pictures_from": [
+                "https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "Casey Roarty",
+              "kind": "designer",
+              "tags": [
+                "branding",
+                "lettering",
+                "record sleeves"
+              ],
+              "note": "A creative director who keeps things clean but adds hand-drawn lettering, illustration and texture. His work includes the tenth anniversary refresh for Chicken Shop Date, branding for Nola coffee in Peckham and a Deptford recording studio, and sleeves for Sigrid and Oh Wonder. He names Brian Roettinger and Ed Ruscha as influences.",
+              "link": "https://www.itsnicethat.com/articles/casey-roarty-graphic-design-discover-231126",
+              "art": "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-5.jpg?class=w1080",
+              "by": "Designer, Oxfordshire",
+              "images": [
+                "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-5.jpg?class=w1080",
+                "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-3.jpg?class=w1080",
+                "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-4.jpg?class=w1080",
+                "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-10.jpg?class=w1080",
+                "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-13.jpg?class=w1080"
+              ],
+              "pictures_from": [
+                "https://www.itsnicethat.com/articles/casey-roarty-graphic-design-discover-231126"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            },
+            {
+              "title": "820 Ebony/Jet: Visions of the Johnson Publishing Company, an American Icon",
+              "kind": "book",
+              "tags": [
+                "visual culture",
+                "magazines",
+                "interiors"
+              ],
+              "note": "Karant spent about three years photographing the Chicago headquarters of Ebony and Jet after the company moved out and before the building came down. It was designed by John Moutoussamy, with interiors by Arthur Elrod and William Raiser, all patterned carpets and bold walls. Archive pictures and staff memories fill the rooms back in.",
+              "link": "https://www.printmag.com/daily-heller/the-daily-heller-ebony-and-jet/",
+              "art": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/9781969303043-Medium.jpeg?resize=543%2C640&quality=89&ssl=1",
+              "by": "Barbara Karant, MW Editions",
+              "images": [
+                "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/9781969303043-Medium.jpeg?resize=543%2C640&quality=89&ssl=1",
+                "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-20-at-8.35.38-AM.png?resize=1000%2C521&quality=80&ssl=1",
+                "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-20-at-8.47.09-AM.png?resize=903%2C563&quality=80&ssl=1",
+                "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-20-at-8.44.45-AM.png?resize=1000%2C518&quality=80&ssl=1",
+                "https://www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-20-at-8.34.54-AM.jpg"
+              ],
+              "pictures_from": [
+                "https://www.printmag.com/daily-heller/the-daily-heller-ebony-and-jet/"
+              ],
+              "art_checked": true,
+              "images_checked": true
+            }
+          ]
+        },
         {
           "date": "2026-12-26",
           "items": [
@@ -13199,8 +13461,8 @@
                 "shop": "Mr Bongo",
                 "link": "https://www.mrbongo.com/collections/classic-african/products/esa-esa-vinyl-lp",
                 "kind": "album",
-                "spotify_url": "https://open.spotify.com/album/6fyGtNuCzXPh58zvHvzNk2",
-                "art": "https://i.scdn.co/image/ab67616d0000b273c30fd351fa3b035aa6b37b7d"
+                "spotify_url": "https://open.spotify.com/album/5a8mgfdChv5IQdJhWDYB1b",
+                "art": "https://i.scdn.co/image/ab67616d0000b273d6cd7258e32dfe1f70cd5fb4"
               },
               {
                 "artist": "Assa'd Khoury",
@@ -15099,8 +15361,7 @@
                 "shop": "Mr Bongo",
                 "link": "https://www.mrbongo.com/collections/classic-african/products/muluken-mellesse-with-the-dahlak-band-muluken-melesse-with-the-dahlak-band-vinyl-lp",
                 "kind": "album",
-                "spotify_url": "https://open.spotify.com/album/1OGLKL3GaPBygOFfCw3HOo",
-                "art": "https://i.scdn.co/image/ab67616d0000b2739df11af5161acc27c1df5a2e"
+                "art": "https://www.mrbongo.com/cdn/shop/files/Muluken-square_grande.jpg?v=1765463041"
               }
             ]
           },
