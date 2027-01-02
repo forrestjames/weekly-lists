@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T15:30:22Z",
+  "updated": "2027-01-02T10:36:53Z",
   "editions": {
     "rob": {
       "name": "Rob's List",
@@ -613,6 +613,7 @@
           ],
           "note": "A wider version of orSlow's French work pant, based on French work trousers from around the 1960s. The cotton herringbone is a little heavier than the usual one and has a firm feel. Made in Japan.",
           "link": "https://www.thebureaubelfast.com/shop/19531/501176-french-work-pant-wide",
+          "art": "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/f426e1d051b09a005bcf095b89cc2f3f.jpg",
           "by": "orSlow",
           "instagram": [
             "@orslow",
@@ -624,8 +625,11 @@
             "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/f426e1d051b09a005bcf095b89cc2f3f.jpg",
             "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/c8c7c714f459c6e0559dd6aca6af1fdd.jpg",
             "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/e902878a0c9d9f044bfffcbfb5337df7.jpg",
-            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/4ea4e2b43ad807216aba1e9029b73ffc.jpg"
-          ]
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/4ea4e2b43ad807216aba1e9029b73ffc.jpg",
+            "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/ddcc2788222ec0c303a7a1241a699bc4.jpg"
+          ],
+          "art_checked": true,
+          "images_checked": true
         },
         {
           "title": "(TP32R) Pleats Cardigan, 3 Year Wash Indigo",
@@ -638,6 +642,7 @@
           ],
           "note": "A relaxed, collarless cardigan with a noragi-style shape, cut from stiff Japanese indigo denim with pleats worked into it. This one has a three year wash look. Made in Japan and reduced from £260.",
           "link": "https://www.thebureaubelfast.com/shop/19484/tp32r-pleats-cardigan-3yyrs-wash",
+          "art": "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/ede0bc60c060c22c7e22e896704744cd.jpg",
           "by": "FDMTL",
           "instagram": [
             "@fdmtldenim",
@@ -650,7 +655,9 @@
             "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/fc3316699548c237ed905e9c2a785650.jpg",
             "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/c120a778b5316d2bdf0d34a05ed6f563.jpg",
             "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/88f9a9071d81c4d1eb3f1211043d49f8.jpg"
-          ]
+          ],
+          "art_checked": true,
+          "images_checked": true
         },
         {
           "title": "REC x Needles Deck Crew Hoody, Polyester Boa, Beige",
@@ -662,6 +669,7 @@
           ],
           "note": "A hoodie built on deck jacket details, wide in the body and a bit longer than usual. The outside is a soft boa with a wool-like look and the lining is a very light micro ripstop. Made in Japan and reduced from £375.",
           "link": "https://www.thebureaubelfast.com/shop/19549/rec-x-needles-deck-crew",
+          "art": "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/98abcf0573542a48ce2d0f642be7dee3.jpg",
           "by": "Needles",
           "instagram": [
             "@needles_tokyo_official",
@@ -675,7 +683,9 @@
             "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/41d9fc8c37a0a39e65073ee94946406f.jpg",
             "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/ebc095f941f518eda40f02b2aad5f1ce.jpg",
             "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/e6f5a97758467b25933ae979f4ccb61a.jpg"
-          ]
+          ],
+          "art_checked": true,
+          "images_checked": true
         },
         {
           "title": "(Lot S1003XX Ltd) 30th Anniversary Limited Edition, Indigo Denim",
@@ -688,6 +698,7 @@
           ],
           "note": "A limited jean for Warehouse's 30th year, copying the simplified five-pocket jeans made under WWII rationing. The 14oz selvedge was woven on old shuttle looms by Kurabo, the first time Warehouse has used them for a model like this. It is unsanforised, so it shrinks to the tagged size.",
           "link": "https://www.thebureaubelfast.com/shop/19534/lot-s1003xx-ltd-30th-anni",
+          "art": "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/0e1572b68b0e42061a528cdfa71d7004.jpg",
           "by": "Warehouse & Co",
           "instagram": [
             "@warehouse.co",
@@ -701,7 +712,9 @@
             "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/6e6da75a60134c395a7d5d7781dfc3ac.jpg",
             "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/393bf61195b973014c75e3c87b3f0405.jpg",
             "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/3d3942ed1c097838c744be77db9b2328.jpg"
-          ]
+          ],
+          "art_checked": true,
+          "images_checked": true
         },
         {
           "title": "(8141-81K) 1930s Pullover Shirt Jacket, One Wash",
@@ -714,6 +727,7 @@
           ],
           "note": "A denim pullover based on a pre-war US Army issue shirt, worn for fatigue duty and mechanical work before herringbone uniforms took over in 1941. It is 100% cotton in a one wash finish. Made in Japan.",
           "link": "https://www.thebureaubelfast.com/shop/19523/814181k-1930s-pullover-shirt-jacket",
+          "art": "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/be3eee8af1413f49cb1bba8abadad9c8.jpg",
           "by": "orSlow",
           "instagram": [
             "@orslow",
@@ -726,7 +740,9 @@
             "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/c3e2b03afc3cfaba237b1e0b156624f7.jpg",
             "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/5b28ec87b65b477c1202d2aeab5aac17.jpg",
             "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/view/1e5f4dac123f1af339ef19e1a337e5f4.jpg"
-          ]
+          ],
+          "art_checked": true,
+          "images_checked": true
         },
         {
           "title": "707H Baker Pants OW Corduroy, Indigo",
@@ -1273,8 +1289,8 @@
             "shop": "Honest Jon's",
             "link": "https://honestjons.com/shop/artist/Billy_Parkers_Fourth_World/release/Freedom_Of_Speech",
             "kind": "album",
-            "spotify_url": "https://open.spotify.com/track/0G627EomgoCHxkSLdFObm2",
-            "art": "https://i.scdn.co/image/ab67616d0000b273f3204d777d5dc533f8f61729"
+            "art": "https://i.scdn.co/image/ab67616d0000b273f3204d777d5dc533f8f61729",
+            "spotify_url": "https://open.spotify.com/track/0G627EomgoCHxkSLdFObm2"
           },
           {
             "artist": "Charlie's Roots / Sensational Roots",
@@ -3200,7 +3216,8 @@
           "genre": "UK garage",
           "bpm": "unknown",
           "energy": 4,
-          "based_on": "sources"
+          "based_on": "sources",
+          "art": "https://coverartarchive.org/release-group/595a936c-41c8-3cff-ade2-4899cccfda3b/front-500"
         },
         {
           "artist": "Soichi Terada",
