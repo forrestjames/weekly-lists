@@ -2040,7 +2040,7 @@ function renderArt() {
     const embed = isSpotifyItem(L.primary.url) ? ` data-embed="${esc(L.primary.url.split("?")[0])}"` : "";
     const inks = (t.inks || []).filter(c => /^#[0-9a-f]{6}$/i.test(c[0]));
     return `<figure><a class="cov" href="${esc(L.primary.url)}"${embed} target="_blank" rel="noopener" aria-label="Hear ${esc(t.title)} by ${esc(t.artist)}">${
-      safeUrl(t.art) ? `<img src="${esc(t.art)}" alt="${esc(t.alt || `Cover of ${t.title}`)}"${i ? ' loading="lazy"' : ""}>` : `<span class="nm">${esc(t.title)}</span>`}</a>
+      safeUrl(t.art) ? `<img src="${esc(t.art)}" alt="${esc(t.alt || `Cover of ${t.title}`)}" data-t="${esc(t.title)}" onerror="sleeveFailed(this)"${i ? ' loading="lazy"' : ""}>` : `<span class="nm">${esc(t.title)}</span>`}</a>
       <figcaption class="txt">
         ${inks.length ? `<ul class="inks" aria-label="Colours on this sleeve">${inks.map(([c, n]) => `<li style="--w:${Number(n) || 1}"><button type="button" data-ink="${esc(c)}" style="--c:${esc(c)}" title="Copy ${esc(c)}" aria-label="Copy colour ${esc(c)}"></button></li>`).join("")}</ul>` : ""}
         <p class="steal">${esc(t.steal)}</p>
@@ -2145,13 +2145,25 @@ function pump() {
 const info = a => cache[a.key] && !cache[a.key].miss ? cache[a.key] : {};
 // Cover URL for a pick, skipping any address that already failed to load.
 const badArt = new Set();
-const artOf = a => { const u = a.art || info(a).art || ""; return badArt.has(u) ? "" : u; };
+// Design picks carry several pictures, so when one fails the next takes its place
+const artOf = a => (a.design ? [a.art, ...a.images] : [a.art || info(a).art]).find(u => u && !badArt.has(u)) || "";
 function artFailed(img) {
   const u = img.dataset.u, c = cache[img.dataset.k];
+  if (retryPic(img)) return;
   badArt.add(u);
   if (c && c.art === u) { delete c.art; c.noart = Date.now(); persist(); }   // drop the dead address; look again in a week
+  const a = state.albums.find(x => x.key === img.dataset.k), next = a && a.design ? artOf(a) : "";
+  if (next) { delete img.dataset.again; img.dataset.u = next; img.src = next; return; }
   img.remove();
 }
+// A phone drops the odd request, so ask once more before giving up on a picture
+function retryPic(img) {
+  if (img.dataset.again) return false;
+  img.dataset.again = 1; const src = img.src;
+  setTimeout(() => { if (img.src === src) img.src = src; }, 1200);
+  return true;
+}
+const sleeveFailed = img => { if (!retryPic(img)) img.outerHTML = `<span class="nm">${esc(img.dataset.t)}</span>`; };
 const cap = s => s ? s.charAt(0).toUpperCase() + s.slice(1) : "";
 const canonG = g => String(g || "").trim().toLowerCase().replace(/\s*&\s*/g, " and ").replace(/[\s_]+/g, " ").replace(/\bhip[ -]hop\b/g, "hip-hop").replace(/\bsynth[ -]pop\b/g, "synth-pop").replace(/\br(?:\s*(?:and|n)\s*|&)b\b/g, "r and b").replace(/\blo[ -]fi\b/g, "lo-fi");
 const genreOf = a => { const g = a.design ? a.tags[0] : (a.tags && a.tags[0]) || info(a).genre || ""; return g ? cap(canonG(g)) : ""; };
@@ -2567,7 +2579,7 @@ function drawFront() {
 
 const KIND = { sleeve:"Sleeve", book:"Book", magazine:"Magazine", designer:"Designer to follow", piece:"Piece", brand:"Brand to follow" };
 function openDesign(a) {
-  const pics = [artOf(a), ...a.images.filter(u => u !== a.art)].filter(Boolean).slice(0, 5);
+  const pics = [...new Set([artOf(a), ...a.images])].filter(u => u && !badArt.has(u)).slice(0, 5);
   const kicker = `${esc(SRC[a.lists[0]].name)} · ${fmtDate(a.added)} · ${esc(KIND[a.kind] || cap(a.kind))}`;
   const picks = a.picks.map(p => `<section class="pick ${esc(p.list)}">
       <span class="who ${esc(p.list)}">${esc(SRC[p.list].name)}</span>

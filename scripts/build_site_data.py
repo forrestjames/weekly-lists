@@ -41,6 +41,7 @@ looking covers up in the browser.
 
 import base64
 import difflib
+import gzip
 import html
 import json
 import os
@@ -356,7 +357,13 @@ UA = "Mozilla/5.0 (weekly-lists site builder; +https://github.com/forrestjames/w
 def fetch(url, timeout=20):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
     with urllib.request.urlopen(req, timeout=timeout) as res:
-        return res.read().decode("utf-8", "replace")
+        return unzipped(res.read()).decode("utf-8", "replace")
+
+
+def unzipped(data):
+    """Some shops (The Bureau Belfast) send everything gzipped, asked for or not. Browsers
+    unpack that by themselves; Python doesn't, and then good pictures look broken."""
+    return gzip.decompress(data) if data[:2] == b"\x1f\x8b" else data
 
 
 def absolute(u, base):
@@ -409,21 +416,64 @@ def same_title(a, b):
     return bool(sa and sa == mb) or bool(sb and sb == ma)
 
 
+SITE = "https://forrestjames.github.io/"
+BROWSER = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1"
+_states = {}
+
+
+def image_state(url):
+    """Asks for a picture the way a phone showing the site does. Returns
+    "ok": a real, reasonably large picture;
+    "dead": gone, not a picture, an icon, or refused to our site;
+    "unsure": no clear answer (timeout, rate limit, or the shop blocks GitHub's machines)."""
+    if url not in _states:
+        _states[url] = _image_state(url)
+    return _states[url]
+
+
+def _image_state(url):
+    import io
+    import time
+    from PIL import Image
+
+    def get(headers):
+        req = urllib.request.Request(urllib.parse.quote(url, safe="%/:=&?~#+!$,;'@()*[]"), headers=headers)
+        with urllib.request.urlopen(req, timeout=20) as res:
+            return res.headers, unzipped(res.read(20_000_000))
+
+    as_page = {"User-Agent": BROWSER, "Accept": "image/avif,image/webp,image/*,*/*;q=0.8", "Referer": SITE}
+    for attempt in range(3):
+        if attempt:
+            time.sleep(2 * attempt)
+        try:
+            headers, data = get(as_page)
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410):
+                return "dead"
+            if e.code in (401, 403):
+                try:   # fine on its own but not from our page: the shop blocks other sites
+                    get({"User-Agent": BROWSER})
+                    return "dead"
+                except Exception:  # noqa: BLE001
+                    return "unsure"
+            continue
+        except Exception:  # noqa: BLE001
+            continue
+        if headers.get("Cross-Origin-Resource-Policy", "").strip().lower() in ("same-origin", "same-site"):
+            return "dead"
+        if "html" in headers.get("Content-Type", ""):
+            return "unsure"   # a "prove you're human" page, or a missing picture's page
+        try:
+            w, h = Image.open(io.BytesIO(data)).size
+        except Exception:  # noqa: BLE001
+            return "dead"
+        return "ok" if min(w, h) >= MIN_SIDE else "dead"
+    return "unsure"
+
+
 def image_ok(url):
     """Downloads a picture and checks it is a real, reasonably large image."""
-    try:
-        from PIL import Image
-    except ImportError:
-        return True   # can't check here; trust it
-    import io
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": UA})
-        with urllib.request.urlopen(req, timeout=20) as res:
-            data = res.read(8_000_000)
-        w, h = Image.open(io.BytesIO(data)).size
-        return min(w, h) >= MIN_SIDE
-    except Exception:  # noqa: BLE001
-        return False
+    return image_state(url) == "ok"
 
 
 def good(imgs):
@@ -742,8 +792,13 @@ def add_design_art(archive, previous, key="design"):
                     it["art_checked"] = True
                     galleries += add_gallery(it)
                     continue
-                print(f"  Picture given for {it.get('title')} is broken or too small; searching instead.")
+                print(f"  Picture given for {it.get('title')} is broken or too small; trying its others, then searching.")
                 it.pop("art")
+                spare = good(it.get("images") or [])
+                if spare:
+                    it["art"], it["images"], it["art_checked"] = spare[0], spare, True
+                    found, tried = found + 1, tried + 1
+                    continue
             old = known.get((it.get("title"), it.get("by")))
             if old and old.get("art_checked") is None and not image_ok(old["art"]):
                 print(f"  Saved picture for {it.get('title')} failed the size check; looking again.")
@@ -780,6 +835,55 @@ def add_design_art(archive, previous, key="design"):
         print(f"{EDITIONS[key]['name']}: {galleries} pick(s) got extra pictures.")
     if missing:
         print(f"::warning title={EDITIONS[key]['name']} picks without a picture::" + " | ".join(missing))
+
+
+def no_gaps(archive):
+    """The last word on pictures for the Design wall: nothing goes on the site without one.
+
+    Every main picture is asked for again on every build, because shops take pages down. A dead
+    one is swapped for the pick's next working picture, or a new one is looked for. A pick that
+    still has none is left off the site. It stays in its picks file, and every build tries again."""
+    from concurrent.futures import ThreadPoolExecutor
+    keys = [k for k, meta in EDITIONS.items() if meta["type"] in ("design", "art")]
+    arts = {it["art"] for k in keys for w in archive[k]["weeks"] for it in w["items"] if it.get("art")}
+    with ThreadPoolExecutor(12) as pool:
+        states = dict(zip(arts, pool.map(image_state, arts)))
+    unsure = sorted(u for u, st in states.items() if st == "unsure")
+    print(f"Design wall: {len(arts)} main pictures checked, {sum(st == 'dead' for st in states.values())} dead, {len(unsure)} without a clear answer.")
+    for u in unsure:
+        print(f"  no clear answer: {u}", file=sys.stderr)
+    held = []
+    for k in keys:
+        for week in archive[k]["weeks"]:
+            keep = []
+            for it in week["items"]:
+                if it.get("art") and states.get(it["art"]) == "dead":
+                    print(f"  Dead picture for {it.get('title')}: {it.pop('art')}")
+                    pics = good(it.get("images") or [])
+                    if not pics:
+                        pics = new_sleeve(it) if EDITIONS[k]["type"] == "art" else find_pictures(it)[0]
+                    if pics:
+                        it["art"] = pics[0]
+                        it.pop("inks", None)   # the colours are read off the picture
+                        if it.get("images"):
+                            it["images"] = pics
+                if it.get("art"):
+                    keep.append(it)
+                else:
+                    held.append(f"{EDITIONS[k]['name']} {week['date']}: {it.get('title')}")
+            week["items"] = keep
+        archive[k]["weeks"] = [w for w in archive[k]["weeks"] if w["items"]]
+    if held:
+        print("::warning title=Left off the site until they have a picture::" + " | ".join(held))
+
+
+def new_sleeve(it):
+    """Sleeve Notes: the same album's cover again, from its own Spotify link."""
+    import sleeves
+    try:
+        return good([sleeves.by_link(it.get("spotify_url", ""))[0][2]])
+    except (Exception, SystemExit):  # noqa: BLE001
+        return []
 
 
 def write_learning():
@@ -853,7 +957,9 @@ def main():
     for key, meta in EDITIONS.items():
         if meta["type"] == "design":   # Design Shelf and any other shop-style list
             add_design_art(archive, previous_archive, key)
-        elif meta["type"] == "art":    # Sleeve Notes
+    no_gaps(archive)
+    for key, meta in EDITIONS.items():
+        if meta["type"] == "art":    # Sleeve Notes
             add_inks(archive, previous_archive, key)
 
     for key, meta in EDITIONS.items():

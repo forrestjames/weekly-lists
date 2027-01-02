@@ -110,6 +110,13 @@ def build(status, spotify, archive):
             text += t
             body.append(h)
             continue
+        if conf["type"] in ("design", "art"):   # the site build leaves out picks it has no picture for
+            shown = {it.get("title") for it in items}
+            held = [it["title"] for it in picks_from_file(entry.get("file")) if it.get("title") and it["title"] not in shown]
+            if held:
+                line = "Left out until a picture turns up: " + "; ".join(held) + "."
+                text += [line, ""]
+                body.append(f'<p style="color:#555">{html.escape(line)}</p>')
         for n, it in enumerate(items, 1):
             if conf["type"] == "art":
                 text += art_text(n, it)
