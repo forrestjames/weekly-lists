@@ -1932,7 +1932,9 @@ function renderDig() {
   const actions = [
     safeUrl(w.weekly_playlist_url) && (store.get("wl-svc", "spotify") === "spotify" ? listenBtn({primary: {url: safeUrl(w.weekly_playlist_url)}}, "play", `Play Vol. ${vol}`) : `<a class="play" href="${esc(w.weekly_playlist_url)}" target="_blank" rel="noopener">Play Vol. ${vol} on Spotify</a>`),
     safeUrl(w.weekly_playlist_url) && addPlBtn(w.weekly_playlist_url, `${conf.name || "The Weekly Dig"}, Vol. ${vol}`, "", "addpl digadd", "+ Add songs to a playlist"),
-    safeUrl(archive) && archive !== w.weekly_playlist_url && `<a class="arch" href="${esc(archive)}" target="_blank" rel="noopener">Every track so far</a>`,
+    // With weekly playlists off, an edition has only the archive, so that gets the play button
+    !safeUrl(w.weekly_playlist_url) && safeUrl(archive) && (store.get("wl-svc", "spotify") === "spotify" ? listenBtn({primary: {url: safeUrl(archive)}}, "play", "Play every track so far") : `<a class="play" href="${esc(archive)}" target="_blank" rel="noopener">Play every track so far on Spotify</a>`),
+    safeUrl(w.weekly_playlist_url) && safeUrl(archive) && archive !== w.weekly_playlist_url && `<a class="arch" href="${esc(archive)}" target="_blank" rel="noopener">Every track so far</a>`,
     issues.length > 1 && `<select id="digIssue" aria-label="Choose an edition">${vols}</select>`].filter(Boolean).join("");
 
   // Nine sleeves from this week for the cover, printed in two inks

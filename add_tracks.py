@@ -54,20 +54,23 @@ class SpotifyError(Exception):
 
 
 _LISTS = None
+_WEEKLY_PLAYLISTS = True
 
 
 def configured_lists():
     """Music lists from lists.yml, by id. Empty if PyYAML or the file is missing."""
-    global _LISTS
+    global _LISTS, _WEEKLY_PLAYLISTS
     if _LISTS is None:
         _LISTS = {}
         try:
             import yaml
             path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "lists.yml")
             with open(path) as f:
-                for item in (yaml.safe_load(f) or {}).get("lists", []):
-                    if item.get("type", "music") in ("music", "dig") and item.get("id"):
-                        _LISTS[str(item["id"]).lower()] = item
+                data = yaml.safe_load(f) or {}
+            _WEEKLY_PLAYLISTS = bool(data.get("weekly_playlists", True))
+            for item in data.get("lists", []):
+                if item.get("type", "music") in ("music", "dig") and item.get("id"):
+                    _LISTS[str(item["id"]).lower()] = item
         except (ImportError, OSError):
             pass
     return _LISTS
@@ -210,6 +213,18 @@ def find_or_create_playlist(token, name, description="", force_new=False):
     return pl["id"]
 
 
+def add_weekly(token, conf, picks, in_order):
+    """This week's own "Vol. NNN" playlist, in running order. Returns its id."""
+    name = conf["weekly_playlist"].format(vol=int(picks.get("volume") or 1))
+    weekly_id = find_or_create_playlist(token, name, f"{conf.get('name', '')}, {picks.get('date', '')}")
+    have = existing_uris(token, weekly_id)
+    new = [u for u in in_order if u not in have]
+    if new:
+        add_uris(token, weekly_id, new)
+    print(f"::notice title={name}::https://open.spotify.com/playlist/{weekly_id} ({len(new)} tracks added)")
+    return weekly_id
+
+
 def process(token, path, summary):
     with open(path) as f:
         picks = json.load(f)
@@ -270,20 +285,15 @@ def process(token, path, summary):
         add_uris(token, playlist_id, to_add)
 
     # Lists with a "weekly_playlist" in lists.yml (The Weekly Dig) also get a
-    # new playlist each week, e.g. "The Weekly Dig — Vol. 003", in running order.
+    # new playlist each week, e.g. "The Weekly Dig — Vol. 003", in running order,
+    # unless "weekly_playlists: false" at the top of lists.yml turns them all off.
     weekly_id = ""
     conf = configured_lists().get(which, {})
     if conf.get("weekly_playlist") and in_order:
-        vol = int(picks.get("volume") or 1)
-        name = conf["weekly_playlist"].format(vol=vol)
-        weekly_id = find_or_create_playlist(token, name, f"{conf.get('name', '')}, {picks.get('date', '')}")
-        have = existing_uris(token, weekly_id)
-        new = [u for u in in_order if u not in have]
-        if new:
-            add_uris(token, weekly_id, new)
-        print(f"::notice title={name}::https://open.spotify.com/playlist/{weekly_id} ({len(new)} tracks added)")
-        # Save both links in the picks file, so the site can link to them.
-        picks["weekly_playlist_url"] = f"https://open.spotify.com/playlist/{weekly_id}"
+        if _WEEKLY_PLAYLISTS:
+            weekly_id = add_weekly(token, conf, picks, in_order)
+            picks["weekly_playlist_url"] = f"https://open.spotify.com/playlist/{weekly_id}"
+        # Save the links in the picks file, so the site can link to them.
         picks["playlist_url"] = f"https://open.spotify.com/playlist/{playlist_id}"
         with open(path, "w") as f:
             json.dump(picks, f, indent=2, ensure_ascii=False)

@@ -19,6 +19,10 @@ Monday for the music lists and every Saturday for Design Shelf:
 To run it by hand: Actions > Weekly lists > Run workflow. Leave "lists" blank
 for today's lists, or name some, like `pitchfork`.
 
+Weekly "Vol. NNN" playlists are off for now (`weekly_playlists: false` at the
+top of `lists.yml`): new tracks go only into each list's Archive playlist. Set
+it to `true` to make a new playlist each week again.
+
 ## The Weekly Dig
 
 A bigger, editorial music list that runs on Fridays (`type: dig` in
