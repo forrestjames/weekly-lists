@@ -13,6 +13,11 @@
 
 email_subject: "Weekly Lists"
 
+# The "Vol. NNN" playlists (The Weekly Dig, Afro Heat, London Crates). While
+# this is false, no new ones are made and every track goes only into each
+# list's Archive playlist. Set it to true to bring them back.
+weekly_playlists: false
+
 lists:
 
   - id: rob
