@@ -12,6 +12,7 @@ and a reissue can have a different cover, so look before choosing.
 The search needs SPOTIFY_CLIENT_ID and SPOTIFY_CLIENT_SECRET. A link doesn't.
 """
 
+import gzip
 import io
 import json
 import re
@@ -32,7 +33,8 @@ MAX_VERSIONS = 5
 def download(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (weekly-lists)"})
     with urllib.request.urlopen(req, timeout=20) as r:
-        return r.read(8_000_000)
+        data = r.read(8_000_000)
+    return gzip.decompress(data) if data[:2] == b"\x1f\x8b" else data   # some sites zip pictures unasked
 
 
 def lab(rgb):

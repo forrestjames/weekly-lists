@@ -649,6 +649,12 @@ def check(lid, path):
         print("Problems:\n- " + "\n- ".join(problems))
         sys.exit(1)
     print(f"OK: {len(items)} picks")
+    if item["type"] in ("design", "art"):
+        from build_site_data import image_state   # the same check the site build makes
+        bad = [it["title"] for it in items if not it.get("art") or image_state(it["art"]) != "ok"]
+        if bad:
+            print("But these have no main picture that loads. A pick without one is left off the site, "
+                  "so give each a working \"art\", or swap the pick:\n- " + "\n- ".join(bad))
 
 
 def main(argv):
